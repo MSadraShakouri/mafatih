@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "ca4511c8d4eb5e6b1ac0aab52bd1849381bcecfd0f4c7575ea69ceef22d9f1be",
   "plan_sha256": "61d9b5757a053f27e84b115849a12212d146356d2abd7dda87b4c0ec5971d0e0",
-  "layout_sha256": "26b5846190c11723c00c30d263ab29aceedac257f4f9ed4149e3fccf3492a74a",
+  "layout_sha256": "f737f2a5d65862c02cdcb287df90b6963bcb22ed158b82a2a9dea60d42b1878f",
   "rows": [
     {
       "original": {
@@ -467,7 +467,7 @@
       "results": [
         "r00016-s3eb6d0ad41ea4bcd",
         "r00016-s9bc64fc45b041e54",
-        "r00016-s9f6acd6444b0bfdb"
+        "m41a758b0b244671759aadcbd"
       ],
       "ar": [],
       "fa": [
@@ -486,7 +486,7 @@
           "target_start": 0
         },
         {
-          "row": "r00016-s9f6acd6444b0bfdb",
+          "row": "m41a758b0b244671759aadcbd",
           "language": "fa",
           "start": 61,
           "end": 144,
@@ -501,16 +501,16 @@
         "fa": "tb8235869bd748be1b71255d5"
       },
       "results": [
-        "r00017"
+        "m41a758b0b244671759aadcbd"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00017",
+          "row": "m41a758b0b244671759aadcbd",
           "language": "fa",
           "start": 0,
           "end": 21,
-          "target_start": 0
+          "target_start": 84
         }
       ]
     },
@@ -617,6 +617,24 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00016-s9f6acd6444b0bfdb",
+        "ar": null,
+        "fa": "teb1573fd6edcf9dfae92527c",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m41a758b0b244671759aadcbd",
+          "language": "fa",
+          "start": 0,
+          "end": 83,
+          "target_start": 0
+        }
+      ]
     }
   ],
   "insertions": [
@@ -673,6 +691,15 @@
       "left": "r00012-scce7b1135e7d7ce0",
       "right": "r00013",
       "reason": "Complete the interrupted source passage, preserve both language witnesses and historical links; each proposed separator needs independent review."
+    },
+    {
+      "row": "m41a758b0b244671759aadcbd",
+      "language": "fa",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00016-s9f6acd6444b0bfdb",
+      "right": "r00017",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
