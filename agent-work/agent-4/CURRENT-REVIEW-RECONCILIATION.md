@@ -1,6 +1,6 @@
 # Reconciliation of original 62 open records
 
-Comparison: review of bridge `d265151bd911aff5d1756abf77b082f41b67414e` against committed corpus `a13befe29411ecb56b9d190a92de9277729778ff`. This is an author-side inventory, not independent review or a semantic-completion count. A changed row is a signal to inspect, not proof a finding is fixed; an unchanged row may be held for source or editorial reasons. Earlier 53 accepted records are not re-opened.
+Comparison: review of bridge `d265151bd911aff5d1756abf77b082f41b67414e` against committed corpus `edb68e21bb7034a4c3d249c9bb125a23807d135d`. This is an author-side inventory, not independent review or a semantic-completion count. A changed row is a signal to inspect, not proof a finding is fixed; an unchanged row may be held for source or editorial reasons. Earlier 53 accepted records are not re-opened.
 
 The original narrative is preserved below. “Row changed” compares the frozen-row plan, layout output and published row mapping at the two commits. Item-level issues without row bullets, historical LF/marker decisions, and provisional links remain review or provenance holds regardless of those comparisons. New proposals and insertions are inventoried in the correction-pass files.
 
