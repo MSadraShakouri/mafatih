@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hftm-daa-vardh",
   "author": "agent-4",
-  "plan_sha256": "55e42f4bc2d4c15c4777f45a3c52003eb5e45cdb83e308af1a2e111dcb3a5d95",
+  "plan_sha256": "d0f372a87cd2fcbbe38c2d70ddefd1f33ec5d82571237b93207f958e0542ad83",
   "rows": [
     {
       "row": "r00001",
@@ -57,7 +57,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
@@ -65,7 +66,8 @@
             "part": 1
           },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -95,18 +97,28 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "fa",
             "part": 5
           },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 6
+          },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 6
+            "part": 7
           },
           "kind": "heading",
           "id_scheme": "lineage-v2"
@@ -115,7 +127,7 @@
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 7
+            "part": 8
           },
           "kind": "note",
           "id_scheme": "lineage-v2"
@@ -430,7 +442,7 @@
   "merges": [
     {
       "left": "r00001-sb78fb9b41bfecfc6",
-      "right": "r00002-sb122fdb543464f4c",
+      "right": "r00002-s5ea271bd5b78a104",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
