@@ -3,8 +3,8 @@
   "item": "amal-aamal-hrm-hsyn",
   "author": "agent-4",
   "baseline_item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
-  "plan_sha256": "103ea633c230c8304ae0927e805be7c657d96f24d08c0fb180f7e39b66b18694",
-  "layout_sha256": "4a1b1d5c0bf819a24ef2196549c821954802c6aecdd26f7375cfe0e5ecf86eca",
+  "plan_sha256": "24b84b78e12fceec8032012cc17feb537898b3f9109acdced04d7a4da9b693eb",
+  "layout_sha256": "9accb3bfc12814fc51a1e8df7fa6d0063736190b38fe4aaf234ce43407b873ce",
   "rows": [
     {
       "original": {
@@ -13,20 +13,36 @@
         "fa": "t9be53f98b15a1b077b29a0af"
       },
       "results": [
-        "r00001-s87a4572572fe3091",
-        "r00001-sa3fbdb6fa458720f"
+        "r00001-s810eb33c60514ae6",
+        "r00001-sfdfcc29414e2694c",
+        "r00001-s647b68fc8db60f84",
+        "r00001-sd5653c4c45655497"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001-s87a4572572fe3091",
+          "row": "r00001-s810eb33c60514ae6",
           "language": "fa",
           "start": 0,
+          "end": 9,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-sfdfcc29414e2694c",
+          "language": "fa",
+          "start": 9,
+          "end": 63,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s647b68fc8db60f84",
+          "language": "fa",
+          "start": 63,
           "end": 201,
           "target_start": 0
         },
         {
-          "row": "r00001-sa3fbdb6fa458720f",
+          "row": "r00001-sd5653c4c45655497",
           "language": "fa",
           "start": 201,
           "end": 333,
@@ -408,6 +424,56 @@
     }
   ],
   "aliases": [
+    {
+      "original": {
+        "id": "r00001-s87a4572572fe3091",
+        "ar": null,
+        "fa": "t924a300e108a674eb9416caf",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-s810eb33c60514ae6",
+          "language": "fa",
+          "start": 0,
+          "end": 9,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-sfdfcc29414e2694c",
+          "language": "fa",
+          "start": 9,
+          "end": 63,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s647b68fc8db60f84",
+          "language": "fa",
+          "start": 63,
+          "end": 201,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-sa3fbdb6fa458720f",
+        "ar": null,
+        "fa": "tf4e9c134ac4444d34bb27e55",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-sd5653c4c45655497",
+          "language": "fa",
+          "start": 0,
+          "end": 132,
+          "target_start": 0
+        }
+      ]
+    },
     {
       "original": {
         "id": "r00002-sb4c2bfb77eb89124",
