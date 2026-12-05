@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-mqdmh",
   "author": "agent-4",
-  "plan_sha256": "a9dc32d442532d3c05e7d27d565ff97f1494d4abc9f8b83b947e5bd386e84ad2",
+  "plan_sha256": "a79ff9545df2ef3cc5a83a4625dc19559c6268d1ac3a7effaf3f11d4d84477bf",
   "rows": [
     {
       "row": "r00001",
@@ -43,15 +43,29 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 0
+          },
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "quotation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 0
+            "part": 1
           },
-          "kind": "quotation"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },

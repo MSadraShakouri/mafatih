@@ -3,10 +3,52 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-mjavl-bvdn-daayy",
   "author": "agent-4",
-  "plan_sha256": "450129a1303bad54be02b186fbd161f707dca963cbbce21f15c06dd8904653c4",
+  "plan_sha256": "5bc730dc5525f413c2fbffa56301b1981bd82f6609c0849ff8a26c935ac6a71c",
   "rows": [
     {
       "row": "r00001",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        }
+      ]
+    },
+    {
+      "row": "r00002",
       "checked": true,
       "output": [
         {
@@ -24,7 +66,8 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -32,37 +75,8 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
-        }
-      ]
-    },
-    {
-      "row": "r00002",
-      "checked": true,
-      "output": [
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 0
-          },
-          "kind": "note"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 1
-          },
-          "kind": "note"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 2
-          },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -70,7 +84,17 @@
             "source": "fa",
             "part": 3
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -168,7 +192,17 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -182,7 +216,17 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -289,8 +333,8 @@
   ],
   "merges": [
     {
-      "left": "r00001-s8939275b275c817a",
-      "right": "r00002-s16b235f3fb54b1a5",
+      "left": "r00001-sbbe4c35e3165d593",
+      "right": "r00002-s4763cb5526180e04",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
@@ -307,8 +351,27 @@
       }
     },
     {
-      "left": "r00001-s205e9629de3f86b8",
-      "right": "r00001-sd0076416ed435839",
+      "left": "r00001-s36f0769d34d6d8f0",
+      "right": "r00001-s37ae69b0a0eb2bee",
+      "checked": true
+    },
+    {
+      "left": "r00007-s3aa61598a25c5f53",
+      "right": "r00008-s48583f4f4c327af2",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+      }
+    },
+    {
+      "left": "r00002-sdf6bf83b0115b164",
+      "right": "r00002-sdc4b6be6e3f5d433",
+      "checked": true
+    },
+    {
+      "left": "m78655196e33a65c5159fa26a",
+      "right": "r00002-sdea1d9cd5350a7a2",
       "checked": true
     }
   ]

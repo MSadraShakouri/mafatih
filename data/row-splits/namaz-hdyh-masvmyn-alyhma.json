@@ -3,8 +3,8 @@
   "item": "namaz-hdyh-masvmyn-alyhma",
   "author": "agent-4",
   "baseline_item_sha256": "8f62197437553d68cd8b0f0f94368a58046f8cb379be2f556ca6bb1ef9550f71",
-  "plan_sha256": "e10c71636b0bd30cd10eb77f2bda57939eae02f59d7fa00e298a86bc34799d2a",
-  "layout_sha256": "cb5fe1fb056b7bd73fb8a47fd1d9fcbc07b1a589f88291d35d515143616f63ee",
+  "plan_sha256": "1f6efb5af3a34c04c04e62b82a69fba23fa446ba92c0679af136b14496ac197b",
+  "layout_sha256": "86b05ad71f0c876d6a79ad20ef3e45b4a9d23b3e631c5b3baaf826598488a126",
   "rows": [
     {
       "original": {
@@ -13,14 +13,22 @@
         "fa": "tb56abd7d7ba09e80b152894f"
       },
       "results": [
-        "m266fd624fe4e1d54440c5636"
+        "r00001-se80f4bfcea999134",
+        "m78c5d9ea21ffddc9a861c04c"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m266fd624fe4e1d54440c5636",
+          "row": "r00001-se80f4bfcea999134",
           "language": "fa",
           "start": 0,
+          "end": 44,
+          "target_start": 0
+        },
+        {
+          "row": "m78c5d9ea21ffddc9a861c04c",
+          "language": "fa",
+          "start": 44,
           "end": 384,
           "target_start": 0
         }
@@ -33,16 +41,16 @@
         "fa": "t3c17cf29d70ce44c6e8ac9f6"
       },
       "results": [
-        "m266fd624fe4e1d54440c5636"
+        "m78c5d9ea21ffddc9a861c04c"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m266fd624fe4e1d54440c5636",
+          "row": "m78c5d9ea21ffddc9a861c04c",
           "language": "fa",
           "start": 0,
           "end": 496,
-          "target_start": 385
+          "target_start": 341
         }
       ]
     },
@@ -110,14 +118,58 @@
       ]
     }
   ],
-  "aliases": [],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-sbb7988ec44f61408",
+        "ar": null,
+        "fa": "td1b2aa4d9efd2453d74e50b0",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m78c5d9ea21ffddc9a861c04c",
+          "language": "fa",
+          "start": 0,
+          "end": 340,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m266fd624fe4e1d54440c5636",
+        "ar": null,
+        "fa": "tb5b115957a9ffbf8396fde28",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-se80f4bfcea999134",
+          "language": "fa",
+          "start": 0,
+          "end": 44,
+          "target_start": 0
+        },
+        {
+          "row": "m78c5d9ea21ffddc9a861c04c",
+          "language": "fa",
+          "start": 44,
+          "end": 881,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
   "insertions": [
     {
-      "row": "m266fd624fe4e1d54440c5636",
+      "row": "m78c5d9ea21ffddc9a861c04c",
       "language": "fa",
-      "target_start": 384,
+      "target_start": 340,
       "value": " ",
-      "left": "r00001",
+      "left": "r00001-sbb7988ec44f61408",
       "right": "r00002",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review."
     }

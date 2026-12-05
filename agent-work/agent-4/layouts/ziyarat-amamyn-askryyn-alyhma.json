@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-amamyn-askryyn-alyhma",
   "author": "agent-4",
-  "plan_sha256": "fc1ac8abfff17be932f647ab53d2421823e624539b0d9c39ecabe0501b17fb7a",
+  "plan_sha256": "0c2799865d9d4128c9f23991b4360da026719dae735bbab41cb6f7b106c8832d",
   "rows": [
     {
       "row": "r00001",
@@ -15,13 +15,23 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "instruction"
         }
@@ -66,24 +76,24 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
-            "part": 0
+            "part": 1
           },
-          "kind": "instruction"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -96,40 +106,24 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -157,7 +151,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -165,7 +160,8 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -173,7 +169,8 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -181,7 +178,8 @@
             "source": "fa",
             "part": 3
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -189,7 +187,17 @@
             "source": "fa",
             "part": 4
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 5
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -203,7 +211,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -211,7 +220,8 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -219,7 +229,8 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -227,7 +238,8 @@
             "source": "fa",
             "part": 3
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -235,7 +247,8 @@
             "source": "fa",
             "part": 4
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -249,31 +262,29 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 1
-          },
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -294,6 +305,44 @@
           "id_scheme": "lineage-v2"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00002-s036183ff94dfa81a",
+      "right": "r00003-s7870970570114823",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences."
+      }
+    },
+    {
+      "left": "r00003-s5cd12d8512f7af0d",
+      "right": "r00004-sd67f8c3a3e9944bb",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences."
+      }
+    },
+    {
+      "left": "r00006-sa70401d310ed4096",
+      "right": "r00007-s57e36aed2203dcf4",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+      }
+    },
+    {
+      "left": "r00007-sfd5fdc8c5d821d56",
+      "right": "r00008-sbde47fba80191c03",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+      }
     }
   ]
 }

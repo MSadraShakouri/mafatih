@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-dvm-nymh-rjb",
   "author": "agent-4",
-  "plan_sha256": "c2c17d23e5bcd5f6fc83acd007f81ed408883dcc43e8d60d0b2102573c5f2f46",
+  "plan_sha256": "b1745dcaa1827921740d3beca2199e35cd951421adb19eb6efa5daa9f35126ad",
   "rows": [
     {
       "row": "r00001",
@@ -38,27 +38,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -67,7 +46,10 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -104,19 +86,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -125,7 +94,10 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -144,19 +116,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -165,7 +124,10 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -231,30 +193,17 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
-          },
-          "kind": "recitation",
-          "id_scheme": "lineage-v2"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 1
           },
           "kind": "recitation",
           "id_scheme": "lineage-v2"
@@ -304,6 +253,44 @@
           "kind": "note"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00006",
+      "right": "r00007",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+      }
+    },
+    {
+      "left": "r00010",
+      "right": "r00011-s957df2caedcfa97e",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+      }
+    },
+    {
+      "left": "r00003",
+      "right": "r00004-s3a22aaee9fd9d68b",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+      }
+    },
+    {
+      "left": "r00004-s4550a55eb3595f20",
+      "right": "r00005-s33155da99ab35413",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+      }
     }
   ]
 }

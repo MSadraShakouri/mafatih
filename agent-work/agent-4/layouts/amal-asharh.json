@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-asharh",
   "author": "agent-4",
-  "plan_sha256": "b5fa4b364d7f6adad427dbc31ab77d73faad52ac4598c27a61d6b503f165b8df",
+  "plan_sha256": "8a9ae1768db72847f9775341ce1c65fe6d42b6241f4a449c1abce8a2760aa6b0",
   "rows": [
     {
       "row": "r00001",
@@ -79,7 +79,7 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         },
         {
           "ar": {
@@ -193,6 +193,15 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review."
+      }
+    },
+    {
+      "left": "r00004",
+      "right": "r00005-s1461543daf3ad696",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Instruction continuation across source row boundary; separate words at boundary"
       }
     }
   ]
