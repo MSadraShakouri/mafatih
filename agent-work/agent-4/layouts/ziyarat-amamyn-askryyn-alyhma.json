@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-amamyn-askryyn-alyhma",
   "author": "agent-4",
-  "plan_sha256": "e3e52d8eb6cc2257d11516b907536ac4db5e5c265130bdb32515dad8d8c98e1f",
+  "plan_sha256": "0c2799865d9d4128c9f23991b4360da026719dae735bbab41cb6f7b106c8832d",
   "rows": [
     {
       "row": "r00001",
@@ -262,12 +262,22 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": {
             "source": "fa",
