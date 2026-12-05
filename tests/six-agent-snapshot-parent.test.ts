@@ -108,6 +108,16 @@ test('both snapshot tools detect consolidated titles, refuse incomparable parent
     assert.equal(git(d,'show','-s','--format=%s',applied.snapshot),'Isolated agent-1 guarded bridge snapshot');
     const afterBridge=JSON.parse(agent(d,'restore-snapshot-texts','--base',base,'--agent','agent-1')) as {prior_snapshot:string};
     assert.equal(afterBridge.prior_snapshot,applied.snapshot,'restore must select the guarded bridge');
+    // Exercise the ordinary successor CLI with a merge-tree failure: it must
+    // retain the unattached snapshot and leave HEAD and the worktree intact.
+    const bin=fs.mkdtempSync(path.join(os.tmpdir(),'mafatih-git-shim-'));
+    try {
+      const realGit=run(d,'sh',['-c','command -v git']);
+      const shim=path.join(bin,'git');fs.writeFileSync(shim,`#!/bin/sh\nif [ "$1" = merge-tree ]; then echo synthetic-conflict >&2; exit 1; fi\nexec ${JSON.stringify(realGit)} "$@"\n`);fs.chmodSync(shim,0o755);
+      const before=git(d,'rev-parse','HEAD');
+      const error=run(d,process.execPath,['--import',tsx,snap,'--base',base,'--agent','agent-1'],{env:{...process.env,PATH:`${bin}${path.delimiter}${process.env.PATH ?? ''}`},fail:/attachment refused.*merge conflicts/s});
+      assert.match(error,/Snapshot [a-f0-9]{40} created/);assert.equal(git(d,'rev-parse','HEAD'),before);assert.equal(git(d,'status','--porcelain'),'');
+    } finally {fs.rmSync(bin,{recursive:true,force:true});}
     const next=JSON.parse(snapshot(d,'--base',base,'--agent','agent-1')) as {snapshot:string};assert.equal(git(d,'rev-parse',`${next.snapshot}^`),applied.snapshot);
     assert.equal(git(d,'status','--porcelain'),'');assert.ok(idA);
     // The selected tree must not lose a published alias, even if both snapshots are individually valid.
