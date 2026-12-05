@@ -1,0 +1,17 @@
+# Remaining independent correction and safety pass
+
+Changes below are proposals, not independent approval. Frozen-source cuts and insertion offsets count Unicode code points. Consult `CURRENT-REVIEW-RECONCILIATION.md` for a bridge-to-corpus inventory; its row-change indicator does not imply completion. All listed changes preserve source spans and historic anchors through guarded revisions and require review.
+
+- `amal-fzylt-aamal-mbahlh/r00006/fa` cut 7. The initial Persian completion is separated from the next bilingual invocation, and joined to `r00005` as `mdf6dc0afac185e59bdb2f7df` with a proposed fa space at 636. The incomplete Arabic remains incomplete; no translation was invented.
+- `dua-mashlul/r00022–23`: paired grouping `m63a5199fffbd703b370f95d7`, new spaces ar 24/fa 38; the absent Persian equivalent remains absent.
+- `khavas-adab-aqyqh/r00006/fa` cut 23 separates the quotation commentary from the subsequent attributed legal opinion; commentary stays immediately after the paired quotation.
+- `dua-pnjm-daahay-vardh`: r00010 cuts ar/fa cleared; r00011 ar [264,362], fa [248,376]; r00012 ar [67,220], fa [50,172]; r00013 cuts cleared. Paired continuations: `mb24c80ca74a5f9ac081fb8fe` ar 336/fa 269; `m7b294459dbdb3a01fca8fd3a` ar 268/fa 241; `m6540607ed75caafb11be8ce2` ar 217/fa 272. All six spaces are proposed.
+- `amal-aamal-arfh-2/r00027`: ar [152,277,596,720], fa [102,183,464,578] separate corresponding invocations. Prior r00026/27 merge is retargeted to `r00027-sc81ebfac55430c35`: `m50b3b758d50c52324ae561da` ar 178/fa 174; those existing spaces require re-review after retargeting.
+- `amal-aamal-vrvz-ayd/r00006/fa` adds cut 133; r00007 becomes note. Existing source-boundary join retargeted `r00006-s52a7ed88760430c0` + `r00007` → `ma97bf6b945a1d83b8fdcde27`, fa 160. That prior space requires re-review.
+- `amal-slvat-shaban/r00006/fa` moves cut 104 → 106, keeping the source comma and following space with the preceding clause; no punctuation is added or deleted. Prior paired joins retarget to `maf23d2500375050bd005046d` ar 176/fa 145 and `m31281ff3a1c0c3f534fc6b15` ar 203/fa 142. Re-review the four retargeted spaces and preserved prior merge IDs.
+
+## Safety and limitations
+
+`0a5bd888` binds bridge confirmations to the exact HEAD, requires both distinct maximal author snapshots, and rechecks HEAD/worktree/frontier before creation; the previously used old parents are now rejected as non-maximal. `8a4ee811` introduces guard-only runtime protection for 199 checked historical observations (164 identities, 34 items): unversioned URLs warn, observed old snapshots have no guessed target, and the bundled index detects stale cached metadata. Reproduce the read-only Git evidence check using `node --import tsx scripts/check-historical-variant-guards.ts`; no historical mapping or provisional target is approved or migrated. The tool-info pin was updated as a **branch-local tool upgrade**, not a claim that peers have adopted or reviewed it.
+
+`ziyarat-warith/r00014` and `r00030` still present two parallel Persian-source variants consecutively. Available row/layout schema has no reviewed same-language alternative representation; do not discard a witness or pretend one is Arabic to conceal the duplication. Historical LF decisions, source discrepancies, source rights, and the 26 stale provisional dua-yamn targets remain holds. A fresh independent review is needed for these changes and all prior changes since the bridge.

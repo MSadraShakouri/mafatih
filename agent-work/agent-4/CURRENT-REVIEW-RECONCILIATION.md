@@ -1,8 +1,8 @@
 # Reconciliation of original 62 open records
 
-Comparison: review of bridge `d265151bd911aff5d1756abf77b082f41b67414e` against committed corpus `92e90b449165355bed479e963714ac0feb26e746`. This is an author-side inventory, not independent review or a semantic-completion count. A changed row is a signal to inspect, not proof a finding is fixed; an unchanged row may be held for source or editorial reasons. Earlier 53 accepted records are not re-opened.
+Comparison: review of bridge `d265151bd911aff5d1756abf77b082f41b67414e` against committed corpus `a13befe29411ecb56b9d190a92de9277729778ff`. This is an author-side inventory, not independent review or a semantic-completion count. A changed row is a signal to inspect, not proof a finding is fixed; an unchanged row may be held for source or editorial reasons. Earlier 53 accepted records are not re-opened.
 
-The original narrative is preserved below. “Row changed” compares the frozen-row plan, layout output and published row mapping at the two commits. Item-level review issues without row bullets, historical LF/marker decisions, and provisional links remain review or provenance holds regardless of those comparisons. Recent fixes and proposed insertions are inventoried in the existing correction-pass files and the new follow-up inventory.
+The original narrative is preserved below. “Row changed” compares the frozen-row plan, layout output and published row mapping at the two commits. Item-level issues without row bullets, historical LF/marker decisions, and provisional links remain review or provenance holds regardless of those comparisons. New proposals and insertions are inventoried in the correction-pass files.
 
 ## `amal-aamal-arfh-2`
 
@@ -11,10 +11,10 @@ The original narrative is preserved below. “Row changed” compares the frozen
 The first practice is correctly classified. The second practice still mixes instruction with reported merit; the joined r00026/27 blessing and distinct petitions retain a meaningful possible bilingual separation with published IDs preserved. The historical LF remains escalated; no silent restoration or migration.
 
 - `r00002/fa` (split revise, kind revise): The first practice is now instruction; the second practice remains mixed with reported merit and a future reference. **[Row changed; review required]**
-- `r00026/ar` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row unchanged; inspect or retain hold]**
-- `r00026/fa` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row unchanged; inspect or retain hold]**
-- `r00027/ar` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row unchanged; inspect or retain hold]**
-- `r00027/fa` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row unchanged; inspect or retain hold]**
+- `r00026/ar` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row changed; review required]**
+- `r00026/fa` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row changed; review required]**
+- `r00027/ar` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row changed; review required]**
+- `r00027/fa` (split revise, kind accept): The former cross-language mismatch is resolved by joining r00026 and r00027. However the joined passage contains a blessing followed by distinct petitions, including the paired openings اَللّٰهُمَّ أَعْطِ / خدایا عطا فرما and اَللّٰهُمَّ إِنِّى آمَنْتُ / خدایا ایمان آوردم; these are meaningful transitions, not a request based only on length. Further bilingual cuts must preserve the newly published merged row ID and require supported migration if ordinary apply refuses. **[Row changed; review required]**
 - Historical/preflight issue 0 (escalate): Earlier AI-assisted line-break removal is documented and unreviewed; retain current source, do not silently restore it, and refer the historical editorial decision for separate adjudication.
 - Historical source-version observations: 5; exact identities and mapping-run offsets in `bridge-historical-variants.json`.
 
@@ -86,8 +86,8 @@ r00002 and r00005 are paired and the identified Persian prayer fragments reclass
 The three interrupted passages are grouped. Remaining role corrections concern r00005 explanatory material and reported benefits, and m96fa9d1b62c7a4503d3638d2/fa explanatory attribution within instruction; preserve claims and published IDs.
 
 - `r00005/fa` (split revise, kind revise): The report continuation is grouped, but the introductory explanatory statement and the first practice’s attributed benefits remain mixed with heading/instruction roles. **[Row changed; review required]**
-- `r00006/fa` (split revise, kind revise): The third practice continues into r00007, but the instruction still includes explanatory attribution and cross-reference. **[Row unchanged; inspect or retain hold]**
-- `r00007/fa` (split revise, kind revise): The continuation is grouped, but the explanatory cross-reference remains mixed into the practical instruction. **[Row unchanged; inspect or retain hold]**
+- `r00006/fa` (split revise, kind revise): The third practice continues into r00007, but the instruction still includes explanatory attribution and cross-reference. **[Row changed; review required]**
+- `r00007/fa` (split revise, kind revise): The continuation is grouped, but the explanatory cross-reference remains mixed into the practical instruction. **[Row changed; review required]**
 
 ## `amal-asharh`
 
@@ -182,12 +182,12 @@ The paired excerpts and verses are corrected and the Persian material moved from
 
 ## `amal-slvat-shaban`
 
-**Item files:** unchanged since bridge; original findings/holds remain.
+**Item files:** changed since bridge; assessment remains pending.
 
 The successive bilingual blessings are coherent as one recitation; withdraw the optional internal split. The Persian punctuation at the beginning of mfaa6f3934de456f96fcd3edf remains stranded from the prior phrase and needs independent, link-preserving handling. Preserve all published IDs and V3 aliases.
 
-- `r00006/ar` (split revise, kind accept): The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping. **[Row unchanged; inspect or retain hold]**
-- `r00006/fa` (split revise, kind accept): The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping. **[Row unchanged; inspect or retain hold]**
+- `r00006/ar` (split revise, kind accept): The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping. **[Row changed; review required]**
+- `r00006/fa` (split revise, kind accept): The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping. **[Row changed; review required]**
 
 ## `amal-tarykh-fzylt-msjd`
 
@@ -273,14 +273,14 @@ The first and third prayer continuations are grouped, r00004/08 paired, and r000
 - `r00001/fa` (split revise, kind revise): The first part is a brief note introducing five prayers; the second is a narrated first account, not instruction. Identify the first numbered label and classify narrative correctly. **[Row changed; review required]**
 - `r00004/ar` (split revise, kind revise): The Persian prefix was correctly relocated, but contains a second numbered label, report and instruction as one instruction. The following Arabic prayer is detached from its existing rendering. **[Row changed; review required]**
 - `r00008/ar` (split revise, kind revise): The relocated Persian introduction contains the fourth label and a reported attribution, not solely an instruction; the following Arabic prayer has an existing unpaired rendering. **[Row changed; review required]**
-- `r00010/ar` (split revise, kind accept): The paired prayer is divided into two Arabic-only pieces; its rendering covers both and the phrase continues into r00011. Align corresponding clauses preserving IDs. **[Row unchanged; inspect or retain hold]**
-- `r00010/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row unchanged; inspect or retain hold]**
-- `r00011/ar` (split revise, kind accept): Opening completes r00010 and three Arabic pieces have differently placed Persian boundaries; regroup matching clauses without loss of source. **[Row unchanged; inspect or retain hold]**
-- `r00011/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row unchanged; inspect or retain hold]**
-- `r00012/ar` (split revise, kind accept): Both Arabic pieces are paired with matching renderings; the second ends with eyes continued in r00013. **[Row unchanged; inspect or retain hold]**
-- `r00012/fa` (split revise, kind accept): Both Persian pieces are paired; the second ends دیده کافران را, which continues in r00013. **[Row unchanged; inspect or retain hold]**
-- `r00013/ar` (split revise, kind accept): The first piece completes r00012 and the second follows in prayer; one Persian field renders both but is detached. **[Row unchanged; inspect or retain hold]**
-- `r00013/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row unchanged; inspect or retain hold]**
+- `r00010/ar` (split revise, kind accept): The paired prayer is divided into two Arabic-only pieces; its rendering covers both and the phrase continues into r00011. Align corresponding clauses preserving IDs. **[Row changed; review required]**
+- `r00010/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row changed; review required]**
+- `r00011/ar` (split revise, kind accept): Opening completes r00010 and three Arabic pieces have differently placed Persian boundaries; regroup matching clauses without loss of source. **[Row changed; review required]**
+- `r00011/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row changed; review required]**
+- `r00012/ar` (split revise, kind accept): Both Arabic pieces are paired with matching renderings; the second ends with eyes continued in r00013. **[Row changed; review required]**
+- `r00012/fa` (split revise, kind accept): Both Persian pieces are paired; the second ends دیده کافران را, which continues in r00013. **[Row changed; review required]**
+- `r00013/ar` (split revise, kind accept): The first piece completes r00012 and the second follows in prayer; one Persian field renders both but is detached. **[Row changed; review required]**
+- `r00013/fa` (split revise, kind accept): The Persian is now recitation, but alignment and cross-row continuation remain unresolved. **[Row changed; review required]**
 - Historical source-version observations: 1; exact identities and mapping-run offsets in `bridge-historical-variants.json`.
 
 ## `dua-srya-alajabh-2`
