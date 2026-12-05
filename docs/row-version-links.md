@@ -97,3 +97,22 @@ waive any of the six-agent preview, migration, review, audit or replay gates.
 The 321 retired-ID candidates now have consent-gated reader suggestions, not
 installed aliases. They and the outstanding review findings still need their
 own guarded, branch-owned workflow and fresh independent review.
+
+## Additional guard-only historical variant observations (Agent 4 branch)
+
+`agent-work/agent-4/proposals/historical-variant-guards.json` records 199
+observations for 164 item/row identities in 34 Agent 4 items from two reachable
+historical commits. `node --import tsx scripts/check-historical-variant-guards.ts`
+checks the old row and text refs, text hashes and code-point lengths, the
+recorded differing bridge meaning, and Git ancestry. This requires complete
+history; it is not a source-occurrence alignment, a complete history census,
+or proof that an old URL exists.
+
+The app compiles these observations as **guard-only**: an unversioned URL warns,
+and an explicitly observed old snapshot has no target. The current content
+identity can still resolve through its existing mapping. The application bundle
+also requires these precise unavailable snapshot labels, preventing a cached
+item with earlier safety metadata from bypassing the new guards. Colliding
+labels fail closed. No historical offset mapping, source text, alias, or
+provisional binding is changed or approved. Independent review remains required;
+removing a guard or supplying destinations needs verified lineage and review.

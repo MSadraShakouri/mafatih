@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { claim, documentTitle, itemTitle, linksForItem, loadCorpus, text, validateCorpus } from '../src/corpus.js';
 import { normalizeSearch } from '../src/normalize.js';
 import { compileRowVersionFindings, rowVersion } from '../src/row-version-safety.js';
+import { compileHistoricalVariantGuards } from '../src/historical-variant-guards.js';
 import type { SearchIndex, SearchRecord } from '../src/search.js';
 import type { NavNode } from '../src/schema.js';
 
@@ -31,7 +32,9 @@ export function buildData(options: BuildDataOptions = {}): void {
   // the build even if a mapping becomes stale, so guarded IDs still warn.
   const findingsPath=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../docs/split-assignments/row-version-findings.json');
   const findings=options.rowVersionFindings ?? JSON.parse(fs.readFileSync(findingsPath,'utf8')) as unknown;
-  const versionLinks=compileRowVersionFindings(c,findings);
+  const guardPath=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../agent-work/agent-4/proposals/historical-variant-guards.json');
+  const historicalGuards=JSON.parse(fs.readFileSync(guardPath,'utf8')) as unknown;
+  const versionLinks=compileHistoricalVariantGuards(c,historicalGuards,compileRowVersionFindings(c,findings));
   const out=path.resolve('generated/web-data');
   if(!options.write){fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});}
   const writeText=options.write ?? ((rel:string,content:string)=>{const target=path.join(out,rel);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,content,'utf8');});

@@ -35,10 +35,10 @@ No tool certifies meaning or rights.`;
 
 const files = [
   '.gitattributes', '.gitignore', 'scripts/split-agent.ts', 'scripts/six-agent.ts', 'scripts/six-agent-snapshot.ts',
-  'scripts/merge-agent-files.mjs', 'scripts/build-data.ts', 'scripts/split-plan.ts', 'scripts/test-six-agent-migrated-corpus.ts',
+  'scripts/six-agent-bridge.ts', 'scripts/check-historical-variant-guards.ts', 'scripts/merge-agent-files.mjs', 'scripts/build-data.ts', 'scripts/split-plan.ts', 'scripts/test-six-agent-migrated-corpus.ts',
   'src/split-agent.ts', 'src/split-agent-batch.ts', 'src/six-agent-branch.ts', 'src/six-agent-snapshot-history.ts',
   'src/split-canonical.ts', 'src/six-agent-review.ts', 'src/row-splits.ts', 'src/row-alias-history.ts', 'src/row-alias-migration.ts',
-  'src/row-revision.ts', 'src/row-version-safety.ts', 'src/git-corpus.ts', 'src/corpus.ts', 'src/editor.ts',
+  'src/row-revision.ts', 'src/row-version-safety.ts', 'src/historical-variant-guards.ts', 'src/isolated-bridge.ts', 'src/git-corpus.ts', 'src/corpus.ts', 'src/editor.ts',
   'src/line-breaks.ts', 'src/line-break-history.ts', 'src/source-page-history.ts', 'src/punctuation-history.ts',
   'src/punctuation.ts', 'src/quran-markers.ts', 'src/normalize.ts', 'src/search.ts', 'src/schema.ts', 'src/text-ids.ts',
   'web/data.ts', 'web/main.ts', 'web/routes.ts', 'web/row-split-anchor.ts', 'web/row-version-notice.ts',
@@ -51,12 +51,13 @@ const files = [
   'tests/browser/row-source-fixture.ts', 'tests/browser/line-breaks.spec.ts', 'tests/browser/manual-explanations.spec.ts',
   'tests/browser/punctuation.spec.ts', 'tests/browser/reader-edge-cases.spec.ts', 'tests/browser/search-pointer-alignment.spec.ts',
   'tests/browser/search-ta-marbuta.spec.ts', 'tests/browser/search.spec.ts', 'tests/browser/typography.spec.ts', 'tests/browser/wide-reader-layout.spec.ts',
-  'tests/row-version-anchor.test.ts', 'tests/row-version-corpus.test.ts', 'tests/row-version-safety.test.ts',
+  'tests/row-version-anchor.test.ts', 'tests/row-version-corpus.test.ts', 'tests/row-version-safety.test.ts', 'tests/historical-variant-guards.test.ts', 'tests/isolated-bridge.test.ts',
   'tests/helpers/row-split-history.ts', 'tests/explanation-classification.test.ts', 'tests/item-search-records.test.ts',
   'tests/line-breaks.test.ts', 'tests/quran-markers.test.ts', 'tests/runtime-audio.test.ts', 'tests/source-pages.test.ts',
   'tests/search-real-relevance.test.ts', 'tests/substantive-audit.test.ts',
   'docs/split-agent-instructions.md', 'docs/data-model.md', 'docs/source-pages.md', 'docs/row-version-links.md',
   'docs/split-assignments/launch.json', 'docs/split-assignments/assignments.json', 'docs/split-assignments/row-version-findings.json',
+  'agent-work/agent-4/proposals/historical-variant-guards.json',
   'AGENTS.md', 'CONTENT_POLICY.md', 'package.json', 'package-lock.json',
 ];
 function toolInfo() {

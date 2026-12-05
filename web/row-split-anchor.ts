@@ -83,7 +83,8 @@ function physicalTarget(target: ReadingAnchor | undefined, rows: readonly Versio
  * Unknown explicit versions also fail closed instead of falling through to a
  * current row. Ordinary, unversioned legacy links retain their behavior. */
 export function resolveVersionedRowAnchor(redirects: readonly RowSplitRedirect[], versions: readonly RowVersionEntry[],
-    anchor: ReadingAnchor, rows?: readonly VersionedLiveRow[], knownReused = false): VersionedAnchorResult {
+    anchor: ReadingAnchor, rows?: readonly VersionedLiveRow[], knownReused = false,
+    requiredUnmappedVersions: readonly string[] = []): VersionedAnchorResult {
   if (!rowId.test(anchor.row) || !['ar', 'fa'].includes(anchor.language) || !Number.isSafeInteger(anchor.offset) ||
       anchor.offset < 0 || (anchor.version !== undefined && !versionId.test(anchor.version)) || !Array.isArray(versions))
     return { status: 'invalid-data', choices: [] };
@@ -92,7 +93,14 @@ export function resolveVersionedRowAnchor(redirects: readonly RowSplitRedirect[]
   const entry = matching[0];
   // The app bundle carries a compact independent guard index. A cached older
   // item lacking its per-item safety metadata must not silently bypass it.
-  if (!entry && knownReused) return { status: 'invalid-data', choices: [] };
+  if (!entry && (knownReused || requiredUnmappedVersions.length)) return { status: 'invalid-data', choices: [] };
+  // An older cached item can contain an earlier guard while missing a later
+  // guard-only observation. Require its exact unavailable history labels too.
+  if (requiredUnmappedVersions.length && (!entry || !Array.isArray(entry.historical) ||
+      requiredUnmappedVersions.some(version => !entry.historical.some((value: RowVersionMeaning) =>
+        value && Array.isArray(value.snapshots) && value.snapshots.includes(version) &&
+        Array.isArray(value.ar) && !value.ar.length && Array.isArray(value.fa) && !value.fa.length))))
+    return { status: 'invalid-data', choices: [] };
   if (!entry) {
     if (anchor.version === undefined)
       return { status: 'resolved', anchor: resolveLegacyRowAnchor(redirects, anchor), meaning: 'legacy' };

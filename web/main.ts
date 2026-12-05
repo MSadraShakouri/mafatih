@@ -22,6 +22,7 @@ import { itemHref, parseRoute, settingsHref, type ReadingAnchor, type Route } fr
 import { createThemeStore } from './theme.js';
 
 declare const __MAFATIH_ROW_VERSION_GUARDS__: Readonly<Record<string, readonly string[]>>;
+declare const __MAFATIH_HISTORICAL_VERSION_GUARDS__: Readonly<Record<string, Readonly<Record<string, readonly string[]>>>>;
 
 const root = document.getElementById('app');
 if (!root) throw new Error('Missing app root');
@@ -235,7 +236,8 @@ async function renderRoute(route: Route, from: Route | undefined): Promise<void>
       }
       const content = renderItem(item, actions);
       const resolution = route.anchor ? resolveVersionedRowAnchor(item.row_split_redirects ?? [], item.row_version_links ?? [],
-        route.anchor, item.rows, __MAFATIH_ROW_VERSION_GUARDS__[item.id]?.includes(route.anchor.row) ?? false) : undefined;
+        route.anchor, item.rows, __MAFATIH_ROW_VERSION_GUARDS__[item.id]?.includes(route.anchor.row) ?? false,
+        __MAFATIH_HISTORICAL_VERSION_GUARDS__[item.id]?.[route.anchor.row] ?? []) : undefined;
       let acceptProvisional: ((target: ReadingAnchor) => void) | undefined;
       if (route.anchor && resolution && resolution.status !== 'resolved')
         showRowVersionNotice(content, item.id, route.anchor, resolution, target => acceptProvisional?.(target));
