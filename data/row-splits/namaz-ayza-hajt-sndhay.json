@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "namaz-ayza-hajt-sndhay",
   "author": "agent-4",
   "baseline_item_sha256": "61bbd8b48fdf870eb5815fd48ef04234cb0438cf51a5229694e439bc99e3461a",
   "plan_sha256": "54afa394a4124f1c67ff22a7042839039d5139c35ca4d9e7e6b1fac1c36ace52",
-  "layout_sha256": "7fe9bed29363f1e900524f71484382ae5c8d9e1294dfe600f481ad022ff952ac",
+  "layout_sha256": "8afcfe90fd6f29add3410a9133d3c6cdded6000055723c24e566a26ac396a9a1",
   "rows": [
     {
       "original": {
@@ -109,11 +109,11 @@
         "fa": "t7a3db4c158a6349f4685b616"
       },
       "results": [
-        "r00005"
+        "m85bb1f26593e522b20180dfc"
       ],
       "ar": [
         {
-          "row": "r00005",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
           "end": 241,
@@ -122,7 +122,7 @@
       ],
       "fa": [
         {
-          "row": "r00005",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
           "end": 237,
@@ -137,24 +137,24 @@
         "fa": "tfdabbc070cb519b8c96bc5b1"
       },
       "results": [
-        "r00006"
+        "m85bb1f26593e522b20180dfc"
       ],
       "ar": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
           "end": 584,
-          "target_start": 0
+          "target_start": 242
         }
       ],
       "fa": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
           "end": 447,
-          "target_start": 0
+          "target_start": 238
         }
       ]
     },
@@ -205,11 +205,11 @@
       },
       "ar": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
           "end": 203,
-          "target_start": 0
+          "target_start": 242
         }
       ],
       "fa": []
@@ -223,11 +223,11 @@
       },
       "ar": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
           "end": 381,
-          "target_start": 203
+          "target_start": 445
         }
       ],
       "fa": []
@@ -242,11 +242,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
           "end": 182,
-          "target_start": 0
+          "target_start": 238
         }
       ]
     },
@@ -260,11 +260,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00006",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
           "end": 265,
-          "target_start": 182
+          "target_start": 420
         }
       ]
     },
@@ -277,7 +277,7 @@
       },
       "ar": [
         {
-          "row": "r00005",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
           "end": 241,
@@ -296,7 +296,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00005",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
           "end": 237,
@@ -339,6 +339,26 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "ar",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation."
+    },
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "fa",
+      "target_start": 237,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation."
     }
   ]
 }
