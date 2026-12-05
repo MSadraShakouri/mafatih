@@ -3,8 +3,8 @@
   "item": "dua-pnjm-daahay-vardh",
   "author": "agent-4",
   "baseline_item_sha256": "4e9f11f96e899647eebc2dc6728b73c0b14a67f7bae5890d637c2d3fdfdcab3a",
-  "plan_sha256": "d473edc6afca8ed4809b9836ac4eb3f209b06646c62dc11111fd21f291dba624",
-  "layout_sha256": "f76e99a7f423d4ea21382524842d10f18973dc0f20eda1fc283eb58d74e47baa",
+  "plan_sha256": "b30d3bb38682fe0e070f0fa25d0df0c25aad7f085442aec916dd3bcd4ad86967",
+  "layout_sha256": "175668648f3ee6744393357b5a6ea7da1701b100356e4b118ec3dba431595653",
   "rows": [
     {
       "original": {
@@ -14,7 +14,8 @@
       },
       "results": [
         "r00001-s87a4572572fe3091",
-        "r00001-sa3fbdb6fa458720f"
+        "r00001-sec7c11dcf930230b",
+        "r00001-sda4d895a8fb0301b"
       ],
       "ar": [],
       "fa": [
@@ -26,9 +27,16 @@
           "target_start": 0
         },
         {
-          "row": "r00001-sa3fbdb6fa458720f",
+          "row": "r00001-sec7c11dcf930230b",
           "language": "fa",
           "start": 16,
+          "end": 22,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-sda4d895a8fb0301b",
+          "language": "fa",
+          "start": 22,
           "end": 211,
           "target_start": 0
         }
@@ -496,6 +504,31 @@
           "language": "fa",
           "start": 0,
           "end": 204,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-sa3fbdb6fa458720f",
+        "ar": null,
+        "fa": "t0b22a74b4b40e2cd9700a965",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-sec7c11dcf930230b",
+          "language": "fa",
+          "start": 0,
+          "end": 6,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-sda4d895a8fb0301b",
+          "language": "fa",
+          "start": 6,
+          "end": 195,
           "target_start": 0
         }
       ]
