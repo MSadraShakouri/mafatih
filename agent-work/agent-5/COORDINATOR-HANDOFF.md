@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Consolidated bridge review — current
+## Successor review — current
+
+Independent review of all 49 changes at `91cde18566e57345223bc9a9c82bc0d0cd57a213` is complete: 18 complete, 31 require work or separate adjudication; branch-local total 71 complete / 44 open of 115, plus 571 missing other-agent records. Full findings, lineage evidence, space decisions, separate branch-only guard and Warith proposal assessments, and limitations are in `triage/agent-4-successor-91cde185-review.md` and `reviews/`. Neither proposal has been merged or authorized for release; historical variants, 26 stale provisional Yamn candidates, human review and rights holds remain.
+
+## Consolidated bridge review — historical
 
 Agent 4's exact bridge `d265151bd911aff5d1756abf77b082f41b67414e` was merged at `5f4f2591775e2ef8f249115b6d683d4f03182e53`. Independent Agent 5 review of all 76 changed records is finished: 20 complete, 56 need work; 33 unchanged complete records were preserved and six unchanged open records reassessed. The resulting scope is 53 complete and 62 open of 115. All 276 proposed-space records were individually assessed. The single consolidated results and complete correction list are in `triage/agent-4-bridge-consolidated-review.md`, with exact historical variant metadata in `triage/bridge-historical-variants.json` and all per-source, preflight and per-space decisions in `reviews/`. Only subsequently changed items and mappings need fresh review.
 

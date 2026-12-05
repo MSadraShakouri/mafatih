@@ -4,11 +4,11 @@
   "item": "khavas-nvshth-ay-hmrah",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "4a7648889656e638532f3ba3db51833dd29800a8c056e422548c816d13d641d1",
-  "layout_sha256": "f6b8efc251819d2c07969120a61817512fa94bd3129ab16f09a1a3dfd79127b8",
-  "result_item_sha256": "7282b4399a7e59d9ad2ed58268d040a548b6a487a632665e80d4801ef7060c41",
-  "result_record_sha256": "8178b8912860c674eb441470d0694a6b1f654ee5782f564f6c5ccb602842bb3c",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "62236c736522ab968f9882662950984951d1736cfdc47d5819c27bc43c9e5282",
+  "layout_sha256": "09491b8ffc72da6a114b7148fc975f92d744d4c2b6340312bc3fce51b1dfa3c6",
+  "result_item_sha256": "46d299d6ff92c88f3f04f0a71c8b6492e5c57dff5754a30c7c97fe939f640353",
+  "result_record_sha256": "f110acae0b61d838cb0862477f25ef5f9b491f7a33fe3a1f9c9668c8517813cf",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "4966aff097ee49525b81b3e401bbd5d58c48c8cb91b870892661ea563b40b410",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "0e39a728e4c2ba186940ef80bc7b73bb7913f52d78f0f6d6704c152144ee44ce",
+    "preview_sha256": "ee091fc9ec40395911ec32d95fca15add91ca3d77e7057352e70b475f87a6406",
     "sources": [
       {
         "row": "r00001",
@@ -28,16 +28,16 @@
       {
         "row": "r00002",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Arabic is split in the middle while the entire corresponding Persian is unpaired. Align at matching semantic boundaries or retain as a corresponding unit."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but its detached differently cut rendering remains to be aligned."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00003",
@@ -70,30 +70,30 @@
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Three Arabic pieces and two Persian pieces have different boundaries, including a split after the Prophet’s name; align on semantic units before pairing."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but its detached differently cut rendering remains to be aligned."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00006",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Arabic split is after one clause but Persian split occurs later within another; align the pieces, including the phrase continuing into r00007."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but its detached differently cut rendering remains to be aligned."
+        "note": "The matching existing Arabic and Persian passages are grouped and paired; retain source differences."
       },
       {
         "row": "r00007",
@@ -128,7 +128,7 @@
         "language": "ar",
         "split": "revise",
         "kind": "revise",
-        "note": "The Persian prefix contains both an address to witnesses and a direction introducing their reply, so treating all of it as instruction loses role distinctions; Arabic reply follows. Repeated Arabic words are source text and must not be silently removed."
+        "note": "The witness address is separated, but the direction row still contains the opening spoken address ای فلان; preserve the repeated Arabic source and Persian discrepancy."
       },
       {
         "row": "r00009",
@@ -171,6 +171,52 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Several renderings are paired and remaining Persian recitations are correctly classified; r00002, r00005/06 remain detached with unequal cuts and r00006/07 remain interrupted. r00009/ar prefix still mixes address with instruction; retain the Arabic repetition and Persian discrepancy. Pre-frozen r00005/ar variant needs version-specific review."
-  }
+    "note": "The previously detached witnesses are paired, and the address separated. The spoken address ای فلان remains embedded in the witness instruction; the r00005/ar older source variant remains a version-aware hold. Preserve repeated Arabic and source differences."
+  },
+  "spacing_review": [
+    {
+      "row": "m96389ec856a0340d68a8d722",
+      "language": "ar",
+      "target_start": 486,
+      "value": " ",
+      "left": "r00005-s17f60a9f94fb5c4f",
+      "right": "r00006-s131259e4f62d22b7",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic conjunction and next clause are separate."
+    },
+    {
+      "row": "m96389ec856a0340d68a8d722",
+      "language": "fa",
+      "target_start": 318,
+      "value": " ",
+      "left": "r00005-s17f60a9f94fb5c4f",
+      "right": "r00006-s131259e4f62d22b7",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian conjunction and next clause are separate."
+    },
+    {
+      "row": "m670506525110925edf5730d7",
+      "language": "ar",
+      "target_start": 89,
+      "value": " ",
+      "left": "r00006-s88ed4f7bc5547c13",
+      "right": "r00007",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic name and patronymic phrase are separate."
+    },
+    {
+      "row": "m670506525110925edf5730d7",
+      "language": "fa",
+      "target_start": 58,
+      "value": " ",
+      "left": "r00006-s88ed4f7bc5547c13",
+      "right": "r00007",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian name and patronymic phrase are separate."
+    }
+  ]
 }

@@ -4,11 +4,11 @@
   "item": "ziyarat-amamyn-askryyn-alyhma",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "fc1ac8abfff17be932f647ab53d2421823e624539b0d9c39ecabe0501b17fb7a",
-  "layout_sha256": "d59808ebcdf9cc8d4a2958d0a2fc0807b2213829647fd77371f1382c29370f0d",
-  "result_item_sha256": "f6ebd737f55477da16b2345e4ee15f91552fe76dc4a5df0ced332dcc3f60bb87",
-  "result_record_sha256": "09606fc91d582dc2935a0c05b26c56e46cbb1788dca6cb516991b50123801d1d",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "0c2799865d9d4128c9f23991b4360da026719dae735bbab41cb6f7b106c8832d",
+  "layout_sha256": "6af1dcd51cd1f38cb0736661e15c132c8905596e03c62be1668603ea2f464dc3",
+  "result_item_sha256": "1d0ca10566d0f03d68a9e813b363846827b946466a4229032a04072c612f97f3",
+  "result_record_sha256": "47b392a02c179fd5f2d60a763aeaf8bd88e318ee8c5990554b6d0a4e4c03eed9",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,56 +16,56 @@
     "item_sha256": "152f0b110907d07c9487137c74f455c6cdbb9edc66ab53d2a53e2c9b183795b1",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "4721879d63e7e6664d049c8dadfe766efd233fe29c9183a9a252b7ce04ebb803",
+    "preview_sha256": "2499d643288130aef1c0c67e5a4bf174c8407ff214efc07863f84e447dd28030",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The first piece includes the مقام اول heading and the start of entry instructions. Distinguish the heading from the directions; subsequent instructions belong together."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The introductory heading and directions are separated."
       },
       {
         "row": "r00002",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Arabic ziyarat is recitation; the second piece ends مبطلاً and continues لِمَا أَبْطَلْتُمَا in r00003. Existing Persian is wrongly separated as notes."
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The two greeting sections are paired as recitation, but the final phrase continues into r00003."
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The first piece begins by completing r00002 and ends with the request for a share of the visit; its object الصلاة begins in the next piece, so regroup at complete matched clauses."
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "This is the continuation of the Persian ziyarat rendering, not instruction. It includes the end of r00002 and matches r00003/ar; align coherent corresponding passages."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Arabic recitation continues from r00003; its later prayer petitions do not line up with the two Persian piece boundaries. Align at matched transitions preserving published IDs."
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Both Persian pieces render the ziyarat and prayers, not instructions; the first crosses an Arabic split and the second spans multiple Arabic pieces. Pair at corresponding boundaries."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
       },
       {
         "row": "r00005",
@@ -77,30 +77,30 @@
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The opening completes r00005, then practical directions transition to a historical explanation and compiler attribution. Current instruction pieces also break continuous statements: identify real role transitions and preserve links."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Practical directions and compiler account are distinguished."
       },
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Historical discussion, practical advice and bibliographic narrative are mixed or misclassified; in particular the final note ends with the book title مصباح, whose الزائر continuation starts r00008. Regroup across the boundary and distinguish narrative from directions."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical narrative and advice are distinguished and book title joined."
       },
       {
         "row": "r00008",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The relocated Persian prefix starts with a continuation of the book title and compiler narrative before giving entry directions; distinguish note from instruction. The subsequent Arabic entry request is recitation."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The book title and compiler narrative are grouped, instruction separate and request paired."
       },
       {
         "row": "r00008",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Both Persian parts render the entry requests; the first is incorrectly note and both are unpaired with the one Arabic passage. Align the existing renderings at corresponding names, preserving all prior IDs."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing request rendering is paired with Arabic."
       },
       {
         "row": "r00009",
@@ -128,6 +128,74 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "r00002 is paired and r00009 recitation is paired. The introductory heading, r00002/03 continuation and detached r00003/04 and r00008 pairings, mixed prose and book-title boundary remain open. Pre-frozen r00006/fa and r00008/ar versions need version-aware historical adjudication."
-  }
+    "note": "Previously interrupted and detached passages are paired, the heading and roles distinguished, and the book title grouped. Earlier r00006/fa and r00008/ar versions remain version-aware historical holds."
+  },
+  "spacing_review": [
+    {
+      "row": "m8f008b9c1cd2799e9625a114",
+      "language": "ar",
+      "target_start": 258,
+      "value": " ",
+      "left": "r00002-s036183ff94dfa81a",
+      "right": "r00003-s7870970570114823",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Arabic adjective and relative phrase are separate."
+    },
+    {
+      "row": "m8f008b9c1cd2799e9625a114",
+      "language": "fa",
+      "target_start": 270,
+      "value": " ",
+      "left": "r00002-s036183ff94dfa81a",
+      "right": "r00003-s7870970570114823",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Persian verb and following relative phrase are separate."
+    },
+    {
+      "row": "m4bdd2b5105809b9195e1ce5f",
+      "language": "ar",
+      "target_start": 297,
+      "value": " ",
+      "left": "r00003-s5cd12d8512f7af0d",
+      "right": "r00004-sd67f8c3a3e9944bb",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Arabic conjunction begins the next clause."
+    },
+    {
+      "row": "m4bdd2b5105809b9195e1ce5f",
+      "language": "fa",
+      "target_start": 263,
+      "value": " ",
+      "left": "r00003-s5cd12d8512f7af0d",
+      "right": "r00004-sd67f8c3a3e9944bb",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins the next clause."
+    },
+    {
+      "row": "mf1f3e6fdaea200463456af85",
+      "language": "fa",
+      "target_start": 218,
+      "value": " ",
+      "left": "r00006-sa70401d310ed4096",
+      "right": "r00007-s57e36aed2203dcf4",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian noun and following verb are separate."
+    },
+    {
+      "row": "m006164a6375d458a2d3a02fe",
+      "language": "fa",
+      "target_start": 187,
+      "value": " ",
+      "left": "r00007-sfd5fdc8c5d821d56",
+      "right": "r00008-sbde47fba80191c03",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The two words of the book title are separate."
+    }
+  ]
 }

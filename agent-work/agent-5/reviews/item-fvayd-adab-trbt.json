@@ -4,11 +4,11 @@
   "item": "item-fvayd-adab-trbt",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "75bd8793175644f80405c028056747ec0c94e1760e6212a1b902fd41a5440063",
-  "layout_sha256": "dbed1b72d80f0902c46917bc60122370ca347026e58e8d131e3532ab07327af5",
-  "result_item_sha256": "ac59b8e96e8effadafc62dc1fd5adc953aefa1c633678fa0444e80307aa2ca3a",
-  "result_record_sha256": "efc68d4cfd0d58111fc61cf3430fbfd742f270180f236d806e11eee69fe5b382",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d1b79ad3e686cfbe295303cd80511b835c6bb15a0544123731c240c2ae2a8001",
+  "layout_sha256": "19241f0d48914b2a126f06817f4946c0b8e6f1d0f4d49f5515060ca82006908b",
+  "result_item_sha256": "0bd9a1689caafa99e99253e3d253df68a67fe497e27b33255fea8a859b55ed82",
+  "result_record_sha256": "6e2ebf18445268b120acaa0971f72ec6732caa489df02cad9f9459db76de593d",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "3ee15abfb543a2d5ed234bc36a1149ba7927d7625c23095c8928b7751c572e8b",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "f238638e4946f0ab1916f6c9ffeef4f9059fdcafe79c46ce277e8e0d73517620",
+    "preview_sha256": "84ba60c365118146cea77e58f9c0c1e380b4ea62746facb6347b76f1cea8ef43",
     "sources": [
       {
         "row": "r00001",
@@ -35,16 +35,16 @@
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Four numbered reports occupy this one piece; separate their labels and accounts. The fourth account is interrupted mid-phrase at the r00003/04 boundary. Assessment includes the fa source and its actual output."
+        "note": "The numbered reports are distinguished and the fourth account grouped over the source boundary, retaining its attributed claims."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The opening completes r00003 and the ending continues in r00005; group the interrupted report while preserving the reported account and exact text. Assessment includes the fa source and its actual output."
+        "note": "The numbered reports are distinguished and the fourth account grouped over the source boundary, retaining its attributed claims."
       },
       {
         "row": "r00005",
@@ -283,7 +283,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The quoted formula, reports, directions and listed continuations were improved; r00003 contains four reports and the fourth still crosses r00003/04/05. Preserve report claims as attributed, avoid inventing translation, and separately adjudicate the earlier r00020/ar same-ID variant."
+    "note": "The four reports and headings are separated and the fourth account grouped. The earlier r00020/ar source variant remains a version-aware hold; no medical or provenance verification is implied."
   },
   "spacing_review": [
     {
@@ -406,6 +406,28 @@
       "reason": "Complete the attributed report across the source boundary.",
       "decision": "accept",
       "note": "The Persian noun and following verb are separate."
+    },
+    {
+      "row": "meed8e3736b02fcaad6a71f5a",
+      "language": "fa",
+      "target_start": 219,
+      "value": " ",
+      "left": "r00003-s152f56980a93c184",
+      "right": "r00004",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian preposition and following noun phrase require separation."
+    },
+    {
+      "row": "meed8e3736b02fcaad6a71f5a",
+      "language": "fa",
+      "target_start": 1294,
+      "value": " ",
+      "left": "m2c26d8237078eab1eebab8e6",
+      "right": "r00005-saba56576a8f4a2e8",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian preposition and following noun require separation."
     }
   ]
 }

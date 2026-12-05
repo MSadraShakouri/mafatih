@@ -4,11 +4,11 @@
   "item": "item-mqdmh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "a9dc32d442532d3c05e7d27d565ff97f1494d4abc9f8b83b947e5bd386e84ad2",
-  "layout_sha256": "5b567ff50915265fdfba9569a948b7448f9c9c1894e58db27d4cebc4e221cf66",
-  "result_item_sha256": "a6fbf05921f517b775b8fe9aae7a1e46c2a646fd294ff43ba2ca6741519c59ae",
-  "result_record_sha256": "f169322d9645c15b577bb90e9095f3d686d2dc4b5b6996c26d7c4f89092bfddf",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "a79ff9545df2ef3cc5a83a4625dc19559c6268d1ac3a7effaf3f11d4d84477bf",
+  "layout_sha256": "5ee9da749cc07fa5a156a87b49fbd36fe46ff3d0d24e6b1aa6bea7403a87e28c",
+  "result_item_sha256": "350260a4374eafc8ace83745ca0eaba8388e44458940d2cee7d20f849c70e93e",
+  "result_record_sha256": "730dedd76d96af0c67b55c8b4da0f95048e0e2e0ff9ac30b7ed752d70eeef915",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "4e06d7dfd52cb7bf662a6ad34d23a84f098de6b15a7c156418c22b3461a86947",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "d799a87206571eae2683438f4ac1a26f9fb8ce33b693a98d96c932b644ced3e5",
+    "preview_sha256": "7fc5648b8dcf0ce2513e8d5435c0f1dd9a4af979be91a0118f7d02c7add1625a",
     "sources": [
       {
         "row": "r00001",
@@ -35,16 +35,16 @@
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "This source field is Persian introduction followed by the Persian rendering of the quotation; split the reported quotation from the surrounding note and pair it to its Arabic when feasible."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian introduction, paired Arabic quotation and existing Persian rendering, and bibliographic citation are separated with punctuation preserved."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "This source field begins with the Arabic quotation, followed by a Persian bibliographic citation. Separate citation as note, put Arabic in the Arabic slot, and pair its existing Persian rendering from the other source; preserve all punctuation and original text."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian introduction, paired Arabic quotation and existing Persian rendering, and bibliographic citation are separated with punctuation preserved."
       },
       {
         "row": "r00004",
@@ -529,7 +529,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The r00030/31 and r00035/36 list continuations are grouped, while the r00003 Arabic quotation, Persian rendering and citation still require guarded separation and pairing. Historical LF and marker changes remain escalated, and earlier same-ID source variants require version-aware handling. No rights certification is implied."
+    "note": "The introduction, bilingual quotation and bibliographic citation are now distinct. Historical LF/marker decisions and same-ID source variants remain escalated; this is not rights certification."
   },
   "spacing_review": [
     {

@@ -4,11 +4,11 @@
   "item": "amal-aamal-shaban",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "62b3fdf63b221830c96f742dc4dce1bd9994f7709bf4956c6287a1361cb06816",
-  "layout_sha256": "dd2e0b69373198cca91b76e12bdfad321a9482de889ca331c6c3a2316b75272b",
-  "result_item_sha256": "83a2111aef168dfcc7fefe57fba9752538eb4f6571804a48649ba280e3a999ce",
-  "result_record_sha256": "d49c063481c32a7fe427ad286fd2fe222b89ceb0c494d884722146cfc59ba851",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "3a4dc6f6ca59c459c36c66ad84368d83c7207bb80a87e1c8b6da633a319cfc3a",
+  "layout_sha256": "62c64cd40bbf6a877d7a1e51d569597cc778661e6ef224ae5fa3e8820d5eb21e",
+  "result_item_sha256": "7d9ee58a0edfb38ffbdfc3b30ab1358bb2fae94e5efa3d93d126aa37347a094e",
+  "result_record_sha256": "3192aea522062d10f15142c54858565444fdff26dccc14d824e46e3c17ccb4f3",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "4ec89f1319a566d5abb1c214ecb025b268f902fb88438b3c139b8825b8d5756e",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "8d163e09753e372aa273b5b00db393ba3c79acc12913e91ad18bf897683070a2",
+    "preview_sha256": "2523abbce7cc4175b86710f6a47c9e8218ab1d051bb61272580dd109b4a1874d",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The first cut isolates one word of the day label, while the instruction starts inside the narrative report; preserve a coherent label and distinguish report from actual direction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The day heading, narrative and practical direction are distinguished."
       },
       {
         "row": "r00002",
@@ -42,30 +42,30 @@
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The first Arabic cut falls inside the first Persian part; align the existing pair boundaries on meaning before pairing, retaining the prayer continuation."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Both supplied Persian fragments are now correctly marked recitation but remain unpaired and need the earlier semantic boundary alignment."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The first cut falls before the Arabic consequence while Persian part 0 includes it; align the boundaries, and inspect the final invocation continuing into r00005."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation but remains unpaired; its clause boundary and continuation into r00005 still require link-safe handling."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00005",
@@ -77,9 +77,9 @@
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian prayer is now paired as recitation but the invocation still continues from r00004."
+        "note": "The invocation is paired and grouped with the preceding source continuation."
       },
       {
         "row": "r00006",
@@ -91,23 +91,23 @@
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian pieces are now recitation but remain detached and require semantic pairing."
+        "note": "The supplied Persian prayer is paired with the Arabic at a coherent boundary."
       },
       {
         "row": "r00007",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The present Arabic cut is after the command whereas the first Persian part ends before it; align the two source boundaries."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian pieces are now recitation but remain detached, with the command on the other side of the Arabic boundary."
+        "note": "Corresponding existing prayer witnesses are paired and the relevant continuations grouped."
       },
       {
         "row": "r00008",
@@ -128,6 +128,52 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "r00002 and r00005 are paired and the identified Persian prayer fragments reclassified as recitation. The r00001 label/report, r00003/04/06/07 pairing and boundaries, and the continuation r00004/05 remain open; preserve all published IDs and the earlier historical source variants."
-  }
+    "note": "The day heading and report are distinguished, the prayers paired and invocation grouped. The earlier same-ID r00007/ar variant remains a version-aware hold."
+  },
+  "spacing_review": [
+    {
+      "row": "mc3ffc3f571c8dd5964851cbc",
+      "language": "ar",
+      "target_start": 391,
+      "value": " ",
+      "left": "r00004-s940b1d523c0a9666",
+      "right": "r00005",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic invocation begins a separate clause."
+    },
+    {
+      "row": "mc3ffc3f571c8dd5964851cbc",
+      "language": "fa",
+      "target_start": 372,
+      "value": " ",
+      "left": "r00004-s940b1d523c0a9666",
+      "right": "r00005",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian invocation begins a separate clause."
+    },
+    {
+      "row": "mb3913e42a0b2a6fe082b73f6",
+      "language": "ar",
+      "target_start": 505,
+      "value": " ",
+      "left": "r00006-s79bec87d6498b9d6",
+      "right": "r00007-s6cb04a3c04818f45",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic conjunction begins a separate clause."
+    },
+    {
+      "row": "mb3913e42a0b2a6fe082b73f6",
+      "language": "fa",
+      "target_start": 497,
+      "value": " ",
+      "left": "r00006-s79bec87d6498b9d6",
+      "right": "r00007-s6cb04a3c04818f45",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins a separate clause."
+    }
+  ]
 }

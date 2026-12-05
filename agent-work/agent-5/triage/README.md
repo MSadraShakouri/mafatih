@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current consolidated bridge review
+## Current successor review
+
+`agent-4-successor-91cde185-review.md` supersedes the bridge counts for the 49 changed items: 18 complete and 31 open, with 71 complete / 44 open branch-local overall. It includes separate, unmerged historical-guard and Warith proposal assessments. `successor-lineage-check.py` reproduces the bridge-live mapping check. The bridge evidence below remains applicable to unchanged records and older history.
+
+## Historical consolidated bridge review
 
 `agent-4-bridge-consolidated-review.md` is the single-pass review and correction list for bridge `d265151bd911aff5d1756abf77b082f41b67414e`: 20 complete and 56 needs-work changed records, alongside 33 preserved unchanged complete and six reassessed unchanged open records. Exact available-history source variants are in `bridge-historical-variants.json`; follow-up Unicode difference intervals and a reproducible legacy-offset example are in `bridge-historical-variant-offsets.json` and `bridge-legacy-offset-example.mjs`. They are not lineage-approved alias proposals. Per-source, historical-issue and space decisions are in `../reviews/`. This supersedes older counts below without erasing their history. Provisional link candidates remain withheld; only subsequently changed items need fresh review.
 

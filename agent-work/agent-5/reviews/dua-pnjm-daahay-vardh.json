@@ -4,11 +4,11 @@
   "item": "dua-pnjm-daahay-vardh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "d473edc6afca8ed4809b9836ac4eb3f209b06646c62dc11111fd21f291dba624",
-  "layout_sha256": "f76e99a7f423d4ea21382524842d10f18973dc0f20eda1fc283eb58d74e47baa",
-  "result_item_sha256": "abab5d6fab6d1c9b99f7de81fcee4e0e7227d898660007a6c7ddc1ffc3a8d569",
-  "result_record_sha256": "64b6c47ac6c71a4a81d756461a7cba5a3fa3f48c680fcea2b7a5efe91c4ea745",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "5fa59bd916d5a988c0d748b0c88f43992f5fc3f401f4d97dae8dc748901f916a",
+  "layout_sha256": "7547895bc31438d213c6abd067a7a6a81f8325281af24b5c379537c188772fa8",
+  "result_item_sha256": "8522b285db3ba67fe688091047aa32c37510bb5f6cd489784650b3a15c440153",
+  "result_record_sha256": "b2fb265cd70be024a9e85c8bdae3a5733580d320376f4b55a4703e69eab8ee12",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "4e9f11f96e899647eebc2dc6728b73c0b14a67f7bae5890d637c2d3fdfdcab3a",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "8b4b30929f42d9496a6d740d7e3720dced4173161c411f8cfcc24974f038c60e",
+    "preview_sha256": "e3d8fc6fab2b8bdad6f146e057890bc31e4a08620af6e108c5562d4223e60a4a",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "revise",
         "kind": "revise",
-        "note": "The first part is a brief note introducing five prayers; the second is a narrated first account, not instruction. Identify the first numbered label and classify narrative correctly."
+        "note": "The first heading and narrative are distinct, but the collection introduction remains incorrectly classified as instruction."
       },
       {
         "row": "r00002",
@@ -56,9 +56,9 @@
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The Persian prefix was correctly relocated, but contains a second numbered label, report and instruction as one instruction. The following Arabic prayer is detached from its existing rendering."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The numbered attribution and direction are separated and the existing prayer is paired."
       },
       {
         "row": "r00004",
@@ -105,9 +105,9 @@
       {
         "row": "r00008",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The relocated Persian introduction contains the fourth label and a reported attribution, not solely an instruction; the following Arabic prayer has an existing unpaired rendering."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The fourth label and attribution are separate and prayer is paired."
       },
       {
         "row": "r00008",
@@ -126,58 +126,58 @@
       {
         "row": "r00010",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The paired prayer is divided into two Arabic-only pieces; its rendering covers both and the phrase continues into r00011. Align corresponding clauses preserving IDs."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00010",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but alignment and cross-row continuation remain unresolved."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00011",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Opening completes r00010 and three Arabic pieces have differently placed Persian boundaries; regroup matching clauses without loss of source."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00011",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but alignment and cross-row continuation remain unresolved."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00012",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Both Arabic pieces are paired with matching renderings; the second ends with eyes continued in r00013."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00012",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Both Persian pieces are paired; the second ends دیده کافران را, which continues in r00013."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00013",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The first piece completes r00012 and the second follows in prayer; one Persian field renders both but is detached."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00013",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian is now recitation, but alignment and cross-row continuation remain unresolved."
+        "note": "The corresponding prayer witnesses and interrupted continuations are grouped and paired."
       },
       {
         "row": "r00014",
@@ -208,7 +208,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The first and third prayer continuations are grouped, r00004/08 paired, and r00007/09/14 roles corrected. Numbered introductions still mix roles in r00001/04/05/08, and the r00010–13 prayer remains detached and interrupted. Historical r00005/ar version needs separate offset handling; no migration is authorized."
+    "note": "The numbered attributions and prayer pairing are improved, but r00001-s87a4572572fe3091 is a collection introduction, not an instruction. The older r00005/ar variant remains a version-aware hold."
   },
   "spacing_review": [
     {
@@ -234,26 +234,92 @@
       "note": "The Persian adjectives are separate words."
     },
     {
-      "row": "mf09a727c289f5661a102ef37",
+      "row": "me784dc393bee2bfc311094f0",
       "language": "ar",
       "target_start": 218,
       "value": " ",
-      "left": "r00005-sed8af929f9f62b80",
+      "left": "r00005-sa79e67902098fc86",
       "right": "r00006",
       "reason": "Complete the paired prayer without changing source wording.",
       "decision": "accept",
-      "note": "The Arabic universal and following noun require a space."
+      "note": "The Arabic quantifier and noun are separate."
     },
     {
-      "row": "mf09a727c289f5661a102ef37",
+      "row": "me784dc393bee2bfc311094f0",
       "language": "fa",
       "target_start": 204,
       "value": " ",
-      "left": "r00005-sed8af929f9f62b80",
+      "left": "r00005-sa79e67902098fc86",
       "right": "r00006",
       "reason": "Complete the paired prayer without changing source wording.",
       "decision": "accept",
-      "note": "The Persian universal and following noun require a space."
+      "note": "The Persian quantifier and noun are separate."
+    },
+    {
+      "row": "mb24c80ca74a5f9ac081fb8fe",
+      "language": "ar",
+      "target_start": 336,
+      "value": " ",
+      "left": "r00010",
+      "right": "r00011-sc42a3b506584e3c6",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic noun and adjective are separate."
+    },
+    {
+      "row": "mb24c80ca74a5f9ac081fb8fe",
+      "language": "fa",
+      "target_start": 269,
+      "value": " ",
+      "left": "r00010",
+      "right": "r00011-sc42a3b506584e3c6",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian noun and adjective are separate."
+    },
+    {
+      "row": "m7b294459dbdb3a01fca8fd3a",
+      "language": "ar",
+      "target_start": 268,
+      "value": " ",
+      "left": "r00011-s6f437c907d487570",
+      "right": "r00012-s25064b90f02f8935",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic conjunction begins a separate petition."
+    },
+    {
+      "row": "m7b294459dbdb3a01fca8fd3a",
+      "language": "fa",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00011-s6f437c907d487570",
+      "right": "r00012-s25064b90f02f8935",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins a separate petition."
+    },
+    {
+      "row": "m6540607ed75caafb11be8ce2",
+      "language": "ar",
+      "target_start": 217,
+      "value": " ",
+      "left": "r00012-sdf4930fb3b66548b",
+      "right": "r00013",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic noun and its complement are separate."
+    },
+    {
+      "row": "m6540607ed75caafb11be8ce2",
+      "language": "fa",
+      "target_start": 272,
+      "value": " ",
+      "left": "r00012-sdf4930fb3b66548b",
+      "right": "r00013",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian object and following phrase are separate."
     }
   ]
 }
