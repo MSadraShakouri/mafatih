@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-item-9",
   "author": "agent-4",
-  "plan_sha256": "02ee1b8f8f434066bb4d8a2afba571664557cb7bcefc7573b0509d5568988e8b",
+  "plan_sha256": "e02dd7000849f6af77db22c70b8229f14f5bb139130a3600bbdd531de914988f",
   "rows": [
     {
       "row": "r00001",
@@ -204,7 +204,17 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     }
@@ -230,7 +240,7 @@
     },
     {
       "left": "r00006-s6a42baa0ccc8a6f2",
-      "right": "r00007",
+      "right": "r00007-s77c4f975b4bd916e",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
