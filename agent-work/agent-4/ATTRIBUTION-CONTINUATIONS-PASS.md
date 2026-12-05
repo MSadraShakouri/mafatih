@@ -1,0 +1,9 @@
+# Attribution and continuation pass after 61af1c07
+
+All boundaries, roles, historical mappings and spaces require fresh independent review; no source, translation, historical line break or claim was independently certified.
+
+- `item-fvayd-adab-trbt/r00003/fa`: split at frozen Unicode code-point offsets 6, 193, 198, 597, 602, 882, 889 to separate four numbered report labels and their attributed accounts. Joined `r00003-s152f56980a93c184` + `r00004` → `m2c26d8237078eab1eebab8e6`, proposing a Persian space at 219; then joined it + `r00005-saba56576a8f4a2e8` → `meed8e3736b02fcaad6a71f5a`, proposing Persian space at 1294. These are sequential immediate-join offsets. Preserve the reported claims as attribution, not endorsement.
+- `amal-aamal-shaban/r00001/fa`: offsets 10 and 332 separate the complete day heading, the attributed report, and its actual instruction.
+- `amal-fzylt-taqyb/r00003/fa`: offsets 521 and 650; `r00004/fa`: offsets 189 and 377. Recompose the prior merge at verified source-run endpoints `r00003-s6420def4a19c7ce8` and `r00004-sa4413dedbc8ace49` → `m82e472c71e5caefea1737a5c`, retaining the previously proposed Persian space after `ولی` (offset 3). The prior adjacency hold was addressed using guarded revision and history verification, not a forced nonadjacent join; attribution is in the immediately preceding note. Classification and retargeted space require independent judgment.
+
+At `51e09076`, npm run check: 313 passed, 3 skipped, 0 failed; focused bridge/history/revision tests 7 passed; validation 0 errors, 68 unreferenced values and source/rights warning. Prior focused browser 56/56 used Chromium 153.0.8010.0, not unavailable pinned 156; not rerun. No APK. Historical-version observations, stale provisional dua-yamn candidates, remaining semantic/source discrepancies and reviewer decisions remain held; mechanical audit is not completion.
