@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-amamzadh-hmzh-alyh",
   "author": "agent-4",
-  "plan_sha256": "f28b109c427b4904d5e43ffb5663e26970bb80d740db4c91a5ae8926cd023c67",
+  "plan_sha256": "460333a73734b28ede94a4f989cd5555cb29014413e1c38c246ff934d537e5c9",
   "rows": [
     {
       "row": "r00001",
@@ -29,13 +29,23 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "note",
           "id_scheme": "lineage-v2"
@@ -44,7 +54,16 @@
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 2
+            "part": 3
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
           },
           "kind": "instruction",
           "id_scheme": "lineage-v2"
@@ -55,7 +74,7 @@
   "merges": [
     {
       "left": "r00001",
-      "right": "r00002-s16b235f3fb54b1a5",
+      "right": "r00002-sd9cbf97dd7d07ba8",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
