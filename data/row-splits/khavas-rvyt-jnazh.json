@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "5a189e25664823fdad1c4c6a0dac7eb6af823df059cb958d58703705e9dadba6",
   "plan_sha256": "95639b9623669f61b8ac9a9657fd3a45e4c7626fdaf15b852a3fa1d7910a4472",
-  "layout_sha256": "61bc9773fea73b2bcbcbc1eda8fcd06b3516773503a03ae3e83b50df9930f5b8",
+  "layout_sha256": "19239303d6038fd3f8b77531e801c5e9b5573c63b4b118cf9af0f34ea492a3f4",
   "rows": [
     {
       "original": {
@@ -14,7 +14,7 @@
       },
       "results": [
         "r00001-sd69190b877e2ed3e",
-        "r00001-s7a12654b8ec03874"
+        "mab0840b5031365c0b700c112"
       ],
       "ar": [
         {
@@ -25,7 +25,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-s7a12654b8ec03874",
+          "row": "mab0840b5031365c0b700c112",
           "language": "fa",
           "start": 64,
           "end": 80,
@@ -41,16 +41,16 @@
         "fa": "ta9e1824433485bebdfd68160"
       },
       "results": [
-        "r00002-sb9f57278a5910780",
+        "mab0840b5031365c0b700c112",
         "r00002-s1c7ff9511e88e649"
       ],
       "ar": [
         {
-          "row": "r00002-sb9f57278a5910780",
+          "row": "mab0840b5031365c0b700c112",
           "language": "fa",
           "start": 0,
           "end": 19,
-          "target_start": 0
+          "target_start": 17
         },
         {
           "row": "r00002-s1c7ff9511e88e649",
@@ -220,6 +220,42 @@
     },
     {
       "original": {
+        "id": "r00001-s7a12654b8ec03874",
+        "ar": null,
+        "fa": "t48b68a21f68c664170bca64b",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mab0840b5031365c0b700c112",
+          "language": "fa",
+          "start": 0,
+          "end": 16,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sb9f57278a5910780",
+        "ar": null,
+        "fa": "t67338b34f4ea423aca383bdc",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mab0840b5031365c0b700c112",
+          "language": "fa",
+          "start": 0,
+          "end": 19,
+          "target_start": 17
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00001-s3db48b9cdceccaca",
         "ar": null,
         "fa": "t835696098854c984bb11a35d",
@@ -235,7 +271,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-s7a12654b8ec03874",
+          "row": "mab0840b5031365c0b700c112",
           "language": "fa",
           "start": 64,
           "end": 80,
@@ -253,6 +289,15 @@
       "left": "r00005-sbf827ad20eeda70b",
       "right": "r00006",
       "reason": "Complete the attributed report without endorsing its claim."
+    },
+    {
+      "row": "mab0840b5031365c0b700c112",
+      "language": "fa",
+      "target_start": 16,
+      "value": " ",
+      "left": "r00001-s7a12654b8ec03874",
+      "right": "r00002-sb9f57278a5910780",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
