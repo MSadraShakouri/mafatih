@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "a96031506fdfd188bbc0893b22c1aba4ab83b7c326d7e6af95e75aa9e167c2fa",
   "plan_sha256": "3b91ae41c992caf8c26192c8a2118486b5817d86b25c28bbc6f9158cc07cfd35",
-  "layout_sha256": "e95ef64fa461247513f86e4d02cdf23d3568ce00a6a7b1984421fd814dcc172d",
+  "layout_sha256": "423d8802b0fef887c11d158f48b5964ada692e729dd3b3d9e60c06a4deb552f0",
   "rows": [
     {
       "original": {
@@ -14,7 +14,7 @@
       },
       "results": [
         "r00001-s87a4572572fe3091",
-        "r00001-sd0076416ed435839"
+        "m6585a7a1b286a921ebe8ae58"
       ],
       "ar": [],
       "fa": [
@@ -26,7 +26,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-sd0076416ed435839",
+          "row": "m6585a7a1b286a921ebe8ae58",
           "language": "fa",
           "start": 120,
           "end": 422,
@@ -41,7 +41,7 @@
         "fa": "t6c94967c6fd4b3eab93f9933"
       },
       "results": [
-        "r00002-s26cfec294e642fcd",
+        "m6585a7a1b286a921ebe8ae58",
         "r00002-s4e7ff5a417b757f3",
         "r00002-scadda0635ae841d8",
         "r00002-se7b9b50a7288514e",
@@ -50,11 +50,11 @@
       ],
       "ar": [
         {
-          "row": "r00002-s26cfec294e642fcd",
+          "row": "m6585a7a1b286a921ebe8ae58",
           "language": "fa",
           "start": 0,
           "end": 133,
-          "target_start": 0
+          "target_start": 303
         },
         {
           "row": "r00002-s4e7ff5a417b757f3",
@@ -193,6 +193,42 @@
     },
     {
       "original": {
+        "id": "r00001-sd0076416ed435839",
+        "ar": null,
+        "fa": "t9b5ae54c4e21113614e6379a",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6585a7a1b286a921ebe8ae58",
+          "language": "fa",
+          "start": 0,
+          "end": 302,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-s26cfec294e642fcd",
+        "ar": null,
+        "fa": "t2d8c7997c627f33e4ecd7669",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6585a7a1b286a921ebe8ae58",
+          "language": "fa",
+          "start": 0,
+          "end": 133,
+          "target_start": 303
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00002-sb9f57278a5910780",
         "ar": null,
         "fa": "te21560caac24c2e357c60ec0",
@@ -201,11 +237,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00002-s26cfec294e642fcd",
+          "row": "m6585a7a1b286a921ebe8ae58",
           "language": "fa",
           "start": 0,
           "end": 133,
-          "target_start": 0
+          "target_start": 303
         },
         {
           "row": "r00002-s4e7ff5a417b757f3",
@@ -330,6 +366,15 @@
       "left": "r00003",
       "right": "r00004-s1c27c3072f6239a1",
       "reason": "Complete the decision rule and preserve both source alternatives."
+    },
+    {
+      "row": "m6585a7a1b286a921ebe8ae58",
+      "language": "fa",
+      "target_start": 302,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002-s26cfec294e642fcd",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
