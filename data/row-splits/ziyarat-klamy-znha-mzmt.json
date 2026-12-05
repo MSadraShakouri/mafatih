@@ -3,8 +3,8 @@
   "item": "ziyarat-klamy-znha-mzmt",
   "author": "agent-4",
   "baseline_item_sha256": "895c1eb8dc9f927a29b9ea7fdb706ce1a331086ac9a32acf9a82a9c7df2bd277",
-  "plan_sha256": "07f73a49c1477ad20ca29fe9cea673ddaea131ecfc46da790699611cf3d8367b",
-  "layout_sha256": "dfc74ca2e12c90791e58499239f36eef11a5216e6144b14ef3b9fa2a21a33d51",
+  "plan_sha256": "d9e326a4a3bcd9edd350ad9129396ae7a1cfeaa477cf9cf85df9446d9ecd1039",
+  "layout_sha256": "95565165792af75d99203cd4bb48cc0139e6f2af78915984bb4f943b41d46f16",
   "rows": [
     {
       "original": {
@@ -141,20 +141,28 @@
         "fa": "td9bdd3337942aad9f3d5fa9a"
       },
       "results": [
-        "r00004-s1c27c3072f6239a1",
-        "m899dbdc938a27a2380864f75"
+        "r00004-s9c25c154a76d559f",
+        "r00004-s77de8654f95128d0",
+        "mfba4cc29b6f97cbd4060b92f"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00004-s1c27c3072f6239a1",
+          "row": "r00004-s9c25c154a76d559f",
           "language": "fa",
           "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s77de8654f95128d0",
+          "language": "fa",
+          "start": 13,
           "end": 181,
           "target_start": 0
         },
         {
-          "row": "m899dbdc938a27a2380864f75",
+          "row": "mfba4cc29b6f97cbd4060b92f",
           "language": "fa",
           "start": 181,
           "end": 203,
@@ -169,12 +177,12 @@
         "fa": "tce94a973d370385b790a3ee1"
       },
       "results": [
-        "m899dbdc938a27a2380864f75"
+        "mfba4cc29b6f97cbd4060b92f"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m899dbdc938a27a2380864f75",
+          "row": "mfba4cc29b6f97cbd4060b92f",
           "language": "fa",
           "start": 0,
           "end": 105,
@@ -186,6 +194,67 @@
   "aliases": [
     {
       "original": {
+        "id": "r00004-s1eea81343f83a892",
+        "ar": null,
+        "fa": "t7d49762fc9f5a2e7b88d88cb",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mfba4cc29b6f97cbd4060b92f",
+          "language": "fa",
+          "start": 0,
+          "end": 22,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004-s1c27c3072f6239a1",
+        "ar": null,
+        "fa": "tf96d9daab1aed71eee12a0e4",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00004-s9c25c154a76d559f",
+          "language": "fa",
+          "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s77de8654f95128d0",
+          "language": "fa",
+          "start": 13,
+          "end": 181,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m899dbdc938a27a2380864f75",
+        "ar": null,
+        "fa": "tdf97dc065fef518d20282076",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mfba4cc29b6f97cbd4060b92f",
+          "language": "fa",
+          "start": 0,
+          "end": 128,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00004-s6781612fc75b6e23",
         "ar": null,
         "fa": "t7d49762fc9f5a2e7b88d88cb",
@@ -194,7 +263,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "m899dbdc938a27a2380864f75",
+          "row": "mfba4cc29b6f97cbd4060b92f",
           "language": "fa",
           "start": 0,
           "end": 22,
@@ -385,11 +454,11 @@
   ],
   "insertions": [
     {
-      "row": "m899dbdc938a27a2380864f75",
+      "row": "mfba4cc29b6f97cbd4060b92f",
       "language": "fa",
       "target_start": 22,
       "value": " ",
-      "left": "r00004-s6781612fc75b6e23",
+      "left": "r00004-s1eea81343f83a892",
       "right": "r00005",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review."
     }
