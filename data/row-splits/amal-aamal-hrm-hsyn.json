@@ -3,8 +3,8 @@
   "item": "amal-aamal-hrm-hsyn",
   "author": "agent-4",
   "baseline_item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
-  "plan_sha256": "2749b8871fe53ece94b06328fe07376310d90764846f79687779e31a88797330",
-  "layout_sha256": "7f17c810c48e14464b349ccc98aeb75e13bd8f422c0d8da52b6c1ed2de869443",
+  "plan_sha256": "42f676cbb357debcf2678b3ef50cc06ea46d4ab6cb9b32289f9a6e2ceec012a4",
+  "layout_sha256": "9c92dd5bfaeb5b603b07be5d113eae80e332c2e0a95d5fb9153f14cf6c9ac812",
   "rows": [
     {
       "original": {
@@ -312,10 +312,12 @@
         "r00011-s80f358cd39c21cb8",
         "r00011-s5e55a9109736e526",
         "r00011-s2529551463655abd",
-        "r00011-s4672e46d8224a853",
-        "r00011-s51b1af2cb785923f",
-        "r00011-s4376623f603f3b75",
-        "r00011-s625bc35a0ac5d107"
+        "r00011-saf0ae45ac549c944",
+        "r00011-s0b58808569ceba56",
+        "r00011-sf7e0d7f9fdaa397c",
+        "r00011-s8250d16b88ace213",
+        "r00011-s3240507721f7d061",
+        "r00011-scfe021b35725ab1f"
       ],
       "ar": [],
       "fa": [
@@ -341,28 +343,42 @@
           "target_start": 0
         },
         {
-          "row": "r00011-s4672e46d8224a853",
+          "row": "r00011-saf0ae45ac549c944",
           "language": "ar",
           "start": 315,
           "end": 363,
           "target_start": 0
         },
         {
-          "row": "r00011-s51b1af2cb785923f",
+          "row": "r00011-s0b58808569ceba56",
           "language": "fa",
           "start": 363,
+          "end": 444,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-sf7e0d7f9fdaa397c",
+          "language": "fa",
+          "start": 444,
+          "end": 524,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-s8250d16b88ace213",
+          "language": "fa",
+          "start": 524,
           "end": 593,
           "target_start": 0
         },
         {
-          "row": "r00011-s4376623f603f3b75",
+          "row": "r00011-s3240507721f7d061",
           "language": "ar",
           "start": 593,
           "end": 648,
           "target_start": 0
         },
         {
-          "row": "r00011-s625bc35a0ac5d107",
+          "row": "r00011-scfe021b35725ab1f",
           "language": "fa",
           "start": 648,
           "end": 669,
@@ -504,6 +520,92 @@
     }
   ],
   "aliases": [
+    {
+      "original": {
+        "id": "r00011-s4672e46d8224a853",
+        "ar": "t61d2536320f7d311dc63628a",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00011-saf0ae45ac549c944",
+          "language": "ar",
+          "start": 0,
+          "end": 48,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00011-s51b1af2cb785923f",
+        "ar": null,
+        "fa": "t55ec2312700de709844b940f",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00011-s0b58808569ceba56",
+          "language": "fa",
+          "start": 0,
+          "end": 81,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-sf7e0d7f9fdaa397c",
+          "language": "fa",
+          "start": 81,
+          "end": 161,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-s8250d16b88ace213",
+          "language": "fa",
+          "start": 161,
+          "end": 230,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00011-s4376623f603f3b75",
+        "ar": "t6d4d29479ab93ef27e5d8a0d",
+        "fa": null,
+        "kind": "quotation"
+      },
+      "ar": [
+        {
+          "row": "r00011-s3240507721f7d061",
+          "language": "ar",
+          "start": 0,
+          "end": 55,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00011-s625bc35a0ac5d107",
+        "ar": null,
+        "fa": "t4d1ed207084880b2a28274ed",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00011-scfe021b35725ab1f",
+          "language": "fa",
+          "start": 0,
+          "end": 21,
+          "target_start": 0
+        }
+      ]
+    },
     {
       "original": {
         "id": "r00012-sc660d586c2a768af",
@@ -760,7 +862,7 @@
       },
       "ar": [
         {
-          "row": "r00011-s4672e46d8224a853",
+          "row": "r00011-saf0ae45ac549c944",
           "language": "ar",
           "start": 0,
           "end": 48,
@@ -779,9 +881,23 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00011-s51b1af2cb785923f",
+          "row": "r00011-s0b58808569ceba56",
           "language": "fa",
           "start": 0,
+          "end": 81,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-sf7e0d7f9fdaa397c",
+          "language": "fa",
+          "start": 81,
+          "end": 161,
+          "target_start": 0
+        },
+        {
+          "row": "r00011-s8250d16b88ace213",
+          "language": "fa",
+          "start": 161,
           "end": 230,
           "target_start": 0
         }
@@ -796,7 +912,7 @@
       },
       "ar": [
         {
-          "row": "r00011-s4376623f603f3b75",
+          "row": "r00011-s3240507721f7d061",
           "language": "ar",
           "start": 0,
           "end": 55,
@@ -815,7 +931,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00011-s625bc35a0ac5d107",
+          "row": "r00011-scfe021b35725ab1f",
           "language": "fa",
           "start": 0,
           "end": 21,

@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-hrm-hsyn",
   "author": "agent-4",
-  "plan_sha256": "2749b8871fe53ece94b06328fe07376310d90764846f79687779e31a88797330",
+  "plan_sha256": "42f676cbb357debcf2678b3ef50cc06ea46d4ab6cb9b32289f9a6e2ceec012a4",
   "rows": [
     {
       "row": "r00001",
@@ -273,7 +273,8 @@
             "part": 3
           },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -281,15 +282,17 @@
             "source": "fa",
             "part": 4
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "fa",
             "part": 5
           },
-          "fa": null,
-          "kind": "quotation"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -297,7 +300,26 @@
             "source": "fa",
             "part": 6
           },
-          "kind": "note"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 7
+          },
+          "fa": null,
+          "kind": "quotation",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 8
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
