@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-hdyh-masvmyn-alyhma",
   "author": "agent-4",
-  "plan_sha256": "e10c71636b0bd30cd10eb77f2bda57939eae02f59d7fa00e298a86bc34799d2a",
+  "plan_sha256": "1f6efb5af3a34c04c04e62b82a69fba23fa446ba92c0679af136b14496ac197b",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,17 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -78,7 +88,7 @@
   ],
   "merges": [
     {
-      "left": "r00001",
+      "left": "r00001-sbb7988ec44f61408",
       "right": "r00002",
       "checked": true,
       "spacing": {
