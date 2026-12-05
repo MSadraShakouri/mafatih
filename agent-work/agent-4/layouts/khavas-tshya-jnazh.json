@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-tshya-jnazh",
   "author": "agent-4",
-  "plan_sha256": "c51553958c342dd979dc5cfa41f7e9839fc315b957c53d3a35da57f82e2dcdfa",
+  "plan_sha256": "c22dda992eb405cc56d2b8d7c270c665346fe47a397037d6f5467aee7d8cf98e",
   "rows": [
     {
       "row": "r00001",
@@ -61,13 +61,23 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 2
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
           },
           "kind": "note"
         }

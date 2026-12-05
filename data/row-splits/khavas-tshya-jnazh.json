@@ -3,8 +3,8 @@
   "item": "khavas-tshya-jnazh",
   "author": "agent-4",
   "baseline_item_sha256": "09ed88bddb600b4e3a5d2a0b5d6a889f735905a6f06ea93a1c97f850afaf974e",
-  "plan_sha256": "c51553958c342dd979dc5cfa41f7e9839fc315b957c53d3a35da57f82e2dcdfa",
-  "layout_sha256": "830c704e494772654488e4035ad267fad3d5c35680e28e9e4021663763280ef5",
+  "plan_sha256": "c22dda992eb405cc56d2b8d7c270c665346fe47a397037d6f5467aee7d8cf98e",
+  "layout_sha256": "8ed3b719107ce26ee4335b4a701c3f0895cfb9ab64af43f05c839f965e2dd082",
   "rows": [
     {
       "original": {
@@ -58,8 +58,9 @@
       },
       "results": [
         "m270f915c213b32e7c0d08cab",
-        "r00002-sb99308cb22091a05",
-        "r00002-se090ec1c15d74b91"
+        "r00002-s00d2146cecb3d45f",
+        "r00002-s73cf5801513f6687",
+        "r00002-sb8a7c4ea61e1d0eb"
       ],
       "ar": [],
       "fa": [
@@ -71,14 +72,21 @@
           "target_start": 98
         },
         {
-          "row": "r00002-sb99308cb22091a05",
+          "row": "r00002-s00d2146cecb3d45f",
           "language": "fa",
           "start": 89,
+          "end": 219,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-s73cf5801513f6687",
+          "language": "fa",
+          "start": 219,
           "end": 650,
           "target_start": 0
         },
         {
-          "row": "r00002-se090ec1c15d74b91",
+          "row": "r00002-sb8a7c4ea61e1d0eb",
           "language": "fa",
           "start": 650,
           "end": 1107,
@@ -121,6 +129,49 @@
           "start": 0,
           "end": 89,
           "target_start": 98
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sb99308cb22091a05",
+        "ar": null,
+        "fa": "t121057463c8e11f4bdb01c2c",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00002-s00d2146cecb3d45f",
+          "language": "fa",
+          "start": 0,
+          "end": 130,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-s73cf5801513f6687",
+          "language": "fa",
+          "start": 130,
+          "end": 561,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-se090ec1c15d74b91",
+        "ar": null,
+        "fa": "tfae3a6901be6eecb6315bbf3",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00002-sb8a7c4ea61e1d0eb",
+          "language": "fa",
+          "start": 0,
+          "end": 457,
+          "target_start": 0
         }
       ]
     }
