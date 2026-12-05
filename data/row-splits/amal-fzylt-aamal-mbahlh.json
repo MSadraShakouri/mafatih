@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "6786acaf986de3fc3528ce3163e3d40030c77bb12b66c1f79d55e809db00d538",
   "plan_sha256": "4b37825e306c9d2b15ef9d15b503c720cdea5d7f98b6f3b118de22303a3386d9",
-  "layout_sha256": "944a93a12a4a2e5a7e41fdbdd3b21b8f9cdbec54991c55eca9f00a93db46eac4",
+  "layout_sha256": "da9cf8fa4d3ed94c986b5e632a12118bf921600c63a3bb61a8bc94ba2ebdc543",
   "rows": [
     {
       "original": {
@@ -20,7 +20,7 @@
         "r00001-s132193aa69a3626e",
         "r00001-s243719ced536579d",
         "r00001-s4a656f0476aa8cc3",
-        "r00001-s4f0b7bb553c738b7"
+        "mc85efe245dcceaa12f9fa24d"
       ],
       "ar": [],
       "fa": [
@@ -74,7 +74,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-s4f0b7bb553c738b7",
+          "row": "mc85efe245dcceaa12f9fa24d",
           "language": "fa",
           "start": 979,
           "end": 1039,
@@ -89,16 +89,16 @@
         "fa": "t554da340d229e837c695310f"
       },
       "results": [
-        "r00002"
+        "mc85efe245dcceaa12f9fa24d"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "mc85efe245dcceaa12f9fa24d",
           "language": "fa",
           "start": 0,
           "end": 80,
-          "target_start": 0
+          "target_start": 61
         }
       ]
     },
@@ -664,6 +664,24 @@
     },
     {
       "original": {
+        "id": "r00001-s4f0b7bb553c738b7",
+        "ar": null,
+        "fa": "tcb7f73330c6d8bc9c84cbff7",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mc85efe245dcceaa12f9fa24d",
+          "language": "fa",
+          "start": 0,
+          "end": 60,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00003-sf153eff02401d59e",
         "ar": null,
         "fa": "te82461ba0b60c8025d516907",
@@ -828,6 +846,15 @@
       "left": "m7a347fd487d949419b3b6810",
       "right": "m0ec25d03a46b7c21faf4a0f3",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review."
+    },
+    {
+      "row": "mc85efe245dcceaa12f9fa24d",
+      "language": "fa",
+      "target_start": 60,
+      "value": " ",
+      "left": "r00001-s4f0b7bb553c738b7",
+      "right": "r00002",
+      "reason": "Complete the third-practice direction across the frozen source boundary."
     }
   ]
 }
