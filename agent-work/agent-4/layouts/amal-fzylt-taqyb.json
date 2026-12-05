@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-fzylt-taqyb",
   "author": "agent-4",
-  "plan_sha256": "e91168562dc3ecbf0bf071448b65386bded0a96d83eb7fdf463bcf64fe08c643",
+  "plan_sha256": "ebb12bd61dd479d9cafe95ac1ce633dcfccc75faaa7b82e4caf4f9001b4aeda3",
   "rows": [
     {
       "row": "r00001",
@@ -56,7 +56,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -64,7 +65,17 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -78,7 +89,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -86,15 +98,25 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     }
   ],
   "merges": [
     {
-      "left": "r00003-s1b27bb8c75bc48e1",
-      "right": "r00004-saabe6c8229b130ea",
+      "left": "r00003-s6420def4a19c7ce8",
+      "right": "r00004-sa4413dedbc8ace49",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
