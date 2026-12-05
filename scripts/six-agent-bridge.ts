@@ -1,8 +1,8 @@
-import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { validateCorpus } from '../src/corpus.js';
 import { gitCommit, gitFile, loadCorpusAtCommit } from '../src/git-corpus.js';
-import { verifyBridgePool, verifyBridgeScope, verifyIsolatedBridgeMappings } from '../src/isolated-bridge.js';
+import { bridgeReviewDigest, requireMaximalBridgeParents, verifyBridgePool, verifyBridgeScope, verifyIsolatedBridgeMappings } from '../src/isolated-bridge.js';
+import { maximalAuthorSnapshots } from '../src/six-agent-snapshot-history.js';
 import { requireAgentBranch } from '../src/six-agent-branch.js';
 import { AgentPartitionsSchema, AgentPlanSchema, verifyAgentPartitions } from '../src/split-agent.js';
 import { verifyCanonicalResult } from '../src/split-canonical.js';
@@ -27,6 +27,7 @@ function main():void {
      !git(['config','--local','--get','merge.mafatih-messages.driver']).includes('merge-agent-files.mjs'))throw new Error('Install both safe merge drivers before creating a bridge');
   const head=git(['rev-parse','HEAD']);
   if(!ancestor(baseSha,head)||!ancestor(first,head)||!ancestor(second,head))throw new Error('Base and both snapshots must already be reachable from the author branch');
+  requireMaximalBridgeParents(maximalAuthorSnapshots(baseSha,head,who),first,second);
   const parents=(sha:string)=>git(['show','-s','--format=%P',sha]).split(' ').filter(Boolean);
   const parent1=parents(first),parent2=parents(second),subject=(sha:string)=>git(['show','-s','--format=%s',sha]);
   const allowed=new Set([`Isolated ${who} authored snapshot`,`Isolated ${who} consolidated author snapshot`]);
@@ -65,10 +66,12 @@ function main():void {
     }
   }
   const lineage=verifyIsolatedBridgeMappings(base,old,next,who),tree=git(['rev-parse',`${second}^{tree}`]);
-  const review={base:baseSha,agent:who,first,second,common_parent:parent1[0],isolated_ancestor_depth:depth,tree,pooled,lineage,old_warnings:oldValidation.warnings.length,new_warnings:newValidation.warnings.length};
-  const digest=crypto.createHash('sha256').update(JSON.stringify(review)).digest('hex');
+  const review={base:baseSha,head,agent:who,first,second,common_parent:parent1[0],isolated_ancestor_depth:depth,tree,pooled,lineage,old_warnings:oldValidation.warnings.length,new_warnings:newValidation.warnings.length};
+  const digest=bridgeReviewDigest(review);
   if(flags['--confirm']){
-    if(flags['--confirm']!==digest)throw new Error('Stale bridge confirmation: run the guarded preview again');
+    if(!/^[a-f0-9]{64}$/.test(flags['--confirm'])||flags['--confirm']!==digest)throw new Error('Stale bridge confirmation: run the guarded preview again');
+    if(git(['rev-parse','HEAD'])!==head||spawnSync('git',['diff','--quiet']).status!==0||spawnSync('git',['diff','--cached','--quiet']).status!==0||git(['ls-files','--others','--exclude-standard']))throw new Error('Branch or worktree changed after bridge verification; preserve work and retry');
+    requireMaximalBridgeParents(maximalAuthorSnapshots(baseSha,head,who),first,second);
     const message=`Isolated ${who} guarded bridge snapshot\n\nExact second-parent tree; old IDs and lineage were checked. Provisional candidates remain unapproved.\n\nCo-authored-by: Sadra Shakouri <sadra.shakouri@gmail.com>\nCo-authored-by: Arena Agent <agent@arena.ai>`;
     const snapshot=git(['commit-tree',tree,'-p',first,'-p',second],message+'\n');
     console.log(JSON.stringify({status:'guarded-bridge-created',snapshot,review,review_sha256:digest},null,2));

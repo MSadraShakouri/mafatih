@@ -47,3 +47,23 @@ test('bridge rejects a changed historical alias role',()=>{
   const f=fixture();f.newRecord.aliases[0]!.original={...f.newRecord.aliases[0]!.original,kind:'note'};
   assert.throws(()=>verifyIsolatedBridgeMappings(f.base,f.old,f.next,'agent-4'),/historical alias role was changed/);
 });
+
+test('bridge requires exactly the two maximal author snapshots', async()=>{
+  const {requireMaximalBridgeParents}=await import('../src/isolated-bridge.js');
+  requireMaximalBridgeParents(['a','b'],'a','b');
+  assert.throws(()=>requireMaximalBridgeParents(['a','b'],'a','a'),/maximal snapshots/);
+  assert.throws(()=>requireMaximalBridgeParents(['a','b'],'a','older'),/maximal snapshots/);
+  assert.throws(()=>requireMaximalBridgeParents(['a','b','c'],'a','b'),/maximal snapshots/);
+  assert.throws(()=>requireMaximalBridgeParents(['a'],'a','b'),/maximal snapshots/);
+});
+
+test('bridge confirmation binds the current HEAD and review details', async()=>{
+  const {bridgeReviewDigest}=await import('../src/isolated-bridge.js');
+  const review={head:'a'.repeat(40),first:'b'.repeat(40),second:'c'.repeat(40),tree:'d'.repeat(40)};
+  const digest=bridgeReviewDigest(review);
+  assert.match(digest,/^[a-f0-9]{64}$/);
+  assert.equal(bridgeReviewDigest({...review}),digest);
+  assert.notEqual(bridgeReviewDigest({...review,head:'e'.repeat(40)}),digest);
+  assert.notEqual(bridgeReviewDigest({...review,second:'f'.repeat(40)}),digest);
+  assert.throws(()=>bridgeReviewDigest({...review,head:'not-a-full-sha'}),/full HEAD/);
+});

@@ -1,7 +1,20 @@
+import crypto from 'node:crypto';
 import type { Corpus } from './corpus.js';
 import { fieldLineage, type LineageRun } from './row-alias-migration.js';
 import type { Item, Row, RowSplitAlias, RowSplitRecord } from './schema.js';
 import { codePoints } from './text-ids.js';
+
+/** Both parents must be the complete maximal frontier of published snapshots. */
+export function requireMaximalBridgeParents(maximal:readonly string[],first:string,second:string):void {
+  if(first===second||maximal.length!==2||!maximal.includes(first)||!maximal.includes(second))
+    throw new Error(`Bridge requires both distinct incomparable maximal snapshots reachable from HEAD: ${maximal.join(', ')||'(none)'}`);
+}
+
+/** Bind confirmation to the exact author HEAD as well as the reviewed result. */
+export function bridgeReviewDigest(review:{head:string;[key:string]:unknown}):string {
+  if(!/^[a-f0-9]{40}$/.test(review.head))throw new Error('Bridge review requires a full HEAD commit');
+  return crypto.createHash('sha256').update(JSON.stringify({protocol:'isolated-bridge-review-v2',review})).digest('hex');
+}
 
 type Language='ar'|'fa';
 type Segment=RowSplitAlias['ar'][number];
