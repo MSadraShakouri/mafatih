@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "ziyarat-dvm-nymh-rjb",
   "author": "agent-4",
   "baseline_item_sha256": "723ddb4ef0c219c4aae5f676ac41ab6d73c93df6db70444357be367a7b07b557",
   "plan_sha256": "c2c17d23e5bcd5f6fc83acd007f81ed408883dcc43e8d60d0b2102573c5f2f46",
-  "layout_sha256": "8926fe1c0421b8547421bb54ff6cac4a167a944f114572ee95d5c941140dd4ab",
+  "layout_sha256": "207a5bb9288284a147b721c5c275dd2f67327793ef9e204f2739bfc1877dcac8",
   "rows": [
     {
       "original": {
@@ -212,12 +212,12 @@
         "fa": "tdca67e2b6b5d372217d2b87b"
       },
       "results": [
-        "r00006"
+        "m6daa8ede6be4ff02c248d5c8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00006",
+          "row": "m6daa8ede6be4ff02c248d5c8",
           "language": "fa",
           "start": 0,
           "end": 83,
@@ -232,16 +232,16 @@
         "fa": "tc1a309df3bbdd10bcda0c3e3"
       },
       "results": [
-        "r00007"
+        "m6daa8ede6be4ff02c248d5c8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00007",
+          "row": "m6daa8ede6be4ff02c248d5c8",
           "language": "fa",
           "start": 0,
           "end": 12,
-          "target_start": 0
+          "target_start": 84
         }
       ]
     },
@@ -591,6 +591,17 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m6daa8ede6be4ff02c248d5c8",
+      "language": "fa",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00006",
+      "right": "r00007",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
