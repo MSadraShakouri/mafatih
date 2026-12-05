@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-takyd-frstadn-hdyh",
   "author": "agent-4",
-  "plan_sha256": "12bcc85e834644f1cad61a16b9e2465887302b1421da8f3085ac6ad5778ad9e3",
+  "plan_sha256": "8f246a5e575cb1c796c23ee55de4ec312a1ebb394ac7483a5a096e0f28dc9183",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,8 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -23,12 +24,21 @@
             "source": "ar",
             "part": 1
           },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 2
+          },
           "kind": "note"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 2
+            "part": 3
           },
           "fa": {
             "source": "fa",

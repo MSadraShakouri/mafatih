@@ -3,8 +3,8 @@
   "item": "item-takyd-frstadn-hdyh",
   "author": "agent-4",
   "baseline_item_sha256": "7f065144daf200f5e5dfd916376d220a620caf846d8e85971da55b4d070fbd8b",
-  "plan_sha256": "12bcc85e834644f1cad61a16b9e2465887302b1421da8f3085ac6ad5778ad9e3",
-  "layout_sha256": "0c21874267d8e83dd594eba1301c37697687c3595492e164d6976193e4029b06",
+  "plan_sha256": "8f246a5e575cb1c796c23ee55de4ec312a1ebb394ac7483a5a096e0f28dc9183",
+  "layout_sha256": "96e4a609fae12bd43bd3b785ec93dbac008b9b0dcc9765ea40dda39e9a2c9231",
   "rows": [
     {
       "original": {
@@ -13,27 +13,35 @@
         "fa": "tc4dcb66108862229a6026476"
       },
       "results": [
-        "r00001-s3db48b9cdceccaca",
-        "r00001-scc7f1fee80b053cc",
-        "r00001-s4f78d4da3927072d"
+        "r00001-s899795cf2b8fc78b",
+        "r00001-s1dd38570790bdd83",
+        "r00001-s301995e358a14000",
+        "r00001-s93c59f8f90d57cf1"
       ],
       "ar": [
         {
-          "row": "r00001-s3db48b9cdceccaca",
+          "row": "r00001-s899795cf2b8fc78b",
           "language": "fa",
           "start": 0,
+          "end": 122,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s1dd38570790bdd83",
+          "language": "fa",
+          "start": 122,
           "end": 190,
           "target_start": 0
         },
         {
-          "row": "r00001-scc7f1fee80b053cc",
+          "row": "r00001-s301995e358a14000",
           "language": "fa",
           "start": 190,
           "end": 545,
           "target_start": 0
         },
         {
-          "row": "r00001-s4f78d4da3927072d",
+          "row": "r00001-s93c59f8f90d57cf1",
           "language": "ar",
           "start": 545,
           "end": 583,
@@ -42,7 +50,7 @@
       ],
       "fa": [
         {
-          "row": "r00001-s4f78d4da3927072d",
+          "row": "r00001-s93c59f8f90d57cf1",
           "language": "fa",
           "start": 0,
           "end": 32,
@@ -224,6 +232,75 @@
           "language": "fa",
           "start": 0,
           "end": 80,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-s3db48b9cdceccaca",
+        "ar": null,
+        "fa": "tc36ddeeb5a1e136e1eaaedad",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-s899795cf2b8fc78b",
+          "language": "fa",
+          "start": 0,
+          "end": 122,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s1dd38570790bdd83",
+          "language": "fa",
+          "start": 122,
+          "end": 190,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-scc7f1fee80b053cc",
+        "ar": null,
+        "fa": "tc115d16b08ded43a09906dc4",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-s301995e358a14000",
+          "language": "fa",
+          "start": 0,
+          "end": 355,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-s4f78d4da3927072d",
+        "ar": "tf1a33e2822229723db47e761",
+        "fa": "tc4dcb66108862229a6026476",
+        "kind": "quotation"
+      },
+      "ar": [
+        {
+          "row": "r00001-s93c59f8f90d57cf1",
+          "language": "ar",
+          "start": 0,
+          "end": 38,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "r00001-s93c59f8f90d57cf1",
+          "language": "fa",
+          "start": 0,
+          "end": 32,
           "target_start": 0
         }
       ]
