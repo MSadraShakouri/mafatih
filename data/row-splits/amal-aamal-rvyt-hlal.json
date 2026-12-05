@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "amal-aamal-rvyt-hlal",
   "author": "agent-4",
   "baseline_item_sha256": "a1a3dad0142593ac861f7949a561f6c130b6567ab6790ff38ecb36ecf400f1a0",
   "plan_sha256": "7d366e5c40096bff8a6adae6489cbcb053b268f4b45b2fb86d30c832bfb1ec77",
-  "layout_sha256": "aba54feca95b6193f95379b64be695e971d09093116ec4677c7be31c5aa4b44e",
+  "layout_sha256": "77cea4a6f28b042608eca6e86256f5a974a32fca93e33d1b843df61ee50cecbc",
   "rows": [
     {
       "original": {
@@ -77,11 +77,11 @@
         "fa": "t996202eace60fef11edbe1d6"
       },
       "results": [
-        "r00003"
+        "md2a785a95ea129ccae6cb5cb"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "ar",
           "start": 0,
           "end": 169,
@@ -90,7 +90,7 @@
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "fa",
           "start": 0,
           "end": 143,
@@ -105,24 +105,24 @@
         "fa": "t5c998bc2a8c8ba0a0b2fdc81"
       },
       "results": [
-        "r00004"
+        "md2a785a95ea129ccae6cb5cb"
       ],
       "ar": [
         {
-          "row": "r00004",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "ar",
           "start": 0,
           "end": 156,
-          "target_start": 0
+          "target_start": 170
         }
       ],
       "fa": [
         {
-          "row": "r00004",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "fa",
           "start": 0,
           "end": 125,
-          "target_start": 0
+          "target_start": 144
         }
       ]
     },
@@ -393,7 +393,7 @@
       },
       "ar": [
         {
-          "row": "r00003",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "ar",
           "start": 0,
           "end": 169,
@@ -412,7 +412,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00003",
+          "row": "md2a785a95ea129ccae6cb5cb",
           "language": "fa",
           "start": 0,
           "end": 143,
@@ -455,6 +455,26 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "ar",
+      "target_start": 169,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary"
+    },
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "fa",
+      "target_start": 143,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary"
     }
   ]
 }

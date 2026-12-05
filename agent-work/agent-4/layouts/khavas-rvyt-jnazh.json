@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-rvyt-jnazh",
   "author": "agent-4",
-  "plan_sha256": "8cd3fa2f448c58d3775b91a8438cb59951aaa43ce482d125b4058eb1d592f97f",
+  "plan_sha256": "5503b6c5ee79981117dc9f4563e046e51adcd3333acf07d1dc1ea3f1155c968c",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,17 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -62,12 +72,22 @@
             "source": "ar",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 2
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 2
+            "part": 3
           },
           "fa": {
             "source": "fa",
@@ -147,6 +167,15 @@
       "spacing": {
         "mode": "fa-space",
         "reason": "Complete the attributed report without endorsing its claim."
+      }
+    },
+    {
+      "left": "r00001-s7a12654b8ec03874",
+      "right": "r00002-sb9f57278a5910780",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
       }
     }
   ]

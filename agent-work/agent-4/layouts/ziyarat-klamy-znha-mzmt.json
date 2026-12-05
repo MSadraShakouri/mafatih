@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-klamy-znha-mzmt",
   "author": "agent-4",
-  "plan_sha256": "07f73a49c1477ad20ca29fe9cea673ddaea131ecfc46da790699611cf3d8367b",
+  "plan_sha256": "d9e326a4a3bcd9edd350ad9129396ae7a1cfeaa477cf9cf85df9446d9ecd1039",
   "rows": [
     {
       "row": "r00001",
@@ -109,13 +109,23 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "note"
         }
@@ -138,7 +148,7 @@
   ],
   "merges": [
     {
-      "left": "r00004-s6781612fc75b6e23",
+      "left": "r00004-s1eea81343f83a892",
       "right": "r00005",
       "checked": true,
       "spacing": {

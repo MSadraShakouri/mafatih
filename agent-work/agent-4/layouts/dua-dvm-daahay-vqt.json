@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-dvm-daahay-vqt",
   "author": "agent-4",
-  "plan_sha256": "d4cd93284ec7581d10d71edf60d9cca30c3c7778dd8fb17a83f0e9e1a3370501",
+  "plan_sha256": "caf1c489d2628f46296ea853791997c05185bda1db93ad0051b4ed235c8e7006",
   "rows": [
     {
       "row": "r00001",
@@ -59,7 +59,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note"
         },
         {
           "ar": null,
@@ -67,7 +67,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "note"
         }
       ]
     },
@@ -189,7 +189,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note"
         },
         {
           "ar": null,
@@ -197,7 +197,17 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -211,7 +221,17 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -291,6 +311,15 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review."
+      }
+    },
+    {
+      "left": "r00009-s7a82363a24801c0a",
+      "right": "r00010-sa0a450a0c06be6fc",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
       }
     }
   ]

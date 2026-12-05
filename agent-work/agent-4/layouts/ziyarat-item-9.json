@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-item-9",
   "author": "agent-4",
-  "plan_sha256": "e6373fdcdbae61bb242d8cc05911580a7203a2523b47301369e8c3e3b2347e9c",
+  "plan_sha256": "02ee1b8f8f434066bb4d8a2afba571664557cb7bcefc7573b0509d5568988e8b",
   "rows": [
     {
       "row": "r00001",
@@ -51,7 +51,17 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -137,12 +147,31 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "fa",
-            "part": 1
+            "part": 3
           },
           "fa": null,
           "kind": "recitation"
@@ -151,7 +180,7 @@
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 2
+            "part": 4
           },
           "kind": "instruction"
         },
@@ -159,7 +188,7 @@
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 3
+            "part": 5
           },
           "kind": "note"
         }
@@ -200,7 +229,7 @@
       }
     },
     {
-      "left": "r00006-s301ee66f47674098",
+      "left": "r00006-s6a42baa0ccc8a6f2",
       "right": "r00007",
       "checked": true,
       "spacing": {

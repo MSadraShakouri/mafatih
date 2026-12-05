@@ -3,8 +3,8 @@
   "item": "dua-hftm-daa-vardh",
   "author": "agent-4",
   "baseline_item_sha256": "ecb465ba7074b52696c3cf91cf46125252f1299921c4f301fff1ac54394c9791",
-  "plan_sha256": "18a24184f2fa91f3bae8da12aaf9cb43c74088496c19303e43f02e618b7ef527",
-  "layout_sha256": "f3fb3e787a9659e74a0bfa83b2d5dedcb136db64386371dca66729ecb8b9712c",
+  "plan_sha256": "9921e9b84bd4f5ac91d0c54b01a07f21a9990a46e66abd8f2305757155eb3797",
+  "layout_sha256": "c95052d47b230c26f95a1edcbb8c3ce20c01291229486d7e3ae75d6e0291fdd6",
   "rows": [
     {
       "original": {
@@ -43,9 +43,11 @@
       "results": [
         "m231b07e67564246ab96b482f",
         "r00002-s51331c3b3dd06d15",
-        "r00002-sefe2b44d479f4e2b",
-        "r00002-sf6e25be0fda6aaff",
-        "r00002-sd76a281bc67a885e"
+        "r00002-sd9226cb75c4a2659",
+        "r00002-sd68b25b9aa901617",
+        "r00002-sc52d6f7315754164",
+        "r00002-s1f7bf3d45658f968",
+        "r00002-sb6ca8dd56eab1190"
       ],
       "ar": [],
       "fa": [
@@ -64,21 +66,35 @@
           "target_start": 0
         },
         {
-          "row": "r00002-sefe2b44d479f4e2b",
+          "row": "r00002-sd9226cb75c4a2659",
           "language": "fa",
           "start": 121,
+          "end": 172,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sd68b25b9aa901617",
+          "language": "fa",
+          "start": 172,
+          "end": 177,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sc52d6f7315754164",
+          "language": "fa",
+          "start": 177,
           "end": 305,
           "target_start": 0
         },
         {
-          "row": "r00002-sf6e25be0fda6aaff",
+          "row": "r00002-s1f7bf3d45658f968",
           "language": "ar",
           "start": 305,
           "end": 395,
           "target_start": 0
         },
         {
-          "row": "r00002-sd76a281bc67a885e",
+          "row": "r00002-sb6ca8dd56eab1190",
           "language": "fa",
           "start": 395,
           "end": 804,
@@ -508,6 +524,74 @@
           "language": "fa",
           "start": 0,
           "end": 221,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sefe2b44d479f4e2b",
+        "ar": null,
+        "fa": "td43b9b55bec8a6f5608efab6",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00002-sd9226cb75c4a2659",
+          "language": "fa",
+          "start": 0,
+          "end": 51,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sd68b25b9aa901617",
+          "language": "fa",
+          "start": 51,
+          "end": 56,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sc52d6f7315754164",
+          "language": "fa",
+          "start": 56,
+          "end": 184,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sf6e25be0fda6aaff",
+        "ar": "t923a49978e275fdbed945423",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00002-s1f7bf3d45658f968",
+          "language": "ar",
+          "start": 0,
+          "end": 90,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00002-sd76a281bc67a885e",
+        "ar": null,
+        "fa": "t0f2f0a0b3837cac754146afe",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00002-sb6ca8dd56eab1190",
+          "language": "fa",
+          "start": 0,
+          "end": 409,
           "target_start": 0
         }
       ]

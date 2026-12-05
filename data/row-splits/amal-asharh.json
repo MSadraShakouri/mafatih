@@ -3,8 +3,8 @@
   "item": "amal-asharh",
   "author": "agent-4",
   "baseline_item_sha256": "419562db817461fc41d6266638ca062baa56f25647fdfa036c4a6199525dc155",
-  "plan_sha256": "b5fa4b364d7f6adad427dbc31ab77d73faad52ac4598c27a61d6b503f165b8df",
-  "layout_sha256": "f19a0e08084b750eb4d3965e7a4f6477d6a199dee7d6c9d1911ec9fda6101755",
+  "plan_sha256": "8a9ae1768db72847f9775341ce1c65fe6d42b6241f4a449c1abce8a2760aa6b0",
+  "layout_sha256": "4b91b9fe115ce9d33457b723335b41c0dbd859d1b0ba349f0934b6835487871a",
   "rows": [
     {
       "original": {
@@ -89,12 +89,12 @@
         "fa": "t776b428edba964a18734ed23"
       },
       "results": [
-        "r00004"
+        "m6e0edf9f7634811b3d87edad"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00004",
+          "row": "m6e0edf9f7634811b3d87edad",
           "language": "fa",
           "start": 0,
           "end": 97,
@@ -109,16 +109,16 @@
         "fa": "t5d7dc0653cfbb7ba47d301d4"
       },
       "results": [
-        "r00005-s27c9c493bd8f7f6a",
+        "m6e0edf9f7634811b3d87edad",
         "r00005-s07589039be45be65"
       ],
       "ar": [
         {
-          "row": "r00005-s27c9c493bd8f7f6a",
+          "row": "m6e0edf9f7634811b3d87edad",
           "language": "fa",
           "start": 0,
           "end": 22,
-          "target_start": 0
+          "target_start": 98
         },
         {
           "row": "r00005-s07589039be45be65",
@@ -295,6 +295,42 @@
           "start": 0,
           "end": 82,
           "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005-s1461543daf3ad696",
+        "ar": null,
+        "fa": "td8b460bc9b5befd5bd69be3e",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6e0edf9f7634811b3d87edad",
+          "language": "fa",
+          "start": 0,
+          "end": 22,
+          "target_start": 98
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005-s27c9c493bd8f7f6a",
+        "ar": null,
+        "fa": "td8b460bc9b5befd5bd69be3e",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6e0edf9f7634811b3d87edad",
+          "language": "fa",
+          "start": 0,
+          "end": 22,
+          "target_start": 98
         }
       ]
     },
@@ -497,6 +533,15 @@
       "left": "r00008-scd9253eebe43dc9a",
       "right": "r00009",
       "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review."
+    },
+    {
+      "row": "m6e0edf9f7634811b3d87edad",
+      "language": "fa",
+      "target_start": 97,
+      "value": " ",
+      "left": "r00004",
+      "right": "r00005-s1461543daf3ad696",
+      "reason": "Instruction continuation across source row boundary; separate words at boundary"
     }
   ]
 }

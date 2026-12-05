@@ -3,8 +3,8 @@
   "item": "ziyarat-amamyn-askryyn-alyhma",
   "author": "agent-4",
   "baseline_item_sha256": "152f0b110907d07c9487137c74f455c6cdbb9edc66ab53d2a53e2c9b183795b1",
-  "plan_sha256": "fc1ac8abfff17be932f647ab53d2421823e624539b0d9c39ecabe0501b17fb7a",
-  "layout_sha256": "d59808ebcdf9cc8d4a2958d0a2fc0807b2213829647fd77371f1382c29370f0d",
+  "plan_sha256": "766da746220fa22061383977c0b0e3d8c59716de528015a7ab4774534eadd4a0",
+  "layout_sha256": "16e05916d82ad113d1c93fc2b79c7a9e8afaa40dab633719f8b5afb742adff1e",
   "rows": [
     {
       "original": {
@@ -13,20 +13,28 @@
         "fa": "t057cb30f45a64e4543f04629"
       },
       "results": [
-        "r00001-s87a4572572fe3091",
-        "r00001-sa3fbdb6fa458720f"
+        "r00001-seacab5f54f2b1a7a",
+        "r00001-s71878bd4a8a72dec",
+        "r00001-s730fcd91e8c82399"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001-s87a4572572fe3091",
+          "row": "r00001-seacab5f54f2b1a7a",
           "language": "fa",
           "start": 0,
+          "end": 79,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s71878bd4a8a72dec",
+          "language": "fa",
+          "start": 79,
           "end": 196,
           "target_start": 0
         },
         {
-          "row": "r00001-sa3fbdb6fa458720f",
+          "row": "r00001-s730fcd91e8c82399",
           "language": "fa",
           "start": 196,
           "end": 421,
@@ -366,6 +374,49 @@
     }
   ],
   "aliases": [
+    {
+      "original": {
+        "id": "r00001-s87a4572572fe3091",
+        "ar": null,
+        "fa": "ta2e842c18430f2240faf9e6d",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-seacab5f54f2b1a7a",
+          "language": "fa",
+          "start": 0,
+          "end": 79,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s71878bd4a8a72dec",
+          "language": "fa",
+          "start": 79,
+          "end": 196,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00001-sa3fbdb6fa458720f",
+        "ar": null,
+        "fa": "ta053797e7c124134c0472cc2",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-s730fcd91e8c82399",
+          "language": "fa",
+          "start": 0,
+          "end": 225,
+          "target_start": 0
+        }
+      ]
+    },
     {
       "original": {
         "id": "r00002-sb4c2bfb77eb89124",

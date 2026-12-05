@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-qzay-dyn-kfayt",
   "author": "agent-4",
-  "plan_sha256": "6ec3fcfa33fcd1b119058c615e7b414b7474055a85f08cad8d8d8b7c4e6f0743",
+  "plan_sha256": "95f46e54d0cbc796045bfa13ea52e26bcc91ba31713a84910c6f5b214cff342e",
   "rows": [
     {
       "row": "r00001",
@@ -43,12 +43,22 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": {
             "source": "fa",
