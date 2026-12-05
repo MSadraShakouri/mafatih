@@ -139,9 +139,18 @@ function main():void {
     for(const name of [index,`${index}.lock`])if(fs.existsSync(name))fs.unlinkSync(name);
   }
   const identity={...process.env,GIT_AUTHOR_NAME:'Arena Agent',GIT_AUTHOR_EMAIL:'agent@arena.ai',GIT_COMMITTER_NAME:'Arena Agent',GIT_COMMITTER_EMAIL:'agent@arena.ai'};
+  // The snapshot's parent may already be reachable via a merge. Rehearse the
+  // actual attachment before touching the index/worktree; never suppress a
+  // conflict or silently accept an unrelated branch-tree change.
+  if(run(['rev-parse','HEAD'])!==head||spawnSync('git',['diff','--quiet']).status!==0||spawnSync('git',['diff','--cached','--quiet']).status!==0)
+    throw new Error(`Snapshot ${snapshot} created but HEAD or tracked work changed; preserve it and report`);
+  try {verifyExistingBridgeAttachment(head,snapshot,identity);} catch(error) {
+    throw new Error(`Snapshot ${snapshot} created but attachment refused; preserve and report: ${error instanceof Error?error.message:String(error)}`);
+  }
   const message=`Attach ${who} authored snapshot\n\nCo-authored-by: Sadra Shakouri <sadra.shakouri@gmail.com>\nCo-authored-by: Arena Agent <agent@arena.ai>`;
   const merge=spawnSync('git',['merge','--no-ff','-m',message,snapshot],{encoding:'utf8',env:identity,maxBuffer:16*1024*1024});
   if(merge.status!==0)throw new Error(`Snapshot ${snapshot} was created but could not be attached cleanly. Resolve your own merge or preserve/report it; do not push another agent's branch.\n${merge.stdout}\n${merge.stderr}`);
+  if(run(['rev-parse','HEAD^{tree}'])!==run(['rev-parse',`${head}^{tree}`]))throw new Error(`Snapshot ${snapshot} attached but branch tree changed unexpectedly; preserve and report`);
   console.log(JSON.stringify({status:missing.length?'partial-authored-snapshot':'author-ready',agent:who,base:baseSha,snapshot,
     own_branch_tip:run(['rev-parse','HEAD']),completed_items:completed.length,total_items:group.items.length,missing_items:missing,
     note:'The snapshot contains only this agent’s completed authored items, even after neighbor merges. Push only your own branch and tell your successor the exact snapshot SHA.'},null,2));

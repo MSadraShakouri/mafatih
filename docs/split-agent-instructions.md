@@ -317,7 +317,7 @@ test "$(git branch --show-current)" = "$OWN_BRANCH" || { echo 'Own branch change
 git push origin "$OWN_BRANCH"
 ```
 
-The snapshot command prints `partial-authored-snapshot` or `author-ready`; it makes a commit containing **only your own completed authored items**, attaches it to your own branch and never pushes. Even after a predecessor merge, a revised snapshot descends from your previous isolated snapshot, not your peer-merged branch. A partial snapshot supports early review; do **not** call it author-ready. Never guess the SHA or status.
+The snapshot command prints `partial-authored-snapshot` or `author-ready`; it makes a commit containing **only your own completed authored items**, attaches it to your own branch and never pushes. Even after a predecessor merge, a revised snapshot descends from your previous isolated snapshot, not your peer-merged branch. A partial snapshot supports early review; do **not** call it author-ready. Before attachment the tool checks the actual Git merge tree and refuses conflicts or any change to the branch tree; on refusal, preserve and report the unattached snapshot SHA. This mechanical check does not replace independent review of published links. Never guess the SHA or status.
 
 Both the snapshot generator and `restore-snapshot-texts` recognize the standard
 `Isolated agent-N authored snapshot` subject and the consolidated
