@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-nvshth-ay-hmrah",
   "author": "agent-4",
-  "plan_sha256": "89ce3fc82fd2f1332a0bb43900e6ad27194ac8af432b948e77bc623a387c041a",
+  "plan_sha256": "62236c736522ab968f9882662950984951d1736cfdc47d5819c27bc43c9e5282",
   "rows": [
     {
       "row": "r00001",
@@ -28,19 +28,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -111,27 +98,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -140,7 +106,10 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -159,19 +128,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -180,7 +136,10 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -283,6 +242,26 @@
           "kind": "instruction"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00005-s17f60a9f94fb5c4f",
+      "right": "r00006-s131259e4f62d22b7",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+      }
+    },
+    {
+      "left": "r00006-s88ed4f7bc5547c13",
+      "right": "r00007",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+      }
     }
   ]
 }

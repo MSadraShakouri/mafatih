@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hftm-daa-vardh",
   "author": "agent-4",
-  "plan_sha256": "4fbe94170b14298515a05e5510c8b61b4e585df01a87438899356a80648e7ce9",
+  "plan_sha256": "932470b6228ac2dcbee30075a937f95fbad6a31a5c7256f19e6601f25be8af63",
   "rows": [
     {
       "row": "r00001",
@@ -343,22 +343,9 @@
             "source": "ar",
             "part": 2
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
-          },
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 1
           },
           "kind": "recitation",
           "id_scheme": "lineage-v2"
@@ -374,35 +361,6 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 1
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 3
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -411,19 +369,13 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 1
-          },
-          "kind": "recitation",
-          "id_scheme": "lineage-v2"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 2
           },
           "kind": "recitation",
           "id_scheme": "lineage-v2"
@@ -475,6 +427,24 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Complete the paired prayer without changing either supplied rendering."
+      }
+    },
+    {
+      "left": "r00010-sc3a89f6d7a15844c",
+      "right": "r00011-sd8536953f744fac7",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+      }
+    },
+    {
+      "left": "r00011-s3a0674c1d9b19b9b",
+      "right": "r00012",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
       }
     }
   ]
