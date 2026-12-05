@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-fzylt-hmd-ayh",
   "author": "agent-4",
-  "plan_sha256": "8d0ffba0ea62fcfc62f6270b41b56471f2ca2fa386f495bb3aec06e1b4c51c0a",
+  "plan_sha256": "cb03d090a8112740109825b7bb12cb9287fdcbbd267d54949fb72c7d758438bd",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -23,13 +24,22 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 2
+          },
+          "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
           },
           "kind": "instruction"
         }
@@ -118,7 +128,7 @@
   ],
   "merges": [
     {
-      "left": "r00001-s730fcd91e8c82399",
+      "left": "r00001-sd5653c4c45655497",
       "right": "r00002",
       "checked": true,
       "spacing": {
