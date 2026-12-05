@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-ayza-hajt-sndhay",
   "author": "agent-4",
-  "plan_sha256": "54afa394a4124f1c67ff22a7042839039d5139c35ca4d9e7e6b1fac1c36ace52",
+  "plan_sha256": "0b6f9ae80317be46533793702d7e3e283cbb0e6edbcb4da8071fe957844364e2",
   "rows": [
     {
       "row": "r00001",
@@ -29,13 +29,23 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "instruction"
         }
