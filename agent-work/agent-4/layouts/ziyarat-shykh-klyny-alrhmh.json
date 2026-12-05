@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-shykh-klyny-alrhmh",
   "author": "agent-4",
-  "plan_sha256": "ca7d9b230d48c7f7ef1a212292fa75ab98c933b1d160ed8e2ffa923ff6be7569",
+  "plan_sha256": "66a6baba6c9161116ed6b4f905ab0c97aaac36b1ec1d71fd1632b9432056279d",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,26 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -36,7 +55,7 @@
   ],
   "merges": [
     {
-      "left": "r00001",
+      "left": "r00001-sfae9dc7ce4de9d80",
       "right": "r00002",
       "checked": true,
       "spacing": {
