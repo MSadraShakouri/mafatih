@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "3ee15abfb543a2d5ed234bc36a1149ba7927d7625c23095c8928b7751c572e8b",
   "plan_sha256": "d1b79ad3e686cfbe295303cd80511b835c6bb15a0544123731c240c2ae2a8001",
-  "layout_sha256": "edc0f9ce75434a019f1e78b109366052d8bd0648a149a59751ad535193f1f18f",
+  "layout_sha256": "19241f0d48914b2a126f06817f4946c0b8e6f1d0f4d49f5515060ca82006908b",
   "rows": [
     {
       "original": {
@@ -60,7 +60,7 @@
         "r00003-sa33563ea9d291e64",
         "r00003-s1a3755a59fa8cb1a",
         "r00003-scf7edac9f1a4fdad",
-        "m2c26d8237078eab1eebab8e6"
+        "meed8e3736b02fcaad6a71f5a"
       ],
       "ar": [],
       "fa": [
@@ -114,7 +114,7 @@
           "target_start": 0
         },
         {
-          "row": "m2c26d8237078eab1eebab8e6",
+          "row": "meed8e3736b02fcaad6a71f5a",
           "language": "fa",
           "start": 889,
           "end": 1108,
@@ -129,12 +129,12 @@
         "fa": "t1540ff7e8670e4b63f25d07e"
       },
       "results": [
-        "m2c26d8237078eab1eebab8e6"
+        "meed8e3736b02fcaad6a71f5a"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m2c26d8237078eab1eebab8e6",
+          "row": "meed8e3736b02fcaad6a71f5a",
           "language": "fa",
           "start": 0,
           "end": 1074,
@@ -149,7 +149,7 @@
         "fa": "tc173b58ca6229825aa9fc143"
       },
       "results": [
-        "r00005-saba56576a8f4a2e8",
+        "meed8e3736b02fcaad6a71f5a",
         "r00005-s7f8fe392f228390a",
         "r00005-sfc8c0739f3d3693c",
         "r00005-s4c2312638fa7b1d2",
@@ -159,11 +159,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00005-saba56576a8f4a2e8",
+          "row": "meed8e3736b02fcaad6a71f5a",
           "language": "fa",
           "start": 0,
           "end": 191,
-          "target_start": 0
+          "target_start": 1295
         },
         {
           "row": "r00005-s7f8fe392f228390a",
@@ -924,11 +924,47 @@
       "ar": [],
       "fa": [
         {
-          "row": "m2c26d8237078eab1eebab8e6",
+          "row": "meed8e3736b02fcaad6a71f5a",
           "language": "fa",
           "start": 0,
           "end": 219,
           "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m2c26d8237078eab1eebab8e6",
+        "ar": null,
+        "fa": "t6bb72b716fee185857d6c4af",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "meed8e3736b02fcaad6a71f5a",
+          "language": "fa",
+          "start": 0,
+          "end": 1294,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005-saba56576a8f4a2e8",
+        "ar": null,
+        "fa": "t8edf9be3781c4e4f0f59cbf8",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "meed8e3736b02fcaad6a71f5a",
+          "language": "fa",
+          "start": 0,
+          "end": 191,
+          "target_start": 1295
         }
       ]
     }
@@ -1034,12 +1070,21 @@
       "reason": "Complete the attributed report across the source boundary."
     },
     {
-      "row": "m2c26d8237078eab1eebab8e6",
+      "row": "meed8e3736b02fcaad6a71f5a",
       "language": "fa",
       "target_start": 219,
       "value": " ",
       "left": "r00003-s152f56980a93c184",
       "right": "r00004",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+    },
+    {
+      "row": "meed8e3736b02fcaad6a71f5a",
+      "language": "fa",
+      "target_start": 1294,
+      "value": " ",
+      "left": "m2c26d8237078eab1eebab8e6",
+      "right": "r00005-saba56576a8f4a2e8",
       "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
