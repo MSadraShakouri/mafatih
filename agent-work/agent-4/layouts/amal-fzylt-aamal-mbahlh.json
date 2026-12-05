@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-fzylt-aamal-mbahlh",
   "author": "agent-4",
-  "plan_sha256": "4b37825e306c9d2b15ef9d15b503c720cdea5d7f98b6f3b118de22303a3386d9",
+  "plan_sha256": "f188cd253776f35021c512df34c917e12794563fd2772cbe15cd3ff5d828acd4",
   "rows": [
     {
       "row": "r00001",
@@ -168,15 +168,25 @@
       "checked": true,
       "output": [
         {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
+        },
+        {
           "ar": {
             "source": "ar",
             "part": 0
           },
           "fa": {
             "source": "fa",
-            "part": 0
+            "part": 1
           },
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -493,6 +503,15 @@
       "spacing": {
         "mode": "fa-space",
         "reason": "Complete the third-practice direction across the frozen source boundary."
+      }
+    },
+    {
+      "left": "r00005",
+      "right": "r00006-sc8713b856459e0a7",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the Persian petition across the source boundary while preserving the incomplete Arabic witness and source attribution."
       }
     }
   ]
