@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "amal-aamal-hrm-hsyn",
   "author": "agent-4",
   "baseline_item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
   "plan_sha256": "82a04890f3768d47e8a10c370fc339a189904178ac20b75a5c0f031915f943ff",
-  "layout_sha256": "cce25c1737725ac2681caed9623c1e5b573d9c7c1a31527d4632954af7a1d4cf",
+  "layout_sha256": "bcc385e1e5b4a886ef82ec1e7019ac2fad73f0de7ee99eed3e6741adedcc4f8b",
   "rows": [
     {
       "original": {
@@ -317,7 +317,7 @@
         "r00011-s8250d16b88ace213",
         "r00011-s3240507721f7d061",
         "r00011-s4db201b3c57a5220",
-        "r00011-s94a6b5c0a190dad0"
+        "m437061290d072c6a5999d3ec"
       ],
       "ar": [],
       "fa": [
@@ -385,7 +385,7 @@
           "target_start": 0
         },
         {
-          "row": "r00011-s94a6b5c0a190dad0",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 657,
           "end": 669,
@@ -400,7 +400,7 @@
         "fa": "t9b9ed13bdea8a716710df606"
       },
       "results": [
-        "r00012-s45d1af40ff9394e9",
+        "m437061290d072c6a5999d3ec",
         "r00012-sf3f9f833f8897ae8",
         "m8b161e670dfa7624b500b8ea",
         "r00012-s22e0ce16da16f5c8",
@@ -409,11 +409,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00012-s45d1af40ff9394e9",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 0,
           "end": 91,
-          "target_start": 0
+          "target_start": 13
         },
         {
           "row": "r00012-sf3f9f833f8897ae8",
@@ -643,6 +643,42 @@
     },
     {
       "original": {
+        "id": "r00011-s94a6b5c0a190dad0",
+        "ar": null,
+        "fa": "t23773876acc7e90f43ae471e",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m437061290d072c6a5999d3ec",
+          "language": "fa",
+          "start": 0,
+          "end": 12,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00012-s45d1af40ff9394e9",
+        "ar": null,
+        "fa": "t88c38bb6ce7272f17904251c",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m437061290d072c6a5999d3ec",
+          "language": "fa",
+          "start": 0,
+          "end": 91,
+          "target_start": 13
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00013-s29f78d985229d34c",
         "ar": null,
         "fa": "tb3e4ce08f443037568910a97",
@@ -737,7 +773,7 @@
           "target_start": 0
         },
         {
-          "row": "r00011-s94a6b5c0a190dad0",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 9,
           "end": 21,
@@ -830,7 +866,7 @@
           "target_start": 0
         },
         {
-          "row": "r00011-s94a6b5c0a190dad0",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 9,
           "end": 21,
@@ -970,11 +1006,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00012-s45d1af40ff9394e9",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 0,
           "end": 91,
-          "target_start": 0
+          "target_start": 13
         },
         {
           "row": "r00012-sf3f9f833f8897ae8",
@@ -1170,7 +1206,7 @@
           "target_start": 0
         },
         {
-          "row": "r00011-s94a6b5c0a190dad0",
+          "row": "m437061290d072c6a5999d3ec",
           "language": "fa",
           "start": 9,
           "end": 21,
@@ -1396,6 +1432,17 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m437061290d072c6a5999d3ec",
+      "language": "fa",
+      "target_start": 12,
+      "value": " ",
+      "left": "r00011-s94a6b5c0a190dad0",
+      "right": "r00012-s45d1af40ff9394e9",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
