@@ -4,11 +4,11 @@
   "item": "dua-brs-pysy",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "ccfecd6486e4f77ce3e994eec60b1e0f7a1c5a7746fdb6148f2a70ed19104afc",
-  "layout_sha256": "149e62ea262533c2d59be2fba3930b3e5082d105ac31f27bedea52efb7fcd78f",
-  "result_item_sha256": "bb2b25d836096ffe8fa845749a96f3357ebfcac4d515d5cf920b5ae01a768414",
-  "result_record_sha256": "331b8dd3e25e8d972b5c08196eab2f821d67084d5eaa5701871699d21017ccff",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d63718953d02505d5ae4df1dff5605b419f469ddce607eeb30fb40b6000096a3",
+  "layout_sha256": "4a89dd70c066c755a01bf2fe5f996b838a2aaa5fdd11d32c2b970213026bef6d",
+  "result_item_sha256": "e8b99fa5bb3d3323bdef431ed6f1db77143c405fac1ce4716eaed36149771719",
+  "result_record_sha256": "504bac143480c8ab5c3fc2a37f5f24a6cdfcc7fcf55dc82e476103ee8de616df",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "84663b0c7561afd9a2f47b1bef481a92c7ce3f87b33a9bc5d61cfc3982d08162",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "836f59471605d1917ae30d8b485e11ff16c19598ea53ce14fa05d86db2e69c8b",
+    "preview_sha256": "ba5249ec88c16f73f7b593205d4a0b6fdf20072084574102c2a5dd123d505174",
     "sources": [
       {
         "row": "r00001",
@@ -35,16 +35,16 @@
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Two Arabic prayer parts have corresponding Persian renderings but are emitted as separate language-only rows. Reviewed ar source."
+        "note": "The existing Arabic and Persian prayer witnesses are now aligned and paired."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Two Arabic prayer parts have corresponding Persian renderings but are emitted as separate language-only rows. Reviewed fa source."
+        "note": "The existing Arabic and Persian prayer witnesses are now aligned and paired."
       },
       {
         "row": "r00004",
@@ -56,16 +56,16 @@
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The paired invocation now joins r00006, but the moved Persian lead-in still mixes attribution and direction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and direction are separated; the paired invocation remains grouped."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The paired invocation is joined, but its attributed lead-in and practical direction are still mixed."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and direction are separated; the paired invocation remains grouped."
       },
       {
         "row": "r00006",
@@ -84,17 +84,17 @@
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The source distinguishes direction, reported personal outcome and later attributed remedies; the last row contains multiple distinct claims. Preserve the source as attributed and do not represent it as medically validated advice. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The source separates direction, reported outcome and distinct attributed remedies; claims are not medical verification."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The report and r00005/06 prayer are now grouped. r00003 renderings remain language-only and r00005’s Persian attribution/direction remain mixed; r00007 still combines distinct reported remedies. Preserve source wording, links and attributed claims without presenting them as medical evidence."
+    "decision": "accept",
+    "note": "The prayer witnesses are paired, attribution and direction separated, and distinct remedies retained as reported claims, not medically validated advice."
   },
   "spacing_review": [
     {
@@ -109,26 +109,26 @@
       "note": "The honorific title and name are separate words."
     },
     {
-      "row": "md2cd2a8e3fa9a4541337deed",
+      "row": "mf9a51513cfe840a2c39ab704",
       "language": "ar",
       "target_start": 194,
       "value": " ",
-      "left": "r00005-s0d0eb7c1a676184c",
+      "left": "r00005-s6b51216ae88f372c",
       "right": "r00006",
       "reason": "Complete the bilingual prayer without changing either source.",
       "decision": "accept",
-      "note": "The Arabic particle and following verb require a space."
+      "note": "The Arabic auxiliary and following verb are separate."
     },
     {
-      "row": "md2cd2a8e3fa9a4541337deed",
+      "row": "mf9a51513cfe840a2c39ab704",
       "language": "fa",
       "target_start": 150,
       "value": " ",
-      "left": "r00005-s0d0eb7c1a676184c",
+      "left": "r00005-s6b51216ae88f372c",
       "right": "r00006",
       "reason": "Complete the bilingual prayer without changing either source.",
       "decision": "accept",
-      "note": "The Persian pronoun and following prepositional phrase are separate words."
+      "note": "The Persian pronoun and following phrase require separation."
     }
   ]
 }

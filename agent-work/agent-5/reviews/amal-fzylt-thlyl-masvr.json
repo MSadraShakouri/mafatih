@@ -4,11 +4,11 @@
   "item": "amal-fzylt-thlyl-masvr",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "98081c2201590d18096cc5fe5e4ee83144b6c4d36b0914c369a748366e4e66cf",
-  "layout_sha256": "986e8537eb7f58dbb485af70ab64c98790822fd78332630e128e88a3b06925bb",
-  "result_item_sha256": "e77166fba941a7817c12df087d0b4bc2af384b0ca15cf022b3b0d24f09e63dd6",
-  "result_record_sha256": "ce19ee8f91e488a1d6bd2ad87bacc780e4fe003b93d13505c8c83614a7c1a30a",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "813ae1f868f2a4861fe1789c2b00d3c36b6ecfeafdb42afa19a88c6a9946f0c9",
+  "layout_sha256": "64f05cfc88ee00018452c1004c442df1a265b5b1dd8c70f2e0ee2e8eececc606",
+  "result_item_sha256": "52fdda92d51b423b28de0d0c095d5d0a7c402b3fb504101cd906a69aefec0805",
+  "result_record_sha256": "592904cec10a0f9b3256c8350cb893209385fd71dfbbd57afbd5de8029937428",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "6ad94874ba7c91ad5e13c5160c002626075287719d3a81ade24dc6418e085196",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "85a956252d0e80335d69e4faec75efab34a42dae870785993945d7e5a654ab94",
+    "preview_sha256": "1bd5c4c3d020ba2f88cccdd8ccb323227a147aba221052b7851687a29b95ec2d",
     "sources": [
       {
         "row": "r00001",
@@ -120,8 +120,8 @@
         "row": "r00010",
         "language": "ar",
         "split": "revise",
-        "kind": "revise",
-        "note": "The leading Persian words moved from this field complete r00009’s report but remain mixed with the next numbered attribution in an instruction."
+        "kind": "accept",
+        "note": "The numbered heading and attribution are separate, but r00010-s725732b1cb28e1b0 remains the isolated completion of r00009."
       },
       {
         "row": "r00010",
@@ -157,6 +157,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The r00001 report is coherent and the identified Persian renderings are paired as recitation. The leading words moved from r00010/ar still complete r00009’s report but are mixed with the next heading and attribution in r00010-s70dfccf5c0fc10de/fa. Preserve the extra Persian descriptors and source anomaly; do not invent Arabic."
+    "note": "The next heading and attribution are separate, but r00010-s725732b1cb28e1b0 still completes the preceding report as an isolated fragment. Preserve the supplied Persian descriptors and do not invent Arabic."
   }
 }

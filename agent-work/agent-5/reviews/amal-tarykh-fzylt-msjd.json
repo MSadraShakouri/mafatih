@@ -4,11 +4,11 @@
   "item": "amal-tarykh-fzylt-msjd",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "b91de8cf16be7840f52bb16de5b8748196046db63cd1ae3c8c47a238b59bfee0",
-  "layout_sha256": "bba21bb072b40489dd3ecaa9b21953684aced84af58d809a2844f1807a0314ce",
-  "result_item_sha256": "ffa6407fab20a74be46c92dbbc2fc219b537766f2963e7558cc9c7e4aa9fd1b4",
-  "result_record_sha256": "abbd39fee88b98f78ed0936581e296c5c788a8e82ff4319023958c0276f90947",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "3e181ebf1af71125712b7b6f8cae4986af5e58ab0a06beab129fd442b62383f5",
+  "layout_sha256": "658cff4dc90e653adacb9c26ba148e2cc52aba7e469b986e9692bda8a8fe46ac",
+  "result_item_sha256": "aa18cc8ca78833be60ab8f9461ca6b71242ec2dbfb5040748998a34f14867245",
+  "result_record_sha256": "9419ec7d8c33dc1cd54ded50d76956005a9f6818ab9fa1e1b9c5bb8dd695dcd9",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "21b729edea3d0f62134560db876633132e2468a4be606baa275396e63007dcee",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "199f65561163eb379f8cff5940c8f2ffb4e3f0399f192c8047a83bbf07314038",
+    "preview_sha256": "3a9205cec484c3de367ae4fbdaebd6e11237ff00a86bc6ea116673e0a26d887c",
     "sources": [
       {
         "row": "r00001",
@@ -77,24 +77,24 @@
       {
         "row": "r00008",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The twelfth item now continues into r00009, but the enumerated attributed claims and authorial commentary remain joined in one note."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The enumerated report is grouped and separated from the compiler commentary."
       },
       {
         "row": "r00009",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The opening completes the item, but the subsequent commentary, including objectionable source language, remains mixed with the enumeration."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The closing enumeration and the subsequent commentary are separated, with objectionable labels retained as attributed source language."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The four interrupted reports are joined, while the separate reply remains distinct. The twelfth attributed item and later commentary in me17e7ff07f7c0ccfe0d7029f/fa remain mixed; retain and attribute objectionable source wording without endorsement. Preserve anchors."
+    "decision": "accept",
+    "note": "The interrupted enumeration is grouped and the authorial commentary is distinct. Preserve reported claims and discriminatory source wording without endorsement."
   },
   "spacing_review": [
     {
@@ -131,15 +131,15 @@
       "note": "U+0020 separates the conditional clause from its conclusion."
     },
     {
-      "row": "me17e7ff07f7c0ccfe0d7029f",
+      "row": "mc4d429dac5550297866da1d0",
       "language": "fa",
       "target_start": 520,
       "value": " ",
       "left": "r00008-sb553e7372366eba9",
-      "right": "r00009",
+      "right": "r00009-s700a8f184202aceb",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
       "decision": "accept",
-      "note": "U+0020 separates the numbered label from the following report."
+      "note": "The numbered Persian label and following report require separation."
     }
   ]
 }

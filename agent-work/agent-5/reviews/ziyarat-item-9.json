@@ -4,11 +4,11 @@
   "item": "ziyarat-item-9",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "e6373fdcdbae61bb242d8cc05911580a7203a2523b47301369e8c3e3b2347e9c",
-  "layout_sha256": "1e86c8e4bca31f707dc586ef0b0f21b81c873c96a46660b07f9a849359c5f081",
-  "result_item_sha256": "e0daf7e3567ff1ed2f21264a2b8befe7987bd6a80373504f733f9fd16fceaddd",
-  "result_record_sha256": "d22be50ff6212ed80e7cd18a0d7e17d4fc8fef44fc2891d5c4646f9cfed270cc",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "e02dd7000849f6af77db22c70b8229f14f5bb139130a3600bbdd531de914988f",
+  "layout_sha256": "3e688d6b3997bdacf227bce367a05ed09622bd823839063213cb742c02813f1d",
+  "result_item_sha256": "eff3ff26bdb289485acfc985598aaca154bfdd00a0fa441f3aa6a6bc03703c78",
+  "result_record_sha256": "e69f949916546081682e9bb7a770a6ec81dce7bda826c47c4958810d7a70f096",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "0a1e3df6a55afc316c356a94a6d2d585c7b226705e084fe11a29b6a8361e36f9",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "fc8060a255e0f174ead6b982d8381bce01ae6c4e1604532d9b6116d1835baa65",
+    "preview_sha256": "fc60ca7623327f6d8ed222c5085bca76891d6f6476ce10ed903e59081a3abee9",
     "sources": [
       {
         "row": "r00001",
@@ -37,7 +37,7 @@
         "language": "fa",
         "split": "revise",
         "kind": "revise",
-        "note": "The opening completes the dialogue, but the later visitor direction still includes reported reward and dialogue."
+        "note": "The visitor direction and reward are separated, but r00003-s93a3dba23916af70 still contains a recitation lead-in following the attributed dialogue."
       },
       {
         "row": "r00004",
@@ -70,16 +70,16 @@
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The reward is joined to r00007, but the visiting direction still includes a narrated benefit claim; the Arabic greeting remains untranslated."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The visitor directions and reported benefit are distinct; the Arabic greeting remains untranslated."
       },
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The preceding reward is completed, but the closing explanatory reference remains in the same note."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The reference is separate from the reported reward."
       }
     ],
     "punctuation": [],
@@ -87,7 +87,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Reported prose and reward continuations are grouped and salutations paired. Distinguish instruction, dialogue and attributed claims in r00003 and r00006, and the explanatory reference in m3a4872849e82569a9307d3b7/fa; preserve the epithet difference, untranslated greeting and links."
+    "note": "Directions, attributed benefits and closing reference are separated, but the recitation lead-in remains within the r00003-s93a3dba23916af70 dialogue note. Preserve the source epithet difference and untranslated greeting."
   },
   "spacing_review": [
     {
@@ -124,15 +124,15 @@
       "note": "The name and supplied Persian epithet are separate words."
     },
     {
-      "row": "m3a4872849e82569a9307d3b7",
+      "row": "m4fee0df190afdc23451e9494",
       "language": "fa",
       "target_start": 89,
       "value": " ",
-      "left": "r00006-s301ee66f47674098",
-      "right": "r00007",
+      "left": "r00006-s6a42baa0ccc8a6f2",
+      "right": "r00007-s77c4f975b4bd916e",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
       "decision": "accept",
-      "note": "The clause and following connective require a space."
+      "note": "The Persian conjunction introduces a separate phrase."
     }
   ]
 }

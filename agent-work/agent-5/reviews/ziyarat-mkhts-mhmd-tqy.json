@@ -4,11 +4,11 @@
   "item": "ziyarat-mkhts-mhmd-tqy",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
   "plan_sha256": "61d9b5757a053f27e84b115849a12212d146356d2abd7dda87b4c0ec5971d0e0",
-  "layout_sha256": "26b5846190c11723c00c30d263ab29aceedac257f4f9ed4149e3fccf3492a74a",
-  "result_item_sha256": "b7475bef197960e4aa00e2b6bf11c8bb1978e5e888713b889af7bc3c425c8d30",
-  "result_record_sha256": "f39f43059ccbb39fa0e43a0f469545e6a379360627834bd3729fcbc63fe4f451",
+  "layout_sha256": "cdb8e2e16c84895739619ef9619f9655d515417f3fcc8b8221a4c3040d0a20bb",
+  "result_item_sha256": "4b52b65ae13c8f08edd56962d2ffed5d10b67d547e643f2dce0380375af900d2",
+  "result_record_sha256": "cf782dec794a043f2c687a6f63d0bf75a3d7c54caae3d105d22b144d1a13df4f",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -203,16 +203,16 @@
       {
         "row": "r00016",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The third heading, attribution and instruction are separated, but the final direction still continues into r00017."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The practical direction and split name are grouped across source rows, retaining the separated compiler note."
       },
       {
         "row": "r00017",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The direction completes r00016 and remains interrupted."
+        "note": "The practical direction and split name are grouped across source rows, retaining the separated compiler note."
       },
       {
         "row": "r00018",
@@ -231,16 +231,16 @@
       {
         "row": "r00019",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The instruction still ends inside the name and continues in r00020."
+        "note": "The practical direction and split name are grouped across source rows, retaining the separated compiler note."
       },
       {
         "row": "r00020",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The opening completes r00019; the compiler note is now distinct, but the cross-row instruction is still interrupted."
+        "note": "The practical direction and split name are grouped across source rows, retaining the separated compiler note."
       }
     ],
     "punctuation": [],
@@ -254,7 +254,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The headings, attribution and directions are distinguished, r00009 is instruction, and three paired prayer continuations are grouped. The practical directions still cross r00016/17 and the name r00019/20. Preserve the separately escalated historical LF and earlier source variants; do not rebind history or invent text."
+    "note": "The practical directions and split name are grouped, but the earlier r00007/fa, r00010/ar and r00011/ar source variants and historical LF remain separately escalated."
   },
   "spacing_review": [
     {
@@ -322,6 +322,28 @@
       "reason": "Complete the interrupted source passage, preserve both language witnesses and historical links; each proposed separator needs independent review.",
       "decision": "accept",
       "note": "The Persian phrase and following descriptor require a space."
+    },
+    {
+      "row": "m41a758b0b244671759aadcbd",
+      "language": "fa",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00016-s9f6acd6444b0bfdb",
+      "right": "r00017",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins a separate phrase."
+    },
+    {
+      "row": "m4f410985e6069c81812a6051",
+      "language": "fa",
+      "target_start": 239,
+      "value": " ",
+      "left": "r00019",
+      "right": "r00020-sd9e47db2d30b4fe2",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian patronymic name parts require separation."
     }
   ]
 }

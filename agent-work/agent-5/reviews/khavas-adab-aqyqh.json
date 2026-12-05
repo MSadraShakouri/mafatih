@@ -4,11 +4,11 @@
   "item": "khavas-adab-aqyqh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "2a38787ef4bb3ac82163ec9bbb54e3e88ab3673e91f6a4b31fcaea61784ab161",
-  "layout_sha256": "749d3524bf9f300e320dd7585d380a3d19995f2f5044897d89b4a9277ce4fc7c",
-  "result_item_sha256": "f0e2a69587e741b804e859647625b1b9b0de967e3433214edcb6a33fc00972c6",
-  "result_record_sha256": "22f30454cdc234af11e1c1542cf9088773189aa761fa723704e315f41dd1ba96",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "335b30a617392197d4ab92ac3b75bd24540a9125ecf8e5e9b9a607bcb6474d9a",
+  "layout_sha256": "77cb45f71e55c68c21d2422912f6c82d544c77841b05dc7398f6f3dd4b7f81c0",
+  "result_item_sha256": "3ad95d29f8608c88619255e5c8a0bff2b57b0f89807603cf9c906214b9f76d4f",
+  "result_record_sha256": "87600156d02c048dbee8ae1494dfe42ab544dcf1391cb9e5a4f946ba4f4a1da6",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "43fa28272972d40c0bb0a95d3f784c6cdcb364e83de789c81116c2988622a35b",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "4b41ef3f29c49e6abbbe3b0e7373af8692c8fe9832e919cf4ffb735a57f77c02",
+    "preview_sha256": "85b8b30ad57d55ab0c8a76eeb80112c3d90f9933fcb21fda8fba63f9a71c3f7f",
     "sources": [
       {
         "row": "r00001",
@@ -49,31 +49,31 @@
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The report continuation and paired quotation remain in source order, but the r00006 commentary on the quotation remains separated from its antecedent."
+        "note": "The paired quotation remains in order immediately before its commentary; no unsupported nonadjacent merge is needed."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The supplied quotation remains paired; the immediately following commentary and separate legal opinion remain mixed in r00006."
+        "note": "The quotation is paired and its immediately following commentary and attributed opinion are now distinct notes."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The opening comments on the preceding quotation, then a separate attributed view follows in the same note; retain the quotation between its introduction and commentary while using supported role and link handling."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The commentary and the later attributed view are distinct and the quotation remains immediately before the commentary."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Four interrupted reports are joined. r00005’s paired quotation still has its explanatory continuation and a distinct attributed view in r00006; preserve quote order and request link-safe handling rather than a nonadjacent merge. Claims remain attributed."
+    "decision": "accept",
+    "note": "The interrupted reports are grouped, the quoted passage remains paired, and immediately following commentary is distinct from the attributed view. Claims remain attributed."
   },
   "spacing_review": [
     {

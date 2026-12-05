@@ -4,11 +4,11 @@
   "item": "namaz-qzay-dyn-kfayt",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "6ec3fcfa33fcd1b119058c615e7b414b7474055a85f08cad8d8d8b7c4e6f0743",
-  "layout_sha256": "35873fa9ce06acc647b06831e36e079db6623d355adb8edfe1f8ca0aed4dd276",
-  "result_item_sha256": "c8cc7016b315f6e291f30808d58ae738aa5dc3ceeb993b22209dc80f351c80eb",
-  "result_record_sha256": "2dc27ced9c5a7c26b12673e2c5f50d307d153fdef527fc506ea8bb9356a8adeb",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "95f46e54d0cbc796045bfa13ea52e26bcc91ba31713a84910c6f5b214cff342e",
+  "layout_sha256": "04a8698b79306242c356e01c8bc60b8b15fd5732a2d8bfcaf5a876eea3513dcc",
+  "result_item_sha256": "b0db64ba8346ff04bc149fc2fad6968bc75a4f8468e3fa33b161abf04d56be38",
+  "result_record_sha256": "1b408a33d7e39a873e9de104a1c6357cf6181ff3f48965d6f8c5457353eb5bc7",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "8afa474000364dfe36ddba4b656fa8658966d93de0c439595f9186d5ff7a5732",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "f53e713dca99b867f33d9f3745c1109a77b5aab4990c5ec50b3801e4b654738d",
+    "preview_sha256": "76f0717b7502e91864daec5d30f0f9e40acb13827f28f036bb2e041abfd23cf1",
     "sources": [
       {
         "row": "r00001",
@@ -35,23 +35,23 @@
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The paired prayer is retained, but the moved Persian introduction still mixes attributed speech and practical directions."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The report and practical direction are distinct while the paired prayer is retained."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The paired prayer is retained, but the introductory report and action remain in one instruction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and instruction are now separated."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The narrated aftermath is joined, but Arabic and Persian-script witnesses of the invocation remain detached; preserve the supplied variant."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic and Persian-script invocation witnesses are paired and their source variants retained."
       },
       {
         "row": "r00005",
@@ -72,8 +72,8 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Both narrative interruptions are grouped. Separate the reported introduction from direction in r00003 and align the two script witnesses in r00004 without losing the variant, source asymmetry or links. Claims are not certified."
+    "decision": "accept",
+    "note": "Attribution and instructions are distinguished, the two supplied invocation witnesses are paired without rewriting, and reported claims stay attributed."
   },
   "spacing_review": [
     {

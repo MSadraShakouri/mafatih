@@ -4,11 +4,11 @@
   "item": "amal-slvat-shaban",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "c9fa191acade1f72ab36e05f39ea931d4cb9cb5d",
-  "plan_sha256": "a39fd4b826cbf9dc8148cadf84c7ada8a39986af6474f8c7fead0f05361231af",
-  "layout_sha256": "056bf4e864334ab791d731a898be4336ace582676521a24eb6bd82c8e98bc63f",
-  "result_item_sha256": "5bbf90365c5450e2d6bf5ac6693450b3972d5599f81b91b77497427208e67403",
-  "result_record_sha256": "4a9fab0b00b91d8a56143c39c3455f95c5123824a6c8302f3642b63cb765d1cd",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "edd19aec5fb3188b728b7a913e68ab430cef09b552854e738ba11e8f7490c936",
+  "layout_sha256": "726b98ae98213ad789b66e375fba802657304d828bc5a8fcbc1fb8a7e11fdb6f",
+  "result_item_sha256": "3470c5b0e16294ab64777f73a169f97783b43f7c35a3c60251c84890d1ca9cdf",
+  "result_record_sha256": "c87921f99d4de48d58d376f99501f966c86561b362a4214265a01508e914ac5f",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "c85b38038000a660c7395d9a8a32bdc34e1be5164abb465008524437c5ae3a20",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "a6eac75cfed7b6a7306f24549e9e57f7c860c275a7575ccef4a95ccd13a26358",
+    "preview_sha256": "20251b1a3224e2fd6d54c9f94b1a073632f5eba88e5e78e55b7b52e713844168",
     "sources": [
       {
         "row": "r00001",
@@ -70,16 +70,16 @@
       {
         "row": "r00006",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping."
+        "note": "The existing comma and following space now remain with the preceding Persian clause, preserving both paired recitations and historical mappings."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The existing cross-row grouping is coherent, but Persian punctuation at the start of mfaa6f3934de456f96fcd3edf needs a supported link-preserving boundary review. Do not move or delete punctuation without a guarded mapping."
+        "note": "The existing comma and following space now remain with the preceding Persian clause, preserving both paired recitations and historical mappings."
       },
       {
         "row": "r00007",
@@ -116,8 +116,8 @@
     ]
   },
   "layout": {
-    "decision": "revise",
-    "note": "The successive bilingual blessings are coherent as one recitation; withdraw the optional internal split. The Persian punctuation at the beginning of mfaa6f3934de456f96fcd3edf remains stranded from the prior phrase and needs independent, link-preserving handling. Preserve all published IDs and V3 aliases."
+    "decision": "accept",
+    "note": "The stranded Persian punctuation is now attached to the prior phrase without adding or deleting punctuation; the blessing remains coherent and prior IDs preserved."
   },
   "spacing_review": [
     {
@@ -154,48 +154,48 @@
       "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
     },
     {
-      "row": "mc3133c28659a89e4debe9223",
+      "row": "maf23d2500375050bd005046d",
       "language": "ar",
       "target_start": 176,
       "value": " ",
       "left": "r00005-s43c86915aa88b706",
-      "right": "r00006-s3e3874d69dfd3c50",
+      "right": "r00006-s428000f0edc3227b",
       "reason": "Separate words at r00005/r00006 ar/fa boundary",
       "decision": "accept",
-      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+      "note": "The Arabic predicate and preposition need separation."
     },
     {
-      "row": "mc3133c28659a89e4debe9223",
+      "row": "maf23d2500375050bd005046d",
       "language": "fa",
       "target_start": 145,
       "value": " ",
       "left": "r00005-s43c86915aa88b706",
-      "right": "r00006-s3e3874d69dfd3c50",
+      "right": "r00006-s428000f0edc3227b",
       "reason": "Separate words at r00005/r00006 ar/fa boundary",
       "decision": "accept",
-      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+      "note": "The Persian clause and prepositional phrase require separation."
     },
     {
-      "row": "mfaa6f3934de456f96fcd3edf",
+      "row": "m31281ff3a1c0c3f534fc6b15",
       "language": "ar",
       "target_start": 203,
       "value": " ",
-      "left": "r00006-s34b02a6bb1ae0a35",
+      "left": "r00006-s81fb669ed512dce5",
       "right": "r00007-sb13bc65dd76f169b",
       "reason": "Separate words at r00006/r00007 ar/fa boundary",
       "decision": "accept",
-      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+      "note": "The Arabic conjunction follows a separate noun."
     },
     {
-      "row": "mfaa6f3934de456f96fcd3edf",
+      "row": "m31281ff3a1c0c3f534fc6b15",
       "language": "fa",
-      "target_start": 144,
+      "target_start": 142,
       "value": " ",
-      "left": "r00006-s34b02a6bb1ae0a35",
+      "left": "r00006-s81fb669ed512dce5",
       "right": "r00007-sb13bc65dd76f169b",
       "reason": "Separate words at r00006/r00007 ar/fa boundary",
       "decision": "accept",
-      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+      "note": "The Persian conjunction follows a separate noun."
     }
   ]
 }

@@ -4,11 +4,11 @@
   "item": "amal-fzylt-msjd-kvfh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "35bdb018793c325e6fe4fc6691086859cf97dbbe46a33493f1317b625f6195de",
-  "layout_sha256": "f17a916d44f71b4089debf98cd870c26645341bb3f22566034da081a17bbdddd",
-  "result_item_sha256": "196f370cef7a585c6e42c12280704bd3275e224088ae4dfc5cec57941c1a6ea1",
-  "result_record_sha256": "5dc56d2036587fd921270ddff640d61e8e57d9da608d1b864dc01c78597d8c45",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "9bac832ad06d370fc7e65cb9651a8ed531ea309b8d7c6d79b61b1f1251133ebd",
+  "layout_sha256": "03e767607d66f6273bb8677ef0534fe04f652b08446a91d0e73b35cd3919cee3",
+  "result_item_sha256": "16a6911c91b7a0eae8ebe734cee39d2ee63a6b9612faa9e58fc908259c8876da",
+  "result_record_sha256": "68f11c4ef72a24eb396f60100252df6f572d93b7c6000b96e276cf55a90102ee",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "8e11cfe3f36910f208253949a4c42a3b7eb344c9a69e462af6b6d095e5b1f3df",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "7ef88b56abff4f1599e2b3648ed6f7e4541493eed1b2282d4bf65a133cb962cc",
+    "preview_sha256": "6474c1c56b4637a4dd5f87b2531c5373338c5647f876554e1a5d0610dc887951",
     "sources": [
       {
         "row": "r00001",
@@ -42,17 +42,17 @@
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The narrative continuation is grouped, but the closing citation and comparative explanation remain mixed into the long note mde48436c2798e02702533601."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The concluding compiler citation and comparison are now distinct from the attributed narrative, preserving reported claims."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Both continuations are now grouped; the ending citation and comparison remain mixed into mde48436c2798e02702533601/fa and require supported, link-preserving separation. Preserve reported claims. Available historical IDs and fields were checked."
+    "decision": "accept",
+    "note": "The report continuations and closing compiler citation are separated; claims remain attributed. Available earlier anchor fields are preserved."
   },
   "spacing_review": [
     {
@@ -67,15 +67,15 @@
       "note": "One U+0020 separates the coordinated Persian number expressions."
     },
     {
-      "row": "mde48436c2798e02702533601",
+      "row": "m462ebda822a3ae1e15acf526",
       "language": "fa",
       "target_start": 500,
       "value": " ",
       "left": "r00003-s2fd8d78ba1da248f",
-      "right": "r00004",
+      "right": "r00004-saa5c40de08076d0c",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
       "decision": "accept",
-      "note": "One U+0020 separates the question verb from the following interrogative."
+      "note": "The Persian reporting verb and the following question are separate words."
     }
   ]
 }

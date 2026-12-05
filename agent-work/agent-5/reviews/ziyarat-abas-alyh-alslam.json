@@ -4,11 +4,11 @@
   "item": "ziyarat-abas-alyh-alslam",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "44cc008d70d70c8a93420807992204b275ff07ea61f53b2350a8ac16eb60d8e2",
-  "layout_sha256": "34d05312c018c12815024b7eae44bf53810b7beb7928642e52bce70be716fc3c",
-  "result_item_sha256": "8246309c3cee8bc2dca32dc5bd6905246e964972b8c730ebbbb6c9d7a4c782e3",
-  "result_record_sha256": "771e04624ea97537347ee91d3ea781fedc69d1e92df24c8771d1ee557b3dc538",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "0d7024cfce04fd79c4ee899ff859a3223a0c01cf98412e23ab7293b65d0b9a21",
+  "layout_sha256": "d551ddcadab68b494e1db31b0a6d81750a5612dddd76a9af3b98895d978dda88",
+  "result_item_sha256": "6e191633af93f9c56c1b0c8cdd1b96b15cae04312d1b9f7ea55a8643d6bcfb26",
+  "result_record_sha256": "968c8b3a9bc3e3518fe8c90d1071017312dc76f0bcfa5a994b2a2d5f150f4190",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "b51a1f99a239502faa5b8e997f0af1f2c1157e0efccf0e4877e078b5add0f717",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "dcf6f8e08efeaeef6cac20498ec865ad3e97f38df7214183dabcfe6191020fd9",
+    "preview_sha256": "e441691a0064517523fb17c9ff7418ce860ed7fc63c20f06a55f96eaeb464319",
     "sources": [
       {
         "row": "r00001",
@@ -126,16 +126,16 @@
       {
         "row": "r00010",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The original Arabic field contains Persian compiler narrative and directions surrounding an Arabic excerpt, followed by a bilingual prayer. The excerpt has no separate Persian rendering in the source and must not be translated. Distinguish the reader directions from commentary and leave the prayer paired. Assessment covers the ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Compiler commentary and practical directions are separated; the Arabic excerpt remains untranslated and the later prayer paired."
       },
       {
         "row": "r00010",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The original Arabic field contains Persian compiler narrative and directions surrounding an Arabic excerpt, followed by a bilingual prayer. The excerpt has no separate Persian rendering in the source and must not be translated. Distinguish the reader directions from commentary and leave the prayer paired. Assessment covers the fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Compiler commentary and practical directions are separated; the Arabic excerpt remains untranslated and the later prayer paired."
       },
       {
         "row": "r00011",
@@ -241,7 +241,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The r00002 attribution and direction are separate, and the four interrupted bilingual passages are grouped. Persian directions remain mixed with compiler narrative in r00010-s2aee4e8f2bc4648d and r00010-se9612352da760772; preserve the untranslated Arabic excerpt. Earlier source variants remain historical holds and no migration is approved."
+    "note": "The r00010 commentary, instructions and prayer are distinguished; the Arabic-only excerpt is preserved. Earlier r00004/ar and r00007/ar source variants remain historical version-aware holds."
   },
   "spacing_review": [
     {

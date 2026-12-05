@@ -4,11 +4,11 @@
   "item": "ziyarat-klamy-znha-mzmt",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "07f73a49c1477ad20ca29fe9cea673ddaea131ecfc46da790699611cf3d8367b",
-  "layout_sha256": "dfc74ca2e12c90791e58499239f36eef11a5216e6144b14ef3b9fa2a21a33d51",
-  "result_item_sha256": "a03645c8bc5a5cf649e9918361e2a8036abc2c90f80c76f799a5b7925d3fec90",
-  "result_record_sha256": "6d58ae1a8a9d95448fafe133c1a83fd64c77f1e5a585fcecf5eaacdab1b2d638",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d9e326a4a3bcd9edd350ad9129396ae7a1cfeaa477cf9cf85df9446d9ecd1039",
+  "layout_sha256": "95565165792af75d99203cd4bb48cc0139e6f2af78915984bb4f943b41d46f16",
+  "result_item_sha256": "0f8a92080de0ee7ac9286807211b6dea7a07e4c756cf1ca937208456240c6056",
+  "result_record_sha256": "bcb0e23a6d66395992f4ffd4e1646034aaca2671ca72385a8cdaf9ff97cdaf4a",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "895c1eb8dc9f927a29b9ea7fdb706ce1a331086ac9a32acf9a82a9c7df2bd277",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "c2617af5e55037d0001f78f7df066cb430ec372c44226b0d48bab7eccbd4fdba",
+    "preview_sha256": "4cfb567c033bee73ae021c1544b24e12f0cb2c6887b2145fb6b91fea3015b8be",
     "sources": [
       {
         "row": "r00001",
@@ -49,9 +49,9 @@
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The author note is joined to r00005, but the numbered heading remains within the visitor instruction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The numbered heading and practical instruction are separate."
       },
       {
         "row": "r00005",
@@ -66,19 +66,19 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The five quotation/attribution pairs are corrected and the note is joined. The numbered heading remains mixed into r00004-s1c27c3072f6239a1/fa instruction. Preserve attributed source views and links without endorsing them."
+    "note": "The numbered heading and instruction are separated. Earlier r00003/ar has a source variant needing version-aware offsets; preserve the attributed views without endorsement."
   },
   "spacing_review": [
     {
-      "row": "m899dbdc938a27a2380864f75",
+      "row": "mfba4cc29b6f97cbd4060b92f",
       "language": "fa",
       "target_start": 22,
       "value": " ",
-      "left": "r00004-s6781612fc75b6e23",
+      "left": "r00004-s1eea81343f83a892",
       "right": "r00005",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
       "decision": "accept",
-      "note": "The phrase and following noun are separate Persian words."
+      "note": "The Persian noun and following phrase require separation."
     }
   ]
 }

@@ -4,11 +4,11 @@
   "item": "amal-mjavl-bvdn-daayy",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "450129a1303bad54be02b186fbd161f707dca963cbbce21f15c06dd8904653c4",
-  "layout_sha256": "4d8b61d82efbe8a2f31f54947f8fd610eacc3d6def6d1b58396457cbf72f2ca3",
-  "result_item_sha256": "f76a2ea7c83e1688ba3ca9f8ff60541f71f7920a1d8293d1dd14abf3a0f6787a",
-  "result_record_sha256": "79f6a203ee17e82a8438db9d3c1705e56470385e04d99cc0b31ec4cb9fa24d6b",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "5bc730dc5525f413c2fbffa56301b1981bd82f6609c0849ff8a26c935ac6a71c",
+  "layout_sha256": "d0a8e76e3930afef3806e332e753ac6231014c2b1720604c00b5da88fc5e47e3",
+  "result_item_sha256": "ab5e056c63ff03fece15e211360eb6a7ad078630d7eedec18cda469b3d4f3751",
+  "result_record_sha256": "eb0aa4537c42181719381c2b74a076be4fb1bec0b7d9a6aaeac6988d5a6987ba",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,21 +16,21 @@
     "item_sha256": "aa2a2d3382a9779c1ba81854ec0c1544a1af10e7a07258dc41b452c2423faced",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "a3dd0c6507f3d7cde7cf9dc8d2ede7d270cd8c57440a3549337ba5ee98174a0e",
+    "preview_sha256": "67d6aaf5017d2615c1d8b557ef23d02b0353c6d815a8724c635b2cf53a6e42c2",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The polemical report has been grouped locally and marked note; the numbered label and remaining source continuation still require role review."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The fourth heading is distinguished from the attributed account and the continuation remains grouped."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Part of the interrupted report is grouped, but distinct attributed counterclaims and compiler commentary still require link-safe separation."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The reported story, attributed response and compiler commentary are separated without changing the polemical source."
       },
       {
         "row": "r00003",
@@ -77,16 +77,16 @@
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The author’s attributed polemic ends, then the later commemoration statement is interrupted into r00008. Reviewed fa source."
+        "note": "The attributed polemic is separate from the joined commemoration direction."
       },
       {
         "row": "r00008",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The opening continues r00007’s statement and historical claim; the poem introduction is commentary, not solely instruction. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The commemoration direction is joined and the poem introduction is a separate note."
       },
       {
         "row": "r00009",
@@ -164,19 +164,19 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The paired excerpts and verses are corrected and the Persian material moved from r00006/ar. The r00001/02 report and roles, and r00007/08 commemoration continuation and commentary, remain open. Preserve attributed polemic and discriminatory labels as source wording without endorsement; retain the earlier historical variants and links."
+    "note": "The heading, attributed report, commentary and instruction are now separated or grouped; two earlier same-ID historical source variants still require version-specific handling. Preserve polemical source language without endorsement and do not authorize historical migration."
   },
   "spacing_review": [
     {
-      "row": "ma8b9bf1b31c0193c0b7a6231",
+      "row": "m67314e177236c6b160dd2e65",
       "language": "fa",
       "target_start": 142,
       "value": " ",
-      "left": "r00001-s8939275b275c817a",
-      "right": "r00002-s16b235f3fb54b1a5",
+      "left": "r00001-sbbe4c35e3165d593",
+      "right": "r00002-s4763cb5526180e04",
       "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
       "decision": "accept",
-      "note": "The Persian adjective and verb are separate words."
+      "note": "The Persian predicate and copula are separate words."
     },
     {
       "row": "mda583183d4e72901c7be411e",
@@ -188,6 +188,17 @@
       "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
       "decision": "accept",
       "note": "The Persian clauses and connective require a space."
+    },
+    {
+      "row": "mb94bd323cde4d600b74ffcb0",
+      "language": "fa",
+      "target_start": 145,
+      "value": " ",
+      "left": "r00007-s3aa61598a25c5f53",
+      "right": "r00008-s48583f4f4c327af2",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian noun and following place name are separate words."
     }
   ]
 }

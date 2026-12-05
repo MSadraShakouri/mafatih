@@ -4,11 +4,11 @@
   "item": "ziyarat-shhday-ahd",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "0b14ce9594e8c5bf2661ec8060c04adc1c7ca810eb4ad30c5827165086049493",
-  "layout_sha256": "95f2ddf42446fabe7515238b1cf5fa87d8c454dfd17700ee2f956941220e4c4a",
-  "result_item_sha256": "fc79e93cc848c9abc76060c586a3263f879c78318c76259ad03f91319b4f1544",
-  "result_record_sha256": "8b693c1f69b47a3a1212518979df4eafd5b9d2711eb16f98167e4e2a33d2b7d2",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "e346178ec97c6fc8a30e00cc8a19b0193dec3a9e4ee5efb98d045b4e65073a28",
+  "layout_sha256": "2f2aa6715c1ada45540885cf142e72929099b8c041418a702b719f07c6e9504b",
+  "result_item_sha256": "ac8645a96791115493029056cd3a7aeea8ef680c42b973cefa80abd713cc9cc6",
+  "result_record_sha256": "f4a5d493058b9fd4c8a83be572889b5702fca4671dfc2fba8a0311799177b4d7",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "71dcc9e39c61fbb1eff4c3a5a7b461647dcdbe86dceae4afcf0e17cbf3669688",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "851c2ec8c308d75c70388bd1712f79fa1f5fdcf9ca6679e9cc2b7331c1e9d301",
+    "preview_sha256": "652958dee1e9c013db98c77ea67c4490ccc738e65a1d8961d6e085f5ee0011dd",
     "sources": [
       {
         "row": "r00001",
@@ -77,17 +77,17 @@
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The recitation direction is separated, but the later attributed prayer instruction remains combined with its attribution in a note."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and attributed prayer instruction are separate."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The three paired interruptions are joined and the recitations aligned. The attributed prayer instruction remains mixed into r00005-sbf827ad20eeda70b/fa note; separate source attribution and practical step only with link-safe handling."
+    "decision": "accept",
+    "note": "The paired recitations stay grouped and the attributed prayer direction is separate from its attribution."
   },
   "spacing_review": [
     {

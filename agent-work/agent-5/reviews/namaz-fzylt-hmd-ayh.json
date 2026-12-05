@@ -4,11 +4,11 @@
   "item": "namaz-fzylt-hmd-ayh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "8d0ffba0ea62fcfc62f6270b41b56471f2ca2fa386f495bb3aec06e1b4c51c0a",
-  "layout_sha256": "2bc82e27acab53511a13c5837c3d711baa84434a13c827d4ab68133e796797b0",
-  "result_item_sha256": "3628e08765c785f2246ef01658d8cc854dab75b109f1b9dac4c53fa294ec61f1",
-  "result_record_sha256": "dd4e1c21611d978a08f89d14ff2f95ac6c278768b95b54560423e5575f9ca5fc",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "cb03d090a8112740109825b7bb12cb9287fdcbbd267d54949fb72c7d758438bd",
+  "layout_sha256": "15d261c5e6329e1f860cb653a449ea4bf534969e2facf8495a49c780faa8cafb",
+  "result_item_sha256": "88d09254e36eda9e8d0cab6044e99acbe88058660f5a2adf603999749ffab797",
+  "result_record_sha256": "429bf9d31705d141653f6dbdc5fd1767252709ae8eb3f094de1ca1bc1194eef5",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "e91f4d718822861fff05be7be20b9b1224e0cb83831d7c1a774fbab7f23bf03b",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "efbdc24aa4827b8cc3b7de70032314e5566124daadc9128ad4ef638085bd2bea",
+    "preview_sha256": "f1ac97fd8f4995cc794ae55a61b7f2ff91c2117f9ce2d057c82ad37363bc8072",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The interrupted direction is joined, but the ordinal heading still begins the attributed report."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The ordinal is now a heading separate from its attributed report."
       },
       {
         "row": "r00002",
@@ -66,19 +66,19 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The direction is joined and verses paired; the ordinal heading remains mixed into r00001-sc5e9d9539705078a/fa note. Preserve attributed claims, historical links and the earlier source variants."
+    "note": "The ordinal heading is separated and the direction joined. Earlier r00003/ar and r00004/ar source versions need version-aware offsets; attributed claims remain claims."
   },
   "spacing_review": [
     {
-      "row": "m1eca89aa7e8154b93c65ada7",
+      "row": "m76d7a6b173410d0d739a9355",
       "language": "fa",
       "target_start": 35,
       "value": " ",
-      "left": "r00001-s730fcd91e8c82399",
+      "left": "r00001-sd5653c4c45655497",
       "right": "r00002",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
       "decision": "accept",
-      "note": "The named chapter and the following preposition are separate words."
+      "note": "The Persian title and following preposition require separation."
     }
   ]
 }

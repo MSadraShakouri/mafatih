@@ -4,11 +4,11 @@
   "item": "item-takyd-frstadn-hdyh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "12bcc85e834644f1cad61a16b9e2465887302b1421da8f3085ac6ad5778ad9e3",
-  "layout_sha256": "0c21874267d8e83dd594eba1301c37697687c3595492e164d6976193e4029b06",
-  "result_item_sha256": "11db3226a70bc8d876fadd1dde46b72c856df06c927ab4400402c0fc97030291",
-  "result_record_sha256": "98bff4c5c4e8cab79a9554ef283e916af8f9b98c2fa784758383200ce6429c9d",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "8f246a5e575cb1c796c23ee55de4ec312a1ebb394ac7483a5a096e0f28dc9183",
+  "layout_sha256": "1cb6b5514d3106c36d82a8ff9b51e427de78244e69d2a0cf728d56e1e0fb9f96",
+  "result_item_sha256": "4324d335c9212fac82af3480acc013235992eee1566a88556785f952c8b8bba8",
+  "result_record_sha256": "e3c7aea6db4da180172ec7fe12bc35d2725fc3126981908e05824798591ed2c1",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,21 +16,21 @@
     "item_sha256": "7f065144daf200f5e5dfd916376d220a620caf846d8e85971da55b4d070fbd8b",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "c28bf449efb3a6845a4bd8ba4ab3be60a3a395e70d64eb54a35ddef4574b8259",
+    "preview_sha256": "ab99b0b9b11f403ecab20ce634e2756cfc96394710c1013dcc01b2a83ff971df",
     "sources": [
       {
         "row": "r00001",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The moved Persian first part contains attributed instruction and a reported reward; distinguish their roles. The subsequent note and paired quotation are separated. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed instruction, reported reward and subsequent note are distinct."
       },
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The moved Persian first part contains attributed instruction and a reported reward; distinguish their roles. The subsequent note and paired quotation are separated. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed instruction, reported reward and subsequent note are distinct."
       },
       {
         "row": "r00002",
@@ -56,16 +56,16 @@
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The first sentence supplies the outcome of r00002/03’s report, and the next report is interrupted across r00004/05. Reviewed fa source."
+        "note": "The attributed report is grouped across r00004/05 while the source prayer and other report remain ordered."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The dream account is now joined to r00006, but the preceding attributed narrative is still interrupted between r00004 and r00005."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed report is grouped across r00004/05 while the source prayer and other report remain ordered."
       },
       {
         "row": "r00006",
@@ -79,8 +79,8 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The attribution and dream account are grouped, retaining the prayer within its conditional report. r00001 still mixes practical direction and attributed reward, and r00004/05 still interrupt the report; preserve order and links."
+    "decision": "accept",
+    "note": "The attributed direction and reward are separated and the interrupted report is grouped; claims remain source-attributed."
   },
   "spacing_review": [
     {
@@ -104,6 +104,17 @@
       "reason": "Complete the attributed dream account without endorsing its claim.",
       "decision": "accept",
       "note": "The noun and possessive word are distinct Persian words."
+    },
+    {
+      "row": "m0037d9019251eb34a3cf4d59",
+      "language": "fa",
+      "target_start": 735,
+      "value": " ",
+      "left": "r00004-s6781612fc75b6e23",
+      "right": "r00005-saba56576a8f4a2e8",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian subject and following preposition require separation."
     }
   ]
 }

@@ -4,11 +4,11 @@
   "item": "namaz-ayza-hajt-sndhay",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "c9fa191acade1f72ab36e05f39ea931d4cb9cb5d",
-  "plan_sha256": "334647a711be212e80e2106b1feea56cd8fb94dcf2a0df5f101ea100e7c77d86",
-  "layout_sha256": "6c5473a5847f9d62dd305535560db6c82300a59cb191bebde74a8a15aec8d572",
-  "result_item_sha256": "41b7c960c265151bb3025e158dfd078dedce0572857592927d2e9cbd2c30916e",
-  "result_record_sha256": "eeb21eb1cd046063532c93c9861e6c53b75f66a5e4dc2b51fe756e64d4e1dda1",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d5b21f01a0e5ab9d23fb241211f52d7b8f38b6cf280e0010c5def8b6a8b34a3b",
+  "layout_sha256": "705f1b74ab29163564b49ebc20fc16742ded0283a9ffbd76de0cffbbfbd25d78",
+  "result_item_sha256": "5d4ee91ff685aafb8793b4850c7a590114021701abaaefa4e18738e7683b77c3",
+  "result_record_sha256": "6fc4f26c21368aed6c63151ff5b383fa121595eaa88fdedbfe16baa03f31d9c8",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,35 +16,35 @@
     "item_sha256": "61bbd8b48fdf870eb5815fd48ef04234cb0438cf51a5229694e439bc99e3461a",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "c30a00daeb25cda3f8231686b84ff3bdf29845d01fe341ecabf718507b5430bb",
+    "preview_sha256": "c968660fc69061c66ff307f0ba076a7aa228b383d419d378316b034e4d77fdc2",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The source attribution is classified as instruction and interrupted across r00001/02. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The initial words complete r00001’s attribution; the later practical directions are distinct. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
       },
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The existing Persian rendering is detached and labeled note instead of recitation; preserve the placeholder and subsequent instruction. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The existing Persian rendering is detached and labeled note instead of recitation; preserve the placeholder and subsequent instruction. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
       },
       {
         "row": "r00004",
@@ -56,30 +56,30 @@
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The Persian rendering is detached and labeled instruction, and the paired sentence continues in r00006. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The Persian rendering is detached and labeled instruction, and the paired sentence continues in r00006. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
       },
       {
         "row": "r00006",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The supplied Persian renders the prayer but is detached and mislabeled note, and its cut names differ from the Arabic cut. The Arabic includes an Ali after Muhammad that appears omitted in Persian; do not invent a rendering. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The supplied Persian renders the prayer but is detached and mislabeled note, and its cut names differ from the Arabic cut. The Arabic includes an Ali after Muhammad that appears omitted in Persian; do not invent a rendering. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
       },
       {
         "row": "r00007",
@@ -106,7 +106,42 @@
     ]
   },
   "layout": {
-    "decision": "revise",
-    "note": "Group interrupted source attribution r00001/02 and paired prayer r00005/06; pair the existing Arabic/Persian passages in r00003, r00005 and r00006 with appropriate recitation role. Preserve the apparent omission in the Persian names, the placeholder instruction, source wording and published links."
-  }
+    "decision": "accept",
+    "note": "The attribution is grouped, directions distinguished, prayer renderings paired, and r00005/06 grouped. The Persian name omission and placeholder remain unaltered; no missing translation was invented."
+  },
+  "spacing_review": [
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "ar",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation.",
+      "decision": "accept",
+      "note": "The Arabic noun and following verb are separate."
+    },
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "fa",
+      "target_start": 237,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation.",
+      "decision": "accept",
+      "note": "The Persian noun and following clause are separate."
+    },
+    {
+      "row": "m29e43a3c31a9f88e931a2140",
+      "language": "fa",
+      "target_start": 85,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s8e592520cf9db137",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian pronoun and preposition are separate."
+    }
+  ]
 }

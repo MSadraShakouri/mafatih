@@ -4,11 +4,11 @@
   "item": "dua-dvm-daahay-vqt",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "d4cd93284ec7581d10d71edf60d9cca30c3c7778dd8fb17a83f0e9e1a3370501",
-  "layout_sha256": "7241f18c9337565ba4eb8f25d82f9759d00846ad631936123328cd4ecdae912f",
-  "result_item_sha256": "7439d3e12b95c90dc84f56b3dd533290925484a311d842a934f4e3fa4002a4d1",
-  "result_record_sha256": "ca8abee899b6e0f6d62895582ce169972889f0542cbd456a78cf0b34bdbba60c",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "95d96c43f195936a73c38c6178b8bb773192b079f7c515aa18a2b654f45967c0",
+  "layout_sha256": "498bc641b4a1186cae8e1f397bdb9ba8e198091327af3a3f36977584313c5038",
+  "result_item_sha256": "539c75f65fbee653a5160544e90915ecb64de017c4e81bedfa196d1d7d382715",
+  "result_record_sha256": "58867383b8b011c2b3e6bbe6488024a7c0724c8ccb592b9ffc90a428dcdde577",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "d6adc03c4722b3be6cadc6353fd558f56d7ea4ef1956b0b214592397d6fd32dc",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "d0564454e392972a490d12ebba82e67ea418812a7e4c671451dc0fe8560b8128",
+    "preview_sha256": "6d132c11eaef543f90682ce1492f65b66d1c8f73bb4664314e3eb9216ea13bd1",
     "sources": [
       {
         "row": "r00001",
@@ -50,8 +50,8 @@
         "row": "r00003",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "The first part reports effects and attribution rather than directing the reader; the second introduces the next prayer. Distinguish narrative from instruction where meaningful."
+        "kind": "accept",
+        "note": "The report, numbered heading and next attributed narrative are distinguished."
       },
       {
         "row": "r00004",
@@ -120,8 +120,8 @@
         "row": "r00009",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "The first part reports an outcome and the second begins the next numbered report; both read as narrative rather than direct instruction, and the second continues into r00010."
+        "kind": "accept",
+        "note": "The previous report and next numbered attribution are separate; the latter is grouped with its continuation."
       },
       {
         "row": "r00010",
@@ -187,7 +187,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The paired recitations and r00011 report are corrected, including both prayer continuations. r00003 and r00009 still mix reported narrative and directions or numbered account, and r00009/10 remains interrupted. Historical r00002/fa and r00004/ar variants require version-specific offsets; retain the escalated historical LF."
+    "note": "The report/heading boundaries and r00009/10 attribution are repaired. Pre-frozen r00002/fa and r00004/ar variants and the documented historical LF remain version-aware editorial holds."
   },
   "spacing_review": [
     {
@@ -233,6 +233,17 @@
       "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
       "decision": "accept",
       "note": "The Persian verb and preposition are separate words."
+    },
+    {
+      "row": "m6d34698ab1d57c5c4d375332",
+      "language": "fa",
+      "target_start": 7,
+      "value": " ",
+      "left": "r00009-s7a82363a24801c0a",
+      "right": "r00010-sa0a450a0c06be6fc",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian demonstrative and following noun require separation."
     }
   ]
 }

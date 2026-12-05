@@ -4,11 +4,11 @@
   "item": "amal-fzylt-taqyb",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "e91168562dc3ecbf0bf071448b65386bded0a96d83eb7fdf463bcf64fe08c643",
-  "layout_sha256": "9f0ab0189f802d3e0578bb13286aaad76e78b91033853efcce902a79c7f7d705",
-  "result_item_sha256": "cbbfcd18a05b9201a0f5bd2c50e3c5453221f81d770d58345863d4dea54ac8d4",
-  "result_record_sha256": "0ae1859c98d7172af416846fd1e117ce28a5133dbef40ded8ad838c52c88849a",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "ebb12bd61dd479d9cafe95ac1ce633dcfccc75faaa7b82e4caf4f9001b4aeda3",
+  "layout_sha256": "ab0b32645aedbf573e910ca7098c76ee1bd13ed13499b0b63c320c1810391403",
+  "result_item_sha256": "253a6db36b88c082adcba920db8cd37f043c664d03d37f34886b85e5859f67b2",
+  "result_record_sha256": "b64c5814f89a30c4c84bdce94bc1502d7a06ac736e91df4ae862d4d30abb12a1",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "0f4479422daf4b7cc0fb73586270cfba64d4d1f9031ebe222122551bd9725164",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "48410f583af5ec935c8efd417d0fa64887ded7467dea83beb91f53913fec6dad",
+    "preview_sha256": "243fe39e8c2153a8a07444176081225aaffc62bbea4c7e4f30df4ceba9f70b7e",
     "sources": [
       {
         "row": "r00001",
@@ -49,29 +49,29 @@
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The opening completes the attributed discussion, but practical recommendations remain embedded in note m690d48deaeb308ec25fb618d."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The practical recommendations are grouped and separated from the attributed account and scholarly commentary."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The opening direction is separated and the interrupted report joined, but m690d48deaeb308ec25fb618d/fa still contains practical recommendations within the attributed note. Preserve source attribution and links."
+    "decision": "accept",
+    "note": "The attributed discussion and practical recommendations are distinguished and the source-run continuation is grouped; available historical IDs remain mapped."
   },
   "spacing_review": [
     {
-      "row": "m690d48deaeb308ec25fb618d",
+      "row": "m82e472c71e5caefea1737a5c",
       "language": "fa",
-      "target_start": 132,
+      "target_start": 3,
       "value": " ",
-      "left": "r00003-s1b27bb8c75bc48e1",
-      "right": "r00004-saabe6c8229b130ea",
+      "left": "r00003-s6420def4a19c7ce8",
+      "right": "r00004-sa4413dedbc8ace49",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
       "decision": "accept",
-      "note": "A space separates the connective from the following Persian phrase."
+      "note": "The Persian conjunction is separated from the following comparative phrase."
     }
   ]
 }

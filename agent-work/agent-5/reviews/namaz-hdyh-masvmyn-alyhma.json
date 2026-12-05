@@ -4,11 +4,11 @@
   "item": "namaz-hdyh-masvmyn-alyhma",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "e10c71636b0bd30cd10eb77f2bda57939eae02f59d7fa00e298a86bc34799d2a",
-  "layout_sha256": "cb5fe1fb056b7bd73fb8a47fd1d9fcbc07b1a589f88291d35d515143616f63ee",
-  "result_item_sha256": "7fb8bef339d097fad2a8886b2710530794066f330462921a26c57a01888dbeb9",
-  "result_record_sha256": "3527b6ea6dd819a64d61303db38c556ae40516fdb9d6af0cd28c2a1ee912a113",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "1f6efb5af3a34c04c04e62b82a69fba23fa446ba92c0679af136b14496ac197b",
+  "layout_sha256": "86b05ad71f0c876d6a79ad20ef3e45b4a9d23b3e631c5b3baaf826598488a126",
+  "result_item_sha256": "11b88e1d950131ddad0b9e808b1be86cbb3b7a7b529737d542e0344bce487836",
+  "result_record_sha256": "1873a052c944807ae68c87299a789726fac0d1423761ab331963bf962d0d6e8e",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "8f62197437553d68cd8b0f0f94368a58046f8cb379be2f556ca6bb1ef9550f71",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "36316c62dcc503f06ecc6b589b5b47f8d86b1466a7d4a7311d56265abea280e7",
+    "preview_sha256": "987d14417b1fac659efdc4ac23da96c3c7f5f19a03e508821355fa9f0b1f4ce1",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The instruction now continues through r00002, but its opening attributed report remains mixed with the procedure in m266fd624fe4e1d54440c5636."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and joined prayer instruction are distinct."
       },
       {
         "row": "r00002",
@@ -58,20 +58,20 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The joined practice is coherent but the initial attribution in m266fd624fe4e1d54440c5636/fa remains part of the instruction. Separate the report only with link-safe handling; preserve the source omission and do not invent text. Available historical IDs and fields were checked."
+    "decision": "accept",
+    "note": "The attribution is separated, the procedure remains joined, and the absent translation is not invented."
   },
   "spacing_review": [
     {
-      "row": "m266fd624fe4e1d54440c5636",
+      "row": "m78c5d9ea21ffddc9a861c04c",
       "language": "fa",
-      "target_start": 384,
+      "target_start": 340,
       "value": " ",
-      "left": "r00001",
+      "left": "r00001-sbb7988ec44f61408",
       "right": "r00002",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
       "decision": "accept",
-      "note": "The verb and following preposition are separate Persian words; U+0020 is justified."
+      "note": "The Persian verb and following phrase require separation."
     }
   ]
 }

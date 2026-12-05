@@ -4,11 +4,11 @@
   "item": "amal-aamal-nv-ayd",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "c2bbf7983740b1c787d47028b87f6d26e9fe51ac36d59db1b2467df6cc2445e3",
-  "layout_sha256": "8c5bfb89b368f05aeb2051f36c45214ba9fcfcbdf06d172691ae9e53234efc42",
-  "result_item_sha256": "302e76364ab36fea4a45ed279a70fa5a5fb58d816ae8905d3ccd415922ce9582",
-  "result_record_sha256": "345b162db72113f3ccd77d866189ccbfbf3f62ae633c28774052f63c6b5588ee",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "9351118b9eef8bd9e92a23488e52394277a2261cb02e635712fc3bbcfe1ee10b",
+  "layout_sha256": "c685287d263b9e60564e9220876df4ead7dca03613c4d75d67e0bcc399c70a8f",
+  "result_item_sha256": "5076c7c3d86ec9ec6e81597b5a32e28f9e5e9bd566b2d8292e6c9c247806b2de",
+  "result_record_sha256": "02cb06a94e8b572f36c2eaebfe35afb9ad2360b6b9f5e256ea45450dc7dfcb46",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "23ebfad4762c988f32b3aea6198a7c90e8947638035c8a669f28a50435131251",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "19d7d228bbb8aa736a00bfb391e4c2bf0ccdd3a8354ca4ce6c953210b8b25fb6",
+    "preview_sha256": "df8caab2e46ffa7551841cfcd8a1e2d9d8fdf0ac8870f8e6ff984b801e58ae7e",
     "sources": [
       {
         "row": "r00001",
@@ -30,7 +30,7 @@
         "language": "fa",
         "split": "revise",
         "kind": "revise",
-        "note": "The opening completes the first practice, but the third practice still mixes instruction with an attributed health claim."
+        "note": "The benefit is separated but its conditional attributed report begins inside the third-practice instruction; separate the attribution and condition while retaining source wording."
       },
       {
         "row": "r00003",
@@ -79,7 +79,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The interrupted first practice and paired verse are joined, the fifth practice is separated from its claim, and four verse renderings are paired. The third practice still mixes instruction and reported health benefit; the prior LF removal remains escalated, and source omissions must not be invented."
+    "note": "The health-benefit result is now a note but its attributed conditional lead-in remains within the third-practice instruction. Preserve the escalated historical LF and earlier versions; do not invent source omissions."
   },
   "spacing_review": [
     {

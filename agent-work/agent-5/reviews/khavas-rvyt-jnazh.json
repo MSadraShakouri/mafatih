@@ -4,11 +4,11 @@
   "item": "khavas-rvyt-jnazh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "8cd3fa2f448c58d3775b91a8438cb59951aaa43ce482d125b4058eb1d592f97f",
-  "layout_sha256": "7c8d77469d3500260810b95cd30f9ea38ed2a2aa9a2de30bc4a070ecb8addc66",
-  "result_item_sha256": "ddd1b5ed0ce7d4f43ec3b6d544acfb8e2977aa3f6e4dd455dbac1be324ac7f0d",
-  "result_record_sha256": "f0c392843850466638820abe6e409f5e7e6d5e73e2f72cb53c1980ae675803c7",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "5503b6c5ee79981117dc9f4563e046e51adcd3333acf07d1dc1ea3f1155c968c",
+  "layout_sha256": "bdc864216814441733cd24c666b55d1c6300742adb04053d85cdc266a4cae553",
+  "result_item_sha256": "64fcc6de1aa071fc2d8884452a44d6e697f793ceb5aa0bbc6c60635b0dc85902",
+  "result_record_sha256": "8b9c4f6747d86e8a04c15f20a2a7c4ca5e9040929c3dde0a3421af413ec1c499",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,42 +16,42 @@
     "item_sha256": "5a189e25664823fdad1c4c6a0dac7eb6af823df059cb958d58703705e9dadba6",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "9a8d8e9d095ea5941aff054773f9b76a86a3ad915a6afcea00459d6dcdebb1fe",
+    "preview_sha256": "4ac43dce2a74414855a6a935ee722113c4104c6a309959647c2c22a9a7d2c5b4",
     "sources": [
       {
         "row": "r00001",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The Persian source moved from Arabic contains an attribution and the beginning of a conditional report continued in r00002/03; distinguish report from instruction. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and joined condition/direction are distinct."
       },
       {
         "row": "r00002",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian direction completes r00001’s lead-in and the prayer is paired; the conditional report outcome occurs in r00003. Reviewed ar source."
+        "note": "The lead-in is grouped before the paired prayer; the reported outcome remains after it in source order."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian direction completes r00001’s lead-in and the prayer is paired; the conditional report outcome occurs in r00003. Reviewed fa source."
+        "note": "The direction precedes the paired prayer and outcome follows in source order."
       },
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The moved Persian note completes the earlier report. The following attributed narration and practical instruction should have distinguishable roles; its prayer is paired. Reviewed ar source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The conditional outcome remains after the prayer; the later attribution and practical direction are distinct."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The moved Persian note completes the earlier report. The following attributed narration and practical instruction should have distinguishable roles; its prayer is paired. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The conditional outcome remains after the prayer; the later attribution and practical direction are distinct."
       },
       {
         "row": "r00004",
@@ -87,7 +87,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The r00005/06 report is grouped, but r00001/02/03 remains a conditional report interrupted around a paired prayer; source attribution and practical directions in r00001 and r00003 remain mixed. Preserve the source reports, prayer order, source differences and links."
+    "note": "Attribution, directions and prayer are distinguished; the conditional outcome appropriately follows the intervening recitation. The historical r00004/ar variant remains a separate version-aware hold."
   },
   "spacing_review": [
     {
@@ -100,6 +100,17 @@
       "reason": "Complete the attributed report without endorsing its claim.",
       "decision": "accept",
       "note": "The Persian pronoun and following verb are separate words."
+    },
+    {
+      "row": "mab0840b5031365c0b700c112",
+      "language": "fa",
+      "target_start": 16,
+      "value": " ",
+      "left": "r00001-s7a12654b8ec03874",
+      "right": "r00002-sb9f57278a5910780",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian verb and demonstrative are separate words."
     }
   ]
 }

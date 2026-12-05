@@ -4,11 +4,11 @@
   "item": "dua-mashlul",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
   "plan_sha256": "ef39312176aced8dcc7229587e5be3be15bfc06854eed32da238ddd2d3f219e5",
-  "layout_sha256": "b1f81b9eb0ad81959a3e9acc451c0dc1ef19fd3e146eb15f8c6feb589b3fc1c0",
-  "result_item_sha256": "f05a85a7312eb451c81ea29f5d78aecedbc64c38910a00e1deb446d405dca6eb",
-  "result_record_sha256": "3e841b99257094476d0f6cd12f9a85c31a170b9681dde7b4e8934eac1b45d5f2",
+  "layout_sha256": "e94b43658bf4ff31c9b232e021e516023856b39eec604e8b19261757b2e20361",
+  "result_item_sha256": "7bc76f4118939428288ccf87f333edd29573f5029109f7761b4de2626ccfedd9",
+  "result_record_sha256": "b3a52b03c3a0995da37d21c8bf724cffc088d986bb67457d117b666d71008df8",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -294,30 +294,30 @@
       {
         "row": "r00022",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Persian for the Arabic مُبِيدُ and the next row’s وَدُودُ occurs here, while مُعِيدُ has no visible Persian equivalent. Group r00022/23 to align available phrases and preserve the source omission."
+        "note": "The invocations and their available rendering are grouped; the source omission remains without invented text."
       },
       {
         "row": "r00022",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Persian for the Arabic مُبِيدُ and the next row’s وَدُودُ occurs here, while مُعِيدُ has no visible Persian equivalent. Group r00022/23 to align available phrases and preserve the source omission."
+        "note": "The invocations and their available rendering are grouped; the source omission remains without invented text."
       },
       {
         "row": "r00023",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian for Arabic وَدُودُ is in r00022; group these invocations while preserving the missing مُعِيدُ rendering."
+        "note": "The invocations and their available rendering are grouped; the source omission remains without invented text."
       },
       {
         "row": "r00023",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian for Arabic وَدُودُ is in r00022; group these invocations while preserving the missing مُعِيدُ rendering."
+        "note": "The invocations and their available rendering are grouped; the source omission remains without invented text."
       },
       {
         "row": "r00024",
@@ -3308,7 +3308,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Two continuations are paired and grouped and the final instruction and report are distinguished. r00022/23 still misalign the rendering and have an apparent missing rendering; retain r00073 and r00217 source discrepancies, without invented translation. Seven historical LF decisions remain escalated. Earlier same-ID versions in r00070/ar, r00088/ar, r00098/ar, r00108/ar, r00134/ar+fa, r00192/ar+fa, r00209/ar+fa and r00225/ar require version-specific offset adjudication."
+    "note": "The r00022/23 invocations are grouped. Keep source discrepancies and seven escalated historical LF decisions, and retain the earlier same-ID historical variants as version-aware holds."
   },
   "spacing_review": [
     {
@@ -3354,6 +3354,28 @@
       "reason": "Complete the interrupted source passage, preserve both language witnesses and historical links; each proposed separator needs independent review.",
       "decision": "accept",
       "note": "The Persian vocative and following clause are separate."
+    },
+    {
+      "row": "m63a5199fffbd703b370f95d7",
+      "language": "ar",
+      "target_start": 24,
+      "value": " ",
+      "left": "r00022",
+      "right": "r00023",
+      "reason": "Group corresponding invocations across the frozen row boundary while preserving the missing Persian rendering.",
+      "decision": "accept",
+      "note": "The Arabic invocations are separate phrases."
+    },
+    {
+      "row": "m63a5199fffbd703b370f95d7",
+      "language": "fa",
+      "target_start": 38,
+      "value": " ",
+      "left": "r00022",
+      "right": "r00023",
+      "reason": "Group corresponding invocations across the frozen row boundary while preserving the missing Persian rendering.",
+      "decision": "accept",
+      "note": "The Persian invocations are separate phrases."
     }
   ]
 }

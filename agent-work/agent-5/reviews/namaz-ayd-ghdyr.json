@@ -4,11 +4,11 @@
   "item": "namaz-ayd-ghdyr",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "7e19f020cd1b67447105a338e9651bfe0a61a3b901038e4bbe3415ec51d3ca77",
-  "layout_sha256": "9ffe59f024aa7ebc6f89aa2f3937b0427d149c24bf8771c57b03dcb18e152bb6",
-  "result_item_sha256": "938efa537b30825d39382663ce956937d533b90deefa9b8d7aa2155c846ad8ea",
-  "result_record_sha256": "45c64eb85767512a9ca1acf51289a10fb2ac9fc03eb09ad2daea827d2ec3e318",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "5b561a592cce578c3e5d0a1ffc02594007cbae50d2aef4410ab4c85e5fdcdd58",
+  "layout_sha256": "69c3e9f42f78bf26f9cb115e935be7027893c7ae783c490514eaba79b2c2f474",
+  "result_item_sha256": "2c86e19ac1cd29bd36026cc9fe1e884504a496625a5d1065315fc27ef2d9e60a",
+  "result_record_sha256": "51a7c8e1e52379e031cd9b1a877f5f50500e1a3a0e52a647a207000b7d6fb83f",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "450835d5010b0ce5a31480297b0df72d1f2f50584d74389ab8a3588cbdda4f57",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "f0910c34e757cfa325d5de3f9cc1dfd8fa30c76365ca0d7a59b8cdd51545f8ba",
+    "preview_sha256": "6a7b12c891387f89dc0f73508ba652a6875d2fae3ca717e4f6c8e333ceaeb869",
     "sources": [
       {
         "row": "r00001",
@@ -217,9 +217,9 @@
       {
         "row": "r00018",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The optional longer prayer recommendation is followed by a distinct ninth numbered practice and its greeting direction; split the transition if links can be preserved. This decision concerns the fa source."
+        "note": "The optional prayer recommendation, ninth heading and greeting instruction are separate."
       },
       {
         "row": "r00019",
@@ -317,7 +317,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The identified paired continuations, prose continuations, numbered directions and report boundaries are repaired. r00018/fa still combines an optional prayer recommendation with the ninth numbered practice. Earlier r00012/fa and r00016/ar versions need version-specific historical adjudication."
+    "note": "The ninth heading and direction are distinguished. The earlier LF and r00012/fa and r00016/ar same-ID variants remain separately escalated for historical adjudication."
   },
   "spacing_review": [
     {

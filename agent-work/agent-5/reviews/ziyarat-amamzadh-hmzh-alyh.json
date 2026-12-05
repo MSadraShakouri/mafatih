@@ -4,11 +4,11 @@
   "item": "ziyarat-amamzadh-hmzh-alyh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "fade9fd196c3570ca7064bb6275a5b0c97b4d975ceeb2573af86b2878eaae088",
-  "layout_sha256": "9bbe285dd1576de0827d213fb85a48d1ebf75bf924ef8415a7bd11da2b1eedff",
-  "result_item_sha256": "c5ad270a68368673af27bbf3550c751ec34395e22eb50055ddeb6edd72553767",
-  "result_record_sha256": "1ca654a163e42564a2b04cdf50c78f41df4cf6b7389bec70d2e34ecafe825dcf",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "460333a73734b28ede94a4f989cd5555cb29014413e1c38c246ff934d537e5c9",
+  "layout_sha256": "d96fdd1773695473bd2c3ef95a705a67019f4db61bec194a8bedd24a0d73aa59",
+  "result_item_sha256": "a39dd6ee43d64cfdc6534d2cae98fcdc6e39fc484d371d9af1f6acac3f371d93",
+  "result_record_sha256": "bcd320d995a3fd9e1282abc6108e0a361dc08b3fd10173983122bdedee3fc954",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "006463e41b5b7088645c86dbedc742dccabebb613a1db925ff50b23ae195cb63",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "1a41323cc026ec43b707729e6da319f9b3f8c0ff1ec063fc5262091ed6e1e8e5",
+    "preview_sha256": "bf2cd3a33b4264876dc1fe7240204bfc43b43f06da853d09d77742c9a24a0584",
     "sources": [
       {
         "row": "r00001",
@@ -28,29 +28,29 @@
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The historical account is joined, but visitation directions in m3cf282c8466f123175491312 and advice in r00002-s7912db66cde98eb8 remain mixed into note rows."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The reported history, attributed visitor direction, compiler note and later visit recommendations are distinguished."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The interrupted report is joined; separate visitation directions and recommendations from historical notes using supported link-preserving operations. Retain the quotation and attribution. Available historical IDs and fields were checked."
+    "decision": "accept",
+    "note": "The reported history and practical recommendations are distinguished without altering their attribution or the existing quotation."
   },
   "spacing_review": [
     {
-      "row": "m3cf282c8466f123175491312",
+      "row": "m88acbb3cf5909bb681301f8a",
       "language": "fa",
       "target_start": 52,
       "value": " ",
       "left": "r00001",
-      "right": "r00002-s16b235f3fb54b1a5",
+      "right": "r00002-sd9cbf97dd7d07ba8",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
       "decision": "accept",
-      "note": "The Persian conjunction and following name require a space at the report continuation."
+      "note": "The Persian conjunction and following name require separation."
     }
   ]
 }

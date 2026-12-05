@@ -4,11 +4,11 @@
   "item": "amal-aamal-rvyt-hlal",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
   "plan_sha256": "7d366e5c40096bff8a6adae6489cbcb053b268f4b45b2fb86d30c832bfb1ec77",
-  "layout_sha256": "aba54feca95b6193f95379b64be695e971d09093116ec4677c7be31c5aa4b44e",
-  "result_item_sha256": "e2d49e6a2c43b00fd3b3bec9e7fcf00fac33bf526142ef64a2218660c0971832",
-  "result_record_sha256": "ec4bbf6ba5f876025b296b95f62a44b66b9b75a606c8241b48602515d06255a0",
+  "layout_sha256": "77cea4a6f28b042608eca6e86256f5a974a32fca93e33d1b843df61ee50cecbc",
+  "result_item_sha256": "4ca481ce4f7d8e4cd38c3d5b0a336819881a62431f97803dbf4b8b35bb0c42e8",
+  "result_record_sha256": "078e3ee69cbcd123e727e18746e54df5e06c3dee2102d5696e36bde7de0e2fec",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -35,30 +35,30 @@
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The prayer and rendering are now paired, but both fields continue into r00004."
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The rendering is now paired as recitation but continues into r00004."
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The opening completes r00003; use a link-preserving bilingual join."
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The opening completes the preceding Persian prayer; use a link-preserving join."
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
       },
       {
         "row": "r00005",
@@ -120,7 +120,31 @@
     ]
   },
   "layout": {
-    "decision": "revise",
-    "note": "The label, pairings and prayer roles are corrected. The Arabic and Persian prayer still continues across r00003/04; use a guarded link-safe join and independently assess its proposed spaces, preserving the r00007 source asymmetry."
-  }
+    "decision": "accept",
+    "note": "The paired prayer and continuation are grouped; the remaining r00007 source asymmetry remains intact."
+  },
+  "spacing_review": [
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "ar",
+      "target_start": 169,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary",
+      "decision": "accept",
+      "note": "The Arabic conjunction is separate from the preceding verb."
+    },
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "fa",
+      "target_start": 143,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary",
+      "decision": "accept",
+      "note": "The Persian conjunction is separate from the preceding verb."
+    }
+  ]
 }

@@ -4,11 +4,11 @@
   "item": "item-asharh-6",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "c9fa191acade1f72ab36e05f39ea931d4cb9cb5d",
-  "plan_sha256": "c0aacc900e29398de04c32e686ec318719a51208bb5d654cb0baeada5d106129",
-  "layout_sha256": "9ce2bc1f17b52b44029d602d76954e910fb3560c666bafe6ddd092add8185a6b",
-  "result_item_sha256": "7ad4319902ef09150bf06f2667e6903b36e34590db890028cbff33d6d73dcc87",
-  "result_record_sha256": "a556179f471abdf0112b01409d1a18da79a433975cea0e01745ba88294f36bd8",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "5b8ee8992c680f78d8733eb2396e2a49b2d4cdc8a1359e632a6b49e9d584d6fc",
+  "layout_sha256": "f0e8307440195a0fbbc87cd92965dafb2c1fc8977f77b995abea956c6a511ef6",
+  "result_item_sha256": "075d29de6efb5e456f5cefd851cada069a5ec77036320d0ae15dcfe81573efd5",
+  "result_record_sha256": "1723b4a2d2697c5d8f6e1607ee94cd00aa59feb5e20256e21605a820ca7b1403",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "1770c16687fb1297e463befa6304956e8b2b88f8937245a36bd131bf1413862a",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "9d1cf09b47e16c8862994830b3114963afd9f6c6fe2dde6e9cbcfd44a8ab1626",
+    "preview_sha256": "eca41b196bb2865efee72e678927b73e652c8431078e502f3f6c04b7493c5b59",
     "sources": [
       {
         "row": "r00001",
@@ -70,9 +70,9 @@
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The Persian includes a narrative introducing formula before the quoted verse. Its Arabic counterpart is separated into a note, but the Persian formula remains inside the quotation row; separate the introductory formula and pair with the note, leaving the verse in quotation."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The two introductory formulae now pair as a note and the verse is a separate paired quotation."
       },
       {
         "row": "r00006",
@@ -181,7 +181,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The basmala and interrupted sixth heading are correctly grouped across source rows. Withdraw the earlier request to subdivide the paired r00002 praise and blessing, which is a coherent continuous introduction; length alone is not a reason to split. The r00005/fa introductory formula remains mixed into the quotation rather than paired with the Arabic note; preserve published identities and request supported handling. The same r00002 child ID has historical versions with different content and remains a version-aware link issue, not an ordinary alias."
+    "note": "The introductory formula and quotation are now appropriately paired and distinct. The reused r00002 child ID remains a separate version-aware historical-link hold; do not install an ordinary alias."
   },
   "spacing_review": [
     {

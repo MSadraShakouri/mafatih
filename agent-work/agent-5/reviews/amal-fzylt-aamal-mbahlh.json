@@ -4,11 +4,11 @@
   "item": "amal-fzylt-aamal-mbahlh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "818d410ee8dde8461577fc52dcbe5604eab5a4cb5f3f57afadd1724fdf6d7cda",
-  "layout_sha256": "9d725a9625293b24e04b7c8d26af174b9240620026b9262a67c665630b2c459f",
-  "result_item_sha256": "4083fa36302eef3c494cb35979930fc460dfd924822cb3d663593cfba52cca3f",
-  "result_record_sha256": "a47a62195bfaa6ee7f493e6c23ee59f1d8f10a7699168064a1b60c74fe22ab93",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "f188cd253776f35021c512df34c917e12794563fd2772cbe15cd3ff5d828acd4",
+  "layout_sha256": "203ab7df3f717e002b45cbdb5a338db8dbd5fcc85d8027e270756ce2b945c3a6",
+  "result_item_sha256": "f0886a26431c5fcdd256511cd850f1bccd9fb328e20ef7087ff4faba7bcbc76c",
+  "result_record_sha256": "f8143a31a5a3f20be2c7ea310ef0a7830c7aea1cad32b2a6c7e035ab824ef118",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,28 +16,28 @@
     "item_sha256": "6786acaf986de3fc3528ce3163e3d40030c77bb12b66c1f79d55e809db00d538",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "f9cf23d036ae858467ca2c89be637e5c664d50ada34c48e99230b95bc91e8f11",
+    "preview_sha256": "d35a72835a3f592d42c289a3701e00176eb9d8ef3ba3c9121eefedafb0f39b5b",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The dated heading, historical report and first numbered practices are separated, but the third instruction still continues into r00002/03."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The third practice is grouped across the source rows; the fourth heading and attribution remain distinct."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The third practice continues from r00001 into r00003 and remains interrupted."
+        "note": "The third practice is grouped across the source rows; the fourth heading and attribution remain distinct."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The opening completes the interrupted preceding direction; the fourth practice and its attribution remain separate."
+        "note": "The third practice is grouped across the source rows; the fourth heading and attribution remain distinct."
       },
       {
         "row": "r00004",
@@ -49,30 +49,30 @@
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The final Persian prayer phrase continues into r00006, whereas the Arabic next row starts a new petition. Group the Persian continuation and retain the apparent missing Arabic completion as a source discrepancy, not newly translated text. Assessment includes the ar source and actual output."
+        "note": "The Persian completion is grouped into the preceding prayer and the source gap is retained without inventing Arabic."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The final Persian prayer phrase continues into r00006, whereas the Arabic next row starts a new petition. Group the Persian continuation and retain the apparent missing Arabic completion as a source discrepancy, not newly translated text. Assessment includes the fa source and actual output."
+        "note": "The Persian completion is grouped into the preceding prayer and the source gap is retained without inventing Arabic."
       },
       {
         "row": "r00006",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The initial Persian word completes r00005’s final petition while this row’s Arabic starts the next petition. Align the continuation with its proper passage; retain the source gap without invention. Assessment includes the ar source and actual output."
+        "note": "The Persian completion is grouped into the preceding prayer and the source gap is retained without inventing Arabic."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The initial Persian word completes r00005’s final petition while this row’s Arabic starts the next petition. Align the continuation with its proper passage; retain the source gap without invention. Assessment includes the fa source and actual output."
+        "note": "The Persian completion is grouped into the preceding prayer and the source gap is retained without inventing Arabic."
       },
       {
         "row": "r00007",
@@ -217,9 +217,9 @@
       {
         "row": "r00017",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The numbered heading is separate, but attribution and several practical recommendations remain in the instruction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The practical direction, prayer identification and recommendation are separated."
       },
       {
         "row": "r00018",
@@ -250,7 +250,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The numbered headings and dated report have been separated and the paired continuations r00008/09/10, r00011/12 and r00013–16 are grouped. The third practice remains interrupted across r00001/02/03, r00005/06 still has the Persian continuation and apparent missing Arabic completion, and r00017 still mixes attribution with practical steps. Preserve the source discrepancy and three escalated historical LF decisions; do not invent text or migrate historical variants."
+    "note": "The third practice is grouped, the Persian completion is attached without inventing the missing Arabic, and the fifth practice roles are separated. Three historical LF decisions and earlier source variants remain separately escalated."
   },
   "spacing_review": [
     {
@@ -384,6 +384,39 @@
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
       "decision": "accept",
       "note": "The Persian clauses and conjunction require a space."
+    },
+    {
+      "row": "m3f2073f751a8d1b255aca377",
+      "language": "fa",
+      "target_start": 60,
+      "value": " ",
+      "left": "r00001-s4f0b7bb553c738b7",
+      "right": "r00002",
+      "reason": "Complete the third-practice direction across the frozen source boundary.",
+      "decision": "accept",
+      "note": "The Persian holiday name and following modifier are separate."
+    },
+    {
+      "row": "m3f2073f751a8d1b255aca377",
+      "language": "fa",
+      "target_start": 141,
+      "value": " ",
+      "left": "mc85efe245dcceaa12f9fa24d",
+      "right": "r00003-s52db83f438bf9f52",
+      "reason": "Complete the third-practice direction across the frozen source boundary.",
+      "decision": "accept",
+      "note": "The Persian quoted clause and following verb are separate."
+    },
+    {
+      "row": "mdf6dc0afac185e59bdb2f7df",
+      "language": "fa",
+      "target_start": 636,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006-sc8713b856459e0a7",
+      "reason": "Complete the Persian petition across the source boundary while preserving the incomplete Arabic witness and source attribution.",
+      "decision": "accept",
+      "note": "The Persian governing noun and following noun require separation."
     }
   ]
 }

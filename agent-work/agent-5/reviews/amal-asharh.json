@@ -4,11 +4,11 @@
   "item": "amal-asharh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "b5fa4b364d7f6adad427dbc31ab77d73faad52ac4598c27a61d6b503f165b8df",
-  "layout_sha256": "f19a0e08084b750eb4d3965e7a4f6477d6a199dee7d6c9d1911ec9fda6101755",
-  "result_item_sha256": "91286c8bad717dc4e6f9e4128df9060418ab6fb33aef20d830c6c2eb76eee0e8",
-  "result_record_sha256": "c9655fbaa1085bf0dad634057d8a0a9d1a53e7e6e5ced9456d6032fadaaf3016",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "8a9ae1768db72847f9775341ce1c65fe6d42b6241f4a449c1abce8a2760aa6b0",
+  "layout_sha256": "4b91b9fe115ce9d33457b723335b41c0dbd859d1b0ba349f0934b6835487871a",
+  "result_item_sha256": "cd90a96f04bf2da2283a2c98468b7823f9fbb1ec972f3c32d7f0dc1e0a035c20",
+  "result_record_sha256": "6a4b24ec27163d6f9e813ffa5a31b9ff2097ee20278bc39c715253bde606b628",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "419562db817461fc41d6266638ca062baa56f25647fdfa036c4a6199525dc155",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "9924012812b05a281c727744233d3e8c6aeb50ccc582ee46e9909853e0436130",
+    "preview_sha256": "3484c4f1999fe227d6eae6d4941d23ef9ce20c6bcca6579bcfce316199bd4fa8",
     "sources": [
       {
         "row": "r00001",
@@ -56,16 +56,16 @@
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "This Persian instruction continues into the prefix moved out of r00005/ar; retain the source and inspect a link-safe continuation."
+        "note": "The instruction is joined to its continuation moved from the next Arabic source."
       },
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "The Persian prefix moved from this source completes r00004/fa; the separate Arabic quotation remains paired."
+        "note": "The Persian prefix completes the prior instruction and is joined; the Arabic quotation stays paired."
       },
       {
         "row": "r00005",
@@ -146,8 +146,8 @@
     ]
   },
   "layout": {
-    "decision": "revise",
-    "note": "The identified Persian renderings are now paired as recitation, and r00008/09 is joined. r00004/fa still continues into the Persian prefix moved from r00005/ar; handle the continuation without inventing text or orphaning links."
+    "decision": "accept",
+    "note": "The cross-source Persian direction is joined and the supplied Arabic quotation and renderings remain in their respective slots."
   },
   "spacing_review": [
     {
@@ -171,6 +171,17 @@
       "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
       "decision": "accept",
       "note": "The Persian adjective and noun are separate words."
+    },
+    {
+      "row": "m6e0edf9f7634811b3d87edad",
+      "language": "fa",
+      "target_start": 97,
+      "value": " ",
+      "left": "r00004",
+      "right": "r00005-s1461543daf3ad696",
+      "reason": "Instruction continuation across source row boundary; separate words at boundary",
+      "decision": "accept",
+      "note": "The Persian noun and following verb require separation."
     }
   ]
 }

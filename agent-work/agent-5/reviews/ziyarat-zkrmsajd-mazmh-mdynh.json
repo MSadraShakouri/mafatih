@@ -4,11 +4,11 @@
   "item": "ziyarat-zkrmsajd-mazmh-mdynh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "094d3ceb1588dad714b22e83d10af30840c19330813b1e8a4e779f55f074fb62",
-  "layout_sha256": "7a5886597896aacbbaa4123bbfd330b10a94bedb29e4219583d8f5419eab2dcb",
-  "result_item_sha256": "2521afd173907eef106734fe7880014cf587c1477f89d3b63f35af9c537da5a8",
-  "result_record_sha256": "df04beb4abd6a3bd0054319930d2f9467ca78219e93b92f1209f6e1db779db1c",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "eb906f4680d60f997a1abbfdf65bf3d10abce2cbe63425015fe7605d318f0cbc",
+  "layout_sha256": "f414b6e5bbbac01007d93e16124a95cbbb5adcd94aa5fc68ce858c85a3079dc7",
+  "result_item_sha256": "0576ac8f7eba69e70bf9e4ba8c36474b13bd7f05494a83bae6e7ba38edd25a7a",
+  "result_record_sha256": "358ca4065f9dbf7173a5634d6d042072826161940377d96f8b17ae7dcd05e7cc",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "54dc6f23b27e9019e9fffefa9ad818b8e59a315d58144e4907150d95e7db962a",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "5371a4d911f98f2299908b402e91596b342b396d7d5a58fcdad527ec4ff6fdcc",
+    "preview_sha256": "2be7fbef2664359dd23f68e769bfd0371eadbfd0e2752e1fbc12ef7759c9c640",
     "sources": [
       {
         "row": "r00001",
@@ -28,9 +28,9 @@
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The practical directions include a cross-reference and an inline Arabic invocation; distinguish instruction from authorial explanation without inventing the full prayer. Reviewed fa source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The visitor direction and cross-reference are distinguished; the inline invocation is preserved without inventing the omitted long prayer."
       },
       {
         "row": "r00003",
@@ -72,7 +72,7 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The two prayer sections are paired. The cross-reference remains mixed into r00002/fa visitor directions, and the deliberately omitted long prayer must not be invented. Preserve source claims and links."
+    "decision": "accept",
+    "note": "The visitor directions and compiler cross-reference are separated; the omitted long prayer is not invented."
   }
 }

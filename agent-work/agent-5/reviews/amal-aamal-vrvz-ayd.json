@@ -4,11 +4,11 @@
   "item": "amal-aamal-vrvz-ayd",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
-  "plan_sha256": "9f813d907e65950822fe7543a8cdfc38273bc5f15f06232cce85b216f349e31b",
-  "layout_sha256": "25354770c614b57abff44d0d380ed4b5499d1259ec60d678e77d98293afaa884",
-  "result_item_sha256": "9f69e66f54ca86a3e7dacc2f5d1e1f82dba4ef8f31ac5d25d3086b0e146ff9a9",
-  "result_record_sha256": "1f2b7831d049589243adc1cae548707baf4b67ca5bd805f2965fe6f4af4a2008",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "955a039626efef79bf14c778bb7039883ae9fb5afd10d63cb920947ea351c92f",
+  "layout_sha256": "79ae51450956fd77f51e2c8890c6d9aa74296dbb333fd7e7b1a33486ebc427c1",
+  "result_item_sha256": "85c3106ee19537705683e3dd355b637eb8d3fd249a526132936b2c3a23cb06f5",
+  "result_record_sha256": "49110351b92db87d2948ca047a7f339380fca3193e17f242c1e9884d4c3116aa",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "bedd9a930c2978ad626f1f53313c4e32c1064187bd74a319ad741ca2ce4a66d9",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "92778cbd3b4187db70fa01889a04834d51c4319cdd4ece6fd6009732caed3f47",
+    "preview_sha256": "7ed0cb7768a0ade7e90a0074c9c3696ea7f2d4749b9a26adf225054635159d7b",
     "sources": [
       {
         "row": "r00001",
@@ -49,23 +49,23 @@
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The report continuation is grouped, but the introductory explanatory statement and the first practice’s attributed benefits remain mixed with heading/instruction roles."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first practice is instruction and the attributed reported benefit is a separate note."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The third practice continues into r00007, but the instruction still includes explanatory attribution and cross-reference."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The practical direction and the attributed visitation reference are distinct."
       },
       {
         "row": "r00007",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The continuation is grouped, but the explanatory cross-reference remains mixed into the practical instruction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continuation is grouped with the attributed reference, separate from the instruction."
       },
       {
         "row": "r00008",
@@ -79,8 +79,8 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The three interrupted passages are grouped. Remaining role corrections concern r00005 explanatory material and reported benefits, and m96fa9d1b62c7a4503d3638d2/fa explanatory attribution within instruction; preserve claims and published IDs."
+    "decision": "accept",
+    "note": "The first practice and reported benefit, third practice direction and attributed visitation reference are distinguished; earlier interrupted reports remain grouped. Claims remain attributed."
   },
   "spacing_review": [
     {
@@ -106,15 +106,15 @@
       "note": "The place name and the following preposition are separate words."
     },
     {
-      "row": "m96fa9d1b62c7a4503d3638d2",
+      "row": "ma97bf6b945a1d83b8fdcde27",
       "language": "fa",
-      "target_start": 282,
+      "target_start": 160,
       "value": " ",
-      "left": "r00006-s34abe30a2fd8c1a9",
+      "left": "r00006-s52a7ed88760430c0",
       "right": "r00007",
       "reason": "Complete the interrupted practice and source cross-reference.",
       "decision": "accept",
-      "note": "The Persian noun and its modifier are separate words."
+      "note": "The Persian governing noun and modifier require a space."
     }
   ]
 }
