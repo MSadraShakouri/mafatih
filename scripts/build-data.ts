@@ -5,6 +5,7 @@ import { claim, documentTitle, itemTitle, linksForItem, loadCorpus, text, valida
 import { normalizeSearch } from '../src/normalize.js';
 import { compileRowVersionFindings, rowVersion } from '../src/row-version-safety.js';
 import { compileHistoricalVariantGuards } from '../src/historical-variant-guards.js';
+import { compileParallelDirections } from '../src/parallel-directions.js';
 import type { SearchIndex, SearchRecord } from '../src/search.js';
 import type { NavNode } from '../src/schema.js';
 
@@ -35,6 +36,8 @@ export function buildData(options: BuildDataOptions = {}): void {
   const guardPath=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../agent-work/agent-4/proposals/historical-variant-guards.json');
   const historicalGuards=JSON.parse(fs.readFileSync(guardPath,'utf8')) as unknown;
   const versionLinks=compileHistoricalVariantGuards(c,historicalGuards,compileRowVersionFindings(c,findings));
+  const variantsPath=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../agent-work/agent-4/proposals/parallel-directions.json');
+  const parallelDirections=compileParallelDirections(c,JSON.parse(fs.readFileSync(variantsPath,'utf8')) as unknown);
   const out=path.resolve('generated/web-data');
   if(!options.write){fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});}
   const writeText=options.write ?? ((rel:string,content:string)=>{const target=path.join(out,rel);fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,content,'utf8');});
@@ -44,6 +47,8 @@ export function buildData(options: BuildDataOptions = {}): void {
   for(const id of c.nav.default_order){
     const item=c.items.get(id)!;const title=itemTitle(c,id);const tags=item.tags.map(x=>text(c,x));
     const currentVersions=new Map(item.rows.map(row=>[row.id,rowVersion(id,row)]));
+    const variants=parallelDirections.get(id);
+    const followedByVariant=(rowId:string,nextId:string):boolean => variants?.get(rowId)?.position===1 && variants.get(rowId)?.group===variants.get(nextId)?.group;
     const links=linksForItem(c,id).map(l=>({document:l.document,kind:l.kind,coverage:c.english.get(l.document)!.coverage,reviewed:Boolean(l.review)}));
     // Source-page audio menus accidentally imported as Persian text remain in
     // canonical data/history but are not prayer rows or searchable content.
@@ -54,7 +59,8 @@ export function buildData(options: BuildDataOptions = {}): void {
       if(r.kind==='audio-reciter')return [];
       const following=item.rows[position+1];
       return [{id:r.id,version:currentVersions.get(r.id)!,ar:text(c,r.ar),fa:text(c,r.fa),...(r.kind?{kind:r.kind}:{}),...(r.sources?{sources:r.sources}:{}),
-        ...(following&&following.kind!=='audio-reciter'?{searchNext:following.id}:{})}];
+        ...(variants?.has(r.id)?{parallel_direction:variants.get(r.id)}:{}),
+        ...(following&&following.kind!=='audio-reciter'&&!followedByVariant(r.id,following.id)?{searchNext:following.id}:{})}];
     });
     catalog.push({id,title,category:item.category,...(item.quran?{quran:item.quran}:{}),tags,featured:featured.has(id),row_count:rows.length,
       excluded_audio_rows:excludedAudioRows,alignment_claim:item.legacy_alignment, titles_reviewed:Boolean(item.review?.titles),english:links});
@@ -76,7 +82,7 @@ export function buildData(options: BuildDataOptions = {}): void {
           const value=text(c,row[language]);if(!value)continue;
           const following=item.rows[position+1];
           const nextText=following&&following.kind!=='audio-reciter'?text(c,following[language]):'';
-          const next=following&&nextText&&normalizeSearch(nextText)?`row:${id}:${following.id}:${language}`:undefined;
+          const next=following&&nextText&&!followedByVariant(row.id,following.id)&&normalizeSearch(nextText)?`row:${id}:${following.id}:${language}`:undefined;
           textSearchRecords.push({key:`row:${id}:${row.id}:${language}`,section:'text',item:id,row:row.id,
             rowVersion:currentVersions.get(row.id)!,language,text:value,normalized:normalizeSearch(value),featured:featured.has(id),order:textSearchRecords.length,
             ...(next?{next}:{})});
