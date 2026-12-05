@@ -3,8 +3,8 @@
   "item": "khavas-rvyt-jnazh",
   "author": "agent-4",
   "baseline_item_sha256": "5a189e25664823fdad1c4c6a0dac7eb6af823df059cb958d58703705e9dadba6",
-  "plan_sha256": "95639b9623669f61b8ac9a9657fd3a45e4c7626fdaf15b852a3fa1d7910a4472",
-  "layout_sha256": "19239303d6038fd3f8b77531e801c5e9b5573c63b4b118cf9af0f34ea492a3f4",
+  "plan_sha256": "5503b6c5ee79981117dc9f4563e046e51adcd3333acf07d1dc1ea3f1155c968c",
+  "layout_sha256": "bdc864216814441733cd24c666b55d1c6300742adb04053d85cdc266a4cae553",
   "rows": [
     {
       "original": {
@@ -78,8 +78,9 @@
       },
       "results": [
         "r00003-s3dbdf5fec4f8f8e0",
-        "r00003-s5f66162889627043",
-        "r00003-s28a9de14b1ea1628"
+        "r00003-s6505b34f37dd2a59",
+        "r00003-s5365805b3084f7b6",
+        "r00003-sc192a0fab694ca1b"
       ],
       "ar": [
         {
@@ -90,14 +91,21 @@
           "target_start": 0
         },
         {
-          "row": "r00003-s5f66162889627043",
+          "row": "r00003-s6505b34f37dd2a59",
           "language": "fa",
           "start": 62,
+          "end": 107,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s5365805b3084f7b6",
+          "language": "fa",
+          "start": 107,
           "end": 148,
           "target_start": 0
         },
         {
-          "row": "r00003-s28a9de14b1ea1628",
+          "row": "r00003-sc192a0fab694ca1b",
           "language": "ar",
           "start": 148,
           "end": 263,
@@ -106,7 +114,7 @@
       ],
       "fa": [
         {
-          "row": "r00003-s28a9de14b1ea1628",
+          "row": "r00003-sc192a0fab694ca1b",
           "language": "fa",
           "start": 0,
           "end": 92,
@@ -251,6 +259,57 @@
           "start": 0,
           "end": 19,
           "target_start": 17
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s5f66162889627043",
+        "ar": null,
+        "fa": "tc0b898887642463a81814f8f",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00003-s6505b34f37dd2a59",
+          "language": "fa",
+          "start": 0,
+          "end": 45,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s5365805b3084f7b6",
+          "language": "fa",
+          "start": 45,
+          "end": 86,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s28a9de14b1ea1628",
+        "ar": "t11a08d704e4696a1eebe80a3",
+        "fa": "t69ec93e62d24f5402a2b1d6c",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00003-sc192a0fab694ca1b",
+          "language": "ar",
+          "start": 0,
+          "end": 115,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "r00003-sc192a0fab694ca1b",
+          "language": "fa",
+          "start": 0,
+          "end": 92,
+          "target_start": 0
         }
       ]
     },
