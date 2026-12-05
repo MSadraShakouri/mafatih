@@ -3,8 +3,8 @@
   "item": "amal-fzylt-aamal-mbahlh",
   "author": "agent-4",
   "baseline_item_sha256": "6786acaf986de3fc3528ce3163e3d40030c77bb12b66c1f79d55e809db00d538",
-  "plan_sha256": "818d410ee8dde8461577fc52dcbe5604eab5a4cb5f3f57afadd1724fdf6d7cda",
-  "layout_sha256": "9d725a9625293b24e04b7c8d26af174b9240620026b9262a67c665630b2c459f",
+  "plan_sha256": "74aeecf50f3626405a333f7a6a57a678e7dc96b8f7b64564a4bd6d8f6521c900",
+  "layout_sha256": "ef0965aa7a04a6c375b70c438895be7c65eb3859844107bde57c6bd9518047e9",
   "rows": [
     {
       "original": {
@@ -486,7 +486,9 @@
       },
       "results": [
         "r00017-sa9625bcb961492b5",
-        "r00017-s45026f0f0a95c0d5"
+        "r00017-sa8885e57c696ac80",
+        "r00017-scb299fcdcc270371",
+        "r00017-s0d13ebc571d02f3c"
       ],
       "ar": [],
       "fa": [
@@ -498,9 +500,23 @@
           "target_start": 0
         },
         {
-          "row": "r00017-s45026f0f0a95c0d5",
+          "row": "r00017-sa8885e57c696ac80",
           "language": "fa",
           "start": 6,
+          "end": 106,
+          "target_start": 0
+        },
+        {
+          "row": "r00017-scb299fcdcc270371",
+          "language": "fa",
+          "start": 106,
+          "end": 159,
+          "target_start": 0
+        },
+        {
+          "row": "r00017-s0d13ebc571d02f3c",
+          "language": "fa",
+          "start": 159,
           "end": 298,
           "target_start": 0
         }
@@ -619,6 +635,38 @@
           "start": 0,
           "end": 571,
           "target_start": 1224
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00017-s45026f0f0a95c0d5",
+        "ar": null,
+        "fa": "tb258dab967cce7f70fcda48e",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00017-sa8885e57c696ac80",
+          "language": "fa",
+          "start": 0,
+          "end": 100,
+          "target_start": 0
+        },
+        {
+          "row": "r00017-scb299fcdcc270371",
+          "language": "fa",
+          "start": 100,
+          "end": 153,
+          "target_start": 0
+        },
+        {
+          "row": "r00017-s0d13ebc571d02f3c",
+          "language": "fa",
+          "start": 153,
+          "end": 292,
+          "target_start": 0
         }
       ]
     }
