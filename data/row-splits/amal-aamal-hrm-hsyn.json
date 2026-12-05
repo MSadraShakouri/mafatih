@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
   "plan_sha256": "82a04890f3768d47e8a10c370fc339a189904178ac20b75a5c0f031915f943ff",
-  "layout_sha256": "88f5fa577567fa7ab3a3a544040e9cc2f2cb8f98200969b1e2c3a15b8168d0ed",
+  "layout_sha256": "0c8a0f5f15c7c267e8e85639ef8ed8b447b0eef5c463d051120c44087de5ba6b",
   "rows": [
     {
       "original": {
@@ -64,11 +64,11 @@
         "fa": "t217e64564b2bfd82bc97f028"
       },
       "results": [
-        "r00002"
+        "me5b663b07796d6cef2b3b2c2"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "ar",
           "start": 0,
           "end": 85,
@@ -77,7 +77,7 @@
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "fa",
           "start": 0,
           "end": 75,
@@ -92,24 +92,24 @@
         "fa": "tefe3f0fc6a2a7b4a5dbf89af"
       },
       "results": [
-        "r00003"
+        "me5b663b07796d6cef2b3b2c2"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "ar",
           "start": 0,
           "end": 270,
-          "target_start": 0
+          "target_start": 86
         }
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "fa",
           "start": 0,
           "end": 248,
-          "target_start": 0
+          "target_start": 76
         }
       ]
     },
@@ -1316,7 +1316,7 @@
       },
       "ar": [
         {
-          "row": "r00002",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "ar",
           "start": 0,
           "end": 85,
@@ -1335,7 +1335,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "fa",
           "start": 0,
           "end": 75,
@@ -1352,11 +1352,11 @@
       },
       "ar": [
         {
-          "row": "r00003",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "ar",
           "start": 0,
           "end": 270,
-          "target_start": 0
+          "target_start": 86
         }
       ],
       "fa": []
@@ -1371,11 +1371,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00003",
+          "row": "me5b663b07796d6cef2b3b2c2",
           "language": "fa",
           "start": 0,
           "end": 248,
-          "target_start": 0
+          "target_start": 76
         }
       ]
     },
@@ -1488,6 +1488,24 @@
       "left": "r00012-sa85eafa6d7c52e66",
       "right": "r00013-s4a1b72d44538a6ef",
       "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+    },
+    {
+      "row": "me5b663b07796d6cef2b3b2c2",
+      "language": "ar",
+      "target_start": 85,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+    },
+    {
+      "row": "me5b663b07796d6cef2b3b2c2",
+      "language": "fa",
+      "target_start": 75,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
     }
   ]
 }
