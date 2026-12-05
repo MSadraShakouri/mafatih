@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "ziyarat-daahay-bad-alyh",
   "author": "agent-4",
   "baseline_item_sha256": "220e7682cd2b8bec5a8b7de8cc966a7d0ea8c12244aa98d4695e8c7e0ded5a8a",
   "plan_sha256": "0b36db0b1a02d20759033b86cd84d9b8185d91cfe85bbc41061266741dbcbae3",
-  "layout_sha256": "5c3a259d5648d039ef2a8ba0f5b3a2003228beffb6a42f76995c9e603c8ea891",
+  "layout_sha256": "07ee39967bcea66274c8d6a112c378c67ba30674f2dc1d8a4d2d398428403af9",
   "rows": [
     {
       "original": {
@@ -91,11 +91,11 @@
         "fa": "t9ec006fe1d8650683bf45fb9"
       },
       "results": [
-        "r00003"
+        "m21f8a807a5a9d1fbbaf6e3f0"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "ar",
           "start": 0,
           "end": 229,
@@ -104,7 +104,7 @@
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "fa",
           "start": 0,
           "end": 154,
@@ -119,16 +119,16 @@
         "fa": "t4cc2cf19c1c954f3643b3355"
       },
       "results": [
-        "r00004-s0a4cc5ba84b6aea2",
+        "m21f8a807a5a9d1fbbaf6e3f0",
         "r00004-s208f9aa417ddfc0b"
       ],
       "ar": [
         {
-          "row": "r00004-s0a4cc5ba84b6aea2",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "ar",
           "start": 0,
           "end": 12,
-          "target_start": 0
+          "target_start": 230
         },
         {
           "row": "r00004-s208f9aa417ddfc0b",
@@ -140,11 +140,11 @@
       ],
       "fa": [
         {
-          "row": "r00004-s0a4cc5ba84b6aea2",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "fa",
           "start": 0,
           "end": 13,
-          "target_start": 0
+          "target_start": 155
         },
         {
           "row": "r00004-s208f9aa417ddfc0b",
@@ -266,6 +266,32 @@
   "aliases": [
     {
       "original": {
+        "id": "r00004-s0a4cc5ba84b6aea2",
+        "ar": "t191b0731907b4a82abec91c3",
+        "fa": "t78bea9869736fd0acd978da0",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
+          "language": "ar",
+          "start": 0,
+          "end": 12,
+          "target_start": 230
+        }
+      ],
+      "fa": [
+        {
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
+          "language": "fa",
+          "start": 0,
+          "end": 13,
+          "target_start": 155
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00005-sd923aced91424bab",
         "ar": "ta1560478ec1442cb3997e759",
         "fa": null,
@@ -359,11 +385,11 @@
       },
       "ar": [
         {
-          "row": "r00004-s0a4cc5ba84b6aea2",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "ar",
           "start": 0,
           "end": 12,
-          "target_start": 0
+          "target_start": 230
         },
         {
           "row": "r00004-s208f9aa417ddfc0b",
@@ -403,11 +429,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00004-s0a4cc5ba84b6aea2",
+          "row": "m21f8a807a5a9d1fbbaf6e3f0",
           "language": "fa",
           "start": 0,
           "end": 13,
-          "target_start": 0
+          "target_start": 155
         },
         {
           "row": "r00004-s208f9aa417ddfc0b",
@@ -686,6 +712,26 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m21f8a807a5a9d1fbbaf6e3f0",
+      "language": "ar",
+      "target_start": 229,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s0a4cc5ba84b6aea2",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
+    },
+    {
+      "row": "m21f8a807a5a9d1fbbaf6e3f0",
+      "language": "fa",
+      "target_start": 154,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s0a4cc5ba84b6aea2",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants."
     }
   ]
 }
