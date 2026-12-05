@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "ca4511c8d4eb5e6b1ac0aab52bd1849381bcecfd0f4c7575ea69ceef22d9f1be",
   "plan_sha256": "61d9b5757a053f27e84b115849a12212d146356d2abd7dda87b4c0ec5971d0e0",
-  "layout_sha256": "f737f2a5d65862c02cdcb287df90b6963bcb22ed158b82a2a9dea60d42b1878f",
+  "layout_sha256": "cdb8e2e16c84895739619ef9619f9655d515417f3fcc8b8221a4c3040d0a20bb",
   "rows": [
     {
       "original": {
@@ -549,12 +549,12 @@
         "fa": "t265d4af651488b953cb97d85"
       },
       "results": [
-        "r00019"
+        "m4f410985e6069c81812a6051"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00019",
+          "row": "m4f410985e6069c81812a6051",
           "language": "fa",
           "start": 0,
           "end": 239,
@@ -569,17 +569,17 @@
         "fa": "t9e00b48831e45314feb9a201"
       },
       "results": [
-        "r00020-sd9e47db2d30b4fe2",
+        "m4f410985e6069c81812a6051",
         "r00020-s248f723f26e45bab"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00020-sd9e47db2d30b4fe2",
+          "row": "m4f410985e6069c81812a6051",
           "language": "fa",
           "start": 0,
           "end": 110,
-          "target_start": 0
+          "target_start": 240
         },
         {
           "row": "r00020-s248f723f26e45bab",
@@ -633,6 +633,24 @@
           "start": 0,
           "end": 83,
           "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00020-sd9e47db2d30b4fe2",
+        "ar": null,
+        "fa": "tddbcf64604cc79e0ca7fb13a",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m4f410985e6069c81812a6051",
+          "language": "fa",
+          "start": 0,
+          "end": 110,
+          "target_start": 240
         }
       ]
     }
@@ -699,6 +717,15 @@
       "value": " ",
       "left": "r00016-s9f6acd6444b0bfdb",
       "right": "r00017",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+    },
+    {
+      "row": "m4f410985e6069c81812a6051",
+      "language": "fa",
+      "target_start": 239,
+      "value": " ",
+      "left": "r00019",
+      "right": "r00020-sd9e47db2d30b4fe2",
       "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
