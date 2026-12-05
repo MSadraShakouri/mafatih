@@ -3,8 +3,8 @@
   "item": "dua-hftm-daa-vardh",
   "author": "agent-4",
   "baseline_item_sha256": "ecb465ba7074b52696c3cf91cf46125252f1299921c4f301fff1ac54394c9791",
-  "plan_sha256": "96dc80794998a9d11b20b17f39a12f76ee3a7294457384ea6e42853efc15dc26",
-  "layout_sha256": "fa348ea096af030cf230dc782417990453c84691c14fe0d1b851c372f3a9cc79",
+  "plan_sha256": "c9e22ef0fbff8a35eb08120dc285ad58f6c818697c7d3dd959e01339f0cda00e",
+  "layout_sha256": "bc73efdf4c2fb0f1646571fa01757a8d2e0274dc3defa3335a9b781461d8036b",
   "rows": [
     {
       "original": {
@@ -353,21 +353,29 @@
         "fa": "td019517cf8274e7d3f87c553"
       },
       "results": [
-        "r00010-s70dfccf5c0fc10de",
-        "r00010-s68bc5adb439ddf26",
+        "r00010-s484ddbb582eeb4a3",
+        "r00010-sb9fda3d49dbc02ab",
+        "r00010-sad881f039297aab3",
         "r00010-s3d412748668b3db4",
         "r00010-sd55a844c5817622f"
       ],
       "ar": [
         {
-          "row": "r00010-s70dfccf5c0fc10de",
+          "row": "r00010-s484ddbb582eeb4a3",
           "language": "fa",
           "start": 0,
+          "end": 6,
+          "target_start": 0
+        },
+        {
+          "row": "r00010-sb9fda3d49dbc02ab",
+          "language": "fa",
+          "start": 6,
           "end": 85,
           "target_start": 0
         },
         {
-          "row": "r00010-s68bc5adb439ddf26",
+          "row": "r00010-sad881f039297aab3",
           "language": "ar",
           "start": 85,
           "end": 685,
@@ -551,6 +559,49 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00010-s70dfccf5c0fc10de",
+        "ar": null,
+        "fa": "t8aadc304166acf2c5a80df07",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00010-s484ddbb582eeb4a3",
+          "language": "fa",
+          "start": 0,
+          "end": 6,
+          "target_start": 0
+        },
+        {
+          "row": "r00010-sb9fda3d49dbc02ab",
+          "language": "fa",
+          "start": 6,
+          "end": 85,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00010-s68bc5adb439ddf26",
+        "ar": "t021cf036f9b2d4af7cdb5bbc",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00010-sad881f039297aab3",
+          "language": "ar",
+          "start": 0,
+          "end": 600,
+          "target_start": 0
+        }
+      ],
+      "fa": []
     },
     {
       "original": {
