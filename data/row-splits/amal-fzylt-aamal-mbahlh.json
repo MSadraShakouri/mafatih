@@ -3,8 +3,8 @@
   "item": "amal-fzylt-aamal-mbahlh",
   "author": "agent-4",
   "baseline_item_sha256": "6786acaf986de3fc3528ce3163e3d40030c77bb12b66c1f79d55e809db00d538",
-  "plan_sha256": "c00ab567af6adbd9b4d90906e1679fce3f4e3d02f47d43945d4838e8a936ae33",
-  "layout_sha256": "d3e75b5ce6c285b47e6df11c6c19b05e8acc3c3fc7a610c78f84bd31e68673b3",
+  "plan_sha256": "4b37825e306c9d2b15ef9d15b503c720cdea5d7f98b6f3b118de22303a3386d9",
+  "layout_sha256": "944a93a12a4a2e5a7e41fdbdd3b21b8f9cdbec54991c55eca9f00a93db46eac4",
   "rows": [
     {
       "original": {
@@ -111,7 +111,8 @@
       "results": [
         "r00003-s52db83f438bf9f52",
         "r00003-saf98e954bf68cede",
-        "r00003-sf153eff02401d59e"
+        "r00003-s845da2b3abce3fe4",
+        "r00003-s76d78d3c19c16518"
       ],
       "ar": [],
       "fa": [
@@ -130,9 +131,16 @@
           "target_start": 0
         },
         {
-          "row": "r00003-sf153eff02401d59e",
+          "row": "r00003-s845da2b3abce3fe4",
           "language": "fa",
           "start": 19,
+          "end": 82,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s76d78d3c19c16518",
+          "language": "fa",
+          "start": 82,
           "end": 235,
           "target_start": 0
         }
@@ -651,6 +659,31 @@
           "start": 0,
           "end": 571,
           "target_start": 1224
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-sf153eff02401d59e",
+        "ar": null,
+        "fa": "te82461ba0b60c8025d516907",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00003-s845da2b3abce3fe4",
+          "language": "fa",
+          "start": 0,
+          "end": 63,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s76d78d3c19c16518",
+          "language": "fa",
+          "start": 63,
+          "end": 216,
+          "target_start": 0
         }
       ]
     },
