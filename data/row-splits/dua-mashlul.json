@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "f68f5536fd71fb65c0cecedaa3c7d185703b8d23c16fbeec4b1d8422aa47e9c3",
   "plan_sha256": "ef39312176aced8dcc7229587e5be3be15bfc06854eed32da238ddd2d3f219e5",
-  "layout_sha256": "b1f81b9eb0ad81959a3e9acc451c0dc1ef19fd3e146eb15f8c6feb589b3fc1c0",
+  "layout_sha256": "e94b43658bf4ff31c9b232e021e516023856b39eec604e8b19261757b2e20361",
   "rows": [
     {
       "original": {
@@ -537,11 +537,11 @@
         "fa": "t9c942c54ffe10dfb999713a2"
       },
       "results": [
-        "r00022"
+        "m63a5199fffbd703b370f95d7"
       ],
       "ar": [
         {
-          "row": "r00022",
+          "row": "m63a5199fffbd703b370f95d7",
           "language": "ar",
           "start": 0,
           "end": 24,
@@ -550,7 +550,7 @@
       ],
       "fa": [
         {
-          "row": "r00022",
+          "row": "m63a5199fffbd703b370f95d7",
           "language": "fa",
           "start": 0,
           "end": 38,
@@ -565,24 +565,24 @@
         "fa": "t86cb9ce1fbac41312b13b1e8"
       },
       "results": [
-        "r00023"
+        "m63a5199fffbd703b370f95d7"
       ],
       "ar": [
         {
-          "row": "r00023",
+          "row": "m63a5199fffbd703b370f95d7",
           "language": "ar",
           "start": 0,
           "end": 40,
-          "target_start": 0
+          "target_start": 25
         }
       ],
       "fa": [
         {
-          "row": "r00023",
+          "row": "m63a5199fffbd703b370f95d7",
           "language": "fa",
           "start": 0,
           "end": 21,
-          "target_start": 0
+          "target_start": 39
         }
       ]
     },
@@ -6541,6 +6541,24 @@
       "left": "r00229",
       "right": "r00230",
       "reason": "Complete the interrupted source passage, preserve both language witnesses and historical links; each proposed separator needs independent review."
+    },
+    {
+      "row": "m63a5199fffbd703b370f95d7",
+      "language": "ar",
+      "target_start": 24,
+      "value": " ",
+      "left": "r00022",
+      "right": "r00023",
+      "reason": "Group corresponding invocations across the frozen row boundary while preserving the missing Persian rendering."
+    },
+    {
+      "row": "m63a5199fffbd703b370f95d7",
+      "language": "fa",
+      "target_start": 38,
+      "value": " ",
+      "left": "r00022",
+      "right": "r00023",
+      "reason": "Group corresponding invocations across the frozen row boundary while preserving the missing Persian rendering."
     }
   ]
 }
