@@ -319,6 +319,14 @@ git push origin "$OWN_BRANCH"
 
 The snapshot command prints `partial-authored-snapshot` or `author-ready`; it makes a commit containing **only your own completed authored items**, attaches it to your own branch and never pushes. Even after a predecessor merge, a revised snapshot descends from your previous isolated snapshot, not your peer-merged branch. A partial snapshot supports early review; do **not** call it author-ready. Before attachment the tool checks the actual Git merge tree and refuses conflicts or any change to the branch tree; on refusal, preserve and report the unattached snapshot SHA. This mechanical check does not replace independent review of published links. Never guess the SHA or status.
 
+The safe pooled-text merge driver validates both shards, their hashes and all
+frozen values before merging. If the incoming shard is already a subset of
+the current shard, it keeps the current shard's exact bytes, including key
+order; otherwise it retains both sides' independent additions. This prevents a
+snapshot attachment from changing the branch tree merely through pool-key
+reserialization. It does not suppress conflicts, missing base values, invalid
+hashes or genuine incoming additions. The merge-tree preflight still applies.
+
 Both the snapshot generator and `restore-snapshot-texts` recognize the standard
 `Isolated agent-N authored snapshot` subject and the consolidated
 `Isolated agent-N consolidated author snapshot` subject, and structurally valid
