@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "df8aa5c5e09a880bd0a06a4b00a30a5d78fb42893211396afea3c52804c223a1",
   "plan_sha256": "08a3aea426ea95b746c46ec343feeeb4f56eb7d5fe411bbc243f44ef2890d61a",
-  "layout_sha256": "de41c084f8b6865abeba2f2d7c3702570b365f9df3d4ea9adc6740b9faf50d9a",
+  "layout_sha256": "880b97e5e64211d7c89d277bbca347bb21519ea8b6e7cb87a91d46007002e2c6",
   "rows": [
     {
       "original": {
@@ -13,12 +13,12 @@
         "fa": "t0558ffc2fb4c2e4b394b5de1"
       },
       "results": [
-        "ma55305311756a8befca02a96"
+        "m5f69cc82b50654331a9f4d03"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "ma55305311756a8befca02a96",
+          "row": "m5f69cc82b50654331a9f4d03",
           "language": "fa",
           "start": 0,
           "end": 133,
@@ -33,12 +33,12 @@
         "fa": "t80e0b95343493615dc512a35"
       },
       "results": [
-        "ma55305311756a8befca02a96"
+        "m5f69cc82b50654331a9f4d03"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "ma55305311756a8befca02a96",
+          "row": "m5f69cc82b50654331a9f4d03",
           "language": "fa",
           "start": 0,
           "end": 940,
@@ -53,17 +53,17 @@
         "fa": "t88eba7bdf611c4e14b34b457"
       },
       "results": [
-        "r00003-s3c64ea021249c0c5",
+        "m5f69cc82b50654331a9f4d03",
         "r00003-s661dd4f0230f9ce8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003-s3c64ea021249c0c5",
+          "row": "m5f69cc82b50654331a9f4d03",
           "language": "fa",
           "start": 0,
           "end": 83,
-          "target_start": 0
+          "target_start": 1075
         },
         {
           "row": "r00003-s661dd4f0230f9ce8",
@@ -984,6 +984,42 @@
           "target_start": 32
         }
       ]
+    },
+    {
+      "original": {
+        "id": "ma55305311756a8befca02a96",
+        "ar": null,
+        "fa": "tfee99e7d246309fb141fc4d4",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5f69cc82b50654331a9f4d03",
+          "language": "fa",
+          "start": 0,
+          "end": 1074,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s3c64ea021249c0c5",
+        "ar": null,
+        "fa": "tb1f51263ecbfb21473886ba5",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5f69cc82b50654331a9f4d03",
+          "language": "fa",
+          "start": 0,
+          "end": 83,
+          "target_start": 1075
+        }
+      ]
     }
   ],
   "insertions": [
@@ -1087,7 +1123,7 @@
       "reason": "Complete the interrupted source passage, preserve both language witnesses and historical links; each proposed separator needs independent review."
     },
     {
-      "row": "ma55305311756a8befca02a96",
+      "row": "m5f69cc82b50654331a9f4d03",
       "language": "fa",
       "target_start": 133,
       "value": " ",
@@ -1103,6 +1139,15 @@
       "left": "r00025",
       "right": "r00026-s3d84d2748946a2f6",
       "reason": "Complete the practical instruction and preserve the source movement and prior anchors."
+    },
+    {
+      "row": "m5f69cc82b50654331a9f4d03",
+      "language": "fa",
+      "target_start": 1074,
+      "value": " ",
+      "left": "ma55305311756a8befca02a96",
+      "right": "r00003-s3c64ea021249c0c5",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
