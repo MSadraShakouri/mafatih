@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-aly-alnqy-alyh",
   "author": "agent-4",
-  "plan_sha256": "a661282434c11715f8192327ff940940402da4fca6b5d2f7b88bac1d684eef78",
+  "plan_sha256": "157b440b64f52b9a38acdb937d9a5cc0915aa7a75a4408c381301498fa35c69b",
   "rows": [
     {
       "row": "r00001",
@@ -203,8 +203,12 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -212,39 +216,20 @@
             "source": "ar",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
             "part": 2
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 0
-          },
-          "kind": "note"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 2
-          },
-          "kind": "note"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
