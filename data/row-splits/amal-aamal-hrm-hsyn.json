@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
   "plan_sha256": "82a04890f3768d47e8a10c370fc339a189904178ac20b75a5c0f031915f943ff",
-  "layout_sha256": "bcc385e1e5b4a886ef82ec1e7019ac2fad73f0de7ee99eed3e6741adedcc4f8b",
+  "layout_sha256": "88f5fa577567fa7ab3a3a544040e9cc2f2cb8f98200969b1e2c3a15b8168d0ed",
   "rows": [
     {
       "original": {
@@ -404,7 +404,7 @@
         "r00012-sf3f9f833f8897ae8",
         "m8b161e670dfa7624b500b8ea",
         "r00012-s22e0ce16da16f5c8",
-        "r00012-sa85eafa6d7c52e66"
+        "m40223b6f53e1c06b838d6a83"
       ],
       "ar": [],
       "fa": [
@@ -451,7 +451,7 @@
           "target_start": 0
         },
         {
-          "row": "r00012-sa85eafa6d7c52e66",
+          "row": "m40223b6f53e1c06b838d6a83",
           "language": "fa",
           "start": 901,
           "end": 1018,
@@ -466,7 +466,7 @@
         "fa": "t773a16c7889beb915c6fe098"
       },
       "results": [
-        "r00013-s4a1b72d44538a6ef",
+        "m40223b6f53e1c06b838d6a83",
         "r00013-s24a63cac62b5f237",
         "r00013-s93ccee5030fb7dcc",
         "r00013-s64e2eee4edc6e25e",
@@ -475,11 +475,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00013-s4a1b72d44538a6ef",
+          "row": "m40223b6f53e1c06b838d6a83",
           "language": "fa",
           "start": 0,
           "end": 39,
-          "target_start": 0
+          "target_start": 118
         },
         {
           "row": "r00013-s24a63cac62b5f237",
@@ -679,6 +679,42 @@
     },
     {
       "original": {
+        "id": "r00012-sa85eafa6d7c52e66",
+        "ar": null,
+        "fa": "t140c28047d96783ff7def152",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m40223b6f53e1c06b838d6a83",
+          "language": "fa",
+          "start": 0,
+          "end": 117,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00013-s4a1b72d44538a6ef",
+        "ar": null,
+        "fa": "t1c403a8ebb8b18857e76b321",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m40223b6f53e1c06b838d6a83",
+          "language": "fa",
+          "start": 0,
+          "end": 39,
+          "target_start": 118
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00013-s29f78d985229d34c",
         "ar": null,
         "fa": "tb3e4ce08f443037568910a97",
@@ -687,11 +723,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00013-s4a1b72d44538a6ef",
+          "row": "m40223b6f53e1c06b838d6a83",
           "language": "fa",
           "start": 0,
           "end": 39,
-          "target_start": 0
+          "target_start": 118
         },
         {
           "row": "r00013-s24a63cac62b5f237",
@@ -988,7 +1024,7 @@
           "target_start": 0
         },
         {
-          "row": "r00012-sa85eafa6d7c52e66",
+          "row": "m40223b6f53e1c06b838d6a83",
           "language": "fa",
           "start": 203,
           "end": 320,
@@ -1081,7 +1117,7 @@
           "target_start": 0
         },
         {
-          "row": "r00012-sa85eafa6d7c52e66",
+          "row": "m40223b6f53e1c06b838d6a83",
           "language": "fa",
           "start": 203,
           "end": 320,
@@ -1442,6 +1478,15 @@
       "value": " ",
       "left": "r00011-s94a6b5c0a190dad0",
       "right": "r00012-s45d1af40ff9394e9",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
+    },
+    {
+      "row": "m40223b6f53e1c06b838d6a83",
+      "language": "fa",
+      "target_start": 117,
+      "value": " ",
+      "left": "r00012-sa85eafa6d7c52e66",
+      "right": "r00013-s4a1b72d44538a6ef",
       "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
