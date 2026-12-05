@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "61bbd8b48fdf870eb5815fd48ef04234cb0438cf51a5229694e439bc99e3461a",
   "plan_sha256": "d5b21f01a0e5ab9d23fb241211f52d7b8f38b6cf280e0010c5def8b6a8b34a3b",
-  "layout_sha256": "b88b3f1ea58548bf4ec0b616ace0633286869465279199fd2b2ca1fbadf7cc59",
+  "layout_sha256": "705f1b74ab29163564b49ebc20fc16742ded0283a9ffbd76de0cffbbfbd25d78",
   "rows": [
     {
       "original": {
@@ -13,12 +13,12 @@
         "fa": "t56f02ee6e0d5d0a8d745b591"
       },
       "results": [
-        "r00001"
+        "m29e43a3c31a9f88e931a2140"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "m29e43a3c31a9f88e931a2140",
           "language": "fa",
           "start": 0,
           "end": 85,
@@ -33,18 +33,18 @@
         "fa": "t326de5f18ec3163dc914917a"
       },
       "results": [
-        "r00002-s8e592520cf9db137",
+        "m29e43a3c31a9f88e931a2140",
         "r00002-sf70126cb9a0d149f",
         "r00002-sefe2b44d479f4e2b"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002-s8e592520cf9db137",
+          "row": "m29e43a3c31a9f88e931a2140",
           "language": "fa",
           "start": 0,
           "end": 86,
-          "target_start": 0
+          "target_start": 86
         },
         {
           "row": "r00002-sf70126cb9a0d149f",
@@ -206,6 +206,24 @@
   "aliases": [
     {
       "original": {
+        "id": "r00002-s8e592520cf9db137",
+        "ar": null,
+        "fa": "t0fea68f4e0970de1f49de36c",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m29e43a3c31a9f88e931a2140",
+          "language": "fa",
+          "start": 0,
+          "end": 86,
+          "target_start": 86
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00002-sb122fdb543464f4c",
         "ar": null,
         "fa": "tb6a4be0b638aee9fe815a667",
@@ -214,11 +232,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00002-s8e592520cf9db137",
+          "row": "m29e43a3c31a9f88e931a2140",
           "language": "fa",
           "start": 0,
           "end": 86,
-          "target_start": 0
+          "target_start": 86
         },
         {
           "row": "r00002-sf70126cb9a0d149f",
@@ -410,6 +428,15 @@
       "left": "r00005",
       "right": "r00006",
       "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation."
+    },
+    {
+      "row": "m29e43a3c31a9f88e931a2140",
+      "language": "fa",
+      "target_start": 85,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s8e592520cf9db137",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
