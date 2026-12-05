@@ -3,8 +3,8 @@
   "item": "amal-fzylt-msjd-kvfh",
   "author": "agent-4",
   "baseline_item_sha256": "8e11cfe3f36910f208253949a4c42a3b7eb344c9a69e462af6b6d095e5b1f3df",
-  "plan_sha256": "35bdb018793c325e6fe4fc6691086859cf97dbbe46a33493f1317b625f6195de",
-  "layout_sha256": "f17a916d44f71b4089debf98cd870c26645341bb3f22566034da081a17bbdddd",
+  "plan_sha256": "9bac832ad06d370fc7e65cb9651a8ed531ea309b8d7c6d79b61b1f1251133ebd",
+  "layout_sha256": "03e767607d66f6273bb8677ef0534fe04f652b08446a91d0e73b35cd3919cee3",
   "rows": [
     {
       "original": {
@@ -63,7 +63,7 @@
       "results": [
         "m4181a00203cbc3c01cc784df",
         "r00003-s1b27bb8c75bc48e1",
-        "mde48436c2798e02702533601"
+        "m462ebda822a3ae1e15acf526"
       ],
       "ar": [],
       "fa": [
@@ -82,7 +82,7 @@
           "target_start": 0
         },
         {
-          "row": "mde48436c2798e02702533601",
+          "row": "m462ebda822a3ae1e15acf526",
           "language": "fa",
           "start": 560,
           "end": 1060,
@@ -97,16 +97,24 @@
         "fa": "t9da2a36d5953c3ce897f2b51"
       },
       "results": [
-        "mde48436c2798e02702533601"
+        "m462ebda822a3ae1e15acf526",
+        "r00004-s574ddb4423ebafe3"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "mde48436c2798e02702533601",
+          "row": "m462ebda822a3ae1e15acf526",
           "language": "fa",
           "start": 0,
-          "end": 799,
+          "end": 640,
           "target_start": 501
+        },
+        {
+          "row": "r00004-s574ddb4423ebafe3",
+          "language": "fa",
+          "start": 640,
+          "end": 799,
+          "target_start": 0
         }
       ]
     }
@@ -158,10 +166,53 @@
       "ar": [],
       "fa": [
         {
-          "row": "mde48436c2798e02702533601",
+          "row": "m462ebda822a3ae1e15acf526",
           "language": "fa",
           "start": 0,
           "end": 500,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004-saa5c40de08076d0c",
+        "ar": null,
+        "fa": "tec7aee06bf203292e0309639",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m462ebda822a3ae1e15acf526",
+          "language": "fa",
+          "start": 0,
+          "end": 640,
+          "target_start": 501
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "mde48436c2798e02702533601",
+        "ar": null,
+        "fa": "t3596900c3e6aa3d025913b83",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m462ebda822a3ae1e15acf526",
+          "language": "fa",
+          "start": 0,
+          "end": 1141,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s574ddb4423ebafe3",
+          "language": "fa",
+          "start": 1141,
+          "end": 1300,
           "target_start": 0
         }
       ]
@@ -178,12 +229,12 @@
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review."
     },
     {
-      "row": "mde48436c2798e02702533601",
+      "row": "m462ebda822a3ae1e15acf526",
       "language": "fa",
       "target_start": 500,
       "value": " ",
       "left": "r00003-s2fd8d78ba1da248f",
-      "right": "r00004",
+      "right": "r00004-saa5c40de08076d0c",
       "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review."
     }
   ]

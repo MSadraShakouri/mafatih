@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-fzylt-dhvalarz-aamal",
   "author": "agent-4",
-  "plan_sha256": "557d8456561a6a95b9d4bc6e506af91997c067a46eca3b325108f15567953503",
+  "plan_sha256": "38da266ccf7b6e516265cbffae4586b0667faba636d684cb7cb0ba4d5946ab18",
   "rows": [
     {
       "row": "r00001",
@@ -430,7 +430,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -438,7 +439,8 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -446,7 +448,8 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "quotation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -454,7 +457,17 @@
             "source": "fa",
             "part": 3
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     }
@@ -467,6 +480,15 @@
       "spacing": {
         "mode": "fa-space",
         "reason": "Complete the attributed account without endorsing the reported claims."
+      }
+    },
+    {
+      "left": "r00014",
+      "right": "r00015-seaba58a05363242a",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Complete the attributed account across the source boundary; preserve reported claims."
       }
     }
   ]

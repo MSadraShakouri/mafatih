@@ -3,8 +3,8 @@
   "item": "item-asharh-6",
   "author": "agent-4",
   "baseline_item_sha256": "1770c16687fb1297e463befa6304956e8b2b88f8937245a36bd131bf1413862a",
-  "plan_sha256": "c0aacc900e29398de04c32e686ec318719a51208bb5d654cb0baeada5d106129",
-  "layout_sha256": "9ce2bc1f17b52b44029d602d76954e910fb3560c666bafe6ddd092add8185a6b",
+  "plan_sha256": "5b8ee8992c680f78d8733eb2396e2a49b2d4cdc8a1359e632a6b49e9d584d6fc",
+  "layout_sha256": "f0e8307440195a0fbbc87cd92965dafb2c1fc8977f77b995abea956c6a511ef6",
   "rows": [
     {
       "original": {
@@ -118,19 +118,20 @@
         "fa": "t11d67333c4ea6edc872b307a"
       },
       "results": [
-        "r00005-sb3a1d983248f0a7c",
-        "r00005-s07589039be45be65"
+        "r00005-see31c2106db0396c",
+        "r00005-scd831ccdc63ead90",
+        "r00005-s67274b1fcd0336bf"
       ],
       "ar": [
         {
-          "row": "r00005-sb3a1d983248f0a7c",
+          "row": "r00005-see31c2106db0396c",
           "language": "ar",
           "start": 0,
           "end": 18,
           "target_start": 0
         },
         {
-          "row": "r00005-s07589039be45be65",
+          "row": "r00005-scd831ccdc63ead90",
           "language": "ar",
           "start": 18,
           "end": 100,
@@ -139,9 +140,23 @@
       ],
       "fa": [
         {
-          "row": "r00005-s07589039be45be65",
+          "row": "r00005-see31c2106db0396c",
           "language": "fa",
           "start": 0,
+          "end": 18,
+          "target_start": 0
+        },
+        {
+          "row": "r00005-scd831ccdc63ead90",
+          "language": "fa",
+          "start": 18,
+          "end": 86,
+          "target_start": 0
+        },
+        {
+          "row": "r00005-s67274b1fcd0336bf",
+          "language": "fa",
+          "start": 86,
           "end": 96,
           "target_start": 0
         }
@@ -382,6 +397,64 @@
           "start": 0,
           "end": 30,
           "target_start": 51
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005-sb3a1d983248f0a7c",
+        "ar": "tcb2b7c97fdff4b932ccd0163",
+        "fa": null,
+        "kind": "note"
+      },
+      "ar": [
+        {
+          "row": "r00005-see31c2106db0396c",
+          "language": "ar",
+          "start": 0,
+          "end": 18,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00005-s07589039be45be65",
+        "ar": "t7c9a7760b9b6884411543207",
+        "fa": "t11d67333c4ea6edc872b307a",
+        "kind": "quotation"
+      },
+      "ar": [
+        {
+          "row": "r00005-scd831ccdc63ead90",
+          "language": "ar",
+          "start": 0,
+          "end": 82,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "r00005-see31c2106db0396c",
+          "language": "fa",
+          "start": 0,
+          "end": 18,
+          "target_start": 0
+        },
+        {
+          "row": "r00005-scd831ccdc63ead90",
+          "language": "fa",
+          "start": 18,
+          "end": 86,
+          "target_start": 0
+        },
+        {
+          "row": "r00005-s67274b1fcd0336bf",
+          "language": "fa",
+          "start": 86,
+          "end": 96,
+          "target_start": 0
         }
       ]
     }

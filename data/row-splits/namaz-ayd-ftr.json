@@ -3,8 +3,8 @@
   "item": "namaz-ayd-ftr",
   "author": "agent-4",
   "baseline_item_sha256": "f738f6886f8c4a30ad13c958ff3e203f92ac133dd30daacf8f09961465a90303",
-  "plan_sha256": "be51ad233387e1d5383db35492710edc95c06cacefb4e5c85a73dfd379f59776",
-  "layout_sha256": "93a09a2dff0a157e5339c5b08f6abfb3c7c5958832dfa5cda5ea4c60dc4633cb",
+  "plan_sha256": "7d2089a51456f09aaa804fb46b9a335837bdd76e2b91587be5909b4db251b4c6",
+  "layout_sha256": "2bfad74a1e6eb46dab3fdd80d2b00ba0b51d473711b3b16db81cf8c069709552",
   "rows": [
     {
       "original": {
@@ -90,7 +90,9 @@
       },
       "results": [
         "m3b29e34df7259d6a4d9a8161",
-        "r00004-s2be99374d16bcc7b"
+        "r00004-sfbbd024fb964649b",
+        "r00004-s3139370155dbbf00",
+        "r00004-s655546d212db80d1"
       ],
       "ar": [],
       "fa": [
@@ -102,9 +104,23 @@
           "target_start": 94
         },
         {
-          "row": "r00004-s2be99374d16bcc7b",
+          "row": "r00004-sfbbd024fb964649b",
           "language": "fa",
           "start": 273,
+          "end": 292,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s3139370155dbbf00",
+          "language": "fa",
+          "start": 292,
+          "end": 351,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s655546d212db80d1",
+          "language": "fa",
+          "start": 351,
           "end": 418,
           "target_start": 0
         }
@@ -491,6 +507,38 @@
           "start": 0,
           "end": 273,
           "target_start": 94
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004-s2be99374d16bcc7b",
+        "ar": null,
+        "fa": "t3661c542bba778be626590f2",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00004-sfbbd024fb964649b",
+          "language": "fa",
+          "start": 0,
+          "end": 19,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s3139370155dbbf00",
+          "language": "fa",
+          "start": 19,
+          "end": 78,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-s655546d212db80d1",
+          "language": "fa",
+          "start": 78,
+          "end": 145,
+          "target_start": 0
         }
       ]
     },

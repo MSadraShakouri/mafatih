@@ -3,8 +3,8 @@
   "item": "namaz-fzylt",
   "author": "agent-4",
   "baseline_item_sha256": "9c2410f29112595d159321fb7d82d84a1b831507ddc934af07a9ca450e242caf",
-  "plan_sha256": "226722df7b5423c6f325e9091f4cea8d1ca95d3f08af9534bb16881d3f7ad965",
-  "layout_sha256": "39bba3c1e420727ff6b77bb69231dbc409d891ee1b71453c935fe110a98cf6eb",
+  "plan_sha256": "8f866c8f49f8b85197c8d26ce422288a4d40cfaeaa6dcb01652b393389e0bdd7",
+  "layout_sha256": "46f26b8ab6bd30f896e75532c6cb2c30f2fa9f1ae9985cf538045092adfc37c2",
   "rows": [
     {
       "original": {
@@ -131,7 +131,7 @@
       "results": [
         "m5ca080d369fad4980c2d88d6",
         "r00006-s99b2880b659f859b",
-        "m2435feb219a57e8ba0fd9bfa"
+        "mcf12586f34e2152a71ad43f6"
       ],
       "ar": [],
       "fa": [
@@ -150,7 +150,7 @@
           "target_start": 0
         },
         {
-          "row": "m2435feb219a57e8ba0fd9bfa",
+          "row": "mcf12586f34e2152a71ad43f6",
           "language": "fa",
           "start": 680,
           "end": 1043,
@@ -165,16 +165,32 @@
         "fa": "t0cc8d03dfdce422e99fcc727"
       },
       "results": [
-        "m2435feb219a57e8ba0fd9bfa"
+        "mcf12586f34e2152a71ad43f6",
+        "r00007-s6de47099fcc4c91a",
+        "r00007-s4451d779938241bf"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m2435feb219a57e8ba0fd9bfa",
+          "row": "mcf12586f34e2152a71ad43f6",
           "language": "fa",
           "start": 0,
-          "end": 583,
+          "end": 118,
           "target_start": 364
+        },
+        {
+          "row": "r00007-s6de47099fcc4c91a",
+          "language": "fa",
+          "start": 118,
+          "end": 308,
+          "target_start": 0
+        },
+        {
+          "row": "r00007-s4451d779938241bf",
+          "language": "fa",
+          "start": 308,
+          "end": 583,
+          "target_start": 0
         }
       ]
     }
@@ -226,10 +242,60 @@
       "ar": [],
       "fa": [
         {
-          "row": "m2435feb219a57e8ba0fd9bfa",
+          "row": "mcf12586f34e2152a71ad43f6",
           "language": "fa",
           "start": 0,
           "end": 363,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00007-sa653da3523bf16a2",
+        "ar": null,
+        "fa": "t6a55fd2c15a16bad24514a21",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mcf12586f34e2152a71ad43f6",
+          "language": "fa",
+          "start": 0,
+          "end": 118,
+          "target_start": 364
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m2435feb219a57e8ba0fd9bfa",
+        "ar": null,
+        "fa": "t78a293600d1dad015bb39c09",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mcf12586f34e2152a71ad43f6",
+          "language": "fa",
+          "start": 0,
+          "end": 482,
+          "target_start": 0
+        },
+        {
+          "row": "r00007-s6de47099fcc4c91a",
+          "language": "fa",
+          "start": 482,
+          "end": 672,
+          "target_start": 0
+        },
+        {
+          "row": "r00007-s4451d779938241bf",
+          "language": "fa",
+          "start": 672,
+          "end": 947,
           "target_start": 0
         }
       ]
@@ -255,12 +321,12 @@
       "reason": "Complete the same attributed account with one proposed Persian space; retain the reported claim."
     },
     {
-      "row": "m2435feb219a57e8ba0fd9bfa",
+      "row": "mcf12586f34e2152a71ad43f6",
       "language": "fa",
       "target_start": 363,
       "value": " ",
       "left": "r00006-saa9b9be4b3d5606d",
-      "right": "r00007",
+      "right": "r00007-sa653da3523bf16a2",
       "reason": "Complete the same attributed report with one proposed Persian space; retain its source claims."
     }
   ]

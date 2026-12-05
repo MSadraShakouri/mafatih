@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-brs-pysy",
   "author": "agent-4",
-  "plan_sha256": "ccfecd6486e4f77ce3e994eec60b1e0f7a1c5a7746fdb6148f2a70ed19104afc",
+  "plan_sha256": "d63718953d02505d5ae4df1dff5605b419f469ddce607eeb30fb40b6000096a3",
   "rows": [
     {
       "row": "r00001",
@@ -103,12 +103,22 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": {
             "source": "fa",
@@ -119,7 +129,7 @@
         {
           "ar": {
             "source": "ar",
-            "part": 2
+            "part": 3
           },
           "fa": {
             "source": "fa",
@@ -172,7 +182,26 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     }
@@ -188,7 +217,7 @@
       }
     },
     {
-      "left": "r00005-s0d0eb7c1a676184c",
+      "left": "r00005-s6b51216ae88f372c",
       "right": "r00006",
       "checked": true,
       "spacing": {

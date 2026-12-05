@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hftm-daa-vardh",
   "author": "agent-4",
-  "plan_sha256": "9921e9b84bd4f5ac91d0c54b01a07f21a9990a46e66abd8f2305757155eb3797",
+  "plan_sha256": "4fbe94170b14298515a05e5510c8b61b4e585df01a87438899356a80648e7ce9",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -23,7 +24,26 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -37,7 +57,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
@@ -45,7 +66,8 @@
             "part": 1
           },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
@@ -75,20 +97,40 @@
           "id_scheme": "lineage-v2"
         },
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "fa",
             "part": 5
           },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 6
+          },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 6
+            "part": 7
           },
-          "kind": "instruction"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 8
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -137,15 +179,44 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "fa",
-            "part": 1
+            "part": 4
           },
           "fa": null,
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
     },
@@ -255,12 +326,22 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "heading",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": null,
           "kind": "recitation"
@@ -370,8 +451,8 @@
   ],
   "merges": [
     {
-      "left": "r00001-sa3fbdb6fa458720f",
-      "right": "r00002-sb122fdb543464f4c",
+      "left": "r00001-sb78fb9b41bfecfc6",
+      "right": "r00002-s5ea271bd5b78a104",
       "checked": true,
       "spacing": {
         "mode": "fa-space",

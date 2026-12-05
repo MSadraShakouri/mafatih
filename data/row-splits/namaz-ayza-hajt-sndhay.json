@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "namaz-ayza-hajt-sndhay",
   "author": "agent-4",
   "baseline_item_sha256": "61bbd8b48fdf870eb5815fd48ef04234cb0438cf51a5229694e439bc99e3461a",
-  "plan_sha256": "334647a711be212e80e2106b1feea56cd8fb94dcf2a0df5f101ea100e7c77d86",
-  "layout_sha256": "6c5473a5847f9d62dd305535560db6c82300a59cb191bebde74a8a15aec8d572",
+  "plan_sha256": "d5b21f01a0e5ab9d23fb241211f52d7b8f38b6cf280e0010c5def8b6a8b34a3b",
+  "layout_sha256": "705f1b74ab29163564b49ebc20fc16742ded0283a9ffbd76de0cffbbfbd25d78",
   "rows": [
     {
       "original": {
@@ -13,15 +13,16 @@
         "fa": "t56f02ee6e0d5d0a8d745b591"
       },
       "results": [
-        "r00001"
+        "m29e43a3c31a9f88e931a2140"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "m29e43a3c31a9f88e931a2140",
           "language": "fa",
           "start": 0,
-          "end": 85
+          "end": 85,
+          "target_start": 0
         }
       ]
     },
@@ -32,22 +33,32 @@
         "fa": "t326de5f18ec3163dc914917a"
       },
       "results": [
-        "r00002-sb122fdb543464f4c",
-        "r00002-sb99308cb22091a05"
+        "m29e43a3c31a9f88e931a2140",
+        "r00002-sf70126cb9a0d149f",
+        "r00002-sefe2b44d479f4e2b"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002-sb122fdb543464f4c",
+          "row": "m29e43a3c31a9f88e931a2140",
           "language": "fa",
           "start": 0,
-          "end": 196
+          "end": 86,
+          "target_start": 86
         },
         {
-          "row": "r00002-sb99308cb22091a05",
+          "row": "r00002-sf70126cb9a0d149f",
+          "language": "fa",
+          "start": 86,
+          "end": 196,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sefe2b44d479f4e2b",
           "language": "fa",
           "start": 196,
-          "end": 362
+          "end": 362,
+          "target_start": 0
         }
       ]
     },
@@ -58,23 +69,24 @@
         "fa": "t1fe76381db990aae722c8225"
       },
       "results": [
-        "r00003-s90ce2cbb3805f148",
-        "r00003-s1828851db03b603e"
+        "r00003"
       ],
       "ar": [
         {
-          "row": "r00003-s90ce2cbb3805f148",
+          "row": "r00003",
           "language": "ar",
           "start": 0,
-          "end": 284
+          "end": 284,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00003-s1828851db03b603e",
+          "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 254
+          "end": 254,
+          "target_start": 0
         }
       ]
     },
@@ -93,7 +105,8 @@
           "row": "r00004",
           "language": "fa",
           "start": 0,
-          "end": 44
+          "end": 44,
+          "target_start": 0
         }
       ]
     },
@@ -104,23 +117,24 @@
         "fa": "t7a3db4c158a6349f4685b616"
       },
       "results": [
-        "r00005-sd923aced91424bab",
-        "r00005-s16520fa053c7f321"
+        "m85bb1f26593e522b20180dfc"
       ],
       "ar": [
         {
-          "row": "r00005-sd923aced91424bab",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
-          "end": 241
+          "end": 241,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00005-s16520fa053c7f321",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
-          "end": 237
+          "end": 237,
+          "target_start": 0
         }
       ]
     },
@@ -131,37 +145,24 @@
         "fa": "tfdabbc070cb519b8c96bc5b1"
       },
       "results": [
-        "r00006-sd441b11af7c6fc50",
-        "r00006-sffb0fbe94541cff2",
-        "r00006-s6b2b0ff07b4b8ae2",
-        "r00006-s99b2880b659f859b"
+        "m85bb1f26593e522b20180dfc"
       ],
       "ar": [
         {
-          "row": "r00006-sd441b11af7c6fc50",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "ar",
           "start": 0,
-          "end": 203
-        },
-        {
-          "row": "r00006-sffb0fbe94541cff2",
-          "language": "ar",
-          "start": 203,
-          "end": 584
+          "end": 584,
+          "target_start": 242
         }
       ],
       "fa": [
         {
-          "row": "r00006-s6b2b0ff07b4b8ae2",
+          "row": "m85bb1f26593e522b20180dfc",
           "language": "fa",
           "start": 0,
-          "end": 182
-        },
-        {
-          "row": "r00006-s99b2880b659f859b",
-          "language": "fa",
-          "start": 182,
-          "end": 447
+          "end": 447,
+          "target_start": 238
         }
       ]
     },
@@ -180,13 +181,15 @@
           "row": "r00007-s437311542faefd68",
           "language": "fa",
           "start": 0,
-          "end": 41
+          "end": 41,
+          "target_start": 0
         },
         {
           "row": "r00007-sed774e7124c80656",
           "language": "ar",
           "start": 41,
-          "end": 197
+          "end": 197,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -194,9 +197,246 @@
           "row": "r00007-sed774e7124c80656",
           "language": "fa",
           "start": 0,
-          "end": 160
+          "end": 160,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-s8e592520cf9db137",
+        "ar": null,
+        "fa": "t0fea68f4e0970de1f49de36c",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m29e43a3c31a9f88e931a2140",
+          "language": "fa",
+          "start": 0,
+          "end": 86,
+          "target_start": 86
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sb122fdb543464f4c",
+        "ar": null,
+        "fa": "tb6a4be0b638aee9fe815a667",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m29e43a3c31a9f88e931a2140",
+          "language": "fa",
+          "start": 0,
+          "end": 86,
+          "target_start": 86
+        },
+        {
+          "row": "r00002-sf70126cb9a0d149f",
+          "language": "fa",
+          "start": 86,
+          "end": 196,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sb99308cb22091a05",
+        "ar": null,
+        "fa": "t5453b6ad3cca75dbb0413a63",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00002-sefe2b44d479f4e2b",
+          "language": "fa",
+          "start": 0,
+          "end": 166,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00006-sd441b11af7c6fc50",
+        "ar": "td7ce11afb5a00d116b78251d",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "ar",
+          "start": 0,
+          "end": 203,
+          "target_start": 242
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00006-sffb0fbe94541cff2",
+        "ar": "t42193b692ba9fa300f1468ed",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "ar",
+          "start": 0,
+          "end": 381,
+          "target_start": 445
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00006-s6b2b0ff07b4b8ae2",
+        "ar": null,
+        "fa": "t100aff9c2f8934b9b9a3ef3c",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "fa",
+          "start": 0,
+          "end": 182,
+          "target_start": 238
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00006-s99b2880b659f859b",
+        "ar": null,
+        "fa": "t3876158e98a0d13168dd8c25",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "fa",
+          "start": 0,
+          "end": 265,
+          "target_start": 420
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005-sd923aced91424bab",
+        "ar": "te377ddf74a43183acce1c5da",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "ar",
+          "start": 0,
+          "end": 241,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00005-s16520fa053c7f321",
+        "ar": null,
+        "fa": "t7a3db4c158a6349f4685b616",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m85bb1f26593e522b20180dfc",
+          "language": "fa",
+          "start": 0,
+          "end": 237,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s90ce2cbb3805f148",
+        "ar": "t715179575f795673634ba99a",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00003",
+          "language": "ar",
+          "start": 0,
+          "end": 284,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00003-s1828851db03b603e",
+        "ar": null,
+        "fa": "t1fe76381db990aae722c8225",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00003",
+          "language": "fa",
+          "start": 0,
+          "end": 254,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "ar",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation."
+    },
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "fa",
+      "target_start": 237,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation."
+    },
+    {
+      "row": "m29e43a3c31a9f88e931a2140",
+      "language": "fa",
+      "target_start": 85,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s8e592520cf9db137",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     }
   ]
 }
