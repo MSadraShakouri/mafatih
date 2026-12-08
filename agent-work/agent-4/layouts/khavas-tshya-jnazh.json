@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-tshya-jnazh",
   "author": "agent-4",
-  "plan_sha256": "4a9daa99666439e791cffe2bacdf93095bcad3fc22179307ac03be7ad9ee3ee0",
+  "plan_sha256": "82ad32bf95267889f1487d93d4fc116e663baea6d0d6c1c29859e4289b0617af",
   "rows": [
     {
       "row": "r00001",
@@ -33,7 +33,7 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note",
+          "kind": "instruction",
           "id_scheme": "lineage-v2"
         },
         {
@@ -42,7 +42,7 @@
             "source": "fa",
             "part": 3
           },
-          "kind": "instruction",
+          "kind": "note",
           "id_scheme": "lineage-v2"
         },
         {
@@ -51,7 +51,7 @@
             "source": "fa",
             "part": 4
           },
-          "kind": "note",
+          "kind": "instruction",
           "id_scheme": "lineage-v2"
         },
         {
@@ -77,6 +77,15 @@
           "fa": {
             "source": "fa",
             "part": 7
+          },
+          "kind": "note",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 8
           },
           "kind": "note",
           "id_scheme": "lineage-v2"
@@ -145,7 +154,7 @@
   ],
   "merges": [
     {
-      "left": "r00001-s6329b3b31d6a4b52",
+      "left": "r00001-s153fa9fc2123a64f",
       "right": "r00002-s16b235f3fb54b1a5",
       "checked": true,
       "spacing": {
