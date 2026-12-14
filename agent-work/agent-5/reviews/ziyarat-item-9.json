@@ -4,11 +4,11 @@
   "item": "ziyarat-item-9",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "e02dd7000849f6af77db22c70b8229f14f5bb139130a3600bbdd531de914988f",
-  "layout_sha256": "3e688d6b3997bdacf227bce367a05ed09622bd823839063213cb742c02813f1d",
-  "result_item_sha256": "eff3ff26bdb289485acfc985598aaca154bfdd00a0fa441f3aa6a6bc03703c78",
-  "result_record_sha256": "e69f949916546081682e9bb7a770a6ec81dce7bda826c47c4958810d7a70f096",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "ebb3e3b4363b5aa3a9210ef8a4b8e7a9ec3771bb80918291ae3af37ec4881545",
+  "layout_sha256": "88bb8c8b5eaf17e3e6fbc7e80793d7152dd13026d0b5e96ef39637f7a7071144",
+  "result_item_sha256": "ed65e7fa2de261df206ef0b8e97be35ead78bc3e6ebc0d372b9ec7066edabd61",
+  "result_record_sha256": "ce744eb730c8c0ecdd183521ab5f30c35ffef469fce42831309c397d7068eec3",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "0a1e3df6a55afc316c356a94a6d2d585c7b226705e084fe11a29b6a8361e36f9",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "fc60ca7623327f6d8ed222c5085bca76891d6f6476ce10ed903e59081a3abee9",
+    "preview_sha256": "3fbc0199d2a2af53305bdf93314c50911a9a7dd5ea131f55254ae5c0dedaa3a8",
     "sources": [
       {
         "row": "r00001",
@@ -35,9 +35,9 @@
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The visitor direction and reward are separated, but r00003-s93a3dba23916af70 still contains a recitation lead-in following the attributed dialogue."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The dialogue and reported benefit are separate from the recitation lead-in."
       },
       {
         "row": "r00004",
@@ -86,20 +86,20 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Directions, attributed benefits and closing reference are separated, but the recitation lead-in remains within the r00003-s93a3dba23916af70 dialogue note. Preserve the source epithet difference and untranslated greeting."
+    "decision": "accept",
+    "note": "The dialogue, attributed benefit and recitation lead-in are distinguished. Preserve the source epithet difference, typo and untranslated greeting."
   },
   "spacing_review": [
     {
-      "row": "mb06959671f4889f4fcae0ad7",
+      "row": "mea3785c23a55ddccb0aa8571",
       "language": "fa",
       "target_start": 287,
       "value": " ",
       "left": "r00002",
-      "right": "r00003-s1828851db03b603e",
+      "right": "r00003-sb4f9c7cb0939f12a",
       "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
       "decision": "accept",
-      "note": "The two parts of the Persian time phrase are separate words."
+      "note": "The Persian preposition and following noun are separate words."
     },
     {
       "row": "m0a711b43cbc191f28410aead",

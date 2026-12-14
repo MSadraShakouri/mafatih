@@ -4,11 +4,11 @@
   "item": "dua-pnjm-daahay-vardh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "5fa59bd916d5a988c0d748b0c88f43992f5fc3f401f4d97dae8dc748901f916a",
-  "layout_sha256": "7547895bc31438d213c6abd067a7a6a81f8325281af24b5c379537c188772fa8",
-  "result_item_sha256": "8522b285db3ba67fe688091047aa32c37510bb5f6cd489784650b3a15c440153",
-  "result_record_sha256": "b2fb265cd70be024a9e85c8bdae3a5733580d320376f4b55a4703e69eab8ee12",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "61357bca98636b850b8afe1321f4d74106c91962c30d8e234298047eebbad81a",
+  "layout_sha256": "3f8d5630055cb26cd1eb660962880d71d256a589ef2d7c02704057817920a11e",
+  "result_item_sha256": "bcc5c6b23a675c14f408678ff3d0071ecf038ece94ec088bf33c5597d67456d3",
+  "result_record_sha256": "85b486cec0988091386d3edb3eeff1ef4b49e50ef0631438c3ff4622d0c6385e",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "4e9f11f96e899647eebc2dc6728b73c0b14a67f7bae5890d637c2d3fdfdcab3a",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "e3d8fc6fab2b8bdad6f146e057890bc31e4a08620af6e108c5562d4223e60a4a",
+    "preview_sha256": "fd360c4393ac02db76acec8394ce74cfb174de50c33a1d9046ebe888ebd1fa0b",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The first heading and narrative are distinct, but the collection introduction remains incorrectly classified as instruction."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The collection introduction is now a note; the first heading and attributed narrative remain distinct."
       },
       {
         "row": "r00002",
@@ -208,7 +208,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The numbered attributions and prayer pairing are improved, but r00001-s87a4572572fe3091 is a collection introduction, not an instruction. The older r00005/ar variant remains a version-aware hold."
+    "note": "The collection introduction is correctly classified; the earlier r00005/ar same-ID source variant remains a version-aware historical hold."
   },
   "spacing_review": [
     {

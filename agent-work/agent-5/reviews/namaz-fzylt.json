@@ -4,11 +4,11 @@
   "item": "namaz-fzylt",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "8f866c8f49f8b85197c8d26ce422288a4d40cfaeaa6dcb01652b393389e0bdd7",
-  "layout_sha256": "46f26b8ab6bd30f896e75532c6cb2c30f2fa9f1ae9985cf538045092adfc37c2",
-  "result_item_sha256": "ed6de412455b4a65981335ba043ec9b6aca9d20cc6526bd8b93b94e3a9a5a9f5",
-  "result_record_sha256": "7fe2bdb9abe997ff1f346de976418f92ef0e66aacb1cbde5cf7aaee68eed52cd",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "0e8eb6cc5bb81683eaabafcf76963f11f7ecd756d6b07142fd7de32866f112a1",
+  "layout_sha256": "86f91931a4aee53d2cfcb7d67fa422c55d976f9f97dd4e0357b17e544b8a31ea",
+  "result_item_sha256": "234811d0c96045afbe19707eedd859ac0adb9e63a61c8395428953a9ae51ef21",
+  "result_record_sha256": "bf8b98306b744018c3f68bce61c2fec4bef1550f322450907f384c544f2743e5",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "9c2410f29112595d159321fb7d82d84a1b831507ddc934af07a9ca450e242caf",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "b15eb27889a3a83483788ca1165e1d4bbcb83c1fd092f2da16d659ed1c30afd8",
+    "preview_sha256": "b94132a4900895074455e991156ad676d962543536e07f382997e696e82e9884",
     "sources": [
       {
         "row": "r00001",
@@ -58,14 +58,14 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "The interrupted conditional outcome is joined to its report."
+        "note": "The separately attributed reports and intervening commentary are distinct; the third report is grouped with its source continuation."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Some reports are distinguished, but m5ca080d369fad4980c2d88d6 still groups at least two independently attributed reports."
+        "note": "The independently attributed reports are distinguished, including the continuation from r00005."
       },
       {
         "row": "r00007",
@@ -79,8 +79,8 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The r00007 independent narratives are separated; m5ca080d369fad4980c2d88d6 still combines independently attributed r00006 reports. Preserve source claims and links."
+    "decision": "accept",
+    "note": "The independently attributed reports and compiler commentary are now distinguished, and the cross-row report remains grouped; preserve all source claims and links."
   },
   "spacing_review": [
     {
@@ -95,15 +95,15 @@
       "note": "The conjunction and following Persian word are separate."
     },
     {
-      "row": "m5ca080d369fad4980c2d88d6",
+      "row": "m11a82910da215d63c02048f0",
       "language": "fa",
-      "target_start": 583,
+      "target_start": 165,
       "value": " ",
-      "left": "r00005",
+      "left": "r00005-sf4195d4ff814dd82",
       "right": "r00006-s6b2b0ff07b4b8ae2",
       "reason": "Complete the same attributed account with one proposed Persian space; retain the reported claim.",
       "decision": "accept",
-      "note": "The connective and subject are separate words."
+      "note": "The Persian conjunction and following subject are separate words."
     },
     {
       "row": "mcf12586f34e2152a71ad43f6",

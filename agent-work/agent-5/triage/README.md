@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current successor review
+## Current corrected successor review
+
+`agent-4-successor-fd04ff5c-review.md` reviews all nine changes at `fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89`: four complete, five open; branch-local total 75 complete / 40 open. `successor-fd04-lineage-check.py` reproduces its bridge-live mapping check. Prior successor evidence and holds remain applicable to unchanged records.
+
+## Prior successor review
 
 `agent-4-successor-91cde185-review.md` supersedes the bridge counts for the 49 changed items: 18 complete and 31 open, with 71 complete / 44 open branch-local overall. It includes separate, unmerged historical-guard and Warith proposal assessments. `successor-lineage-check.py` reproduces the bridge-live mapping check. The bridge evidence below remains applicable to unchanged records and older history.
 

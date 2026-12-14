@@ -4,11 +4,11 @@
   "item": "amal-aamal-hrm-hsyn",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "bea9fae2e2041af9601fa5fcbe96533c2aa864556d61e1d8f97269d375541c9c",
-  "layout_sha256": "3fea957dbb3b717711d5ce6414a0a9222c54344e6d21a246c0c0168799aa0ccc",
-  "result_item_sha256": "55378ad93d005c16409b477c5ae2ad527c36544b957bddf03449e89076fc8145",
-  "result_record_sha256": "351bdd3521e8d8bcb1b6a24faaf1370d99080cea2f484b8536c2424ff16bcd00",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "a41fcbc8a326a0eacdbc13a95b865189b46f32154a4f9497160dfd54d8a309c8",
+  "layout_sha256": "c75d6fa6196d97f275b9290742eaa70bb705756297e3c4b65827dfeda1468b07",
+  "result_item_sha256": "1da90659321b997777b43a1b5851e6a37807a972a786a34a9a920c0b07ba0297",
+  "result_record_sha256": "ee9f4fc4abad55489d4341295a76ff5b57d0106ce8fd62f183122ef046bafb42",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "78d0968be79a57efc39cc0b539ef0358a443effbb7e8990bf42d99ff3557a2f0",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "d78a936833d8397f9114c945f973587e01e257a32eb10e402296ebde906f751f",
+    "preview_sha256": "d09ef13b8b1962a77f03a91013261485e2c1db0fcb6a5fa30d78980e1e2225c6",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "The relevant attributions, directions, reports and continuations are distinguished or grouped while source claims are retained."
+        "note": "The bibliographic attribution, reported recommendation and prayer lead-in are now distinct; preserve attributed claims."
       },
       {
         "row": "r00002",
@@ -160,8 +160,8 @@
     ]
   },
   "layout": {
-    "decision": "revise",
-    "note": "The paired prayers and narrative continuations are grouped, while reports and directions are distinguished. The unfinished Arabic formula is preserved. m14473af30ed8174b063a6ff7 still mixes a practical recommendation and a prayer lead-in with the bibliographic note; correct without losing attribution or anchors."
+    "decision": "accept",
+    "note": "The attribution and recommendation are distinguished. The paired prayers and reports remain grouped and the source unfinished Arabic formula is preserved."
   },
   "spacing_review": [
     {

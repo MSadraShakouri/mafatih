@@ -4,11 +4,11 @@
   "item": "khavas-tshya-jnazh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "4a9daa99666439e791cffe2bacdf93095bcad3fc22179307ac03be7ad9ee3ee0",
-  "layout_sha256": "d22094ab51159405af8d9a0ce9d20c6202a10edb9f7825d1355dd658e5769875",
-  "result_item_sha256": "78685d9aad61e148d8ffef65aaaa5b5472369224b9b1dbe9bcc919784e6b93d3",
-  "result_record_sha256": "d0ddbc40d9d0349ed31b56195c32d0ebe79d7111a287037c92ecd7bbd227cd60",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "cf94ee51b14ecca0208fecdf8c0d8e0754beed207b453a61bce6b503f5364f49",
+  "layout_sha256": "75b34df21515bb4297c28aaadc223c66b7cafb2c0827b5fc9b01e2c71b65febb",
+  "result_item_sha256": "b28629125b65aaaec66875cb9c636aaee22bdb4e6d7dbd367cf76b989fd3a930",
+  "result_record_sha256": "975b04507b28f92d28e59953977f350fbe4d5d5d4d58b6c8170f9186ca373da8",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,21 +16,21 @@
     "item_sha256": "09ed88bddb600b4e3a5d2a0b5d6a889f735905a6f06ea93a1c97f850afaf974e",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "47f8f0d836b8f96b1e5ca2901c9e3530ace14de61e036903a9ecddb1316defe3",
+    "preview_sha256": "69f4d9c10ec93c7c2bd1b1dcc83b184ce868afe060a8ac605bd5d94772e2eb2d",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "revise",
         "kind": "revise",
-        "note": "The direction and reports are largely distinguished, but r00001-s04ce471781b35704 still embeds a recitation direction within a note."
+        "note": "The attribution and direction are separated, but r00001-sb90a9e6ffe370c05 still embeds the quoted Arabic prayer inside the direction; distinguish the supplied prayer without adding a translation."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The carrying directions and merit report are distinct; the scholarly note r00002-s4915a5ea46af25ee still includes a recommendation."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The scholarly discussion and following recommendation are distinct."
       }
     ],
     "punctuation": [],
@@ -38,19 +38,19 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Most attributed reports and directions are distinguished, but the recitation direction within r00001-s04ce471781b35704 and advice within r00002-s4915a5ea46af25ee remain mixed. Preserve attributed source claims."
+    "note": "The two requested role distinctions are improved. The actual Arabic prayer remains embedded in instruction r00001-sb90a9e6ffe370c05; distinguish it while preserving source, citation and links, and do not invent a Persian rendering."
   },
   "spacing_review": [
     {
-      "row": "m4bb68634a423cf1027cb1ad8",
+      "row": "m7bcc5f79157daaebc99ad037",
       "language": "fa",
       "target_start": 97,
       "value": " ",
-      "left": "r00001-s6329b3b31d6a4b52",
-      "right": "r00002-s16b235f3fb54b1a5",
+      "left": "r00001-s153fa9fc2123a64f",
+      "right": "r00002-s3c004d447355afeb",
       "reason": "Complete the attributed report; role distinctions remain a separate finding.",
       "decision": "accept",
-      "note": "The Persian number and following noun are separate."
+      "note": "The Persian number and noun are separate words."
     }
   ]
 }

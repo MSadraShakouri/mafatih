@@ -4,11 +4,11 @@
   "item": "khavas-nvshth-ay-hmrah",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "62236c736522ab968f9882662950984951d1736cfdc47d5819c27bc43c9e5282",
-  "layout_sha256": "09491b8ffc72da6a114b7148fc975f92d744d4c2b6340312bc3fce51b1dfa3c6",
-  "result_item_sha256": "46d299d6ff92c88f3f04f0a71c8b6492e5c57dff5754a30c7c97fe939f640353",
-  "result_record_sha256": "f110acae0b61d838cb0862477f25ef5f9b491f7a33fe3a1f9c9668c8517813cf",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "39c74eda66283a701e0da8caf741476b7fa2abf307c2cbabdfcf8add6394b0b4",
+  "layout_sha256": "91c35f3aaebe161ac3196bfeaed6f18db41e07b8ce6dc562629c39dacb0da4b5",
+  "result_item_sha256": "714846bc67be1fbfa9fd47ad0d2c13104ec21e19a2fcc08a26ee51ccd837f3ad",
+  "result_record_sha256": "87c52d4f3a5b91883ff36c7210abdb66a1b82f0bac06ca418a0da903b8d6c29a",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "4966aff097ee49525b81b3e401bbd5d58c48c8cb91b870892661ea563b40b410",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "ee091fc9ec40395911ec32d95fca15add91ca3d77e7057352e70b475f87a6406",
+    "preview_sha256": "edbb98c13ee712a105c6f1a4c0eb070fb7ec321166d0e09f0624d7f5810ad083",
     "sources": [
       {
         "row": "r00001",
@@ -126,9 +126,9 @@
       {
         "row": "r00009",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The witness address is separated, but the direction row still contains the opening spoken address ای فلان; preserve the repeated Arabic source and Persian discrepancy."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The spoken Persian address is separated from the witness direction; preserve the repeated Arabic and Persian discrepancy."
       },
       {
         "row": "r00009",
@@ -171,7 +171,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The previously detached witnesses are paired, and the address separated. The spoken address ای فلان remains embedded in the witness instruction; the r00005/ar older source variant remains a version-aware hold. Preserve repeated Arabic and source differences."
+    "note": "The witness direction and spoken address are distinct. The older r00005/ar source variant remains a version-aware hold; repeated Arabic and the source discrepancy remain unchanged."
   },
   "spacing_review": [
     {

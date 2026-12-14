@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Successor review — current
+## Corrected successor review — current
+
+Agent 4 isolated successor `fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89` is independently reviewed: four of its nine changed records complete, five remain open, with branch-local total 75 complete / 40 open of 115. Full decisions, retargeted spaces, 16-shard safe union, reproducible lineage check and tests are in `triage/agent-4-successor-fd04ff5c-review.md` and `reviews/`. The 571 missing other-agent records are not integrated here. Historical variants, editorial, provisional Yamn, rights and human-review holds persist.
+
+## Earlier successor review — historical
 
 Independent review of all 49 changes at `91cde18566e57345223bc9a9c82bc0d0cd57a213` is complete: 18 complete, 31 require work or separate adjudication; branch-local total 71 complete / 44 open of 115, plus 571 missing other-agent records. Full findings, lineage evidence, space decisions, separate branch-only guard and Warith proposal assessments, and limitations are in `triage/agent-4-successor-91cde185-review.md` and `reviews/`. Neither proposal has been merged or authorized for release; historical variants, 26 stale provisional Yamn candidates, human review and rights holds remain.
 

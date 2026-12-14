@@ -4,11 +4,11 @@
   "item": "amal-aamal-nv-ayd",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
-  "plan_sha256": "9351118b9eef8bd9e92a23488e52394277a2261cb02e635712fc3bbcfe1ee10b",
-  "layout_sha256": "c685287d263b9e60564e9220876df4ead7dca03613c4d75d67e0bcc399c70a8f",
-  "result_item_sha256": "5076c7c3d86ec9ec6e81597b5a32e28f9e5e9bd566b2d8292e6c9c247806b2de",
-  "result_record_sha256": "02cb06a94e8b572f36c2eaebfe35afb9ad2360b6b9f5e256ea45450dc7dfcb46",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "9540600b9ca50e4b1034908a3a81618e29d6baf1f10338c3916734ef8d6e9ceb",
+  "layout_sha256": "1a40730603664eae3f018e52a1ce446efe20f1036fd3f0307bf80d767bbd7240",
+  "result_item_sha256": "d8e2395c836ac1fa71ffee07ddfe5c9ee43f57ec334ce2346d673ec02ac2197a",
+  "result_record_sha256": "7f1801013f6439097f4edaf5ede9b9c3b7d4cf51fc9ebc72b390ec9c0397123f",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,7 +16,7 @@
     "item_sha256": "23ebfad4762c988f32b3aea6198a7c90e8947638035c8a669f28a50435131251",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "df8caab2e46ffa7551841cfcd8a1e2d9d8fdf0ac8870f8e6ff984b801e58ae7e",
+    "preview_sha256": "e683fdc46aa55a17c81b52fdee8404a373b60e4880523a15f6e2cbac478f5422",
     "sources": [
       {
         "row": "r00001",
@@ -29,8 +29,8 @@
         "row": "r00002",
         "language": "fa",
         "split": "revise",
-        "kind": "revise",
-        "note": "The benefit is separated but its conditional attributed report begins inside the third-practice instruction; separate the attribution and condition while retaining source wording."
+        "kind": "accept",
+        "note": "The third practice and attributed conditional report are separated; r00002-sd1f866a67bc32284 ends in the condition and r00002-sef3bacf3195b44eb completes the same report, so group the adjacent note continuation with link-safe handling."
       },
       {
         "row": "r00003",
@@ -79,19 +79,19 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The health-benefit result is now a note but its attributed conditional lead-in remains within the third-practice instruction. Preserve the escalated historical LF and earlier versions; do not invent source omissions."
+    "note": "The attribution is separated, but the condition and outcome remain split across adjacent notes; group without losing anchors. Preserve the historical LF and r00004/ar, r00005/ar and r00005/fa variants as separate holds."
   },
   "spacing_review": [
     {
-      "row": "m51f8b74258ee45cc045129d2",
+      "row": "mf0cf4f0d16f38972fdacbb01",
       "language": "fa",
       "target_start": 132,
       "value": " ",
       "left": "r00001-sa3fbdb6fa458720f",
-      "right": "r00002-sb122fdb543464f4c",
+      "right": "r00002-s419c36cd24318c4e",
       "reason": "Complete the practice reference while retaining historical line-break provenance.",
       "decision": "accept",
-      "note": "The Persian month phrase and month name are separate words."
+      "note": "The Persian month word and its name are separate words."
     },
     {
       "row": "m5f6a035bfcab60f8fc668354",
