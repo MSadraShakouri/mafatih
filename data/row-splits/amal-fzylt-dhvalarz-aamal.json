@@ -3,8 +3,8 @@
   "item": "amal-fzylt-dhvalarz-aamal",
   "author": "agent-4",
   "baseline_item_sha256": "39d663557477ea358d9509c34f9addae9d005d8a0871f31b83e8938bc533d6e7",
-  "plan_sha256": "5ca94c3445f21b7ed03db565360b6c1a65640793fca34a3290563f84022500a4",
-  "layout_sha256": "3023fcc1cb67a5645da33edb6a2899340a74b3fd2fc19521cc1bb4d3eae1e60f",
+  "plan_sha256": "d25f3f4df8ab01836a0fde0607a5f2c1ff36b7da8218105288029befa04c0b5d",
+  "layout_sha256": "7bf0d2db828ff1571201a7265c88a7b0152289b18654a13581168074a36f4ccb",
   "rows": [
     {
       "original": {
@@ -497,14 +497,22 @@
         "fa": "tcb483834a1ac1a082e3de234"
       },
       "results": [
-        "m3eb4d329b130b696a41e8c66"
+        "r00014-s48f934cff0356cc1",
+        "mdaa48e15940bfd6318b8382d"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m3eb4d329b130b696a41e8c66",
+          "row": "r00014-s48f934cff0356cc1",
           "language": "fa",
           "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "mdaa48e15940bfd6318b8382d",
+          "language": "fa",
+          "start": 13,
           "end": 51,
           "target_start": 0
         }
@@ -517,7 +525,7 @@
         "fa": "tdd2349ee593905e351efbd8b"
       },
       "results": [
-        "m3eb4d329b130b696a41e8c66",
+        "mdaa48e15940bfd6318b8382d",
         "r00015-s651f3248c86442e3",
         "r00015-s860a8fc37216fb58",
         "r00015-s4740799abe356ef8",
@@ -526,11 +534,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "m3eb4d329b130b696a41e8c66",
+          "row": "mdaa48e15940bfd6318b8382d",
           "language": "fa",
           "start": 0,
           "end": 271,
-          "target_start": 52
+          "target_start": 39
         },
         {
           "row": "r00015-s651f3248c86442e3",
@@ -584,6 +592,24 @@
     },
     {
       "original": {
+        "id": "r00014-sb0d27bf9e6521aaf",
+        "ar": null,
+        "fa": "t76f0e5406a25894a778a1f05",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mdaa48e15940bfd6318b8382d",
+          "language": "fa",
+          "start": 0,
+          "end": 38,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00015-seaba58a05363242a",
         "ar": null,
         "fa": "te2707506868e79df0bf8fc72",
@@ -592,11 +618,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "m3eb4d329b130b696a41e8c66",
+          "row": "mdaa48e15940bfd6318b8382d",
           "language": "fa",
           "start": 0,
           "end": 271,
-          "target_start": 52
+          "target_start": 39
         }
       ]
     },
@@ -701,6 +727,31 @@
           "start": 0,
           "end": 147,
           "target_start": 29
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m3eb4d329b130b696a41e8c66",
+        "ar": null,
+        "fa": "t49a5af4b40422abcd30a4b12",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00014-s48f934cff0356cc1",
+          "language": "fa",
+          "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "mdaa48e15940bfd6318b8382d",
+          "language": "fa",
+          "start": 13,
+          "end": 323,
+          "target_start": 0
         }
       ]
     },
@@ -1239,11 +1290,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "m3eb4d329b130b696a41e8c66",
+          "row": "mdaa48e15940bfd6318b8382d",
           "language": "fa",
           "start": 0,
           "end": 271,
-          "target_start": 52
+          "target_start": 39
         }
       ]
     },
@@ -1697,11 +1748,11 @@
       "reason": "Complete the attributed account without endorsing the reported claims."
     },
     {
-      "row": "m3eb4d329b130b696a41e8c66",
+      "row": "mdaa48e15940bfd6318b8382d",
       "language": "fa",
-      "target_start": 51,
+      "target_start": 38,
       "value": " ",
-      "left": "r00014",
+      "left": "r00014-sb0d27bf9e6521aaf",
       "right": "r00015-seaba58a05363242a",
       "reason": "Complete the attributed account across the source boundary; preserve reported claims."
     },
