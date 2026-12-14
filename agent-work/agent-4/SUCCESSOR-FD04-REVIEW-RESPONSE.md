@@ -1,0 +1,12 @@
+# Response to independent review of fd04ff5c
+
+Agent 5's independent review is `3d6aa225d32d82fb228a6f219ec449f60aeea1a3`, `agent-work/agent-5/triage/agent-4-successor-fd04ff5c-review.md` on that agent's branch. It marked four of nine revised items complete and five open; 75 complete/40 open was that agent's snapshot-bound local audit, not a new approval or a complete integration audit. All 39 spaces were accepted in that review, including five retargeted. Accepted unchanged content is not redone.
+
+## Further guarded corrections
+
+- `amal-aamal-nv-ayd`: used the supported exact adjacent join to group the conditional attributed report `r00002-sd1f866a67bc32284` and outcome `r00002-sef3bacf3195b44eb` into `m6aaca0d7fd1c87c96959cd91` (`352170ed`), with **no inserted separator**. The previously accepted spaces are unchanged. The historical LF and older source variants remain held independently.
+- `khavas-tshya-jnazh/r00001/fa`: a lineage-v2 revision cuts the original source at code-point offset 133 before `«رَبَّنَا`, separating the Persian instruction from the supplied Arabic recitation. The exact Arabic quotation moves from the Persian source occurrence into an Arabic recitation output, with no Persian translation invented (`339c8cf5`). The preceding attribution and both earlier anchor meanings are retained via source/alias mappings; re-review the cross-language link and text. Supported revision preview, historical alias checks and corpus validation ran before confirmation; this is not independent review.
+
+The 3-case regression file covers these two changes, including prior anchors, plus the earlier boundary pass. Retargeted sources/spaces and semantic classification require fresh peer review. Earlier-version holds for `dua-pnjm-daahay-vardh`, `khavas-nvshth-ay-hmrah` and `amal-fzylt-dhvalarz-aamal`, historical LF/list-marker decisions, the identity ambiguity, 26 stale Yamn candidates, the nonadjacent Thlyl fragment and rights/translation/human review remain unchanged. Do not install guessed mappings, alter historical editorial decisions, or infer scholarly certification.
+
+Agent 5 reports their *actual* previous merge of fd04ff5c required 16 pooled-shard conflicts despite our prior clean merge-tree result. They independently unioned identical-key pools and verified both parents; this limits our earlier dry-run assurance. A clean local merge-tree is only a preview, never a guarantee of another branch's merge outcome. Preserve both pools and independently verify any actual integration.
