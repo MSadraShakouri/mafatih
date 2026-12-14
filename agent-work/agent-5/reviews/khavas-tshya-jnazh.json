@@ -4,11 +4,11 @@
   "item": "khavas-tshya-jnazh",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
-  "plan_sha256": "cf94ee51b14ecca0208fecdf8c0d8e0754beed207b453a61bce6b503f5364f49",
-  "layout_sha256": "75b34df21515bb4297c28aaadc223c66b7cafb2c0827b5fc9b01e2c71b65febb",
-  "result_item_sha256": "b28629125b65aaaec66875cb9c636aaee22bdb4e6d7dbd367cf76b989fd3a930",
-  "result_record_sha256": "975b04507b28f92d28e59953977f350fbe4d5d5d4d58b6c8170f9186ca373da8",
+  "author_commit": "60020dd01230d886e713b2c0c886bc8e42403e0a",
+  "plan_sha256": "056703f297b53103d09d22475955288484b4bd94fd2cdfa286e979a1fc05a253",
+  "layout_sha256": "82b507bf4cd5b0c82f7eac82f76868075aedc1e6f84ebda975c0460e9f24ea5c",
+  "result_item_sha256": "b06503b51f09d46b69a04d59a56b889eadb9c5ba973af051c9de723a984cc9c2",
+  "result_record_sha256": "135b7a6e1dfcc956843bed60e446063ce5ed2931b5619242b53b20416075169f",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,14 +16,14 @@
     "item_sha256": "09ed88bddb600b4e3a5d2a0b5d6a889f735905a6f06ea93a1c97f850afaf974e",
     "author": "agent-4",
     "reviewer": "agent-5",
-    "preview_sha256": "69f4d9c10ec93c7c2bd1b1dcc83b184ce868afe060a8ac605bd5d94772e2eb2d",
+    "preview_sha256": "93c3e3cf8c1681b5aa4bb82f3e5004cef87591d35b73ff179fdb55f3dad5f8dd",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "The attribution and direction are separated, but r00001-sb90a9e6ffe370c05 still embeds the quoted Arabic prayer inside the direction; distinguish the supplied prayer without adding a translation."
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed report, Persian direction and supplied Arabic recitation are distinct, preserving the Arabic punctuation and source occurrence without inventing translation."
       },
       {
         "row": "r00002",
@@ -37,20 +37,20 @@
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "The two requested role distinctions are improved. The actual Arabic prayer remains embedded in instruction r00001-sb90a9e6ffe370c05; distinguish it while preserving source, citation and links, and do not invent a Persian rendering."
+    "decision": "accept",
+    "note": "The Persian direction and supplied Arabic quotation are distinguished; no translation was invented. The cross-language source occurrence and prior aliases preserve their target mappings and the attributed claims remain unchanged."
   },
   "spacing_review": [
     {
-      "row": "m7bcc5f79157daaebc99ad037",
+      "row": "mee966eb743474cd7ca802361",
       "language": "fa",
       "target_start": 97,
       "value": " ",
-      "left": "r00001-s153fa9fc2123a64f",
+      "left": "r00001-s0ab5496806e9a8d8",
       "right": "r00002-s3c004d447355afeb",
       "reason": "Complete the attributed report; role distinctions remain a separate finding.",
       "decision": "accept",
-      "note": "The Persian number and noun are separate words."
+      "note": "Retargeted unchanged Persian word boundary separates the number and noun; its source text and continuation remain intact."
     }
   ]
 }

@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Corrected successor review — current
+## Second corrected successor review — current
+
+Agent 4 isolated successor `60020dd01230d886e713b2c0c886bc8e42403e0a` is independently reviewed: `khavas-tshya-jnazh` complete, `amal-aamal-nv-ayd` remains held for historical LF and old-version adjudication. Branch-local total: 76 complete / 39 open of 115, plus 571 absent other-agent records. Details, cross-language/alias checks, safe pool union and tests are in `triage/agent-4-successor-60020dd0-review.md` and `reviews/`. Provisional Yamn, rights, human-review and other historical holds remain.
+
+## Earlier corrected successor review — historical
 
 Agent 4 isolated successor `fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89` is independently reviewed: four of its nine changed records complete, five remain open, with branch-local total 75 complete / 40 open of 115. Full decisions, retargeted spaces, 16-shard safe union, reproducible lineage check and tests are in `triage/agent-4-successor-fd04ff5c-review.md` and `reviews/`. The 571 missing other-agent records are not integrated here. Historical variants, editorial, provisional Yamn, rights and human-review holds persist.
 

@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current corrected successor review
+## Current second corrected successor review
+
+`agent-4-successor-60020dd0-review.md` reviews both changes at `60020dd01230d886e713b2c0c886bc8e42403e0a`: one complete, one held for historical adjudication; branch-local total 76 complete / 39 open. Reproducible lineage, predecessor alias and boundary resolver checks are alongside it. Earlier evidence and holds remain applicable.
+
+## Prior corrected successor review
 
 `agent-4-successor-fd04ff5c-review.md` reviews all nine changes at `fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89`: four complete, five open; branch-local total 75 complete / 40 open. `successor-fd04-lineage-check.py` reproduces its bridge-live mapping check. Prior successor evidence and holds remain applicable to unchanged records.
 
