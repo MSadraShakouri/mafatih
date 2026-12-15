@@ -6,10 +6,13 @@
 //   cd ROOT && node --import tsx <this file> ROOT HISTORY_TIP OUT
 //
 // ROOT         working tree of the integrated snapshot (its own src/ is used)
-// HISTORY_TIP  agent-4's branch tip: source of every published version of an item
+// HISTORY_TIP  agent-4's branch tip: source of every published version of an item.
+//              Several commits may be given, separated by commas (for example the
+//              follow-up commit and agent-4's tip); their histories are united.
 // OUT          path of the result JSON
 import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';import {pathToFileURL} from 'node:url';import crypto from 'node:crypto';
-const [ROOT,HIST,OUT]=process.argv.slice(2);if(!OUT){console.error('usage: ROOT HISTORY_TIP OUT');process.exit(2);}
+const [ROOT,HIST,OUT]=process.argv.slice(2);if(!OUT){console.error('usage: ROOT HISTORY_TIP[,HISTORY_TIP] OUT');process.exit(2);}
+const HISTS=HIST.split(',');if(HISTS.some(h=>!/^[0-9a-f]{40}$/.test(h))){console.error('give full 40-character commits');process.exit(2);}
 process.chdir(ROOT);
 const git=(...a)=>execFileSync('git',a,{encoding:'utf8',maxBuffer:1<<30,stdio:['ignore','pipe','ignore']});
 const tryGit=(...a)=>{try{return git(...a);}catch{return null;}};
@@ -105,12 +108,12 @@ for(const {item} of group.items){
   // 7. aliases map to live rows, character by character
   const aliases=rec.aliases??[];R.aliases=aliases.length;const entries=[...rec.rows,...aliases];
   {const seen=new Set(rec.rows.map(e=>e.original.id));for(const a of aliases){if(seen.has(a.original.id))P(`alias ${a.original.id}: ID listed twice in the mapping`);seen.add(a.original.id);if(rows.has(a.original.id))P(`alias ${a.original.id}: also a live row`);
-    for(const L of ['ar','fa']){const id=a.original[L];if(id==null)continue;const src=cp(cur(id)??textAt(HIST,id));if(!src.length){P(`alias ${a.original.id}/${L}: old text not found`);continue;}let at=0;
+    for(const L of ['ar','fa']){const id=a.original[L];if(id==null)continue;const src=cp(cur(id)??HISTS.map(h=>textAt(h,id)).find(v=>v!=null));if(!src.length){P(`alias ${a.original.id}/${L}: old text not found`);continue;}let at=0;
       for(const s of a[L]??[]){if(s.start!==at)P(`alias ${a.original.id}/${L}: gap at ${at}`);at=s.end;const t=rows.get(s.row);if(!t){P(`alias ${a.original.id}/${L}: targets missing row ${s.row}`);continue;}const tt=cp(cur(t[s.language])),ts=s.target_start??0;
         for(let i=s.start;i<s.end;i++)if(tt[ts+i-s.start]!==src[i]){P(`alias ${a.original.id}/${L}@${i}: character differs`);break;}}
       if(at!==src.length)P(`alias ${a.original.id}/${L}: covered to ${at} of ${src.length}`);}}}
   // 8. every row ID that agent-4 ever published for the item, character by character
-  const commits=[...(tryGit('log','--full-history','--format=%H',`${BASE}..${HIST}`,'--',`data/items/${item}.json`)??'').trim().split('\n').filter(Boolean),BASE];
+  const commits=[...(tryGit('log','--full-history','--format=%H',...HISTS,`^${BASE}`,'--',`data/items/${item}.json`)??'').trim().split('\n').filter(Boolean),BASE];
   const meanings=new Map();for(const c of commits){const r=tryGit('show',`${c}:data/items/${item}.json`);if(!r)continue;for(const row of JSON.parse(r).rows){const k=JSON.stringify([row.id,row.ar??null,row.fa??null]);if(!meanings.has(k))meanings.set(k,{row,commit:c});}}
   const lineage={versions:commits.length,id_meanings:meanings.size,code_points:0,direct:0,by_mapping:0,unroutable:[],opens_other_text:[]};const byId=new Map();
   for(const {row,commit} of meanings.values()){byId.set(row.id,(byId.get(row.id)??0)+1);const live=rows.get(row.id);

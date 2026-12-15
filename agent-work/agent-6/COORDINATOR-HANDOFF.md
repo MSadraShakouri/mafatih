@@ -1,6 +1,17 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Second note of 2026-12-15 (newest): agent-4's 115 items are rechecked
+**Third note of 2026-12-15 (newest): the follow-up on agent-4's 115 items is
+done on the author side.** `origin/agent6-takeover` `dca0a0d7` is merged into
+`arena/1a493a80-mafatih`. 2 items changed (one join each), 113 checked and
+left unchanged. Follow-up author commit:
+`beb9a0f4a65eff7c0b94e9831af2d728b3fda94d`. The 66 old row IDs stay guarded;
+nothing was migrated. Details: `agent-work/agent-6/followup-agent-4/README.md`.
+What is left is agent-5's: a fresh review of the two changed items, and his
+37 open records, most of which are open only for history questions that you
+have now left to the author. The requests in the notes below are answered by
+your word of 2026-12-15 and no longer stand.
+
+**Second note of 2026-12-15: agent-4's 115 items were rechecked
 read-only against `origin/agent6-takeover` `dca0a0d7`.** 0 items changed, 115
 checked and left unchanged, 2 defects held as proposals. Evidence and limits:
 `agent-work/agent-6/followup-agent-4/README.md`. Of the four requests below,
