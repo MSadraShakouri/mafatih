@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current second corrected successor review
+## Current Agent 6 follow-up review
+
+`agent-6-followup-d2f134a9-review.md` independently assesses the exact Agent 6 follow-up, both revised joins and all 39 prior open/stale records. The two separately saved fresh review records remain needs-work and do not overwrite prior evidence. Strict snapshot audit is 230/686 complete with 417 ancestry failures, 37 incomplete and two stale; the 647/686 squashed result does not verify provenance. The follow-up is not merged, and no ownership guard, historical hold or alias migration was bypassed. Read-only lineage and resolver reproductions and both audit outputs are alongside the report.
+
+## Prior second corrected successor review
 
 `agent-4-successor-60020dd0-review.md` reviews both changes at `60020dd01230d886e713b2c0c886bc8e42403e0a`: one complete, one held for historical adjudication; branch-local total 76 complete / 39 open. Reproducible lineage, predecessor alias and boundary resolver checks are alongside it. Earlier evidence and holds remain applicable.
 
