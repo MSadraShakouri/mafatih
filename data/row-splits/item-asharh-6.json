@@ -4,7 +4,7 @@
   "author": "agent-4",
   "baseline_item_sha256": "1770c16687fb1297e463befa6304956e8b2b88f8937245a36bd131bf1413862a",
   "plan_sha256": "5b8ee8992c680f78d8733eb2396e2a49b2d4cdc8a1359e632a6b49e9d584d6fc",
-  "layout_sha256": "f0e8307440195a0fbbc87cd92965dafb2c1fc8977f77b995abea956c6a511ef6",
+  "layout_sha256": "4c2d7b2279217814fbc07bae8f4416f737d75c19ede0a245ccda2a6bfb983267",
   "rows": [
     {
       "original": {
@@ -69,12 +69,12 @@
         "fa": "t9ff4f2e4307c488435d5589a"
       },
       "results": [
-        "r00003"
+        "m6f4d4a7bfda92f1b378c7c1d"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m6f4d4a7bfda92f1b378c7c1d",
           "language": "fa",
           "start": 0,
           "end": 353,
@@ -89,16 +89,16 @@
         "fa": "t257a5fe7356380df4abd591d"
       },
       "results": [
-        "r00004-s86898f86de8b9f04",
+        "m6f4d4a7bfda92f1b378c7c1d",
         "r00004-s1786b621a7e04471"
       ],
       "ar": [
         {
-          "row": "r00004-s86898f86de8b9f04",
+          "row": "m6f4d4a7bfda92f1b378c7c1d",
           "language": "fa",
           "start": 0,
           "end": 138,
-          "target_start": 0
+          "target_start": 354
         }
       ],
       "fa": [
@@ -402,6 +402,24 @@
     },
     {
       "original": {
+        "id": "r00004-s86898f86de8b9f04",
+        "ar": null,
+        "fa": "t04d8e1c7b3fa8236349e791c",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6f4d4a7bfda92f1b378c7c1d",
+          "language": "fa",
+          "start": 0,
+          "end": 138,
+          "target_start": 354
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00005-sb3a1d983248f0a7c",
         "ar": "tcb2b7c97fdff4b932ccd0163",
         "fa": null,
@@ -468,6 +486,15 @@
       "left": "r00012",
       "right": "r00013-sbada6bac666ff1e1",
       "reason": "Join interrupted r00012/r00013 heading at original boundary"
+    },
+    {
+      "row": "m6f4d4a7bfda92f1b378c7c1d",
+      "language": "fa",
+      "target_start": 353,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s86898f86de8b9f04",
+      "reason": "Follow-up by agent-6: r00003 ends with a conjunction whose clause opens r00004; join the one note sentence at the original row boundary."
     }
   ]
 }
