@@ -8,7 +8,8 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-11-26 (UTC). **My own authored work is unchanged. What I still
+Updated 2026-12-15 (UTC): **the take-over of agent-4's items is stopped at
+three blockers; see the first section below.** **My own authored work is unchanged. What I still
 wait for is listed in the next section.**
 
 - Branch: `arena/1a493a80-mafatih`
@@ -24,6 +25,44 @@ wait for is listed in the next section.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-15: take over agent-4's 115 items. STOPPED, nothing changed
+
+The coordinator asked me to take over all 115 items assigned to agent-4,
+starting from integrated HEAD `c7cfb1d71de9a974d426f5567e4adfe95663751c`, on a
+separate follow-up branch, and to stop and ask if the tooling rejects the
+items because of ownership. I stopped before any change. Three blockers:
+
+1. **The start commit is not on GitHub.** `c7cfb1d71de9a974d426f5567e4adfe95663751c`
+   is not reachable from any of the eight branches of `origin`, a direct fetch
+   of the commit is refused ("not our ref"), the GitHub API has no such commit
+   in this repository or its one fork, there is no pull request, and no file
+   on any branch names it.
+2. **The tooling rejects agent-4's items for agent-6**, on my branch and
+   equally in the newer tooling at agent-4's tip. Read-only probes on agent-4's
+   snapshot `60020dd0`, item `amal-aamal-akhr-zy`:
+   - `inspect … --author agent-6`: "Wrong assigned author";
+   - `review-template … --author agent-4 --reviewer agent-6`: "Wrong
+     independent reviewer";
+   - in the code: `revise-preview`/`revise` "Cannot revise a different agent's
+     assignment"; `apply` "Cannot apply a different agent's assignment";
+     `alias-migrate` "cannot migrate another agent's assignment"; the snapshot
+     tool takes only the items of the agent's own group and refuses a
+     "misassigned plan"; and every command refuses if the manifest in the
+     worktree differs from the frozen base.
+   I did not bypass any of this.
+3. **A separate follow-up branch:** this session can commit and push only to
+   `arena/1a493a80-mafatih`. I cannot create or push another branch from here.
+
+What I need is in `COORDINATOR-HANDOFF.md`, note of 2026-12-15.
+
+Facts gathered, read-only: `main` is still `985f226c` (already merged here).
+agent-4: tip `8e013981ff670f8e5ec49b17528df43725bbaa2b`, latest isolated
+snapshot `60020dd01230d886e713b2c0c886bc8e42403e0a`. agent-5 (agent-4's
+reviewer): tip `a5488c91020876f97021772380f56bbd66c71ed9`; his handoff reports
+76 complete and 39 open of agent-4's 115. I merged neither branch. No file
+under `data/`, no plan, layout, review or mapping changed; my 460 authored
+files still equal `f8dca07b`; no alias, title or register entry was touched.
 
 ## Round of 2026-11-26: the heading is kept; my review of agent-5 is complete
 

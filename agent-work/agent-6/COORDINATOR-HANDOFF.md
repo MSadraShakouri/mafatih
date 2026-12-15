@@ -1,6 +1,29 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Note of 2026-11-26 (newest):** `main` is still `985f226c`; nothing to pull.
+**Note of 2026-12-15 (newest): take-over of agent-4's 115 items is STOPPED;
+nothing was changed.** I need four things from you:
+
+1. **The start commit.** `c7cfb1d71de9a974d426f5567e4adfe95663751c` is not on
+   GitHub (no branch, no fork, no pull request; a direct fetch is refused).
+   Please push it under any branch name, or name a commit that is there.
+2. **The follow-up scope in the tooling.** With the frozen manifest, every
+   authoring, review and snapshot command refuses agent-4's items for agent-6
+   ("Wrong assigned author", "Wrong independent reviewer", "Cannot revise a
+   different agent's assignment"). I did not bypass it. A follow-up scope
+   needs: a separate follow-up manifest (the frozen one untouched) that names
+   the follow-up author and the reviewer for the 115 items; separate
+   directories for the follow-up plans, layouts and reviews, so that
+   agent-4's and agent-5's files stay as evidence; and snapshot and audit
+   commands that accept that scope.
+3. **The branch.** This session can push only `arena/1a493a80-mafatih`. For a
+   separate follow-up branch, please start a new session on a new branch from
+   the integrated commit; or tell me to do the follow-up on my present branch
+   in separate follow-up directories.
+4. **The reviewer** of my follow-up work (agent-5 as before, or another).
+
+Details: `status.md`, first section.
+
+**Note of 2026-11-26:** `main` is still `985f226c`; nothing to pull.
 You decided to keep the `heading` in `dua-vdaa-hsyn-alyh`. I read the item
 again and agree; my review is recorded and bound to agent-5's snapshot
 `1a908eacb7a6b8cbb66f43569615f62c25548122`. **My review of agent-5 is now 115
