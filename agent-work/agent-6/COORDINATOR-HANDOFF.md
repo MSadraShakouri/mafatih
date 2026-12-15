@@ -1,7 +1,16 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Note of 2026-12-15 (newest): take-over of agent-4's 115 items is STOPPED;
-nothing was changed.** I need four things from you:
+**Second note of 2026-12-15 (newest): agent-4's 115 items are rechecked
+read-only against `origin/agent6-takeover` `dca0a0d7`.** 0 items changed, 115
+checked and left unchanged, 2 defects held as proposals. Evidence and limits:
+`agent-work/agent-6/followup-agent-4/README.md`. Of the four requests below,
+the first is answered by `agent6-takeover`; the other three stand. New
+requests: a decision on the two aliases that proposals D1 and D2 need, and
+decisions on the Thlyl fragment and on the 66 earlier row IDs (26 of Yamn and
+40 in four other items) whose provisional register binding is stale.
+
+**First note of 2026-12-15: take-over of agent-4's 115 items was stopped;
+nothing was changed.** I needed four things from you:
 
 1. **The start commit.** `c7cfb1d71de9a974d426f5567e4adfe95663751c` is not on
    GitHub (no branch, no fork, no pull request; a direct fetch is refused).

@@ -8,9 +8,10 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-15 (UTC): **the take-over of agent-4's items is stopped at
-three blockers; see the first section below.** **My own authored work is unchanged. What I still
-wait for is listed in the next section.**
+Updated 2026-12-15 (UTC), second note: **agent-4's 115 items are rechecked
+read-only against the integrated snapshot `dca0a0d7`. 0 items changed, 115
+checked and left unchanged, 2 defects held as proposals. See the first section
+below.** **My own authored work is unchanged.**
 
 - Branch: `arena/1a493a80-mafatih`
 - Frozen base: `ffa01da92fbba25731356e8158c295b3824763f0`
@@ -26,7 +27,44 @@ wait for is listed in the next section.**
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
 
-## Request of 2026-12-15: take over agent-4's 115 items. STOPPED, nothing changed
+## Request of 2026-12-15, second turn: agent-4's 115 items rechecked read-only
+
+The coordinator pushed `origin/agent6-takeover`
+(`dca0a0d795e8f83afd98dbeec9d7be0b191ff7c2`, one commit on `main` `985f226c`).
+`origin/main` itself is unchanged and was already merged here, so there was
+nothing to pull. The commit named first (`c7cfb1d7…`) is still not on GitHub;
+I used `dca0a0d7` in its place.
+
+- Evidence: `agent-work/agent-6/followup-agent-4/` (`README.md`,
+  `item-evidence.json`, `mechanical-audit.json`, `proposals.json`,
+  `scripts/audit-items.mjs`).
+- Result: 115 items checked; **0 changed**; 115 left unchanged; 2 documented
+  defects held as proposals (D1 `ziyarat-amamyn-askryyn-alyhma`, D2
+  `item-asharh-6`: one sentence left in two rows of the same kind).
+- Author snapshot checked: agent-4's `60020dd01230d886e713b2c0c886bc8e42403e0a`,
+  byte-identical to his 460 authored files in `dca0a0d7`.
+- The ownership guard is the same in `dca0a0d7`. I did not bypass it. I wrote
+  no review record of the tooling, marked no old review complete, edited no
+  manifest, plan, layout, mapping or data file, and migrated no alias.
+- I did not merge `agent6-takeover` into this branch. I read it in a detached
+  worktree outside the repository. This branch gains only the evidence
+  directory and these notes.
+- Held, unchanged: the 26 Yamn IDs (and 40 more earlier IDs of the same kind
+  in four other items), the reused ID of `item-asharh-6`, the Thlyl fragment,
+  `amal-aamal-nv-ayd`, agent-5's 39 open records.
+- Checks on `dca0a0d7`: `verify-tool-info` and `verify-partitions` pass;
+  `audit-authored` for agent-4 115 of 115; `audit-squashed` 647 of 686
+  (the 39 open are agent-4's); `npm run validate` pass (115 unreferenced
+  pooled values, warning); `npm run check` exit 0 with 327 tests, 324 pass,
+  0 fail, 3 skipped. Browser specs, APK and device test: not run.
+- Checks on this branch after adding the evidence: `npm run check` exit 0
+  (307 tests, 304 pass, 0 fail, 3 skipped); `npm run validate` pass (48
+  unreferenced pooled values, warning); `npm run check:repository` pass.
+- Still needed from the coordinator: a follow-up scope in the tooling, a
+  decision on the two aliases that D1 and D2 need, a reviewer, and decisions
+  on the Thlyl fragment and the 66 earlier IDs.
+
+## Request of 2026-12-15, first turn: take over agent-4's 115 items. Stopped at three blockers
 
 The coordinator asked me to take over all 115 items assigned to agent-4,
 starting from integrated HEAD `c7cfb1d71de9a974d426f5567e4adfe95663751c`, on a

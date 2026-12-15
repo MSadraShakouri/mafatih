@@ -1,0 +1,91 @@
+{
+ "format_version": 1,
+ "kind": "followup-defect-proposals",
+ "by": "agent-6",
+ "date": "2026-12-15",
+ "snapshot": "dca0a0d795e8f83afd98dbeec9d7be0b191ff7c2",
+ "frozen_base": "ffa01da92fbba25731356e8158c295b3824763f0",
+ "status": "proposed-held; nothing applied; needs a follow-up scope in the tooling, an authorized alias for the retired child ID, and independent review of the new space",
+ "proposals": [
+  {
+   "id": "D1",
+   "item": "ziyarat-amamyn-askryyn-alyhma",
+   "defect": "One Persian sentence is left in two rows of the same kind: the object clause is the whole of source row r00005, the verb that governs it is the first word of source row r00006.",
+   "left": {
+    "id": "r00005",
+    "kind": "instruction",
+    "ar": null,
+    "fa": "tdb7f4d80985d69556330f4c7",
+    "fa_code_points": 37,
+    "index": 7
+   },
+   "right": {
+    "id": "r00006-sbcf4ce50eb4869fa",
+    "kind": "instruction",
+    "ar": null,
+    "fa": "t4d73996038444e7a78415b89",
+    "fa_code_points": 200,
+    "index": 8
+   },
+   "evidence": {
+    "left_ends_with": "رای خود، و پدر و مادرت",
+    "right_begins_with": "بکوش و دعا کن به هر دع",
+    "source": "frozen r00005/fa 0-37 (entire field) and frozen r00006/fa 0-200",
+    "prior_note": "agent-5 review record, source r00005/fa: \"The instruction to pray for oneself and parents continues in r00006; preserve the continuation when regrouping.\" (accepted, not fixed)",
+    "same_pattern_already_joined_by_author": [
+     "ziyarat-mtlqh-amyrmvmnyn-alyh r00033+r00034",
+     "dua-dvm-daahay-vqt r00009+r00010"
+    ]
+   },
+   "proposed_change": "merge-rows left r00005, right r00006-sbcf4ce50eb4869fa, join fa-space (one U+0020 between the two source ends), kind instruction",
+   "consequences": [
+    "frozen ID r00005 resolves through the mapping",
+    "published child ID r00006-sbcf4ce50eb4869fa (in 8 isolated snapshots, 726f2c3e to 60020dd0) is retired and needs an alias",
+    "one new proposed space needs independent review"
+   ],
+   "blocked_by": [
+    "ownership guard of scripts/six-agent.ts",
+    "no new alias migration is authorized"
+   ]
+  },
+  {
+   "id": "D2",
+   "item": "item-asharh-6",
+   "defect": "One Persian sentence is left in two note rows: source row r00003 ends with the conjunction \"تا\" and the clause it opens is the start of source row r00004 (text that the source keeps in the Arabic field).",
+   "left": {
+    "id": "r00003",
+    "kind": "note",
+    "ar": null,
+    "fa": "t9ff4f2e4307c488435d5589a",
+    "fa_code_points": 353,
+    "index": 2
+   },
+   "right": {
+    "id": "r00004-s86898f86de8b9f04",
+    "kind": "note",
+    "ar": null,
+    "fa": "t04d8e1c7b3fa8236349e791c",
+    "fa_code_points": 138,
+    "index": 3
+   },
+   "evidence": {
+    "left_ends_with": "ات، آن‌ها را جمع کردم تا",
+    "right_begins_with": "به «مفاتیح» ضمیمه شود و ",
+    "source": "frozen r00003/fa (entire field, 353 code points) and frozen r00004/ar (entire field, moved to the Persian field)",
+    "prior_note": "agent-5 review record accepts both rows with \"Inspected source, output role and placement.\"; the break is not mentioned"
+   },
+   "proposed_change": "merge-rows left r00003, right r00004-s86898f86de8b9f04, join fa-space, kind note",
+   "consequences": [
+    "frozen ID r00003 resolves through the mapping",
+    "published child ID r00004-s86898f86de8b9f04 (in 24 isolated snapshots) is retired and needs an alias",
+    "one new proposed space needs independent review",
+    "the item already carries the reused-ID hold; this proposal must not be used to add an ordinary alias for r00002-s33d1515313a177c7"
+   ],
+   "blocked_by": [
+    "ownership guard of scripts/six-agent.ts",
+    "no new alias migration is authorized",
+    "existing identity hold on the item"
+   ]
+  }
+ ]
+}

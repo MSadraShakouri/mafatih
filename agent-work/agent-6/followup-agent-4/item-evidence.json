@@ -1,0 +1,4752 @@
+{
+ "format_version": 1,
+ "kind": "followup-item-evidence",
+ "by": "agent-6",
+ "date": "2026-12-15",
+ "author": "agent-4",
+ "snapshot": "dca0a0d795e8f83afd98dbeec9d7be0b191ff7c2",
+ "frozen_base": "ffa01da92fbba25731356e8158c295b3824763f0",
+ "status": "reviewer-evidence-only; not a review record of the six-agent tooling; approves nothing",
+ "reading_tiers": {
+  "full": "every row read with full text",
+  "full-rows-long-fields-abridged": "every row read; fields over 240 code points shown as first 144 and last 96 code points",
+  "boundary": "every cut or joined row: first and last 5 words of each field; every unchanged row that is not a paired recitation: kind and first 10 words; unchanged paired recitation rows: counted, not read"
+ },
+ "items": [
+  {
+   "item": "amal-aamal-akhr-zy",
+   "outcome": "checked-unchanged",
+   "item_sha256": "aba53d5bef52cd365e53bc48db32b466599a69437a9168ff644820de5140ea73",
+   "mapping_sha256": "5e2b9bd83f973528ec208b8c702cfd40dffcfc8350a40e51260a08dd0f004a7c",
+   "rows": {
+    "source": 4,
+    "output": 7,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1093,
+    "output": 1094
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "heading": 1,
+    "note": 2,
+    "instruction": 1,
+    "recitation": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 12,
+    "resolve_directly": 7,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-arfh-2",
+   "outcome": "checked-unchanged",
+   "item_sha256": "349c26d369dbcb88b2b01a7b11445c2bfaabcd76ea8e85988fbb1272deac3022",
+   "mapping_sha256": "3c08124fe4aea456cfe8e33fb0f65e9bb7ff5f19ab0cfc2146cdfb28b41445f4",
+   "rows": {
+    "source": 34,
+    "output": 51,
+    "carried_unchanged": 0,
+    "source_rows_cut": 14,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 10037,
+    "output": 10045
+   },
+   "proposed_spaces": 8,
+   "aliases": 7,
+   "kinds": {
+    "note": 6,
+    "instruction": 22,
+    "heading": 1,
+    "recitation": 21,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 76,
+    "resolve_directly": 51,
+    "resolve_by_mapping": 25,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Ordinal labels are handled two ways inside source row r00002 (\"اول: غسل\" kept in one instruction row; \"دوم:\" cut out as a heading). Agent-5 asked for the second one. No change proposed."
+   ]
+  },
+  {
+   "item": "amal-aamal-hrm-hsyn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "24dbb194ba9c0e423172659e01856ebe14581dda5389c742aa10ed53d6b0663f",
+   "mapping_sha256": "1b3dd9a3d9d1cd987075bf252dd783b2468e0d5f8d834328539da4d4e949db80",
+   "rows": {
+    "source": 14,
+    "output": 33,
+    "carried_unchanged": 0,
+    "source_rows_cut": 6,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 5959,
+    "output": 5964
+   },
+   "proposed_spaces": 5,
+   "aliases": 52,
+   "kinds": {
+    "heading": 5,
+    "note": 13,
+    "instruction": 10,
+    "recitation": 4,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 99,
+    "resolve_directly": 33,
+    "resolve_by_mapping": 61,
+    "unroutable": 5,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "complete"
+   },
+   "held": [
+    "5 published IDs of earlier versions unroutable; in the provisional register with a stale binding."
+   ],
+   "observations": [
+    "Row r00011-s4db201b3c57a5220 begins with a space (the cut sits before the space that follows an Arabic excerpt). Source character kept; cosmetic."
+   ]
+  },
+  {
+   "item": "amal-aamal-nv-ayd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "a22cf1220d3116f8ccca70c969cd4ed10cd3cfefe316182c8a57f0f59dc0552d",
+   "mapping_sha256": "06840d211292e72b7dabb3948db9b8587661e26bd7d9f64b3ba91328702f8ddb",
+   "rows": {
+    "source": 5,
+    "output": 14,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2420,
+    "output": 2423
+   },
+   "proposed_spaces": 3,
+   "aliases": 22,
+   "kinds": {
+    "heading": 1,
+    "instruction": 6,
+    "note": 2,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 40,
+    "resolve_directly": 14,
+    "resolve_by_mapping": 26,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "60020dd0",
+    "state": "open"
+   },
+   "held": [
+    "Held by agent-5: historical line break in r00005/fa at offset 155 and earlier versions of r00004/ar, r00005/ar, r00005/fa. Unchanged."
+   ],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-nvzdhm-rmzan",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4c140e4e0d4e6968daae926b65cf87c50cb1aa6596327540be7b2cf235484dab",
+   "mapping_sha256": "ba5be46a29d52c2701e94e1f92fdecebe7983ed55d49bf68acf0b0fd6969e400",
+   "rows": {
+    "source": 6,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 1292,
+    "output": 1292
+   },
+   "proposed_spaces": 0,
+   "aliases": 4,
+   "kinds": {
+    "heading": 1,
+    "instruction": 5,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 17,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-rbya-alsany",
+   "outcome": "checked-unchanged",
+   "item_sha256": "a1a7ff6da25344f68a3f5183c4e65f032c88add0060e526feeb0bc814b68143b",
+   "mapping_sha256": "dff9753de554a3a021fb1331d262c7e6ec7c86fa51a4497a1d9f178ecbf99359",
+   "rows": {
+    "source": 1,
+    "output": 6,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 822,
+    "output": 822
+   },
+   "proposed_spaces": 0,
+   "aliases": 3,
+   "kinds": {
+    "note": 3,
+    "instruction": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 10,
+    "resolve_directly": 6,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-rvyt-hlal",
+   "outcome": "checked-unchanged",
+   "item_sha256": "57e5338e0bb906dea5cec7e556ce5baa5b31920a2ca1d5d612285dea47ab528a",
+   "mapping_sha256": "d6cfc232dc0501c3f17b89125f53208e2b83b98a8a6435bfa5cc40f27bbf131e",
+   "rows": {
+    "source": 8,
+    "output": 12,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2527,
+    "output": 2529
+   },
+   "proposed_spaces": 2,
+   "aliases": 10,
+   "kinds": {
+    "heading": 1,
+    "note": 3,
+    "instruction": 3,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 27,
+    "resolve_directly": 12,
+    "resolve_by_mapping": 15,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-shaban",
+   "outcome": "checked-unchanged",
+   "item_sha256": "3a77055739ee9ab3e207c8703e8bec6b7d2242bb067e3ad10657ae474f7b1fdb",
+   "mapping_sha256": "6aeb0fceea94cda2c553a21c7287db2fa78396c2b52892bccba4dfd1327d52d5",
+   "rows": {
+    "source": 8,
+    "output": 12,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 5832,
+    "output": 5836
+   },
+   "proposed_spaces": 4,
+   "aliases": 37,
+   "kinds": {
+    "heading": 1,
+    "note": 2,
+    "instruction": 2,
+    "recitation": 7
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 55,
+    "resolve_directly": 12,
+    "resolve_by_mapping": 43,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-sy-am",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c6ad05965db806e4e5fdf81e759b3aa4cfc016919e1766bd2c7751b1efae6e1d",
+   "mapping_sha256": "d672550f350d2eeacbb7c81d0a9310141b6877e9d12c44d32f15b13eca4bfd4d",
+   "rows": {
+    "source": 2,
+    "output": 7,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2037,
+    "output": 2038
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "heading": 1,
+    "recitation": 6
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 10,
+    "resolve_directly": 7,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-ta-hfdhm",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c9931671f42213a31f5d3e395ce974312994a821ac3f38827245e26fcc5da9e2",
+   "mapping_sha256": "7cc50d473b8c99b761bf4e2495daaed0e9a8b3f197352d278248aa655d28d832",
+   "rows": {
+    "source": 4,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 944,
+    "output": 945
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "heading": 3,
+    "note": 4,
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 13,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-aamal-vrvz-ayd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c3d58abf9bbe6db48d59c003146017c700d1030bba9c6ac579a721cfec1056ea",
+   "mapping_sha256": "caa6e6a9164daae32cf7e179ea689ab898470a752120836b2971b7255f061ced",
+   "rows": {
+    "source": 8,
+    "output": 13,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 2558,
+    "output": 2561
+   },
+   "proposed_spaces": 3,
+   "aliases": 8,
+   "kinds": {
+    "heading": 3,
+    "note": 6,
+    "instruction": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 27,
+    "resolve_directly": 13,
+    "resolve_by_mapping": 14,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-adab-srmh-kshydn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "7a726d9c7ed47d90f4d245772e7c90c91d561c66a94af0b74411568fa90f3317",
+   "mapping_sha256": "4116faec03614cb0f342411eafc67f00f3e999dbaf28cc96621eaea9969584c9",
+   "rows": {
+    "source": 3,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 1017,
+    "output": 1017
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "instruction": 2,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 1,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-asharh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "9d8ef2c023042f2b006b40517940833f0083acf9a7f52b8cb516debcc87c0967",
+   "mapping_sha256": "1241cb7c54de80c3dbe87613aeb5226e6932f120fdf9db055cda36b04f883642",
+   "rows": {
+    "source": 10,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2354,
+    "output": 2357
+   },
+   "proposed_spaces": 3,
+   "aliases": 13,
+   "kinds": {
+    "instruction": 4,
+    "recitation": 4,
+    "quotation": 1,
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 27,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 17,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-avzh-aqrb",
+   "outcome": "checked-unchanged",
+   "item_sha256": "89db5dfc19923e35c208d18f56a7c0dab2e914bbf51b1adc6d1696ee5d4d4d34",
+   "mapping_sha256": "2a599c7414ec8e82278810499e41ce1c9c725dae9b8172dbbf0e475e87ea7756",
+   "rows": {
+    "source": 3,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 720,
+    "output": 721
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "note": 2,
+    "instruction": 1,
+    "recitation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 8,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [
+    "Agent-5 source-context hold: r00002/fa refers to \"this verse\" and the source has no verse before it. Not a split defect; nothing invented."
+   ],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-aamal-mbahlh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c5c3f526b686dc6f1e2f6ca2e5a56d21f5acc1f48359efe34f99245ecc78cc18",
+   "mapping_sha256": "8b76f3b99145b52e876f41d7573a03e6b069dd6ba9dde18b0a545756fda1e250",
+   "rows": {
+    "source": 18,
+    "output": 25,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 16284,
+    "output": 16299
+   },
+   "proposed_spaces": 15,
+   "aliases": 9,
+   "kinds": {
+    "heading": 7,
+    "note": 5,
+    "instruction": 7,
+    "recitation": 6
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 50,
+    "resolve_directly": 25,
+    "resolve_by_mapping": 25,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Rows of 2,400, 2,015 and 1,750 Arabic code points come from joins of 2 to 4 source rows. Length alone is not a finding. In the first prayer row the Arabic ends without the word the Persian translates (\"کلها\"); the source lacks it, nothing was added."
+   ]
+  },
+  {
+   "item": "amal-fzylt-bsm-allh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "04a23e64f57637a4af25b9f54a7935a6c8fb1a2703e93aac2eae30cce68146f3",
+   "mapping_sha256": "2718b844cf4ea07b407bc15e5f7b71a2a8caa7ce65d2b1bb4f904c23fde9c0a9",
+   "rows": {
+    "source": 4,
+    "output": 11,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 1316,
+    "output": 1316
+   },
+   "proposed_spaces": 0,
+   "aliases": 2,
+   "kinds": {
+    "heading": 2,
+    "note": 6,
+    "recitation": 2,
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 17,
+    "resolve_directly": 11,
+    "resolve_by_mapping": 6,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-dhvalarz-aamal",
+   "outcome": "checked-unchanged",
+   "item_sha256": "fc73ba743af05e03b9855d9e5d39e78d8f97cc7fcf86585ee67109ea8c2f3380",
+   "mapping_sha256": "08a0fa96ca6526a6161a238b3b3c4a10850b6e8ac3f59dd08b145669c9fe2358",
+   "rows": {
+    "source": 15,
+    "output": 29,
+    "carried_unchanged": 0,
+    "source_rows_cut": 10,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 8919,
+    "output": 8927
+   },
+   "proposed_spaces": 8,
+   "aliases": 55,
+   "kinds": {
+    "note": 9,
+    "heading": 4,
+    "instruction": 3,
+    "recitation": 12,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 96,
+    "resolve_directly": 29,
+    "resolve_by_mapping": 67,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-msjd-kvfh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b9802f1091a253e806352018d95d6f1e79013a17d192ca522270dae6f88332fe",
+   "mapping_sha256": "5d1f518790001c11bf2456babf0dd5c914c7f20fc609fcf5a11c2ad609760cc6",
+   "rows": {
+    "source": 4,
+    "output": 6,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2661,
+    "output": 2663
+   },
+   "proposed_spaces": 2,
+   "aliases": 5,
+   "kinds": {
+    "note": 6
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 13,
+    "resolve_directly": 6,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-shaban",
+   "outcome": "checked-unchanged",
+   "item_sha256": "5a5bf6041f198090393a921d94c37bab12f4e8e3cbf2e9773ce44636471c618d",
+   "mapping_sha256": "142b6894e83d6e416eab03c28aad7294b6615894cc96e3c88ea682c257834e3a",
+   "rows": {
+    "source": 6,
+    "output": 6,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2223,
+    "output": 2225
+   },
+   "proposed_spaces": 2,
+   "aliases": 2,
+   "kinds": {
+    "note": 6
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 12,
+    "resolve_directly": 6,
+    "resolve_by_mapping": 6,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-taqyb",
+   "outcome": "checked-unchanged",
+   "item_sha256": "63bf966d5291b9d530923b1081e62fead535d368ca5a28f3c38900da75cb908e",
+   "mapping_sha256": "005f12a71f49a0484936adbae2b6f1c87f6c8929993a6db22986feb715003a82",
+   "rows": {
+    "source": 4,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1749,
+    "output": 1750
+   },
+   "proposed_spaces": 1,
+   "aliases": 7,
+   "kinds": {
+    "instruction": 2,
+    "note": 5,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 16,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 8,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-fzylt-thlyl-masvr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4bdafab57c467e3df3a78fa7212a62bf46d3061e9dfc025a5952cef7bbb7a8bc",
+   "mapping_sha256": "7ea217b7cd3f83c1fb66be7f0dce4a73700281cd43dbc037bf270d430e4ded1e",
+   "rows": {
+    "source": 10,
+    "output": 17,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 3408,
+    "output": 3408
+   },
+   "proposed_spaces": 0,
+   "aliases": 16,
+   "kinds": {
+    "heading": 2,
+    "note": 6,
+    "recitation": 6,
+    "instruction": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 38,
+    "resolve_directly": 17,
+    "resolve_by_mapping": 21,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [
+    "Fragment r00010-s725732b1cb28e1b0 (10 code points) closes the Persian sentence that opens in r00009-s5c935b8a19cd440a; the Arabic formula and its translation stand between them in the source. Evidence recorded in README; issue left open for the coordinator."
+   ],
+   "observations": []
+  },
+  {
+   "item": "amal-mjavl-bvdn-daayy",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4f5c7b5219bfc555e32f5f3166c8b10f26270a05c363a23e9a2a90a208294a67",
+   "mapping_sha256": "28852e4bad51facc542fdb7573b0d3cdde60765cf5c16545f0569800097ee3d4",
+   "rows": {
+    "source": 14,
+    "output": 19,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 3631,
+    "output": 3634
+   },
+   "proposed_spaces": 3,
+   "aliases": 33,
+   "kinds": {
+    "heading": 1,
+    "note": 8,
+    "quotation": 8,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 55,
+    "resolve_directly": 19,
+    "resolve_by_mapping": 36,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-nymh-shaban",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b92be0f386a0418fe47bc1bc79da4ea525895a378b2f9df63dbe00bab5f451d8",
+   "mapping_sha256": "9240e67b2b9a082dfbb2f61ecdb8e0d661a92c3a2fd52b4fb46d7f1ffe9fdbb6",
+   "rows": {
+    "source": 5,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1660,
+    "output": 1661
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "heading": 2,
+    "note": 5,
+    "instruction": 2,
+    "recitation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 15,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-slvat-shaban",
+   "outcome": "checked-unchanged",
+   "item_sha256": "1f9d414dcb11b618ef410502d2a432a8b2425a9d8c83740991365777cc4968f7",
+   "mapping_sha256": "ed7d359ca83ae1055dec6cbff22f4a97bc774491f8b9f39e16498eca4ca5a2ad",
+   "rows": {
+    "source": 7,
+    "output": 13,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 4338,
+    "output": 4345
+   },
+   "proposed_spaces": 7,
+   "aliases": 11,
+   "kinds": {
+    "audio-reciter": 1,
+    "instruction": 3,
+    "note": 1,
+    "recitation": 8
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 45,
+    "resolve_directly": 13,
+    "resolve_by_mapping": 15,
+    "unroutable": 17,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [
+    "17 published IDs of earlier versions unroutable; in the provisional register with a stale binding."
+   ],
+   "observations": []
+  },
+  {
+   "item": "amal-tarykh-fzylt-msjd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "6d74010f022297340d2b052eee5bf5c76deb37d35156fb833bbebae296c87bfa",
+   "mapping_sha256": "d5aef7ef86d0f2cc400c700d89159a869b1292d4cf9c69efbe2c080ec3e080b7",
+   "rows": {
+    "source": 9,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 4261,
+    "output": 4265
+   },
+   "proposed_spaces": 4,
+   "aliases": 6,
+   "kinds": {
+    "note": 8,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 20,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 11,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "amal-tkbyrat",
+   "outcome": "checked-unchanged",
+   "item_sha256": "422dea88d64d770ecab19dd8344d3b3fec6ebca5aa3485e79303596e24bd2108",
+   "mapping_sha256": "4c55a1e8f20df7a51811a0f77631cde5e67231200b6fe971c0cfcc86134fec54",
+   "rows": {
+    "source": 6,
+    "output": 7,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2379,
+    "output": 2382
+   },
+   "proposed_spaces": 3,
+   "aliases": 1,
+   "kinds": {
+    "instruction": 3,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 13,
+    "resolve_directly": 7,
+    "resolve_by_mapping": 6,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-brs-pysy",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b9ade48ad82f0caf3543d60041e4416ac7ab1e62e597fef88cd64700ca80b921",
+   "mapping_sha256": "e51eac6c98c114a4f9d3c260d74d93e45f71447fb2269545f85dd6baac99bcb3",
+   "rows": {
+    "source": 7,
+    "output": 14,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 1906,
+    "output": 1909
+   },
+   "proposed_spaces": 3,
+   "aliases": 11,
+   "kinds": {
+    "note": 7,
+    "instruction": 3,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 30,
+    "resolve_directly": 14,
+    "resolve_by_mapping": 16,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-daa-zndh-shdn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "08bf722fe3e1ced1111ef49bf3fbba2b8413c07f8ff3ef1627af2d59a12f285f",
+   "mapping_sha256": "a44b7760db3e5cdb8b8cc92e1abdb55ca8b35c3aa35f76c9991ca37d5ecd16bd",
+   "rows": {
+    "source": 2,
+    "output": 2,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 339,
+    "output": 340
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "note": 1,
+    "recitation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 2,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-dvm-daahay-vqt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "a94f155b8314a8dffbcf7e35b3a09d891aee11a9b18052244f3e5cbf349c6835",
+   "mapping_sha256": "686cab898ad9d6febd732cd7aa3bd969ace2861e078b5da59e6eb677dda5413d",
+   "rows": {
+    "source": 13,
+    "output": 20,
+    "carried_unchanged": 0,
+    "source_rows_cut": 7,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 3879,
+    "output": 3884
+   },
+   "proposed_spaces": 5,
+   "aliases": 22,
+   "kinds": {
+    "instruction": 6,
+    "recitation": 6,
+    "note": 6,
+    "heading": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 51,
+    "resolve_directly": 20,
+    "resolve_by_mapping": 31,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-hftm-daa-vardh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "13032417e524dac5437583339c9bbf721289bd4c8958170358a7b40fa99a2745",
+   "mapping_sha256": "b4761bad5fbc051a205d21ab4d4ccf538b8313cddec1b045dc43c0052dacf81e",
+   "rows": {
+    "source": 12,
+    "output": 28,
+    "carried_unchanged": 0,
+    "source_rows_cut": 8,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 6517,
+    "output": 6526
+   },
+   "proposed_spaces": 9,
+   "aliases": 55,
+   "kinds": {
+    "note": 8,
+    "heading": 5,
+    "instruction": 6,
+    "recitation": 9
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 93,
+    "resolve_directly": 28,
+    "resolve_by_mapping": 65,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-mashlul",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0d36fe78b9f811fed44ebe453c9c8d64cad2cbee5ba0a644d50d9cab6cd6e82f",
+   "mapping_sha256": "130891e8cfda419782a2e4a4ae5d34996a9c48c7b9a8d0b321bea441c0e0723a",
+   "rows": {
+    "source": 234,
+    "output": 233,
+    "carried_unchanged": 2,
+    "source_rows_cut": 1,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 16506,
+    "output": 16512
+   },
+   "proposed_spaces": 6,
+   "aliases": 0,
+   "kinds": {
+    "audio-reciter": 1,
+    "note": 3,
+    "recitation": 227,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 240,
+    "resolve_directly": 233,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-mkhtsrtryn-daahay-shr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "5bbf7be53292786d402889c17536ed31f6515e0eb3d50de7409a0ea8e4627f70",
+   "mapping_sha256": "8eafa3120ea431bb04beee9e61c0a2c2b65009c4f9e2855642955ec5dcb8b2fd",
+   "rows": {
+    "source": 30,
+    "output": 27,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 1586,
+    "output": 1592
+   },
+   "proposed_spaces": 6,
+   "aliases": 1,
+   "kinds": {
+    "instruction": 1,
+    "recitation": 26
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 32,
+    "resolve_directly": 27,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-pnjm-daahay-vardh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c84ee03d390768e872bb557e76ca19af6015aea48f2ac07da37ac42dd3a3edce",
+   "mapping_sha256": "d0ef9b4605f4e1ab40f636419b1d9ff50df348f5fbc9ebe6ecf6b78fa928f442",
+   "rows": {
+    "source": 14,
+    "output": 24,
+    "carried_unchanged": 0,
+    "source_rows_cut": 7,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 6179,
+    "output": 6189
+   },
+   "proposed_spaces": 10,
+   "aliases": 48,
+   "kinds": {
+    "note": 8,
+    "heading": 5,
+    "recitation": 9,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 83,
+    "resolve_directly": 24,
+    "resolve_by_mapping": 59,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-rsvl-s-aman",
+   "outcome": "checked-unchanged",
+   "item_sha256": "988d641699f37a37c53110a26cd048e7392f8f58a46d7ea4c7eff2e06cb44883",
+   "mapping_sha256": "367e00a3246c66be8e5ce10b09778db595afc39db011d5f84a08d499cd14897d",
+   "rows": {
+    "source": 3,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 875,
+    "output": 876
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "note": 1,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 10,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-saat-6",
+   "outcome": "checked-unchanged",
+   "item_sha256": "445039628215494635bfa11e9a8803476deda5ddb605243366bb76c1060e6646",
+   "mapping_sha256": "316faa9e7cea856ef8d5f6f3b6bf738a51fbd52ffce24a010da29906bd848220",
+   "rows": {
+    "source": 3,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1002,
+    "output": 1004
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "note": 1,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 6,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "e90db4bb",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-saat-8",
+   "outcome": "checked-unchanged",
+   "item_sha256": "377aac3f6a0fb8c8fa43a0b03e379329f476d8cd4cd17d2b5491ba718a858c2c",
+   "mapping_sha256": "caa03fa1332dfe8059d9777238caad09264885cc7c39effd9fb4e078ce614c4c",
+   "rows": {
+    "source": 3,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1145,
+    "output": 1147
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "note": 1,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 6,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "e90db4bb",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-saat-9",
+   "outcome": "checked-unchanged",
+   "item_sha256": "09a9536e621df9731743221f93c0cf9b16e5afa8df74c23cfdc5278ab8f48f64",
+   "mapping_sha256": "cfa4435504430e13e060d0cfe643a25f340c1833430748975a01da6ab798d035",
+   "rows": {
+    "source": 3,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1332,
+    "output": 1334
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "note": 1,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 6,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "e90db4bb",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-srya-alajabh-2",
+   "outcome": "checked-unchanged",
+   "item_sha256": "34363623ce8f0c02f25a6389ee5ab927edd86067299187689d849278e77ebffb",
+   "mapping_sha256": "916f69c1bd40e5ee4713013760ca56ebf6bbabdb29a1832f2c2a41c04c219380",
+   "rows": {
+    "source": 19,
+    "output": 23,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 10738,
+    "output": 10748
+   },
+   "proposed_spaces": 10,
+   "aliases": 1,
+   "kinds": {
+    "heading": 5,
+    "note": 6,
+    "instruction": 5,
+    "recitation": 7
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 38,
+    "resolve_directly": 23,
+    "resolve_by_mapping": 15,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "dua-yamn-thl-hady",
+   "outcome": "checked-unchanged",
+   "item_sha256": "d4fc374578bd558558fb0e2978d74116dbf9e59376243820c4301ffdd05b92e5",
+   "mapping_sha256": "ecf1a5f48ce5656f43fe39d5b056adffc1706d89d662a94c5858e79284f14e97",
+   "rows": {
+    "source": 4,
+    "output": 14,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 3854,
+    "output": 3856
+   },
+   "proposed_spaces": 2,
+   "aliases": 2,
+   "kinds": {
+    "note": 1,
+    "instruction": 1,
+    "recitation": 12
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 46,
+    "resolve_directly": 14,
+    "resolve_by_mapping": 6,
+    "unroutable": 26,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "7cd3f354",
+    "state": "open"
+   },
+   "held": [
+    "26 published row IDs of earlier versions are unroutable; the provisional register lists all 26 but its binding is stale for the current item and mapping, so no candidate target is in force. Not refreshed, not rebound, not migrated."
+   ],
+   "observations": []
+  },
+  {
+   "item": "fazilat-svrhaaly",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4a3ebb0edcac6aea7a2da7f974dcf231c1d2405107df8a749fcf541297375567",
+   "mapping_sha256": "1409008edfed5ec9ad081d4f36881aae15cd83ec91168846456ad5db175a955e",
+   "rows": {
+    "source": 1,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 220,
+    "output": 220
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 1,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "fazilat-svrhalrhmn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "987dce11ada093d82d00333fdd9899bd7415d3708f26b8de354bcf9796c7f927",
+   "mapping_sha256": "a336c354a9fd2c0ece810fcd717d3f20428065056a5fffd5f9b703dcb36a038c",
+   "rows": {
+    "source": 2,
+    "output": 2,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 891,
+    "output": 892
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "note": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 2,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "7cd3f354",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "fazilat-svrhmbarkys",
+   "outcome": "checked-unchanged",
+   "item_sha256": "ea2f55b0cf089e9f5929de1886f09c59a0a91d066d465e525f5a1c8b288cebc4",
+   "mapping_sha256": "bc4dd63ad185fbc992a08fe1ef9c66292d82de15d7c7ecd3ec8dd3ae33f9cb67",
+   "rows": {
+    "source": 3,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1650,
+    "output": 1651
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "note": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "7cd3f354",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "fazilat-svrhmlk",
+   "outcome": "checked-unchanged",
+   "item_sha256": "47770eaa18311628f66182df56366d1d8ce34eb52816201ad01c96053fbe3a1b",
+   "mapping_sha256": "1d1803962425ab26b5fbed65547f47de69b3cf11465e009011196586bd45f8fb",
+   "rows": {
+    "source": 2,
+    "output": 2,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 516,
+    "output": 517
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "note": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 2,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "7cd3f354",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-abvhmzh-smaly",
+   "outcome": "checked-unchanged",
+   "item_sha256": "69e5c3d1edfebad1e33ccb260eccf4d04ebdb646f2e4b4b472b72a9f0245c99c",
+   "mapping_sha256": "e641155c4548a91fa4a63fde005ee75eafeb6df0b4fd1f1c2b9a1afc1e03e9a4",
+   "rows": {
+    "source": 227,
+    "output": 221,
+    "carried_unchanged": 1,
+    "source_rows_cut": 1,
+    "joined_output_rows": 6
+   },
+   "code_points": {
+    "source": 55453,
+    "output": 55464
+   },
+   "proposed_spaces": 11,
+   "aliases": 2,
+   "kinds": {
+    "audio-reciter": 1,
+    "note": 1,
+    "recitation": 218,
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 237,
+    "resolve_directly": 221,
+    "resolve_by_mapping": 16,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-asharh-6",
+   "outcome": "checked-unchanged",
+   "item_sha256": "a8a136b1b2046e2f2eefe6d1d6ceff22f8b974a8a7536679593d9151162ba617",
+   "mapping_sha256": "89c8ae1caf4c82977a3451be5a703f0d191ea49c32280c9bd6995133b4574522",
+   "rows": {
+    "source": 15,
+    "output": 17,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2016,
+    "output": 2017
+   },
+   "proposed_spaces": 1,
+   "aliases": 4,
+   "kinds": {
+    "recitation": 2,
+    "note": 6,
+    "heading": 8,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 47,
+    "resolve_directly": 17,
+    "resolve_by_mapping": 13,
+    "unroutable": 16,
+    "open_other_text": 1,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [
+    "16 published IDs unroutable and 1 reused child ID (r00002-s33d1515313a177c7) opens other text at fa offset 51; all 17 are in the provisional register with a stale binding. No ordinary alias added.",
+    "Proposal D2 (see proposals.json): join r00003 with r00004-s86898f86de8b9f04. Held."
+   ],
+   "observations": [
+    "r00004-s1786b621a7e04471 is the Persian gloss of the book title named at the end of the row before it and is marked heading. A judgement call; no change proposed."
+   ]
+  },
+  {
+   "item": "item-drd-synh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0b5102d09343f7e4dc3096e46331c5433f014196842bd6fd40efe4bb23e045cf",
+   "mapping_sha256": "2ca28e7918ad63248c5486a61c9f553c41a0c1e8a59f8cc9d5765a044fdaa7c1",
+   "rows": {
+    "source": 1,
+    "output": 2,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 162,
+    "output": 162
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 3,
+    "resolve_directly": 2,
+    "resolve_by_mapping": 1,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-fhrst",
+   "outcome": "checked-unchanged",
+   "item_sha256": "37e6c7e7897797b972e1296fea019cd9c1e2793ef9fbc26f50917ab46d520207",
+   "mapping_sha256": "b2bcd1e21e6157f2a6b47e88574429c7ad47da1f642b8c81910631cf4deeac06",
+   "rows": {
+    "source": 16,
+    "output": 16,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 80,
+    "output": 80
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "other": 16
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 16,
+    "resolve_directly": 16,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": [
+    "All 16 rows hold the placeholder word \"تصویر\" (kind other). Source content; unchanged."
+   ]
+  },
+  {
+   "item": "item-fvayd-adab-trbt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "90254644771e74fb2a3bdaf496faef88cf4cabab894c14f26e18a2b4b23d29ec",
+   "mapping_sha256": "529afe57e34fad945efe9ab4d40ec345b7aa41ba74496e278101ba7856b6f9a0",
+   "rows": {
+    "source": 29,
+    "output": 44,
+    "carried_unchanged": 0,
+    "source_rows_cut": 7,
+    "joined_output_rows": 9
+   },
+   "code_points": {
+    "source": 12917,
+    "output": 12930
+   },
+   "proposed_spaces": 13,
+   "aliases": 6,
+   "kinds": {
+    "note": 17,
+    "heading": 7,
+    "instruction": 8,
+    "recitation": 6,
+    "quotation": 6
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 71,
+    "resolve_directly": 44,
+    "resolve_by_mapping": 27,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Row mae28d32e7f63ad62db704f61 begins with a space (same pattern). Cosmetic."
+   ]
+  },
+  {
+   "item": "item-jrb-dml-qvba",
+   "outcome": "checked-unchanged",
+   "item_sha256": "14705302ca1e166c9e16bce849b79e08909dda9e7546ff6a8c098cc17ecc0968",
+   "mapping_sha256": "129d5daadb3a8c57bebb3d53b3bb694e773067944d5cbe64b4bc65d687f10134",
+   "rows": {
+    "source": 4,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 797,
+    "output": 799
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "heading": 1,
+    "note": 2,
+    "instruction": 2,
+    "recitation": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 12,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-mqdmh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "8bafc42279511a3124d8fcc93f3ed09124daef9ed15f0ccb544debda69149931",
+   "mapping_sha256": "44867a396e2a8460a5faf085dff81df3022a09773b67f29ffef583c567ad50bd",
+   "rows": {
+    "source": 46,
+    "output": 46,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 5356,
+    "output": 5357
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "quotation": 3,
+    "note": 18,
+    "heading": 3,
+    "other": 22
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 53,
+    "resolve_directly": 46,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-shshm-rqah-ay",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b1b7489b2e3fdf826555a4171da4683df1568713ec7ce7cd67aa4c17f585f631",
+   "mapping_sha256": "4a9e3d981b37d88d8b6dafe66f12aa378592a69db09c4789e0e16ca2729480dc",
+   "rows": {
+    "source": 4,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1341,
+    "output": 1343
+   },
+   "proposed_spaces": 2,
+   "aliases": 14,
+   "kinds": {
+    "heading": 1,
+    "note": 2,
+    "instruction": 2,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 28,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 18,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "item-takyd-frstadn-hdyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "f9327f1115badf398c0b416dad88188f248ed492845e511d44cc21cf58f847c1",
+   "mapping_sha256": "2b147b0fb3d21176277d2f864396c1ca325f37a9bc3dd35b92c3d946ce6ee389",
+   "rows": {
+    "source": 6,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 2750,
+    "output": 2753
+   },
+   "proposed_spaces": 3,
+   "aliases": 7,
+   "kinds": {
+    "instruction": 1,
+    "note": 7,
+    "quotation": 1,
+    "recitation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 23,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 13,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-adab-aqyqh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "d16eb9663ea7284cb1bc50d837da8850d57319cfe7e3b2d0c812c623cbc15d09",
+   "mapping_sha256": "f9374a09482b73c2979533010e461fda87c114f4c5e10ed3ca86922984b27aa9",
+   "rows": {
+    "source": 6,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 4018,
+    "output": 4022
+   },
+   "proposed_spaces": 4,
+   "aliases": 7,
+   "kinds": {
+    "note": 7,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 21,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 13,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-adab-hml-jnazh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "855ca5746bd02154b30896c638c3b8144be7a1632f76b271ee2e603357025c4f",
+   "mapping_sha256": "2f4524a53092866506970bbc7d0c696c92143ccfd7db123ec56eb4340608b56d",
+   "rows": {
+    "source": 1,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 333,
+    "output": 333
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 1,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-ahkam-dfn-amvat",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b64101dc2dcdb452b8a5be4179814e846a08b863c4ef897d20ea3b1d54cda695",
+   "mapping_sha256": "b4b9be4758f39d7bc63019f49b978c871670a03f8d41a236b3bf5772b87e0c46",
+   "rows": {
+    "source": 2,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 409,
+    "output": 410
+   },
+   "proposed_spaces": 1,
+   "aliases": 0,
+   "kinds": {
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 3,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 2,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-astkharh-tsbyh-mnqvl",
+   "outcome": "checked-unchanged",
+   "item_sha256": "906718c178a29f7b7f376c06ee424da41021ec3ee6bd98b417cf524a1c74fbc9",
+   "mapping_sha256": "9354d490eebe820011833db95d8b3c4e7eb7509bd207e963222b82d34b32afbb",
+   "rows": {
+    "source": 4,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2102,
+    "output": 2104
+   },
+   "proposed_spaces": 2,
+   "aliases": 8,
+   "kinds": {
+    "instruction": 3,
+    "note": 2,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 21,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 12,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-hrz-jafr-sadq",
+   "outcome": "checked-unchanged",
+   "item_sha256": "5d8a179148462a779bdced1bbc07048fbfa4e42402914a181070750e4a5f511e",
+   "mapping_sha256": "aa956f6ce46cae5be3f8c46e274098428bec47a481e80d3b5ec9ef0de07b51d0",
+   "rows": {
+    "source": 2,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 697,
+    "output": 697
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "heading": 1,
+    "recitation": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 6,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 2,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-hrz-mvlana-alqaym",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0bc4a9b2d6237c0286de1579bded0fe12c5211cdf7e7c20dca5bfd8132c74d19",
+   "mapping_sha256": "5cac3eb6d191aa57064f5a02c647dee181160c6885d15f6944aebfe8157e9d8a",
+   "rows": {
+    "source": 3,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 604,
+    "output": 606
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "heading": 1,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 7,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-hrz-mvsy-kazm",
+   "outcome": "checked-unchanged",
+   "item_sha256": "8b38ee67ae41c2598ed2c4567469f730222045286293b1450111c571b19f5272",
+   "mapping_sha256": "1d06c7b4edba589df1dbdf293fce0c26a8ed44f7cfd5f79183b295c347cf85a7",
+   "rows": {
+    "source": 5,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2703,
+    "output": 2705
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "heading": 1,
+    "note": 3,
+    "quotation": 1,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 14,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-hrz-zyn-alaabdyn-2",
+   "outcome": "checked-unchanged",
+   "item_sha256": "1ac3312384188e0d29f0f820e9a0b7c6b5622cce340a4dad15494fec42f071fd",
+   "mapping_sha256": "33302a2f7517ba9c7b0ddf1f625f3ac1d6baa8c40d7d61fa60af9c7c9a6e39c6",
+   "rows": {
+    "source": 5,
+    "output": 6,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2762,
+    "output": 2766
+   },
+   "proposed_spaces": 4,
+   "aliases": 12,
+   "kinds": {
+    "heading": 1,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 23,
+    "resolve_directly": 6,
+    "resolve_by_mapping": 17,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-kfn-myt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "f058bb425b3ed683a8f65e0870f4571cfb9012b7f14a8ab4b07c937761f5f6fc",
+   "mapping_sha256": "d970097b4b9ff2a0e309ecc8af27e4d066a28ceb2b5fbbc5f61e49e97d72ae00",
+   "rows": {
+    "source": 3,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1036,
+    "output": 1037
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "instruction": 6,
+    "note": 2,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 14,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-khvab-dydn-khvd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "1dc8360a41aa56da6087a79a4a9329df51cf23df120ab75cf518380c343f233f",
+   "mapping_sha256": "db70b35a892634c22965a5068b982a000783d6d8a3c7343997e9142642c758c5",
+   "rows": {
+    "source": 2,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 535,
+    "output": 536
+   },
+   "proposed_spaces": 1,
+   "aliases": 4,
+   "kinds": {
+    "note": 4,
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "7cd3f354",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-mzmt-trashydn-rysh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "45157f4a09f9f47511708840f8ae6e89e700932f798826c33da726cee503ccf6",
+   "mapping_sha256": "1d76e53c899b1b32225e659d153c5094e7463b13f98349305e319d6279affab6",
+   "rows": {
+    "source": 2,
+    "output": 2,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 819,
+    "output": 820
+   },
+   "proposed_spaces": 1,
+   "aliases": 1,
+   "kinds": {
+    "note": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 2,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-nvshth-ay-hmrah",
+   "outcome": "checked-unchanged",
+   "item_sha256": "7d2e89f444526a5588c510b1640cfb8c7c02ccdab8e5c646ea266c7974ca9d16",
+   "mapping_sha256": "dd0ca33acc78953396dafe89d62faaf1c397e575f8501f1e3c6b7b56a7fe0d0d",
+   "rows": {
+    "source": 10,
+    "output": 16,
+    "carried_unchanged": 0,
+    "source_rows_cut": 6,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 4445,
+    "output": 4449
+   },
+   "proposed_spaces": 4,
+   "aliases": 34,
+   "kinds": {
+    "instruction": 6,
+    "recitation": 10
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 57,
+    "resolve_directly": 16,
+    "resolve_by_mapping": 41,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Two recitation rows hold Persian only: the source gives the spoken address without Arabic. Unchanged."
+   ]
+  },
+  {
+   "item": "khavas-psr-shdn-hml",
+   "outcome": "checked-unchanged",
+   "item_sha256": "2b307c83600fb1534b75231c9c5c58348850ba18b6f9e1f72e28e61d313d0d49",
+   "mapping_sha256": "ca0cc830f413a47efc412a8ca7c614d9077863d79b7192fa26cee14a1632bb89",
+   "rows": {
+    "source": 1,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 380,
+    "output": 380
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "instruction": 1,
+    "recitation": 1,
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 4,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 1,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-rvyt-jnazh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "31bfa8fc130f95887699cfc5cb5aa7ab133e8962bbf883c122804530d0f48e30",
+   "mapping_sha256": "5dc28c2911bf5f181ff444bdae00935894e4fa446b819df254cf47f2661267bf",
+   "rows": {
+    "source": 6,
+    "output": 11,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 1611,
+    "output": 1613
+   },
+   "proposed_spaces": 2,
+   "aliases": 6,
+   "kinds": {
+    "note": 6,
+    "instruction": 2,
+    "recitation": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 23,
+    "resolve_directly": 11,
+    "resolve_by_mapping": 12,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-tavyz-nashnvayy-gvsh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "dc84f7c1cdc63d1419d318c54a537e13774de172109416125cdbb99771495830",
+   "mapping_sha256": "24d55f06c262972b461bae01157f60943d216563f58fe5b5caad2ae8ec91dddb",
+   "rows": {
+    "source": 1,
+    "output": 3,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 135,
+    "output": 135
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "instruction": 2,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 4,
+    "resolve_directly": 3,
+    "resolve_by_mapping": 1,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "khavas-tshya-jnazh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "2d388d56cb29e5ffd3c9e1ffe0d691e3c2ed674b96f39aefc66a62a362c249c7",
+   "mapping_sha256": "db71dcf6d681f1cb89676ece55cb3c7784d87e1985613ada7263124e7a436d95",
+   "rows": {
+    "source": 2,
+    "output": 16,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1935,
+    "output": 1936
+   },
+   "proposed_spaces": 1,
+   "aliases": 41,
+   "kinds": {
+    "instruction": 6,
+    "note": 9,
+    "recitation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 53,
+    "resolve_directly": 16,
+    "resolve_by_mapping": 37,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "60020dd0",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "monajat-mnajat-dvm-raz",
+   "outcome": "checked-unchanged",
+   "item_sha256": "f4eb95d1f6e4f36b47d7789b52550bcfee07cd16bc2267911d4e47a0cb829332",
+   "mapping_sha256": "bee17e07a49597201efae71148fd6f7f9a2258e960890f1f1f0f12fc5fc71f8f",
+   "rows": {
+    "source": 38,
+    "output": 38,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2865,
+    "output": 2867
+   },
+   "proposed_spaces": 2,
+   "aliases": 0,
+   "kinds": {
+    "heading": 1,
+    "recitation": 37
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 41,
+    "resolve_directly": 38,
+    "resolve_by_mapping": 3,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "monajat-mnajat-sfr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "1d781611b830557be17822967acba31fce015841629e4eb4d8935630d93ab974",
+   "mapping_sha256": "748371f83a2703fe9f0f4f5f38aaf16d0c84494b4d83c6f6e177f0cd7170b464",
+   "rows": {
+    "source": 2,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2502,
+    "output": 2504
+   },
+   "proposed_spaces": 2,
+   "aliases": 2,
+   "kinds": {
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "nade-ali-sagheer",
+   "outcome": "checked-unchanged",
+   "item_sha256": "cc58b99145b0e0e7b951f5b43a16963906c449562b2b72d728bfc4b50ecea3a3",
+   "mapping_sha256": "1f0e8644e6c5c0d9877f2c025b87bb01d1383b7538ed4cd360b3edd14a9df979",
+   "rows": {
+    "source": 4,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 426,
+    "output": 426
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 4,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-anjam-daa-vst",
+   "outcome": "checked-unchanged",
+   "item_sha256": "54bbd98fd828bef893f49ddf3cd3f72ff27a7f3516a93779f173b24fa942e2f6",
+   "mapping_sha256": "f500269782271f05837ffbe4c497bdce03c0b12497bfa9cba7cf47ac591a2480",
+   "rows": {
+    "source": 3,
+    "output": 6,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 1157,
+    "output": 1157
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "heading": 1,
+    "instruction": 1,
+    "recitation": 3,
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 8,
+    "resolve_directly": 6,
+    "resolve_by_mapping": 2,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full-rows-long-fields-abridged",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-astkharh-sahb-jvahr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "bdcf62c911730a24bbed5920409eccad063a4839193e709a94a5f42229428fa0",
+   "mapping_sha256": "0133236c5b5f311ba2111975d3fc84d2c19ab7c3215cd0f6f51985eaa84047d0",
+   "rows": {
+    "source": 1,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 786,
+    "output": 786
+   },
+   "proposed_spaces": 0,
+   "aliases": 3,
+   "kinds": {
+    "note": 2,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 8,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-ayd-ftr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c98c5a20cd8f57a04682f540f4dac85b000371412ddc8fd8d0e9e334073dc65f",
+   "mapping_sha256": "75bdea978e9c867528873e31546f1e41e503c38f383d85284fc6bc1c470a0137",
+   "rows": {
+    "source": 11,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 8291,
+    "output": 8302
+   },
+   "proposed_spaces": 11,
+   "aliases": 60,
+   "kinds": {
+    "instruction": 4,
+    "recitation": 4,
+    "note": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 77,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 67,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Five source rows (r00005 to r00009) are joined into one recitation row of 3,122 Arabic code points, because the source rows break between \"یا X\" and \"یا الله\". Length alone is not a finding under the review policy."
+   ]
+  },
+  {
+   "item": "namaz-ayd-ghdyr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "9dd5e1d7df147f03870b05220a188cc0ddd7aeac52eab6ef897558d86fb06c23",
+   "mapping_sha256": "8b0d95f47f68f63bc69921fe5bd97cc2c345fe213eaffb188df90e26de504ed0",
+   "rows": {
+    "source": 26,
+    "output": 29,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 8
+   },
+   "code_points": {
+    "source": 18086,
+    "output": 18099
+   },
+   "proposed_spaces": 13,
+   "aliases": 6,
+   "kinds": {
+    "instruction": 12,
+    "recitation": 10,
+    "note": 4,
+    "heading": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 48,
+    "resolve_directly": 29,
+    "resolve_by_mapping": 19,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-ayza-hajt-sndhay",
+   "outcome": "checked-unchanged",
+   "item_sha256": "d3b0f054e69f9d7d353fe6dd1c26146e4413e872398071e02b112fdc02ad9a3d",
+   "mapping_sha256": "b708b8ba07c911bfbb8c18fc568fb9ed28333e7a46efb1523d0b78bd3ec360eb",
+   "rows": {
+    "source": 7,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 2895,
+    "output": 2898
+   },
+   "proposed_spaces": 3,
+   "aliases": 11,
+   "kinds": {
+    "note": 1,
+    "instruction": 4,
+    "recitation": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 25,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 16,
+    "unroutable": 1,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [
+    "1 published ID of an earlier version unroutable; in the provisional register with a stale binding."
+   ],
+   "observations": []
+  },
+  {
+   "item": "namaz-fzylt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "103b74c266f3fc2c939f47839c7cd7ca46f24cb050fd72f6e6360ff141c6dc10",
+   "mapping_sha256": "e07b8d4b0a85379e126c22f611c795d8fe32bd4cf69c1f16e4cc7207b5b9aa6b",
+   "rows": {
+    "source": 7,
+    "output": 12,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 3493,
+    "output": 3496
+   },
+   "proposed_spaces": 3,
+   "aliases": 11,
+   "kinds": {
+    "note": 11,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 24,
+    "resolve_directly": 12,
+    "resolve_by_mapping": 12,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-fzylt-ayh-alkrsy",
+   "outcome": "checked-unchanged",
+   "item_sha256": "fe07cdae3df17c57736aa946e894503d7be4bd0c97bf58600c5c2eaa2f62afb5",
+   "mapping_sha256": "2fa1bc6ea59d385bc067527d507b01a5c6e8074ecd2d9a3a1794237a603c5612",
+   "rows": {
+    "source": 2,
+    "output": 4,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 632,
+    "output": 633
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "note": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 8,
+    "resolve_directly": 4,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-fzylt-hmd-ayh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "80146709c47587034dcc15abb97a7531421070225ec260fd7f4cd98ef0f4565a",
+   "mapping_sha256": "5567d54376230796e5bc9bd1d26ed410f8b5c19be79eff8562d3daebae10f5cd",
+   "rows": {
+    "source": 4,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2551,
+    "output": 2552
+   },
+   "proposed_spaces": 1,
+   "aliases": 9,
+   "kinds": {
+    "heading": 1,
+    "note": 2,
+    "instruction": 2,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 21,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 12,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-hdyh-masvmyn-alyhma",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0b6f4327d41d122096dccbfb4f0184f01ab571456a6daa7faab2f5f6c0bb2ea1",
+   "mapping_sha256": "d88c73a2214c08e232612802e441c233780f2bfd2f3f6fc19d417b3969ec8c1e",
+   "rows": {
+    "source": 4,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1628,
+    "output": 1629
+   },
+   "proposed_spaces": 1,
+   "aliases": 2,
+   "kinds": {
+    "note": 1,
+    "instruction": 2,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-kyfyt-astkharh-tsbyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "777ce25a007471ad02f1d2b7704a209120481276e951f3aa25db33d8bc02ba9c",
+   "mapping_sha256": "00f958a047bc154f74163df7ccb09c66fb32d28daaa3873f847fee0e3e6ebdde",
+   "rows": {
+    "source": 2,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 399,
+    "output": 400
+   },
+   "proposed_spaces": 1,
+   "aliases": 0,
+   "kinds": {
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 3,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 2,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-qzay-dyn-kfayt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4de619e5fc7a67227b28198a67e7d109437e708b8b2351fae7494284f32bf1c8",
+   "mapping_sha256": "19af3fea0738ddfdb7e005554b068810696d0632f4a0f94b39e6cabca1c4e480",
+   "rows": {
+    "source": 6,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 1619,
+    "output": 1621
+   },
+   "proposed_spaces": 2,
+   "aliases": 5,
+   "kinds": {
+    "note": 4,
+    "instruction": 3,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 19,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 10,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "namaz-taqyb-sbh-nql",
+   "outcome": "checked-unchanged",
+   "item_sha256": "3ade36c6887e77eff0080a21ed678e56304226d7febcbc4425293a2c38af4c07",
+   "mapping_sha256": "4defa0ea5528035a492a2bbdfb061ceaf4ba02a09ab2b692520e7a38627ce287",
+   "rows": {
+    "source": 24,
+    "output": 33,
+    "carried_unchanged": 0,
+    "source_rows_cut": 10,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 7886,
+    "output": 7888
+   },
+   "proposed_spaces": 2,
+   "aliases": 1,
+   "kinds": {
+    "recitation": 18,
+    "instruction": 12,
+    "note": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 45,
+    "resolve_directly": 33,
+    "resolve_by_mapping": 12,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-kafirun",
+   "outcome": "checked-unchanged",
+   "item_sha256": "e3d9d9a178ff8ed356c6b24472a998e02cd5e22cf14dc7299d3d60d5711eda25",
+   "mapping_sha256": "95c397d4c46a55b9d430f88be5ac1b57f408192efecfd5ee6320111942534a27",
+   "rows": {
+    "source": 8,
+    "output": 8,
+    "carried_unchanged": 1,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 550,
+    "output": 550
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "audio-reciter": 1,
+    "recitation": 7
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 8,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-muddaththir",
+   "outcome": "checked-unchanged",
+   "item_sha256": "d9feab9ead120c957e7c52910cfa0e51d4db90a0e33edeb8185b396013669cea",
+   "mapping_sha256": "3873423cc50cce1c8c333866dfa1e78302a171c9b739679f217dea27d9e0ff7a",
+   "rows": {
+    "source": 57,
+    "output": 57,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 5693,
+    "output": 5693
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 57
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 57,
+    "resolve_directly": 57,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-nasr",
+   "outcome": "checked-unchanged",
+   "item_sha256": "b4fc4b9cb531f464e1b7d2bc2edcd4c163f917d7db9cd670e22fa185ac4f76e3",
+   "mapping_sha256": "d6360764823c6c1fd781e602101d3edb11dedd014a787341027a72a79d9c34d9",
+   "rows": {
+    "source": 5,
+    "output": 5,
+    "carried_unchanged": 1,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 499,
+    "output": 499
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "audio-reciter": 1,
+    "recitation": 4
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 5,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-rahman",
+   "outcome": "checked-unchanged",
+   "item_sha256": "436114058ddf813c2b0287ca85a5007b0f0e52eb7f8d553b8b57945fb301d11b",
+   "mapping_sha256": "c3b0fc9efe2f4a15f58b81f5fa004e427b9f1985022a11bccb0a748f642045ea",
+   "rows": {
+    "source": 82,
+    "output": 80,
+    "carried_unchanged": 1,
+    "source_rows_cut": 0,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 8708,
+    "output": 8711
+   },
+   "proposed_spaces": 3,
+   "aliases": 0,
+   "kinds": {
+    "audio-reciter": 1,
+    "recitation": 79
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 84,
+    "resolve_directly": 80,
+    "resolve_by_mapping": 4,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-sharh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "824b21231c96e7c853d94e7424ed9eb823f8f8a005293a1f33984e0910d6923d",
+   "mapping_sha256": "740b00d4de540e4f9920878eadb2b01cbf4d28e2631a22b56cdff57d7837e4d2",
+   "rows": {
+    "source": 9,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 657,
+    "output": 657
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 9
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-svrh-alansan",
+   "outcome": "checked-unchanged",
+   "item_sha256": "90b7f35de5243ad0c53a1aa4c6f3615e2d37a13716cd1d8bb8f35891d38caa4f",
+   "mapping_sha256": "c4b636db80d54b51108f2dedfeacae69bfb89e4129c3b90d2522fd04410020d4",
+   "rows": {
+    "source": 32,
+    "output": 32,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 5373,
+    "output": 5373
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 32
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 32,
+    "resolve_directly": 32,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-svrh-alhmzh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "87ed9a43f27939b6312c1b447b2e78df705461fae58ae1f52df24b6f2c3614da",
+   "mapping_sha256": "147e4fd58180612c474f34352f41db1abb6b964fa376e942d9e8b312f175669f",
+   "rows": {
+    "source": 10,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 780,
+    "output": 780
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 10
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 10,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-tin",
+   "outcome": "checked-unchanged",
+   "item_sha256": "1e5e3d61c6ad7294f58cf15d57e02839e4fd3cba903fcb2ac7e325f84fad87bd",
+   "mapping_sha256": "930705f5b86ed118fd8806bee331ed3d3681b7df7c0e7bbed9365c63138a97e9",
+   "rows": {
+    "source": 9,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 851,
+    "output": 851
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 9
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 9,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "sura-yusuf",
+   "outcome": "checked-unchanged",
+   "item_sha256": "95f368f64eb1c24a61597712b0e4188a5d5d0ab35bc6e574cb8f0e74deb86336",
+   "mapping_sha256": "9d65d9c203360341b094c96bfff535d749867a0caf4b849235c5b227512dbf0c",
+   "rows": {
+    "source": 112,
+    "output": 112,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 35234,
+    "output": 35234
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "recitation": 112
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 112,
+    "resolve_directly": 112,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-abas-alyh-alslam",
+   "outcome": "checked-unchanged",
+   "item_sha256": "3517e540817861a7002814b01c448d49adc3391e2ce8a9935d5bd571b853fcf8",
+   "mapping_sha256": "5cd2ba14fd19ed2a66a9a89870dc582b7e2c0e2e984f9607c64c7e4cc789d770",
+   "rows": {
+    "source": 18,
+    "output": 23,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 11416,
+    "output": 11424
+   },
+   "proposed_spaces": 8,
+   "aliases": 12,
+   "kinds": {
+    "heading": 1,
+    "note": 4,
+    "instruction": 8,
+    "recitation": 10
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 45,
+    "resolve_directly": 23,
+    "resolve_by_mapping": 22,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-aly-alnqy-alyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "d11e2cd65d773f04103d298cc7bfeeaaad812def3867138f278f17ddcbcbd356",
+   "mapping_sha256": "a2d206ac9af4fae78dc80877fde081d699ef059ea0c7a9827c1eadade2e8a783",
+   "rows": {
+    "source": 11,
+    "output": 17,
+    "carried_unchanged": 0,
+    "source_rows_cut": 10,
+    "joined_output_rows": 6
+   },
+   "code_points": {
+    "source": 11720,
+    "output": 11732
+   },
+   "proposed_spaces": 12,
+   "aliases": 68,
+   "kinds": {
+    "instruction": 5,
+    "recitation": 11,
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 95,
+    "resolve_directly": 17,
+    "resolve_by_mapping": 78,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-amamyn-askryyn-alyhma",
+   "outcome": "checked-unchanged",
+   "item_sha256": "324bb4f0068c9c3a85c738325644d5430d39aeb9b671d2d5a0bc6115906096bf",
+   "mapping_sha256": "c3e79242d2fcba497ce93d9538e7662ba7f17f24d6b4deee0264a38be5c83747",
+   "rows": {
+    "source": 9,
+    "output": 21,
+    "carried_unchanged": 0,
+    "source_rows_cut": 7,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 6873,
+    "output": 6879
+   },
+   "proposed_spaces": 6,
+   "aliases": 43,
+   "kinds": {
+    "heading": 1,
+    "instruction": 9,
+    "recitation": 6,
+    "note": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 71,
+    "resolve_directly": 21,
+    "resolve_by_mapping": 50,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [
+    "Proposal D1 (see proposals.json): join r00005 with r00006-sbcf4ce50eb4869fa. Held."
+   ],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-amamzadh-hmzh-alyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c0f8cd5ee731e8c1207eb317084926742d4a06bba7afabede49a6fe4865eb7b4",
+   "mapping_sha256": "5d366a34bf5e7996b14b10f704a8cc911b42a3cd58dfd0efbebbfc3eee898176",
+   "rows": {
+    "source": 2,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 1,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 994,
+    "output": 995
+   },
+   "proposed_spaces": 1,
+   "aliases": 6,
+   "kinds": {
+    "note": 3,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 12,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-ashaar-jamy-mdh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "94c321599a2411eef910e5aafe75de87886cda16cc7e9e967f54bdbd69e01eea",
+   "mapping_sha256": "bf4a65cf1f8ea30817af9c21dd30354167165cd0bb5d2908990030e0dd10994f",
+   "rows": {
+    "source": 9,
+    "output": 9,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 848,
+    "output": 848
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1,
+    "quotation": 8
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 11,
+    "resolve_directly": 9,
+    "resolve_by_mapping": 2,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-avl-fzylt-hsyn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "ddcc9b2e4159f22e421bee3aa2e0033310b2170031a32de76c1be1c337c88c0e",
+   "mapping_sha256": "55c95af638ab9c685e57cd0f8194b93dd6903887f3db55eadfdc8188fca01688",
+   "rows": {
+    "source": 8,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 4607,
+    "output": 4612
+   },
+   "proposed_spaces": 5,
+   "aliases": 14,
+   "kinds": {
+    "heading": 1,
+    "note": 4,
+    "quotation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 29,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 19,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-daahay-bad-alyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "56ecd5c5b3c50c48ade4ff0fc212b64066c861064b65492a3cb124d2ead2255d",
+   "mapping_sha256": "729bb234230018f42d3937b9f0c706bbe9cf4e138f222b90c09fb51d371f464b",
+   "rows": {
+    "source": 7,
+    "output": 12,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 4983,
+    "output": 4985
+   },
+   "proposed_spaces": 2,
+   "aliases": 21,
+   "kinds": {
+    "instruction": 1,
+    "recitation": 8,
+    "note": 2,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 38,
+    "resolve_directly": 12,
+    "resolve_by_mapping": 26,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": [
+    "Row r00007-s85c1e173b0ba86f1 begins with a space (same pattern). Cosmetic."
+   ]
+  },
+  {
+   "item": "ziyarat-dvm-nymh-rjb",
+   "outcome": "checked-unchanged",
+   "item_sha256": "3f8baae7586121e86990dfe606199bfbef0238b662d08e5cd117a530b7bd9142",
+   "mapping_sha256": "195ee5def4a3f9529a16b8d1a682b111d75319db10105572c0d188cfbfa3ac50",
+   "rows": {
+    "source": 11,
+    "output": 14,
+    "carried_unchanged": 0,
+    "source_rows_cut": 6,
+    "joined_output_rows": 4
+   },
+   "code_points": {
+    "source": 5502,
+    "output": 5508
+   },
+   "proposed_spaces": 6,
+   "aliases": 33,
+   "kinds": {
+    "note": 2,
+    "instruction": 4,
+    "recitation": 8
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 57,
+    "resolve_directly": 14,
+    "resolve_by_mapping": 43,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": [
+    "Row r00011-se0e81718ac9a10fa begins with a space (same pattern). Cosmetic."
+   ]
+  },
+  {
+   "item": "ziyarat-item-9",
+   "outcome": "checked-unchanged",
+   "item_sha256": "9105fd1659fb8d52f71ec45cb452e3097d07e4a93aca84cf6b2d3febf6f19d1a",
+   "mapping_sha256": "2603d7e22a28517d5dab0bbb36b63a0b0f5a91c37c9d9a21e0849bebec46edba",
+   "rows": {
+    "source": 7,
+    "output": 16,
+    "carried_unchanged": 0,
+    "source_rows_cut": 5,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 3158,
+    "output": 3162
+   },
+   "proposed_spaces": 4,
+   "aliases": 25,
+   "kinds": {
+    "heading": 1,
+    "note": 5,
+    "instruction": 5,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 44,
+    "resolve_directly": 16,
+    "resolve_by_mapping": 28,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-jnab-hany-bn",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0788c5fbd93e96f5543b8a9458fed5514e3a4e29d1a243598f1a00be78734177",
+   "mapping_sha256": "4b6eb158f5943312273a4f8711f6fe5fe1dbb1f9ea2dde80ffd9094ea56e9b74",
+   "rows": {
+    "source": 4,
+    "output": 7,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 1786,
+    "output": 1788
+   },
+   "proposed_spaces": 2,
+   "aliases": 14,
+   "kinds": {
+    "instruction": 2,
+    "recitation": 5
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 23,
+    "resolve_directly": 7,
+    "resolve_by_mapping": 16,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-klamy-znha-mzmt",
+   "outcome": "checked-unchanged",
+   "item_sha256": "3155199ef34ddea98a2f97e9e10f4900feff291a6e7e7c522e88163f8853ce8f",
+   "mapping_sha256": "4bd3fb44be86439c7296365305de3ec9fc39ead12607d6c4d405c5aad3bd3381",
+   "rows": {
+    "source": 5,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 2095,
+    "output": 2096
+   },
+   "proposed_spaces": 1,
+   "aliases": 14,
+   "kinds": {
+    "note": 5,
+    "quotation": 3,
+    "heading": 1,
+    "instruction": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 26,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 16,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-kyfyt-an",
+   "outcome": "checked-unchanged",
+   "item_sha256": "08b183c30b945f3c195e636980a015ff3b44c25ac2f41b57e6b9b0e39f645a57",
+   "mapping_sha256": "306218cdfff8c0b87f3fdb3ca6f47eb71d42e73d708b39fde53a855e860942cc",
+   "rows": {
+    "source": 1,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 181,
+    "output": 181
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 1,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-mkhsvsh-hsyn-alyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "c22d8045f585e7270b462bf5b90e746c43557ee0378fe7d5e63c27608721f153",
+   "mapping_sha256": "de113b5931451f25f5c3aa35e9e012e81c4ef194aa7aa7f2a2f65c5383b8cb0e",
+   "rows": {
+    "source": 1,
+    "output": 1,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 19,
+    "output": 19
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 1,
+    "resolve_directly": 1,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-mkhts-mhmd-tqy",
+   "outcome": "checked-unchanged",
+   "item_sha256": "391005b3f95cdc549bedf28d73f29da5e12fc9924052e34c20a05c0d281adb5d",
+   "mapping_sha256": "8949cde719574b6dc59531378ed9987f865f1d579ef4d078e7ade0b49ce1142e",
+   "rows": {
+    "source": 20,
+    "output": 26,
+    "carried_unchanged": 0,
+    "source_rows_cut": 10,
+    "joined_output_rows": 5
+   },
+   "code_points": {
+    "source": 9099,
+    "output": 9107
+   },
+   "proposed_spaces": 8,
+   "aliases": 3,
+   "kinds": {
+    "note": 5,
+    "instruction": 10,
+    "recitation": 9,
+    "heading": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 46,
+    "resolve_directly": 26,
+    "resolve_by_mapping": 20,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-mtlqh-amyrmvmnyn-alyh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "9c43348f12279d18b72d51c8f2210db85e0dedc6b6c15122bcd674e67f346cdd",
+   "mapping_sha256": "9345ca6c2fa560d220e0e7b8643e3e584e7677f6848801c007ed25511edd3f4d",
+   "rows": {
+    "source": 45,
+    "output": 50,
+    "carried_unchanged": 0,
+    "source_rows_cut": 15,
+    "joined_output_rows": 12
+   },
+   "code_points": {
+    "source": 27096,
+    "output": 27123
+   },
+   "proposed_spaces": 27,
+   "aliases": 10,
+   "kinds": {
+    "instruction": 23,
+    "recitation": 24,
+    "note": 3
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 93,
+    "resolve_directly": 50,
+    "resolve_by_mapping": 43,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-pnjm-an-ayd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "e313b59dd4574a7f6dd33b72c04d348ea4bc1a3818e8c32c5834316f8f7ccf91",
+   "mapping_sha256": "8f34f107d8fb373ef07540f5fbaad1f4deb3c4d0e6b6dba5c04fb322b6f6497f",
+   "rows": {
+    "source": 32,
+    "output": 33,
+    "carried_unchanged": 0,
+    "source_rows_cut": 10,
+    "joined_output_rows": 9
+   },
+   "code_points": {
+    "source": 15479,
+    "output": 15493
+   },
+   "proposed_spaces": 14,
+   "aliases": 7,
+   "kinds": {
+    "note": 2,
+    "instruction": 16,
+    "recitation": 15
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 63,
+    "resolve_directly": 33,
+    "resolve_by_mapping": 30,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-pyadh-rftn-shah",
+   "outcome": "checked-unchanged",
+   "item_sha256": "4cdbbbc25dd2802a325f40faac1dbc74d15952b09139677e3802945dd3a09f67",
+   "mapping_sha256": "9470d1739c32f2775b81bd64aa51119c4cc24aeb05a3478c606a182bd8b34197",
+   "rows": {
+    "source": 15,
+    "output": 13,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 2
+   },
+   "code_points": {
+    "source": 3132,
+    "output": 3134
+   },
+   "proposed_spaces": 2,
+   "aliases": 11,
+   "kinds": {
+    "note": 6,
+    "quotation": 7
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 28,
+    "resolve_directly": 13,
+    "resolve_by_mapping": 15,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-qtah-ay-qsydh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "601ccfb940ab9729049f28ae799229e11f290e80a577f76cd9b5916a05892dc4",
+   "mapping_sha256": "4eddea6e885ea1108ef426ef14be68b7dec8440cb2fd8e92fb988dbaeda4cbee",
+   "rows": {
+    "source": 25,
+    "output": 25,
+    "carried_unchanged": 0,
+    "source_rows_cut": 0,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 4177,
+    "output": 4177
+   },
+   "proposed_spaces": 0,
+   "aliases": 0,
+   "kinds": {
+    "note": 1,
+    "quotation": 24
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 25,
+    "resolve_directly": 25,
+    "resolve_by_mapping": 0,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "c9fa191a",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-rsvl-sly-allh-2",
+   "outcome": "checked-unchanged",
+   "item_sha256": "0eb3d9832b5ce7b3992551df36c1d11a3745bd783ce3662a2d375de123f97883",
+   "mapping_sha256": "201c88b89411b1bb38bf3ac6591f0082a491d9ccc53e6db973d6e9ce0fa117b8",
+   "rows": {
+    "source": 25,
+    "output": 18,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 9
+   },
+   "code_points": {
+    "source": 23543,
+    "output": 23565
+   },
+   "proposed_spaces": 22,
+   "aliases": 4,
+   "kinds": {
+    "note": 1,
+    "instruction": 5,
+    "recitation": 12
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 44,
+    "resolve_directly": 18,
+    "resolve_by_mapping": 26,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-shhday-ahd",
+   "outcome": "checked-unchanged",
+   "item_sha256": "e40c5656b7ce50f640113c7795334d06bda1a76192bfc3c25823430a4398bb74",
+   "mapping_sha256": "78b64827d24c396db6d92f21551e4a4d1ed5cd35b668d824c272518550420f7a",
+   "rows": {
+    "source": 5,
+    "output": 8,
+    "carried_unchanged": 0,
+    "source_rows_cut": 4,
+    "joined_output_rows": 3
+   },
+   "code_points": {
+    "source": 3394,
+    "output": 3400
+   },
+   "proposed_spaces": 6,
+   "aliases": 14,
+   "kinds": {
+    "instruction": 3,
+    "recitation": 4,
+    "note": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 27,
+    "resolve_directly": 8,
+    "resolve_by_mapping": 19,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-shykh-klyny-alrhmh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "ab1c911a546241f2f4cae3660f0cdec95b8c6e346bee9a1289c68da90974ee31",
+   "mapping_sha256": "940015a3c914706ea09f079386686aca6a35e227bfaabfde0564a601e91ecfc4",
+   "rows": {
+    "source": 2,
+    "output": 5,
+    "carried_unchanged": 0,
+    "source_rows_cut": 2,
+    "joined_output_rows": 1
+   },
+   "code_points": {
+    "source": 598,
+    "output": 599
+   },
+   "proposed_spaces": 1,
+   "aliases": 5,
+   "kinds": {
+    "note": 3,
+    "instruction": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 10,
+    "resolve_directly": 5,
+    "resolve_by_mapping": 5,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "full",
+   "agent5_record": {
+    "author_commit": "fd04ff5c",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-warith",
+   "outcome": "checked-unchanged",
+   "item_sha256": "98298be9f7fce767b4014d5ee49e16d825616fe7ec58cde58886ee61fe38c33a",
+   "mapping_sha256": "3095fdf3856d40e905f66719ca6aa00eca13269c7dd6f993bee3e78c95d3bf54",
+   "rows": {
+    "source": 149,
+    "output": 151,
+    "carried_unchanged": 6,
+    "source_rows_cut": 7,
+    "joined_output_rows": 13
+   },
+   "code_points": {
+    "source": 14079,
+    "output": 14105
+   },
+   "proposed_spaces": 26,
+   "aliases": 6,
+   "kinds": {
+    "heading": 2,
+    "note": 6,
+    "instruction": 18,
+    "recitation": 124,
+    "quotation": 1
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 188,
+    "resolve_directly": 151,
+    "resolve_by_mapping": 37,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "d265151b",
+    "state": "open"
+   },
+   "held": [
+    "Agent-5 finding on r00014 and r00030 (the same direction present in both source fields, shown as two rows). The integrated snapshot answers it with presentation metadata agent-work/agent-4/proposals/parallel-directions.json, status proposed-unreviewed. Not reviewed by the assigned reviewer."
+   ],
+   "observations": []
+  },
+  {
+   "item": "ziyarat-zkrmsajd-mazmh-mdynh",
+   "outcome": "checked-unchanged",
+   "item_sha256": "fbe4c1429820b876fed9aff1c412cb46dbd26ac545055f992d97e23bf7aaa063",
+   "mapping_sha256": "353848a8497c44e54201d8f6dd1e0a24bc7e07244b8f721357b5346383b3a58a",
+   "rows": {
+    "source": 6,
+    "output": 10,
+    "carried_unchanged": 0,
+    "source_rows_cut": 3,
+    "joined_output_rows": 0
+   },
+   "code_points": {
+    "source": 1840,
+    "output": 1840
+   },
+   "proposed_spaces": 0,
+   "aliases": 4,
+   "kinds": {
+    "note": 3,
+    "instruction": 5,
+    "recitation": 2
+   },
+   "mechanical": {
+    "problems": 0,
+    "canonical_check": "pass",
+    "published_id_meanings": 17,
+    "resolve_directly": 10,
+    "resolve_by_mapping": 7,
+    "unroutable": 0,
+    "open_other_text": 0,
+    "outside_register_and_guards": 0
+   },
+   "reading": "boundary",
+   "agent5_record": {
+    "author_commit": "91cde185",
+    "state": "complete"
+   },
+   "held": [],
+   "observations": []
+  }
+ ],
+ "totals": {
+  "items": 115,
+  "changed": 0,
+  "checked_unchanged": 115,
+  "with_hold": 10,
+  "reading": {
+   "full": 36,
+   "abridged": 7,
+   "boundary": 72
+  },
+  "agent5_complete": 76,
+  "agent5_open": 39
+ }
+}
