@@ -56,14 +56,33 @@ No data, plan, layout, pooled text, aliases or provisional mappings were changed
 - `ziyarat-tkalyf-zvar-mdynh`
 - `ziyarat-vdaa-rza-a`
 
+## Subsequent content pass: 56 of the 68
+
+A further independent content reading of 56 formerly structural-only items resulted in **47 additional needs-work records and 9 content acceptances**. Together with the earlier 47 this makes **94 needs-work Agent 3 records**, whose exact source-specific findings and author bindings are in the individual JSON files. The nine acceptances are limited to this content/alignment assessment; none is a human, scholarly, translation, medical, historical or rights certification. The new findings include mid-sentence source boundaries, source-language asymmetries, practical instructions and attributed quotations mislabelled as recitations, and headings embedded in prose. Historical claims are preserved as claims. Corrections and fresh independent review remain necessary; these are not applied edits.
+
 ## Coverage still needed
 
-The other **68** review records retain earlier structural-only acceptance; they are not asserted to have received full semantic content review. This is a partial follow-up, not completion of every remaining semantic review. They remain candidates for independent contextual inspection; do not equate `audit-round` “complete” with semantic acceptance.
+The following **12** records have not received this new substantive pass. `ziyarat-item-12` has a previously accepted correction at its later author snapshot `6ded46b3`; it must not be evaluated using the earlier 680 snapshot. The remaining entries retain their prior structural-only assessments. Mechanical acceptance is not an indication of a completed new content reading:
 
-The exact per-item review files under `agent-work/agent-4/reviews/` are the authoritative structured findings. The prior `DEEP-REVIEW-EVIDENCE.md` is historical evidence, not a blanket acceptance; where it conflicts with the new per-item layout decision, the new decision wins.
+- `ziyarat-item-12`
+- `ziyarat-chharm-daayy-bad`
+- `sura-shams`
+- `amal-aamal-arfh`
+- `sura-muzzammil`
+- `tasbihat-zahra`
+- `dua-faraj`
+- `monajat-mnajat-hshtm-raz`
+- `dua-mujir`
+- `sura-maryam`
+- `dua-sbah-amyr-almvmnyn`
+- `ziyarat-nahiyya`
+
+The per-item review files remain authoritative; earlier structural evidence is historical and is superseded where newer decisions differ. Preserve all source witnesses, source spans and published IDs; use guarded lineage-aware operations, never invented translations or forced nonadjacent joins. Provisional-link, historical/version, editorial and rights holds are not resolved.
 
 ## Validation
 
-All 47 altered review records were individually passed to `verify-review` at their bound author commits; each returned the expected `needs-work` (exit 1), not a schema or provenance failure. `audit-round` at the frozen base returned `needs-work`, with 68 mechanically complete records, 47 invalid-or-incomplete Agent 3 records and 571 missing other-agent records. This is local-branch mechanical status, not the integrated six-agent round. Browser tests are not applicable to these review-only changes; no APK.
+All 56 newly updated records passed their individual `verify-review` checks at their bound author snapshot: nine complete (exit 0), 47 needs-work (exit 1). The earlier 47 needs-work records were likewise verified. The latest local `audit-round` returns needs-work: 21 mechanically complete of 686, 665 findings (94 Agent 3 needs-work and 571 other-agent records missing); mechanical completeness is not substantive or release approval. No data, plans, layouts, pools, aliases or provisional mappings were changed in this pass.
 
-`npm run check` passed 324 tests, 0 failed, 3 skipped (optional generated review page, optional alignment candidates, approved-lam corpus comparison), plus typechecks, repository and line-break checks, and production build. It ran during this review-only pass; the final structured audit and 47 individual `verify-review` calls were run after each corresponding record was updated. Agent 3 was notified in message `1ccb2b9e-7a3d-471a-b4cc-697d230a3d2a`.
+The most recent `npm run check` was before these review-only JSON changes: 324 tests passed, 0 failed, 3 skipped, plus typechecks, repository and line-break checks and production build. Previous browser run was 524/524 on Chromium 153, before later corrections; a fresh run is unavailable here due to missing NSS/NSPR libraries. No APK was produced.
+
+A fresh `npm run check` was attempted after the JSON changes but timed out at 180 seconds during the test phase, after reporting test 235 as passing; it did not complete and is not counted as a successful rerun.
