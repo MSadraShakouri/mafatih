@@ -1,0 +1,106 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-maytham",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "9fd0ad06f750251ac0ef479aeba49753afb129ce5f5cd5647bbdf43929d1d2b6",
+  "layout_sha256": "32494d45ebb8410fb412835e78e0a740481dab6513ee232455d031b810ce9f7e",
+  "result_item_sha256": "45937b986cad950bbe940942b2b5eb2edf56644bab192b4b7f971ba6493e41d1",
+  "result_record_sha256": "29db687c4f429c8b0b0c9e882bb10324ee4e746c72c6d3c69e8b4e56d8f575ec",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-maytham",
+    "item_sha256": "a76a3f4dbdd491cdf6db6c0bf1b5c1c93344874c1112f3823d0d6db06fab11ca",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "4f2f66fc404001037171b0e430a4d2955a53b3554d80e4de706c1c6794c23620",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (249 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: the recitation pieces here stay under 220 code points but hold several clauses each; they could be cut finer, toward the short rows of the manual-v1 items."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (271 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (242 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (Arabic piece now 434 code points, 6 internal clause marks, 0 internal sentence ends). A row is not to be cut merely because it is long, and this piece holds fewer than three sentences and fewer than nine clauses. The pairing of the passage with its whole translation is accepted; a finer cut stays optional."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (Arabic piece now 434 code points, 6 internal clause marks, 0 internal sentence ends). A row is not to be cut merely because it is long, and this piece holds fewer than three sentences and fewer than nine clauses. The pairing of the passage with its whole translation is accepted; a finer cut stays optional."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (272 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (282 code points) could be cut once more, or kept if it is a single sentence."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The request to re-pair long rows is withdrawn with the length findings. Read again at 4aae1ccd: every Arabic passage sits beside its own translation and slots are right."
+  }
+}

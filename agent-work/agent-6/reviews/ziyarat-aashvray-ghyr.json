@@ -1,0 +1,384 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-aashvray-ghyr",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "b81241ae49f3a7ec96275ba3950b6af7f4f0b842",
+  "plan_sha256": "808b526cb89dccc92d742940243305b81fbc6305b1533dc083752532cadf7624",
+  "layout_sha256": "4333e07ae870415c37ba84bfb21527d554d9b467482cb261639ac5bfd780094f",
+  "result_item_sha256": "85acae0617f8230e6f235ec40335e3c37e1fb944f44b219ed45102f0f0c5cf05",
+  "result_record_sha256": "aa371008607687dc824bebcb762a2e0ee2aaabe4ba9350d064a84e5b7bcc2252",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-aashvray-ghyr",
+    "item_sha256": "a812489ac82163aa0e6468793779c27c876af308f5976004516914205a9fcea4",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "91010aaf5e3fe468ec2eb49ebf8acb8de452918b4c6d8f9ca07a0fa14c211255",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Two cuts: the numbered title (heading), the merit remark (note) and the directions for performing the visit (instruction). Each kind fits its piece. My earlier finding on this field is resolved."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Six greetings, one per row. The last piece ends inside a two-word epithet completed at the head of r00003; see issue 0."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one; the last piece ends with the first word of the epithet completed in r00003."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Clause-level cuts. The first piece is the single word completing the epithet from r00002. One piece of 147 code points holds three clauses and could take one more cut after its first clause; not blocking."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one; the final Persian piece has no Arabic in this row and renders the opening clause of r00004, with which it is now paired."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Cuts are at clause boundaries; the last piece ends with the particle that opens the clause continued in r00005, and the join gives one row of 213 code points with four clause marks, longer than the rest of the item. I asked for a cut before that particle. The author tried it and apply refused: the revision would orphan the published row link of the merged row and needs a mapping migration. Accepted as it stands on that ground: the row is correctly paired and complete, only long. Recorded as a known limitation for the coordinator, to be redone if a mapping migration becomes available."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one. No further Persian cut is needed for the change asked on the Arabic side: the last Persian piece stays with the first part."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. The first piece completes the clause begun at the end of r00004; the rest are single clauses."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one. The first piece cannot be cut further without breaking the Persian sentence, whose verb closes it."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Clause-level cuts, 13 pieces. The last piece is a main clause whose complement opens r00007; see issue 3."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one."
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Clause-level cuts. Two enumerations stay whole (138 and 160 code points, one verb each, and the Persian does not separate their members one by one), which is acceptable. The last piece is completed at the head of r00008 and joined to it."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one."
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Clause-level cuts; the first piece completes the sentence begun in r00007."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Four pieces at clause boundaries."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Four pieces matching the Arabic."
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Eight pieces at clause boundaries; the last ends without a mark but is a complete clause."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Eight pieces matching the Arabic."
+      },
+      {
+        "row": "r00011",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. One greeting or clause per piece; the first piece (159 code points, three short clauses) is within the level. The last piece is completed at the head of r00012 and joined to it."
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one."
+      },
+      {
+        "row": "r00012",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. The first piece completes the clause from r00011; then one greeting or condolence clause per piece."
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one."
+      },
+      {
+        "row": "r00013",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Nine pieces at clause boundaries."
+      },
+      {
+        "row": "r00013",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Nine pieces matching the Arabic."
+      },
+      {
+        "row": "r00014",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. The field holds a Persian direction followed by the first words of the prostration prayer. The direction is cut off and placed in the Persian slot as an instruction, which is right; the Arabic words stay as a recitation piece without Persian, because their rendering opens r00015. See issue 6."
+      },
+      {
+        "row": "r00015",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read every piece. Clause-level cuts, 14 pieces; the first continues the phrase begun in r00014."
+      },
+      {
+        "row": "r00015",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read. Pieces match the Arabic one to one; the first Persian piece also renders the Arabic words left in r00014."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Resolved at snapshot b81241ae. The join that the pinned test used to block is now in place as row m09865538e08d37633bac0a0d (r00002 with the next source row). Read the merged row and the rows before and after it in both languages: the Arabic phrase is whole again (السلام عليك أيها الوتر الموتور،) and stands beside its own Persian, and the row before keeps only the Persian of its own Arabic. The two proposed spaces are reviewed separately in the spacing review."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Checked: the last Persian piece of r00003 has no Arabic in r00003 and renders exactly the first Arabic piece of r00004, which has no Persian in r00004. The exact merge puts the two together; no characters touch, so no space is needed."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "Checked both parts. The exact pairing with r00003/fa is right. The join of the final piece with the head of r00005 is right in content and both spaces are correct. The resulting row is long; a shorter division was tried and is not possible without a mapping migration, see the note on r00004/ar."
+      },
+      {
+        "index": 3,
+        "decision": "addressed",
+        "note": "Resolved at snapshot b81241ae. The join that the pinned test used to block is now in place as row m3dcecbf328673065ce3cf9a2 (r00006 with the next source row). Read the merged row and the rows before and after it in both languages: the Arabic phrase is whole again (اللهم و إني أتوسل و أتوجه بصفوتك من خلقك، و خيرتك من خلقك، محمد و علي  …) and stands beside its own Persian, and the row before keeps only the Persian of its own Arabic. The two proposed spaces are reviewed separately in the spacing review."
+      },
+      {
+        "index": 4,
+        "decision": "addressed",
+        "note": "Checked: r00007 ends inside a name completed at the head of r00008 in both languages; the merged row reads whole and both spaces are decided below."
+      },
+      {
+        "index": 5,
+        "decision": "addressed",
+        "note": "Checked: r00011 ends with a verb and its indirect object, r00012 begins with the direct object, in both languages; the merged row reads whole and both spaces are decided below."
+      },
+      {
+        "index": 6,
+        "decision": "addressed",
+        "note": "Resolved at snapshot b81241ae. The join that the pinned test used to block is now in place as row m79b53c0765e25b70830ff9fa (r00014 with the next source row). Read the merged row and the rows before and after it in both languages: the Arabic phrase is whole again (اللهم لک الحمد علی [جمیع] ما ناب (یأتی) من خطب،) and stands beside its own Persian, and the row before keeps only the Persian of its own Arabic. The proposed space is reviewed separately in the spacing review."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read at snapshot b81241ae the three merged rows that are new and their neighbours, in both languages (117 output rows); the plan and all cuts are unchanged since my last review. The three joins that the pinned test used to block are in place (r00002 with r00003, r00006 with r00007, r00014 with r00015): no phrase is split across rows now, and every recitation row has Arabic and its own Persian. Eleven proposed spaces in all, each reviewed separately and accepted."
+  },
+  "spacing_review": [
+    {
+      "row": "m22a89760354461ffcf188056",
+      "language": "ar",
+      "target_start": 107,
+      "value": " ",
+      "left": "r00004-s2766caa3e03a0d20",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at original r00004/r00005 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Arabic field and both frozen sources: the text before code point 107 is exactly the end of r00004, the text after it is exactly the start of r00005, and neither side carries whitespace at the boundary, so without a separator two words run together. The join is correct for the row as built. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m22a89760354461ffcf188056",
+      "language": "fa",
+      "target_start": 77,
+      "value": " ",
+      "left": "r00004-s2766caa3e03a0d20",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at original r00004/r00005 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Persian field and both frozen sources: the text before code point 77 is exactly the end of r00004, the text after it is exactly the start of r00005, and neither side carries whitespace at the boundary, so without a separator two words run together. The join is correct for the row as built. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m2f0887dc33c1faad31c80d41",
+      "language": "ar",
+      "target_start": 52,
+      "value": " ",
+      "left": "r00007-s3805b7f6724fe21a",
+      "right": "r00008-sbfc120554e3eef61",
+      "reason": "Separate words at original r00007/r00008 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Arabic field and both frozen sources: the text before code point 52 is exactly the end of r00007, the text after it is exactly the start of r00008, and neither side carries whitespace at the boundary, so without a separator two words run together. The boundary falls inside a two-word name. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m2f0887dc33c1faad31c80d41",
+      "language": "fa",
+      "target_start": 30,
+      "value": " ",
+      "left": "r00007-s3805b7f6724fe21a",
+      "right": "r00008-sbfc120554e3eef61",
+      "reason": "Separate words at original r00007/r00008 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Persian field and both frozen sources: the text before code point 30 is exactly the end of r00007, the text after it is exactly the start of r00008, and neither side carries whitespace at the boundary, so without a separator two words run together. The boundary falls inside a two-word name. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m2d7e371d48245a0009afa854",
+      "language": "ar",
+      "target_start": 21,
+      "value": " ",
+      "left": "r00011-s29e31c19c7f04647",
+      "right": "r00012-sa4438d7a5d3c6c0d",
+      "reason": "Separate words at original r00011/r00012 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Arabic field and both frozen sources: the text before code point 21 is exactly the end of r00011, the text after it is exactly the start of r00012, and neither side carries whitespace at the boundary, so without a separator two words run together. The boundary falls between a verb phrase and its object. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m2d7e371d48245a0009afa854",
+      "language": "fa",
+      "target_start": 20,
+      "value": " ",
+      "left": "r00011-s29e31c19c7f04647",
+      "right": "r00012-sa4438d7a5d3c6c0d",
+      "reason": "Separate words at original r00011/r00012 continuation",
+      "decision": "accept",
+      "note": "Inspected the merged Persian field and both frozen sources: the text before code point 20 is exactly the end of r00011, the text after it is exactly the start of r00012, and neither side carries whitespace at the boundary, so without a separator two words run together. The boundary falls between a verb phrase and its object. One U+0020 here is right; removing it reconstructs both source fields. Accepted as an editorial space, not as a source character."
+    },
+    {
+      "row": "m09865538e08d37633bac0a0d",
+      "language": "ar",
+      "target_start": 38,
+      "value": " ",
+      "left": "r00002-sef600e9602dc9c39",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Separate the complete words at the r00002/r00003 source-row boundary when grouping the interrupted passage; retain all original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with الوتر and the right piece begins with الموتور،; الوتر and الموتور are the two words of one epithet, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 38 of 53; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Persian field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "m09865538e08d37633bac0a0d",
+      "language": "fa",
+      "target_start": 19,
+      "value": " ",
+      "left": "r00002-sef600e9602dc9c39",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Separate the complete words at the r00002/r00003 source-row boundary when grouping the interrupted passage; retain all original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with تنهای and the right piece begins with مظلوم،; تنهای and مظلوم are the two words that render the epithet, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 19 of 27; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Arabic field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "m3dcecbf328673065ce3cf9a2",
+      "language": "ar",
+      "target_start": 48,
+      "value": " ",
+      "left": "r00006-se56c0bd8af03b316",
+      "right": "r00007-sb13bc65dd76f169b",
+      "reason": "Separate the complete words at the r00006/r00007 source-row boundary when grouping the interrupted passage; retain all original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with أتوجه and the right piece begins with بصفوتك; the verb أتوجه is followed by its complement بصفوتك, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 48 of 164; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Persian field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "m3dcecbf328673065ce3cf9a2",
+      "language": "fa",
+      "target_start": 23,
+      "value": " ",
+      "left": "r00006-se56c0bd8af03b316",
+      "right": "r00007-sb13bc65dd76f169b",
+      "reason": "Separate the complete words at the r00006/r00007 source-row boundary when grouping the interrupted passage; retain all original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with می‌شوم، and the right piece begins with به; the comma after می‌شوم closes the verb and به برگزیده begins the complement, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 23 of 111; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Arabic field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "m79b53c0765e25b70830ff9fa",
+      "language": "ar",
+      "target_start": 23,
+      "value": " ",
+      "left": "r00014-s30d7521ced3cc2a9",
+      "right": "r00015-s847abda1272bdf4e",
+      "reason": "Separate the complete words at the r00014/r00015 source-row boundary when grouping the interrupted passage; retain all original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with الحمد and the right piece begins with علی; لک الحمد is followed by the preposition علی (praise is yours for), so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 23 of 73; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Persian field of the row comes whole from one source piece (r00015), so it has no junction and needs no space; it renders the whole joined Arabic."
+    }
+  ]
+}

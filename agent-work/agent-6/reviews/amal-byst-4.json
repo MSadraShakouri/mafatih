@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-byst-4",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "3f9aba622cd7c1ea3ee71291ad9aa89ef5628c7ca8a31b7417503e1a0c2afad9",
+  "layout_sha256": "74f2927fb1aa106ccd34f131f2858105e80f066f4464952a5d81ebac8f05c5f2",
+  "result_item_sha256": "6d430e7fd075b607113dc2561fe00acc4456bb984371c36684563d6029a4b95c",
+  "result_record_sha256": "79daf714a7050b253427499708f1a75e71a36fd7621e83c6fb5fd14195226e5e",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-byst-4",
+    "item_sha256": "5b85ea349e72aebfed5125cfc82a49e26128d0c4ee0602917f76d68ae6986561",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "f6db36ccabc97d9fad1f1a279b2bb063e2851604e9e0927a918b9b97a3fad1cc",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 580 code points, 18 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 580 code points, 18 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Withdrawn: my request to re-pair r00002 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}

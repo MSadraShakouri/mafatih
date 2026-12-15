@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-shykh-klyny-alrhmh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "fd04ff5ca4f3930440e284b8c5d5d02c66e7cb89",
+  "plan_sha256": "a320213bfff5d17250dd8dcfb0912fca128b40d1619b923d54d3a0c583b86ebc",
+  "layout_sha256": "0ec7d1ce0c26aa19c4346014d624410ecd2ef0e8853ded316cebc41da00dead4",
+  "result_item_sha256": "ef54ce4e5af390c56626615da98ef471ba24f1348de22f644fb050d42aee31d4",
+  "result_record_sha256": "67f1474917f94ec19c760b94b84ff5729f3794a03ad9968d07927750aee26ecb",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-shykh-klyny-alrhmh",
+    "item_sha256": "626c7d2e59b8f3261c3ebd1ee8103b8cce6b8af762ccf9f8f2eb70e1001e263d",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "2235598a06a56fc815e2e021e66a56bc1ebef53a60ff3577646e48443a59ce0a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The visit recommendation is distinct from the biography."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The bibliographic account and direction to consult the book are now distinct."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The visit recommendation, biography, reference and direct consultation instruction are distinguished; preserve source and prior links."
+  },
+  "spacing_review": [
+    {
+      "row": "m74e1ec632874452d17fa6f5f",
+      "language": "fa",
+      "target_start": 187,
+      "value": " ",
+      "left": "r00001-sfae9dc7ce4de9d80",
+      "right": "r00002-s683621680f33ec04",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian noun and following conjunction are separate."
+    }
+  ]
+}

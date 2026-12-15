@@ -1,0 +1,200 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-mrsyh-am-albnyn",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "1a908eacb7a6b8cbb66f43569615f62c25548122",
+  "plan_sha256": "9faff111b461517045cec9b4bbf6b2c916285d380b60627a3d2de0919d10fb4d",
+  "layout_sha256": "298351cc534c89390b864d814912271e37951cb3a543f868fb48853fec92560b",
+  "result_item_sha256": "7656a3f50e2024662d57791d4020829689903c81ab4fc482f5a1423cd5eeff42",
+  "result_record_sha256": "76165f45636d96eefdc35d12112a7135abc97ef733df4eaab03f41850fe64664",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-mrsyh-am-albnyn",
+    "item_sha256": "dd225c9ae9cbb7b04aaf4e6c0fede5a51ecdc087e1b956516efd3ae48f971686",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "05aa56ebd5667da5fad8e5b2a1b9fba5cd9c048a5af3f5cd130750afd1930e4d",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at agent-5 snapshot 1a908eac. Persian narrative prose, kept whole in one row of kind note. Unchanged by the role revision (same text reference, same ID). No numbered section starts inside it and it holds no Arabic to be read. Not judged by length."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at agent-5 snapshot 1a908eac. Persian narrative prose, kept whole in one row of kind note. Unchanged by the role revision (same text reference, same ID). No numbered section starts inside it and it holds no Arabic to be read. Not judged by length. Its last sentence introduces the verses that follow as verses reported from a named historical speaker; this is the ground for the kind of the verse rows."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. This source field (59 code points) holds the first Arabic half-line of couplet 1, stored by the source in the Persian slot. All 59 code points go to the Arabic field of joined row m8295de084366aef28d7b3740 at offsets 0-58. The join with r00004 is re-made by the role revision with the same sides, same order and same offsets as the join I accepted before; only the kind and therefore the ID changed. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. All 58 code points go to the Arabic field of m8295de084366aef28d7b3740 at offsets 60-117, directly after the proposed space at offset 59. The two half-lines form one couplet in one row. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. All 97 code points form the whole Persian field of m8295de084366aef28d7b3740. Read against the joined Arabic: it renders the first half-line and then the second, in order, and nothing else, so the pairing is right. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. This source field (57 code points) holds the first Arabic half-line of couplet 2, stored by the source in the Persian slot. All 57 code points go to the Arabic field of joined row m9fabefe023a95654ead5e658 at offsets 0-56. The join with r00006 is re-made with the same sides, order and offsets as before; only the kind and the ID changed. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. All 57 code points go to the Arabic field of m9fabefe023a95654ead5e658 at offsets 58-114, directly after the proposed space at offset 57. The two half-lines form one couplet in one row. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. All 121 code points form the whole Persian field of m9fabefe023a95654ead5e658. Read against the joined Arabic: it renders the first half-line and then the second, in order, and nothing else. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00007; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00007; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. A short Persian lead-in (14 code points) that introduces the second poem as coming from the same speaker. Kept whole, kind note, unchanged. It is narrative, not a direction to the reader, so note is right; it also confirms that the verses after it are reported, not prescribed."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00009; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00009; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00010; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00010; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00011",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00011; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00011; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00012",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00012; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00012; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00013",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00013; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      },
+      {
+        "row": "r00013",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fresh read at 1a908eac. Uncut row: one couplet beside its own Persian rendering, both fields whole. The row keeps its ID r00013; the role revision changed only its kind, and an uncut row's ID does not depend on the kind, so no link is affected. Kind: the verses are reported inside the narrative (introduced at the end of r00002 and again by r00008) and the reader is nowhere told to recite them, so quotation is the right kind. This closes my earlier open kind finding on this field. It also agrees with the two comparable places I named before (amal-byan-nhvst-sfr r00006 and the elegy verses of amal-byst-sfr)."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Fresh review of all 11 rows in both languages at agent-5 isolated snapshot 1a908eac (parent d0fb5765, the snapshot I reviewed last). The row order, the cuts and the two joins (r00003 with r00004, r00005 with r00006) are the same as in the layout I accepted before. What changed: eight verse rows went from recitation to quotation. Six uncut rows (r00007, r00009 to r00013) keep their IDs. The two joined rows have new IDs: m7fd11ac1993a4b4f9d3db507 is now m8295de084366aef28d7b3740 and m593b5e8d63e327587f6fea00 is now m9fabefe023a95654ead5e658. Mapping, checked separately from the kinds with my script check-role-revision.mjs (21 checks, all pass): no text reference and no attribution changed in any row; no pooled text file changed; each of the two retired joined IDs is an alias holding the exact old row and pointing to the whole field of the new row at offset 0; the two earlier aliases (r00003-s3230365f4763acdc, r00005-sbd4e608dd116bf2e) are carried with the same offsets; the two further aliases (r00003-sce35a6075dcf1b56, r00005-s0f9a18f36d608878) are the left sides of the re-made joins and were never published before; no new ID existed in any earlier version; the mapping of all 13 frozen rows is the same apart from the two renamed target rows; plan and layout differ only in kinds; the project's canonical check rebuilds the published item and mapping from plan and layout. Link check over every row ID published for this item since the frozen base (19 ID meanings in 5 versions, 3231 code points): every code point opens the same character in the current rows. Two proposed spaces, each reviewed in its own entry. The kind finding I held open on the eight verse rows is closed by this change. This is a reviewer's acceptance of the split, roles and mapping; it is not a scholarly or rights approval, and it approves no provisional historical-link candidate."
+  },
+  "spacing_review": [
+    {
+      "row": "m8295de084366aef28d7b3740",
+      "language": "ar",
+      "target_start": 59,
+      "value": " ",
+      "left": "r00003-sce35a6075dcf1b56",
+      "right": "r00004",
+      "reason": "Separate the Arabic verse ending النَّقَدِ from the following وَ; the Persian rendering covers both verse halves.",
+      "decision": "accept",
+      "note": "Accepted, reviewed afresh for the re-made row at 1a908eac. Left side r00003-sce35a6075dcf1b56 fills offsets 0-58 and right side r00004 fills offsets 60-117 of the 118 code points; offset 59 is one U+0020 and the only character added. The code point before it is the last letter mark of a complete word and the code point after it starts a separate one-letter conjunction, so without the space two words would run together. The field has no doubled space. Same position, value and reason as the space I accepted in the old row m7fd11ac1993a4b4f9d3db507; the old row's alias maps offset 59 to this same offset. A plain space (not the three-asterisk divider of the second poem) is right: the source writes r00007 of this same poem with plain spaces only. The Persian field comes whole from r00004 and has no junction."
+    },
+    {
+      "row": "m9fabefe023a95654ead5e658",
+      "language": "ar",
+      "target_start": 57,
+      "value": " ",
+      "left": "r00005-s0f9a18f36d608878",
+      "right": "r00006",
+      "reason": "Separate the Arabic verse ending یَدٍ from the following وَیْلِی; the Persian rendering covers both verse halves.",
+      "decision": "accept",
+      "note": "Accepted, reviewed afresh for the re-made row at 1a908eac. Left side r00005-s0f9a18f36d608878 fills offsets 0-56 and right side r00006 fills offsets 58-114 of the 115 code points; offset 57 is one U+0020 and the only character added. The code point before it ends a complete word and the code point after it begins a new word, so without the space two words would run together. The field has no doubled space. Same position, value and reason as the space I accepted in the old row m593b5e8d63e327587f6fea00; the old row's alias maps offset 57 to this same offset. A plain space matches how the source writes r00007 of the same poem. The Persian field comes whole from r00006 and has no junction."
+    }
+  ]
+}

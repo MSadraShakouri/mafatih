@@ -1,0 +1,291 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-v1",
+  "item": "khavas-tlqyn-myt",
+  "author": "agent-5",
+  "plan_sha256": "ee16a320df316ad499abdded37506bef7b50a542e1172cd3aaa105e4b67755ee",
+  "rows": [
+    {
+      "row": "r00001",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00002",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "note"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00003",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00004",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00005",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00006",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00007",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00008",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00009",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "instruction"
+        }
+      ]
+    },
+    {
+      "row": "r00010",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00011",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00012",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00013",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "fa",
+            "part": 0
+          },
+          "fa": null,
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00014",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "fa",
+            "part": 0
+          },
+          "fa": null,
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00015",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00013-s3d5f93a42f982bcb",
+      "right": "r00014-sdbbf718084a78ff7",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate complete words at the original source-row boundary while grouping the interrupted passage; preserve both original texts."
+      }
+    },
+    {
+      "left": "mbfcc7e39b6e3075ef780c623",
+      "right": "r00015",
+      "checked": true
+    }
+  ]
+}

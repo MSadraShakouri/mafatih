@@ -1,0 +1,87 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-v1",
+  "item": "ziyarat-item-11",
+  "author": "agent-2",
+  "plan_sha256": "4a4f641b2c9924121502b5491ebfda2a7b29d884a39ffc87a08c976025c6f593",
+  "rows": [
+    {
+      "row": "r00001",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "heading"
+        }
+      ]
+    },
+    {
+      "row": "r00002",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "note"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 1
+          },
+          "fa": null,
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00003",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00004",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00002-s51331c3b3dd06d15",
+      "right": "r00003",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "The base rows split the ziyarat opening al-salamu alayka without a space; one U+0020 restores the salam phrase."
+      }
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "format_version": 3,
+  "item": "ziyarat-mvsy-kazm-rza",
+  "author": "agent-5",
+  "baseline_item_sha256": "e907deddb15bd91a5ef4a4cfa03a94620a4fc992096b03d11b76b0acac9bba00",
+  "plan_sha256": "72f567ba4c61c9e0bf3b3149672bbef68a1df811341c0c2faa6277e0c8db9698",
+  "layout_sha256": "2a3090ef0564dc55a347cfd8d5a7f0968672893eaef44a6ea764557870f370a8",
+  "rows": [
+    {
+      "original": {
+        "id": "r00001",
+        "ar": null,
+        "fa": "t4682c976925fba0467728bb6"
+      },
+      "results": [
+        "m8984a8d78522bdc38982521e"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m8984a8d78522bdc38982521e",
+          "language": "fa",
+          "start": 0,
+          "end": 44,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002",
+        "ar": null,
+        "fa": "t1d20a612ad462992b91a693e"
+      },
+      "results": [
+        "m8984a8d78522bdc38982521e",
+        "r00002-sb99308cb22091a05"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m8984a8d78522bdc38982521e",
+          "language": "fa",
+          "start": 0,
+          "end": 55,
+          "target_start": 45
+        },
+        {
+          "row": "r00002-sb99308cb22091a05",
+          "language": "fa",
+          "start": 55,
+          "end": 81,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003",
+        "ar": "tcd2b938fd2a150c32e30049c",
+        "fa": "t6c3af9dce78899cae2325f7e"
+      },
+      "results": [
+        "md48ed3fca39a9da9108ab16f"
+      ],
+      "ar": [
+        {
+          "row": "md48ed3fca39a9da9108ab16f",
+          "language": "ar",
+          "start": 0,
+          "end": 940,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "md48ed3fca39a9da9108ab16f",
+          "language": "fa",
+          "start": 0,
+          "end": 731,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004",
+        "ar": "t9b7495fce4e8e1aebd9e050d",
+        "fa": "t54ad605e1548ec8dfa9cfdd5"
+      },
+      "results": [
+        "md48ed3fca39a9da9108ab16f"
+      ],
+      "ar": [
+        {
+          "row": "md48ed3fca39a9da9108ab16f",
+          "language": "ar",
+          "start": 0,
+          "end": 28,
+          "target_start": 941
+        }
+      ],
+      "fa": [
+        {
+          "row": "md48ed3fca39a9da9108ab16f",
+          "language": "fa",
+          "start": 0,
+          "end": 16,
+          "target_start": 732
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-scbcad34ad2773d20",
+        "ar": null,
+        "fa": "teb8bea85760f0ac68e9f393c",
+        "kind": "heading"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m8984a8d78522bdc38982521e",
+          "language": "fa",
+          "start": 0,
+          "end": 55,
+          "target_start": 45
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m8984a8d78522bdc38982521e",
+      "language": "fa",
+      "target_start": 44,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-scbcad34ad2773d20",
+      "reason": "Separate the complete words at the original source-row boundary while grouping the interrupted passage; preserve the original text."
+    },
+    {
+      "row": "md48ed3fca39a9da9108ab16f",
+      "language": "ar",
+      "target_start": 940,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Complete Arabic and Persian descriptions of the household across source-row boundaries."
+    },
+    {
+      "row": "md48ed3fca39a9da9108ab16f",
+      "language": "fa",
+      "target_start": 731,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Complete Arabic and Persian descriptions of the household across source-row boundaries."
+    }
+  ]
+}

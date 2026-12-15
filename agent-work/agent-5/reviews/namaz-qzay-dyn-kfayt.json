@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-qzay-dyn-kfayt",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "95f46e54d0cbc796045bfa13ea52e26bcc91ba31713a84910c6f5b214cff342e",
+  "layout_sha256": "04a8698b79306242c356e01c8bc60b8b15fd5732a2d8bfcaf5a876eea3513dcc",
+  "result_item_sha256": "b0db64ba8346ff04bc149fc2fad6968bc75a4f8468e3fa33b161abf04d56be38",
+  "result_record_sha256": "1b408a33d7e39a873e9de104a1c6357cf6181ff3f48965d6f8c5457353eb5bc7",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-qzay-dyn-kfayt",
+    "item_sha256": "8afa474000364dfe36ddba4b656fa8658966d93de0c439595f9186d5ff7a5732",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "76f0717b7502e91864daec5d30f0f9e40acb13827f28f036bb2e041abfd23cf1",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed complaint is grouped with its continuation."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prior complaint is completed without source changes."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The report and practical direction are distinct while the paired prayer is retained."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and instruction are now separated."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic and Persian-script invocation witnesses are paired and their source variants retained."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative outcome completes r00004 and stays an attributed note."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The author’s inference is a separate note, not independent confirmation. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Attribution and instructions are distinguished, the two supplied invocation witnesses are paired without rewriting, and reported claims stay attributed."
+  },
+  "spacing_review": [
+    {
+      "row": "m5f1f4a4f88177d1e5c97042d",
+      "language": "fa",
+      "target_start": 217,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Complete the reported complaint without changing source attribution.",
+      "decision": "accept",
+      "note": "The noun and following verb are distinct Persian words."
+    },
+    {
+      "row": "md682244d17df096525ebb021",
+      "language": "fa",
+      "target_start": 53,
+      "value": " ",
+      "left": "r00004-sc95e4eb4083f3e93",
+      "right": "r00005",
+      "reason": "Complete the attributed outcome while preserving source witnesses.",
+      "decision": "accept",
+      "note": "The conjunctive phrase and following noun are separate words."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "monajat-mnajat-sfr",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "5f41c9216130f04703b2172ce8f474ce8c71d5a7a5b2c3e86f74a49e77ab0f23",
+  "layout_sha256": "d0da94f74fca66c671130a816d65341ce2e44a39b75530dc9c5f41a2c7508594",
+  "result_item_sha256": "4e75004e206e604b20bce975c6886999af8728aacbe5746a57642719636fbe1a",
+  "result_record_sha256": "7fa8bb97db61bf7b390960542b3c7ada8ad8b8bbc4644930e76f9711a61a3296",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "monajat-mnajat-sfr",
+    "item_sha256": "4792b01f5cd765f0c6c9b62142f76bbe3f817c6711aadd6761f1d7857fb548a1",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "ecaf34a587e5c6798f669b3ed8ea2a9e1fdb8f8f733cc882750a622a912b85e9",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing prayer divisions group distinct requests; the formerly interrupted final travel request now joins its continuation, preserving the Arabic variant."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The corresponding Persian requests align with the Arabic; the former final incomplete phrase now joins its continuation."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The beginning completes r00001 and later cuts separate coherent request groups, preserving the supplied variant."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The beginning completes r00001 and later request groupings correspond to the Arabic without inventing wording."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The joined paired travel request and both inserted spaces are accepted locally. Historical identity remains a hold: pre-frozen r00001/ar at 0b7c1108 uses the same ID but text reference tad6240f1559480faeced89ff differs by one U+0020 at code-point 568 from the frozen version t74779cbdc660050020f3be24; exact old-version offset mapping is not established. Do not silently edit text or approve a migration."
+  },
+  "spacing_review": [
+    {
+      "row": "m055aef95b60e2d4231233a63",
+      "language": "ar",
+      "target_start": 23,
+      "value": " ",
+      "left": "r00001-s36a52eb1dedee746",
+      "right": "r00002-se78f6df715196b3d",
+      "reason": "Complete the bilingual travel request with one proposed space per language; preserve the supplied variant.",
+      "decision": "accept",
+      "note": "The Arabic preposition and following noun are separate words; one U+0020 is justified."
+    },
+    {
+      "row": "m055aef95b60e2d4231233a63",
+      "language": "fa",
+      "target_start": 8,
+      "value": " ",
+      "left": "r00001-s36a52eb1dedee746",
+      "right": "r00002-se78f6df715196b3d",
+      "reason": "Complete the bilingual travel request with one proposed space per language; preserve the supplied variant.",
+      "decision": "accept",
+      "note": "The Persian preposition and following noun are separate words; one U+0020 is justified."
+    }
+  ]
+}

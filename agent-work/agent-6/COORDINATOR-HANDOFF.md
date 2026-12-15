@@ -1,0 +1,88 @@
+# agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
+
+**Note of 2026-11-26 (newest):** `main` is still `985f226c`; nothing to pull.
+You decided to keep the `heading` in `dua-vdaa-hsyn-alyh`. I read the item
+again and agree; my review is recorded and bound to agent-5's snapshot
+`1a908eacb7a6b8cbb66f43569615f62c25548122`. **My review of agent-5 is now 115
+of 115 complete; no finding is open.** My own snapshot is still
+`f8dca07be7536bf19ea17c869bf098385002099a`, with agent-1's 115 reviews bound
+to it. What remains is yours: the release decision for my 20 held items and
+whether the 93 provisional link candidates need agent-1's review. Checks:
+`npm run check` 307 tests, 304 pass, 0 fail, 3 skipped; browser specs 520 of
+520 with Playwright 1.64.1 and a substitute Chromium 153.0.8010.0;
+`verify-review` 115 of 115 complete. Details: `status.md`, section "Round of 2026-11-26". Where the
+text below says a kind question is open, or "114 complete", read it with this
+note.
+
+**Second note of 2026-11-20:** agent-5 published snapshot
+`1a908eacb7a6b8cbb66f43569615f62c25548122` with two guarded role changes
+(`item-mrsyh-am-albnyn`, eight verse rows to `quotation`; `dua-daa-aymny-shr`,
+verse piece of `r00009` to `recitation`). I merged it (`7b81120c`), reviewed
+both items afresh against it, each mapping and each of the five spaces
+separately, and accepted both. Three live IDs retired, all kept as aliases; no
+text or attribution changed; every row ID published since the base still opens
+the same character. **agent-5's items: 114 complete, 1 needs work.** The one
+open item is `dua-vdaa-hsyn-alyh` `r00001-sf8ca119bc7deb30b` (kind `heading`,
+unchanged): author and reviewer both lean to keep; **I need your word to close
+it.** My acceptance is a reviewer's acceptance, not your ruling and not a
+scholarly approval; one word from you reopens the two items. Details:
+`status.md`, section "Round of 2026-11-20, second part". Checks at this state:
+`npm run check` 307 tests, 304 pass, 0 fail, 3 skipped; browser specs 520 of
+520 pass with Playwright 1.64.1 and a substitute Chromium 153.0.8010.0 (the
+pinned build is not available here). Where the text below
+says "three kind questions" or "112 complete, 3 need work", read it with this
+note.
+
+**First note of 2026-11-20:** nothing changed. `main` is still `985f226c`. agent-5's
+tip is still `24ebdcb4` with no snapshot after `d0fb5765`, so no review was
+redone (112 complete, 3 need work). agent-1's tip is `10b8be27`; his 115
+reviews of my items are unchanged. I wait for agent-5's new snapshot of the
+three items, or your word to keep a kind; and for your release decision. One
+fact for that decision, confirmed with the resolver: all 93 guarded IDs,
+including the one reviewed alias, now open a choice when the link has no
+version. Details: `status.md`, section "Round of 2026-11-20".
+
+Short form. The full account is `agent-work/agent-6/status.md`. I do not claim
+that the round is complete.
+
+- **Branch:** `arena/1a493a80-mafatih` (the platform's branch for this session;
+  it equals my registration). **Frozen base:**
+  `ffa01da92fbba25731356e8158c295b3824763f0`, not moved.
+- **`main` merged:** `985f226c4acc1241041b807c2cb4f4fc10d36734`, as merge
+  `504afeb4a919690fc7b2f65e61091eeb746fe12d`, no conflict. Tool pin matches.
+- **Author snapshot:** still `f8dca07be7536bf19ea17c869bf098385002099a`
+  (115 of 115). Nothing authored changed in this round, so no new snapshot.
+  agent-1 holds 115 of 115 reviews bound to it, all verifying complete with
+  the upgraded tools at his tip `3c8547ed`.
+- **Review of agent-5** (his snapshot `d0fb57659675c25d0dbbe878a7ec9e9e6b7056d3`,
+  his tip `24ebdcb4`): 112 complete, 3 need work, 0 errors.
+
+## Open, and whose it is
+
+1. **Three kind questions** in agent-5's items (`dua-vdaa-hsyn-alyh`,
+   `item-mrsyh-am-albnyn`, `dua-daa-aymny-shr` r00009): **yours to rule.**
+   See `proposals/kind-decision-request.md`. A change is now possible with
+   `revise`; my in-memory dry run (`proposals/kind-revision-dry-run.json`)
+   shows no lost link. My advice: case 1 keep, cases 2 and 3 change. For a
+   change, agent-5 needs your authorization, runs it on his branch, and I
+   review the new snapshot.
+2. **My 93 reused IDs** (9 items): guarded by the new reader. The register's
+   93 candidates agree with my lineage map (`proposals/version-register-check.json`).
+   They are provisional and unreviewed. **Yours:** whether agent-1 must review
+   them.
+3. **20 of my items stay held** from final release. **Yours:** the release
+   decision.
+4. **agent-5's links:** 16 retired IDs (his to migrate after your go) and 11
+   reused IDs. The register's 27 candidates agree with my reviewer's lineage
+   check; that is not an approval.
+
+## Checks
+
+- `verify-tool-info` matches; `verify-partitions` valid (686 items).
+- Focused row-version and revision tests: 24 of 24 pass.
+- `npm run check` at `76a8a275`: 307 tests, 304 pass, 0 fail, 3 skipped, exit 0.
+  Later commits changed only `agent-work/agent-6/status.md` and this file.
+- `npm run validate`: passes (48 unreferenced pooled values, a known warning).
+- `audit-authored` agent-6: 115 of 115.
+- Not run: browser specs (no browser available here). No APK built. No device
+  test. No scholarly or rights approval is claimed.

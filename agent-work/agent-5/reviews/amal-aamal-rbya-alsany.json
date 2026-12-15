@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-rbya-alsany",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "c6368cbc31a65acb1d1ccc7849d7cf2a8848cb26dc9c399a501cd535199559c7",
+  "layout_sha256": "929a30fb8afb0194dee232e7138967962db8f3c78b9109ffac96def61c228fc8",
+  "result_item_sha256": "1796735e52901f3214cf066244687cb12d593a6648f14db610af017a08260459",
+  "result_record_sha256": "487b09efd5092d4d8bc425ba390c0e00cf7baca0c09e6018b9ef7f579930ba6b",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-rbya-alsany",
+    "item_sha256": "d2bc0f541444bba78f98f455bde581cb79ce176510c34ba25ba6c38684cc56c6",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "01ce1099f4feaf5cac8d11713e6335bcb8ee46507750bab29016eaa302e749a8",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Historical reports, fasting and visitation recommendations, and the evidence for the dates are now separate coherent note or instruction rows."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The reported dates and evidentiary account are distinguished from the practical recommendations. Claims remain attributed; available historical IDs were checked."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-hjt-alyh-alslam",
+  "author": "agent-1",
+  "reviewer": "agent-2",
+  "author_commit": "bfa51744f09c5ac4ad7283942776038645d4503b",
+  "plan_sha256": "2f4d7fd217f455d26a06d3449624b77c0d18230cd776dcf3204b216666e92d23",
+  "layout_sha256": "616bd87fbf46c8d7a954f1405bf1ca4e91ae797c76502970eeaaa43b7713bbf9",
+  "result_item_sha256": "1c7f277bfbba0e9d7aa0fece9d6029f4796d658d776d2f325e5ef2969155cf44",
+  "result_record_sha256": "51dbff5910fcc64d5f07382ae1834999d7dfbed7f88f8f1067bc39936869b5c6",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-hjt-alyh-alslam",
+    "item_sha256": "9867c0356581ddfea68b5cdc86f539518e01870431910fdb9e2f58bb115480bb",
+    "author": "agent-1",
+    "reviewer": "agent-2",
+    "preview_sha256": "1e371ffc56277ffcb31d2b4cabfb82b35c0d770e99495d69294ca3f6be143125",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Re-reviewed against 8d9704b: the revision restores the audio-reciter kind on the r00001 reciter label; reconstruction, pairing and every other decision are unchanged from my review of 9439f6ae."
+  }
+}

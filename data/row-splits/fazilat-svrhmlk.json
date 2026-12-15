@@ -1,0 +1,89 @@
+{
+  "format_version": 3,
+  "item": "fazilat-svrhmlk",
+  "author": "agent-4",
+  "baseline_item_sha256": "18ded11a1582ff7ad545f57121330206b24c583601e17e40a864aef5e70bca8d",
+  "plan_sha256": "434ab8fdc2f759282a58c229430a3f1f19a81dfa6fd8656bda3c658d2199ea97",
+  "layout_sha256": "d0b45d58c915c95614164f09d60c3f5599e0fe5757e4ccb23b6127de72649de8",
+  "rows": [
+    {
+      "original": {
+        "id": "r00001",
+        "ar": null,
+        "fa": "tf2a9b7c93ef1ecc906ce7ba8"
+      },
+      "results": [
+        "m5d2fa131b28cc62df3f1ed46"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5d2fa131b28cc62df3f1ed46",
+          "language": "fa",
+          "start": 0,
+          "end": 64,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002",
+        "ar": null,
+        "fa": "t8c57453b05121baf716ac54c"
+      },
+      "results": [
+        "m5d2fa131b28cc62df3f1ed46",
+        "r00002-s7912db66cde98eb8"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5d2fa131b28cc62df3f1ed46",
+          "language": "fa",
+          "start": 0,
+          "end": 142,
+          "target_start": 65
+        },
+        {
+          "row": "r00002-s7912db66cde98eb8",
+          "language": "fa",
+          "start": 142,
+          "end": 452,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-s16b235f3fb54b1a5",
+        "ar": null,
+        "fa": "t95ab3e72007b74a10bd01703",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5d2fa131b28cc62df3f1ed46",
+          "language": "fa",
+          "start": 0,
+          "end": 142,
+          "target_start": 65
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m5d2fa131b28cc62df3f1ed46",
+      "language": "fa",
+      "target_start": 64,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Complete the same attributed conditional with one proposed Persian space."
+    }
+  ]
+}

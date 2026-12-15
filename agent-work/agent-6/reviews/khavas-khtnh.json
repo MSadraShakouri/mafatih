@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-khtnh",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "edcd2dbfca9d1ac280b07dd47cbd05a82a740f81f7098be8ef2226623993a4ad",
+  "layout_sha256": "35971d5157b5ccd6d7da45d3c613cdde372f4b63a89858d460da7f84c6503d9b",
+  "result_item_sha256": "9f2088a2b7b2d22c57e4a9d1312717220b7b3516515af1f5c37ac44cfdaca4a6",
+  "result_record_sha256": "e878c1fdefa2eb63bd37be84fc5768bd06cadb5173b86ffe324af8745ab910e3",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-khtnh",
+    "item_sha256": "cda1d12765f5f8d4459b63612ed538521a7b2e5ca07358a7a0826a59cf63d8cf",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "458d469b3aa702b4c947dedc70ee89887765b817fceee66b7b256061bb3e34d3",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 235 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Checked: the output field has no physical separator and no earlier separator is restored (the line-break guard reports none). Whether the earlier break position should also be a cut is covered by the split decision for this source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Withdrawn: my request to re-pair r00002 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}

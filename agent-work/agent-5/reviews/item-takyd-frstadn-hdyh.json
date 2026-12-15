@@ -1,0 +1,120 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-takyd-frstadn-hdyh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "8f246a5e575cb1c796c23ee55de4ec312a1ebb394ac7483a5a096e0f28dc9183",
+  "layout_sha256": "1cb6b5514d3106c36d82a8ff9b51e427de78244e69d2a0cf728d56e1e0fb9f96",
+  "result_item_sha256": "4324d335c9212fac82af3480acc013235992eee1566a88556785f952c8b8bba8",
+  "result_record_sha256": "e3c7aea6db4da180172ec7fe12bc35d2725fc3126981908e05824798591ed2c1",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-takyd-frstadn-hdyh",
+    "item_sha256": "7f065144daf200f5e5dfd916376d220a620caf846d8e85971da55b4d070fbd8b",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "ab99b0b9b11f403ecab20ce634e2756cfc96394710c1013dcc01b2a83ff971df",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed instruction, reported reward and subsequent note are distinct."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed instruction, reported reward and subsequent note are distinct."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The report attribution now continues into r00003."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The moved Persian note completes the attribution and precedes the paired prayer; the conditional outcome remains after it."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The report precedes the paired prayer and its conditional outcome remains after the prayer."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed report is grouped across r00004/05 while the source prayer and other report remain ordered."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed report is grouped across r00004/05 while the source prayer and other report remain ordered."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The closing words complete the dream account."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The attributed direction and reward are separated and the interrupted report is grouped; claims remain source-attributed."
+  },
+  "spacing_review": [
+    {
+      "row": "m160799be4d73bd0d42aa8703",
+      "language": "fa",
+      "target_start": 31,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003-s3dbdf5fec4f8f8e0",
+      "reason": "Complete the attributed report while retaining source context.",
+      "decision": "accept",
+      "note": "The name and the following honorific require a separating space."
+    },
+    {
+      "row": "mfccbd38d2d777e9fef4e1544",
+      "language": "fa",
+      "target_start": 80,
+      "value": " ",
+      "left": "r00005-sfc8c0739f3d3693c",
+      "right": "r00006",
+      "reason": "Complete the attributed dream account without endorsing its claim.",
+      "decision": "accept",
+      "note": "The noun and possessive word are distinct Persian words."
+    },
+    {
+      "row": "m0037d9019251eb34a3cf4d59",
+      "language": "fa",
+      "target_start": 735,
+      "value": " ",
+      "left": "r00004-s6781612fc75b6e23",
+      "right": "r00005-saba56576a8f4a2e8",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian subject and following preposition require separation."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-zkrmsajd-mazmh-mdynh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "eb906f4680d60f997a1abbfdf65bf3d10abce2cbe63425015fe7605d318f0cbc",
+  "layout_sha256": "f414b6e5bbbac01007d93e16124a95cbbb5adcd94aa5fc68ce858c85a3079dc7",
+  "result_item_sha256": "0576ac8f7eba69e70bf9e4ba8c36474b13bd7f05494a83bae6e7ba38edd25a7a",
+  "result_record_sha256": "358ca4065f9dbf7173a5634d6d042072826161940377d96f8b17ae7dcd05e7cc",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-zkrmsajd-mazmh-mdynh",
+    "item_sha256": "54dc6f23b27e9019e9fffefa9ad818b8e59a315d58144e4907150d95e7db962a",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "2be7fbef2664359dd23f68e769bfd0371eadbfd0e2752e1fbc12ef7759c9c640",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The introduction attributes a reported reward and names the mosque; it remains a source claim. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The visitor direction and cross-reference are distinguished; the inline invocation is preserved without inventing the omitted long prayer."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The long-prayer reference is separated from directions for visiting and prayer. Reviewed fa source."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The two Arabic prayer sections are paired with their existing Persian renderings."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Both supplied Persian sections are paired with corresponding Arabic."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The list of places and direction to pray remain practical instruction. Reviewed fa source."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The final independent request to pray as desired belongs with the preceding direction. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The visitor directions and compiler cross-reference are separated; the omitted long prayer is not invented."
+  }
+}

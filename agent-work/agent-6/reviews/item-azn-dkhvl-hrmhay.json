@@ -1,0 +1,130 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-azn-dkhvl-hrmhay",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "bae5beb3ce47f81dcf2eb4e27b6afeaa3456f4d4",
+  "plan_sha256": "11a7ab47855041367f2a29d7b921e0375addf439541186b9c5ec82459d1a71c4",
+  "layout_sha256": "683037a56e8d79312b3f56557e8b9485409bdb79549b01def0af2c6ce1953d04",
+  "result_item_sha256": "00994755c4b6d2797d71bc616c9a723747d7a4e9cd8e48a3ff4c31b991ffc05a",
+  "result_record_sha256": "d0af780cba2501510dad8a4eeb72b32d8f4d098475306369e1f8a2453cc1a5bb",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-azn-dkhvl-hrmhay",
+    "item_sha256": "b4ffd1a18a53992586b00fc7dee274ae48715e0cff73a3303841d419e898dcef",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "16749d09318808d4ffabe1212a0c0199aca85267b7005c6fef04c48b41aac090",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 259 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 6 output rows at snapshot bae5beb3. The open layout point is met: r00002 is joined to r00003, so the Arabic reads … الإمام المفروض (المفترض) علی طاعته، فلان بن فلان beside a Persian sentence that ends … واجب کرده‌ای اجازه می‌خواهم. Two proposed spaces, one in each language, each reviewed separately and accepted. Withdrawn earlier and still withdrawn: my request to re-pair r00002 and r00005 part by part."
+  },
+  "spacing_review": [
+    {
+      "row": "m73cf671c7b7dc08b7375f046",
+      "language": "ar",
+      "target_start": 830,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Separate complete words at the original source-row boundary while grouping the interrupted passage; preserve both original texts.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with (المفترض) and the right piece begins with علی; the variant in brackets (المفترض) closes and علی طاعته completes the phrase, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 830 of 869; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Persian field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "m73cf671c7b7dc08b7375f046",
+      "language": "fa",
+      "target_start": 699,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Separate complete words at the original source-row boundary while grouping the interrupted passage; preserve both original texts.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with کرده‌ای and the right piece begins with اجازه; واجب کرده‌ای ends the relative clause and اجازه می‌خواهم is the main verb, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 699 of 714; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Arabic field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    }
+  ]
+}

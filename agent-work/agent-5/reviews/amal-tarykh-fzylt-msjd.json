@@ -1,0 +1,145 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-tarykh-fzylt-msjd",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "3e181ebf1af71125712b7b6f8cae4986af5e58ab0a06beab129fd442b62383f5",
+  "layout_sha256": "658cff4dc90e653adacb9c26ba148e2cc52aba7e469b986e9692bda8a8fe46ac",
+  "result_item_sha256": "aa18cc8ca78833be60ab8f9461ca6b71242ec2dbfb5040748998a34f14867245",
+  "result_record_sha256": "9419ec7d8c33dc1cd54ded50d76956005a9f6818ab9fa1e1b9c5bb8dd695dcd9",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-tarykh-fzylt-msjd",
+    "item_sha256": "21b729edea3d0f62134560db876633132e2468a4be606baa275396e63007dcee",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "3a9205cec484c3de367ae4fbdaebd6e11237ff00a86bc6ea116673e0a26d887c",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical report is joined through its continuation."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Both interrupted narratives now continue in coherent note rows."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative completes the preceding row and leaves the introduction to the reply separate."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "This quoted reply follows the attribution in r00003 and introduces the paired quotation; the speech transition is a meaningful row boundary."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The quotation and its supplied Persian rendering correspond. Reviewed ar source."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The quotation and its supplied Persian rendering correspond. Reviewed fa source."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative aftermath is retained as attributed historical prose. Reviewed fa source."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The author’s introduction now joins the first enumerated claims."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The enumerated report is grouped and separated from the compiler commentary."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The closing enumeration and the subsequent commentary are separated, with objectionable labels retained as attributed source language."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The interrupted enumeration is grouped and the authorial commentary is distinct. Preserve reported claims and discriminatory source wording without endorsement."
+  },
+  "spacing_review": [
+    {
+      "row": "mc1737be91401e2988d089de9",
+      "language": "fa",
+      "target_start": 519,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "U+0020 separates the punctuation and ensuing adverb."
+    },
+    {
+      "row": "m5172e887322c8aa14428f8fc",
+      "language": "fa",
+      "target_start": 426,
+      "value": " ",
+      "left": "r00002-se090ec1c15d74b91",
+      "right": "r00003",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "U+0020 separates the verb and following Persian object."
+    },
+    {
+      "row": "m1059576f0223686b05504b51",
+      "language": "fa",
+      "target_start": 203,
+      "value": " ",
+      "left": "r00007",
+      "right": "r00008-s88eba61461dcd450",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "U+0020 separates the conditional clause from its conclusion."
+    },
+    {
+      "row": "mc4d429dac5550297866da1d0",
+      "language": "fa",
+      "target_start": 520,
+      "value": " ",
+      "left": "r00008-sb553e7372366eba9",
+      "right": "r00009-s700a8f184202aceb",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The numbered Persian label and following report require separation."
+    }
+  ]
+}

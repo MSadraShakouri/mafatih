@@ -1,0 +1,92 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-nvzdhm-rmzan",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "83c072ea2233005acc8e73a145f8ea0b2338d14767948ae742f499b6ce28f8b1",
+  "layout_sha256": "8fc49ed00f6336802e754c38aba0100a0fa5b08f23c77f79ee6d3a46a95a02b2",
+  "result_item_sha256": "4325713caec27aab32d1b96dcc02d8deebf0ebf54817da6a0c250fadf47886f8",
+  "result_record_sha256": "89c9c746d9f815189ddb9032e0a0b362684878402ef170eaad2c0893880e9faf",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-nvzdhm-rmzan",
+    "item_sha256": "2299946c6c8a89862ca6ff02fe2ac391faff4468d761614a70e026f26df00fec",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "4c41ef1fb487803a1606f6d9fb27fcbac576e9c3e20dc5e6eefbb6aaa6b5257a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The heading and first numbered instruction are correctly moved to Persian; the formula is paired. Reviewed ar source."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The heading and first numbered instruction are correctly moved to Persian; the formula is paired. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second numbered direction is correctly moved and its formula paired. Reviewed ar source."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second numbered direction is correctly moved and its formula paired. Reviewed fa source."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The third practice is a cross-reference and instruction. Reviewed fa source."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The fourth practice introduces the prayer. Reviewed fa source."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The two Arabic petition groups are now paired with their existing corresponding Persian."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Both Persian prayer sections are paired with their corresponding Arabic, retaining the supplied text."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The final instruction explains how to replace the placeholder. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Both prayer groups are now paired in source order; existing instructions and formulas retain their roles. Available historical IDs were checked; no new translation or approval is implied."
+  }
+}

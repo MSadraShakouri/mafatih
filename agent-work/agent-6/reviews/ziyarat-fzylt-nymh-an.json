@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-fzylt-nymh-an",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "f192ee09ff1ce44e2af895e0930116c9db305d2b",
+  "plan_sha256": "2ed322b2aabcdaf8d8ac78fa42d9295744943d778e490752844ab11f7e3ebc2a",
+  "layout_sha256": "79282bda0104c77c5d482381d9c7022c4176267efe1f736a15e84c279938c187",
+  "result_item_sha256": "7637d09055db22f4970dcb0d2f4d8edc6f557e2bdb71af5c82f3f82ebc149c3b",
+  "result_record_sha256": "3ebcf2b5d78c2a6e015552f4c12fd7fe1612153f0383252e4e31dfdd2c2be973",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-fzylt-nymh-an",
+    "item_sha256": "b2a0b17668959d836a3e21d394bf880f406e25213c93547ddc7192ddc22307d7",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "bf76500e8540d5265cf3b5070e966f1a7603b8b3d341a7fb35dc3dd958686525",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 331 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot f192ee09. The scholar's Arabic statement is now quotation. The pairing of the passage with its whole translation was accepted before."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot f192ee09. The rendering is now quotation, with its Arabic."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read the changed row r00005 and its neighbours at snapshot f192ee09 (5 output rows); the other rows are unchanged since my last review. The quoted Arabic statement and its rendering are one quotation row. No join and no proposed space."
+  }
+}

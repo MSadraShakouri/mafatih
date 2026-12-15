@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-ahd-bhshty",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "bae5beb3ce47f81dcf2eb4e27b6afeaa3456f4d4",
+  "plan_sha256": "488f69ca7e5d8ac2b073bd59066f3fa2b8a4c77ca0a3af7a0a65fd6b347868fd",
+  "layout_sha256": "478b905de68b7eda02156548800f77e7286966c15ea58a2d9bf300b51a50abae",
+  "result_item_sha256": "87741b89da527fc1d7140da26562b0c162f186aefad824b8240140ec92b75408",
+  "result_record_sha256": "73ce717409e6e3afd8c2a2403931e2a552c9d6f1d7142981a4072250ef009322",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-ahd-bhshty",
+    "item_sha256": "77dbeb0a0450255606bc9abf6038b9d7ef4409e96ed3a107eb1b6fd8bbad4115",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "e63c7e9f3fbac75c0aa8bbdd255ca0a29f41e689997d5bb25726d5ca40473003",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 507 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (247 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: the recitation pieces here stay under 220 code points but hold several clauses each; they could be cut finer, toward the short rows of the manual-v1 items."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot bae5beb3. Seven pieces in source order: the label دوازهم: (heading), then three times a narration (note) followed by its Arabic formula, each formula now a recitation row in the Arabic slot. The source gives no Persian for the formulas, so they rightly stand alone. Small remarks, no change asked: the second narration begins with a space and the third with a comma and a space, because the cuts fall directly after the closing quotation mark of the Arabic. The words are not affected, and a re-cut of published pieces is not to be done now."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 10 output rows at snapshot bae5beb3. The twelfth section opens with its label; each of its three short Arabic formulas stands in the Arabic slot after the narration that introduces it. No join and no proposed space."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-v1",
+  "item": "namaz-msjd-jmkran-qm",
+  "author": "agent-5",
+  "plan_sha256": "99094405c3d5720f148fe8893a744ee72f0637c748cefe7e9509fa95b2cbc524",
+  "rows": [
+    {
+      "row": "r00001",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00002",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 0
+          },
+          "kind": "note"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "quotation"
+        }
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002-s0b1d6d51987de706",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate complete Persian words at the original row boundary while grouping the interrupted prose; preserve the original source text."
+      }
+    }
+  ]
+}

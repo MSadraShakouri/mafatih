@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-akhr-zy",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "3d47e0708d39b2b5e81f81f07e9b0befa878835f8556cf9ad19fe400e3c34ca5",
+  "layout_sha256": "e0a56c26d2b2ecfabd40b1fe38c137c1200700d519ede16714680bd9db058048",
+  "result_item_sha256": "9edb307a6d5ffcabeb7e75d84ce12c97d32114bcf950d43a94f55ec8b635ed66",
+  "result_record_sha256": "a1ecc83cfbf297b44fdc6b12732af7373d097ee0632897bf50f0467cbd9f2620",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-akhr-zy",
+    "item_sha256": "be264973a06aa8f72f9b0c96468a1efe084a2f08e60e529b8a6b01a325d92615",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "7655e95880b4827e6a4bbf70936964c3c3ac301cf0473b1a1fb1a1bdf6c58690",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The dated heading is separate from the calendar explanation and completed attribution."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the attribution and the practical prayer directions are separated."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The three corresponding paired supplication units are divided at meaningful devotional transitions. Reviewed ar source."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The three corresponding paired supplication units are divided at meaningful devotional transitions. Reviewed fa source."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The reported aftermath remains a source claim, not independently verified. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The heading, report and practice have distinct roles; the citation is coherent and later prayers remain paired. Reported outcomes remain attributed and available historical IDs were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "m22c9ea2bd0ac7d871ca0a282",
+      "language": "fa",
+      "target_start": 37,
+      "value": " ",
+      "left": "r00001-s2aa090098a6808db",
+      "right": "r00002-sa35c43f774f2ad27",
+      "reason": "Complete the interrupted bibliographic attribution, preserve the narrative source and the old row links.",
+      "decision": "accept",
+      "note": "The Persian noun and cited book title require a word-separating U+0020."
+    }
+  ]
+}

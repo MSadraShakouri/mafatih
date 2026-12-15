@@ -317,7 +317,64 @@ test "$(git branch --show-current)" = "$OWN_BRANCH" || { echo 'Own branch change
 git push origin "$OWN_BRANCH"
 ```
 
-The snapshot command prints `partial-authored-snapshot` or `author-ready`; it makes a commit containing **only your own completed authored items**, attaches it to your own branch and never pushes. Even after a predecessor merge, a revised snapshot descends from your previous isolated snapshot, not your peer-merged branch. A partial snapshot supports early review; do **not** call it author-ready. Never guess the SHA or status.
+The snapshot command prints `partial-authored-snapshot` or `author-ready`; it makes a commit containing **only your own completed authored items**, attaches it to your own branch and never pushes. Even after a predecessor merge, a revised snapshot descends from your previous isolated snapshot, not your peer-merged branch. A partial snapshot supports early review; do **not** call it author-ready. Before attachment the tool checks the actual Git merge tree and refuses conflicts or any change to the branch tree; on refusal, preserve and report the unattached snapshot SHA. This mechanical check does not replace independent review of published links. Never guess the SHA or status.
+
+The safe pooled-text merge driver validates both shards, their hashes and all
+frozen values before merging. If the incoming shard is already a subset of
+the current shard, it keeps the current shard's exact bytes, including key
+order; otherwise it retains both sides' independent additions. This prevents a
+snapshot attachment from changing the branch tree merely through pool-key
+reserialization. It does not suppress conflicts, missing base values, invalid
+hashes or genuine incoming additions. The merge-tree preflight still applies.
+
+Both the snapshot generator and `restore-snapshot-texts` recognize the standard
+`Isolated agent-N authored snapshot` subject and the consolidated
+`Isolated agent-N consolidated author snapshot` subject, and structurally valid
+`Isolated agent-N guarded bridge snapshot` subjects. A bridge must have two
+incomparable recognized author-snapshot parents and exactly one parent's tree;
+this structural test does not certify its semantic or link review. They choose the sole
+maximal reachable snapshot by ancestry, not date or log order. If there are
+multiple incomparable maxima, both stop and print all candidate SHAs; neither
+chooses a winner or writes corpus data.
+
+If exactly two own snapshots are incomparable, explicitly inspect both and
+choose a primary snapshot whose tree you intend to publish. The guarded bridge
+can only use the two exact reachable maximal candidates. It verifies isolation,
+frozen assignments, canonical reconstruction, retained immutable pooled values,
+previous live-row and alias lineage, and that the selected authored item,
+mapping, plan and layout match the committed branch. It fails closed on a
+missing alias, reused identity, foreign file, dirty or untracked work, or an
+incomplete history. It does not establish semantic, scholarly or rights approval,
+or review commits outside the two published snapshots. Scope is restricted to
+assigned item, mapping, plan and layout files and immutable text shards. Every
+additional author metadata path must be explicitly declared with its exact
+primary and secondary blob IDs (use JSON `null` when absent); mismatched,
+undeclared, deleted, foreign or unused declarations fail. This makes a changed
+metadata file an explicit decision, not an automatic choice or approval.
+
+The bridge tree is exactly the explicitly chosen primary tree. `--bridge-first`
+can specify either candidate as the first parent (the primary is the default),
+so the tree choice and parent order are independent. The preview also tests the
+actual merge in a disposable Git object store: any conflict or any difference
+from the current branch tree is refused. It never uses an `ours` merge, merges
+a peer's moving branch, or migrates historical-link proposals.
+
+```sh
+# Use the actual full SHAs printed by the incomparable-snapshot error.
+node --import tsx scripts/six-agent-snapshot.ts --base "$BASE" --agent "$ME" \
+  --bridge-primary "$PRIMARY" --bridge-secondary "$SECONDARY" \
+  --bridge-first "$FIRST" --bridge-metadata "$METADATA_JSON"
+# METADATA_JSON is a JSON array of {"path":"...","primary":"<blob SHA or null>",
+# "secondary":"<blob SHA or null>"}; use [] when no extra metadata is present.
+# Inspect both blob versions, the result and its review_sha256 before confirming.
+node --import tsx scripts/six-agent-snapshot.ts --base "$BASE" --agent "$ME" \
+  --bridge-primary "$PRIMARY" --bridge-secondary "$SECONDARY" \
+  --bridge-first "$FIRST" --bridge-metadata "$METADATA_JSON" --confirm "$REVIEW_SHA256"
+```
+
+The returned bridge SHA is an ancestry bridge, **not** a new review or an
+`author-ready` certification. A later normal snapshot descends from the bridge;
+push only your own branch and give the reviewer the exact resulting SHA.
 
 For a predecessor snapshot, use a `ready` message sent by that predecessor to you for this base. Verify its exact `commit` is reachable from the discovered `PEER_TIP` using `git merge-base --is-ancestor "$PEER_SNAPSHOT" "$PEER_TIP"`. When there are multiple ready messages, select the newest by **snapshot commit ancestry**, not message line order; a later revision descends from the previous snapshot. If candidates are incomparable or the tip does not contain the snapshot, report it rather than guessing. Review available partial snapshots in parallel. When the full `author-ready` snapshot is available, merge **that exact snapshot into your own branch**, not the moving peer tip, with both co-author trailers; after revisions, merge the newer descendant and redo affected reviews.
 

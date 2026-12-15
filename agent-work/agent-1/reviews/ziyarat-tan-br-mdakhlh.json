@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-tan-br-mdakhlh",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "a6a5c6fd95707b7429718d1044a165e8844f67b490811ec26b061e4ed883ac8e",
+  "layout_sha256": "a97fa2c396e38e10870ed023e06e983dc38a95753804c599a0929510d46b158f",
+  "result_item_sha256": "34ed5c2fc03239bea53e151dbca62a5975f0c2868d713c609ee70d69ff84b871",
+  "result_record_sha256": "7a64c40866be45fde6bebf60360fd8a1e40f3b228e7053880aafef259c7af24b",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-tan-br-mdakhlh",
+    "item_sha256": "ff3c1d97640ddfdc25e63f1e67a3e5839686b2d2b24e14efc7cacd322ab88b99",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "c54d910725221a2b8f29fbcfca93b1aa064cb80cb48d716f315b7934cb2788fa",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note; single-language; 2 in a row the source stores in this language only; lengths 511/161. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 6 pieces (7 cuts), kind note+quotation; single-language; 6 in a row the source stores in this language only; lengths 126/258/51/176/300/3; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (3 cuts), kind quotation+note; single-language; 4 in a row the source stores in this language only; lengths 41/444/318/245; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 36. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 3 pieces (3 cuts), kind recitation+quotation; 3 paired with the other language in the same output rows; lengths 39/56/69. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (3 cuts), kind recitation+note+quotation; 3 paired with the other language in the same output rows; 2 left unpaired where the language rows cross; lengths 30/49/8/9/59. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (2 cuts), kind note; single-language; 2 in a row the source stores in this language only; lengths 79/151. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "The ar field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      },
+      {
+        "index": 3,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 7 sources are placed once, in order: 23 output rows, 3 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

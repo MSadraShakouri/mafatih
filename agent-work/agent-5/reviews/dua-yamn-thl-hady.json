@@ -1,0 +1,102 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-yamn-thl-hady",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "7cd3f354190c746b5bd329c0ed29b3224def3928",
+  "plan_sha256": "6a5065e240d2d096a52eee8277575f9b77ba4c588aacc7cce4478cd01f228419",
+  "layout_sha256": "1a4c22396ac7d1d06c0588f6707062a3e277c11a392b4c3beb4e34870cbc3a92",
+  "result_item_sha256": "ab3dde15b1d1b1a644ec35d20372f233010f8494715eb1e362c153bb79d77629",
+  "result_record_sha256": "6125bd311990551bcfac206fdd57270594ca50e32276e24e7942dccfd0731240",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-yamn-thl-hady",
+    "item_sha256": "e686f3115b057c0846d2d15bb67811a21ad1d7678f5b5260de2693d4bcb7a9a5",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "594301440d5eb860c0003f5fa57018ef530cf4e2fde39b1537bdc6961238b516",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed context and practical direction are distinguished. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired continuation is now grouped in both languages; all available prior live anchors preserve their text. Existing historical candidate availability remains a separate open layout issue."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired continuation is now grouped in both languages; all available prior live anchors preserve their text. Existing historical candidate availability remains a separate open layout issue."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired continuation is now grouped in both languages; all available prior live anchors preserve their text. Existing historical candidate availability remains a separate open layout issue."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired continuation is now grouped in both languages; all available prior live anchors preserve their text. Existing historical candidate availability remains a separate open layout issue."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Each of the five Arabic prayer sections is paired with its supplied Persian; source variants are retained. Reviewed ar source."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Each of the five Arabic prayer sections is paired with its supplied Persian; source variants are retained. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The paired continuation and both new spaces are semantically acceptable and prior directly resolvable anchors are preserved. However 26 earlier retired IDs were already unroutable; their provisional register binding matched e90db4bb but is stale for this revised item and mapping, so the reader now withholds the prior candidate targets. Keep needs-work pending source-lineage re-evaluation and independent review. Do not blindly refresh the hash or approve candidates."
+  },
+  "spacing_review": [
+    {
+      "row": "m74d3bd845c73d4c24ff5323b",
+      "language": "ar",
+      "target_start": 118,
+      "value": " ",
+      "left": "r00002-s5846264aa24491de",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Complete the bilingual recitation continuation with one proposed space per language.",
+      "decision": "accept",
+      "note": "Arabic U+0020 at 118 separates two source words of the interrupted construction; neither source edge contains whitespace."
+    },
+    {
+      "row": "m74d3bd845c73d4c24ff5323b",
+      "language": "fa",
+      "target_start": 156,
+      "value": " ",
+      "left": "r00002-s5846264aa24491de",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Complete the bilingual recitation continuation with one proposed space per language.",
+      "decision": "accept",
+      "note": "Persian U+0020 at 156 separates two source words of the paired construction; neither source edge contains whitespace."
+    }
+  ]
+}

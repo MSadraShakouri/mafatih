@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-stvn-2",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "8121f9b2392aad966e6c53c73ce839fcdc2a3587",
+  "plan_sha256": "ceb9ae122dd139b462dcded893f94bf3dbc3500b4f54e191e4385a2502c92d2e",
+  "layout_sha256": "fa40a66b0fc1305f9b95ca6ba76d5dbc66f59e4f59b7d79c9a7a31f007af32e8",
+  "result_item_sha256": "a8a6588a385fd863d27030c248d9a9302d490ea689d0e35a3e30e7c0134918f1",
+  "result_record_sha256": "5c3f14fb80b5340f2d83fb86217098b386267b6655c74419ff5d0c928649e731",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-stvn-2",
+    "item_sha256": "ba7db2efa86625be529e907d55e599e32a3f3efbd9fae6aab1898ba7539931c3",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "f86a693d3e42ee8ab3b30492f2fc555c26e9578d0001c8075954bae2a3592519",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn earlier and unchanged at 10d8d38d. Persian prose is not judged by length; no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 10d8d38d: 2 parts, a Persian note (prose, not judged by length) and the Arabic prayer in the ar slot. The Arabic part is now joined with r00003 into the merged row mb9785677f42eefa51eea6136, so it no longer stands without Persian. My request is met. Source property, nothing to change: the Arabic lifted from this Persian field is written with Persian letter forms for kaf and ya, unlike the Arabic field of r00004."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Joined at 10d8d38d after the Arabic part of r00002; the three words complete the clause that part leaves open."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Read against the merged Arabic at 10d8d38d: the Persian renders the whole prayer passage from its opening address to the clause about rescue from the fire, clause for clause and in the same order, and ends where the merged Arabic ends. The pairing is now correct. I ask for no cut of the merged row: it has been cut and joined, and a further cut would retire its id."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn earlier and unchanged at 10d8d38d. Persian prose is not judged by length; no numbered section starts inside it and it holds no complete Arabic recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 5 rows in both languages at 10d8d38d. The join I asked for is applied: the Arabic part of r00002 and r00003 are one recitation row beside the Persian that renders both. Link check: the join retired nothing, r00002-s51331c3b3dd06d15 is an alias and r00003 is a mapping original. One id from an earlier revision of this item, r00002-sa6349511538646ee, is still unreachable; it predates this join and is in the retired-id list already reported. Withdrawn: my request to re-pair r00004 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired. Rebound to agent-5 isolated snapshot 8121f9b2, which I compared with 10d8d38d and found identical for this item (item, mapping, plan, layout and resolved text)."
+  },
+  "spacing_review": [
+    {
+      "row": "mb9785677f42eefa51eea6136",
+      "language": "ar",
+      "target_start": 622,
+      "value": " ",
+      "left": "r00002-s51331c3b3dd06d15",
+      "right": "r00003",
+      "reason": "Separate بِهِ from مِنَ across the original source-row boundary; the Persian rendering covers the full Arabic passage.",
+      "decision": "accept",
+      "note": "Accepted. The left part ends with a complete word and the right part begins with a new word; without the space the two words would run together. Checked by code point: the inserted character is U+0020 at index 622 of 650, a letter with its vowel mark stands before it and a letter after it, and the field has no doubled space. The space is the only character added; every other code point comes from the two sources in order."
+    }
+  ]
+}

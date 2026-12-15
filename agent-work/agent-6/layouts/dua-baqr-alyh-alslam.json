@@ -1,0 +1,94 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-v1",
+  "item": "dua-baqr-alyh-alslam",
+  "author": "agent-6",
+  "plan_sha256": "11e7075f74405a9656017a2213a8a5c31f437058f6be96352129afdf90e87e6b",
+  "rows": [
+    {
+      "row": "r00001",
+      "checked": true,
+      "output": [
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "row": "r00002",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": null,
+          "kind": "recitation"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
+          "fa": null,
+          "kind": "recitation"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 2
+          },
+          "fa": null,
+          "kind": "recitation"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 3
+          },
+          "fa": null,
+          "kind": "recitation"
+        }
+      ]
+    },
+    {
+      "row": "r00003",
+      "checked": true,
+      "output": [
+        {
+          "ar": {
+            "source": "ar",
+            "part": 0
+          },
+          "fa": null,
+          "kind": "recitation"
+        }
+      ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00002-seb6222a3827d90b5",
+      "right": "r00003",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate words at the original row boundary"
+      }
+    }
+  ]
+}

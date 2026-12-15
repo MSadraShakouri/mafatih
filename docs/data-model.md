@@ -48,3 +48,18 @@ LEFT JOIN text_value AS fa ON fa.id = r.fa_text_id
 WHERE r.item_id = 'dua-kumayl'
 ORDER BY r.position;
 ```
+
+### Proposed parallel directions in runtime presentation
+
+Some source fields contain two Persian phrasings of the same direction, not
+two consecutive actions. `agent-work/agent-4/proposals/parallel-directions.json`
+records two such proposed pairs for `ziyarat-warith`. This is presentation
+metadata, not a source-text edit, a scholarly claim, or independent approval.
+The build verifies each complete target field against its original source
+language, exact source span, canonical mapping, text ID, instruction role and
+adjacency. If a present item's evidence becomes stale, the build fails rather
+than silently applying the group. Each witness remains a separate reader row
+and keeps its original identity and anchor; the labels identify the second as
+an alternative wording of the same direction. Search does not join a phrase
+across the two alternate witnesses. Unavailable or unchecked variants must not
+be added by text similarity alone. Independent review remains necessary.

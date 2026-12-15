@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-daa-myt",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "57b11f391f3479b53d3092c47dc3c03b1e21e5b9b4de109a274c1e4a04a1df9f",
+  "layout_sha256": "6079cea0bd2fb9a4e93e653eb3b5e10c83c9dca5d0516ecbc1d13a81956519b8",
+  "result_item_sha256": "69d8c2b0dda971b021cce6c468888989b8cc3eac2265e0b7ceb0fa4561c1a327",
+  "result_record_sha256": "d75cdbc5432e2bcc3c5d319ad7f58509e692d8be952edeaae29bc6e447a3173d",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-daa-myt",
+    "item_sha256": "155f1f22ef82a052fb5a4bc0cecddb605ea60307b6a49ea173a6aa164ec95b3d",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "56ecf1c8889d144789a225a54008bd73282ffc8e3d71558936f08e58535c7595",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (Arabic piece now 232 code points, 3 internal clause marks, 0 internal sentence ends). A row is not to be cut merely because it is long, and this piece holds fewer than three sentences and fewer than nine clauses. The pairing of the passage with its whole translation is accepted; a finer cut stays optional."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (Arabic piece now 232 code points, 3 internal clause marks, 0 internal sentence ends). A row is not to be cut merely because it is long, and this piece holds fewer than three sentences and fewer than nine clauses. The pairing of the passage with its whole translation is accepted; a finer cut stays optional."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 6 output rows (3 instruction, 3 recitation). Cut as asked into alternating Persian directions (instruction, fa slot) and Arabic formulae (recitation, ar slot, unpaired because the source gives them no Persian)."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read the changed rows at 4aae1ccd; slots and pairings are right."
+  }
+}

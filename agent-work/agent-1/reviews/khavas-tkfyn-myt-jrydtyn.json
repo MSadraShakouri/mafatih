@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-tkfyn-myt-jrydtyn",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "c4fe7fe3db9bce455a517de5972e988c05fdaeaf5d8c996e100a7c1e6bbecd04",
+  "layout_sha256": "334b67f7df19a064fe6a9b648aec96699484e604727226fcd8249ae2d4426877",
+  "result_item_sha256": "0dff53cea0eed4b0e6521750d824db963013cff65507417ae8e3b78077714266",
+  "result_record_sha256": "a2827c1838a334a255e9043985ff54074a89961f4c69c0f1acfd74e146d0ff06",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-tkfyn-myt-jrydtyn",
+    "item_sha256": "c206f23b9d8039d255ed5f929b9481b2475c6a2aa7849b273a6fb2bdacf55d85",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "d443dca9e32d47945772a3d5ce0f49b5821b56f5f553fb1391a65539ac0bd9f8",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (3 cuts), kind instruction; single-language; 4 in a row the source stores in this language only; lengths 401/340/162/93; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 1 sources are placed once, in order: 4 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

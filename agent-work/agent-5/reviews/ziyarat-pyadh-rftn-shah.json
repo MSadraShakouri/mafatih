@@ -1,0 +1,178 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-pyadh-rftn-shah",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "d534181e21fa37d26220f2ef4af414281a54e7787727557cafa96d87043b4dc4",
+  "layout_sha256": "128f229237b302f0df0c6af34f2dedfcb555747362a49eedeeecb494e2f4942f",
+  "result_item_sha256": "b0181caae174e26539e13f7b9d14ca23e9d26c270692b9616a23f9b4ba456717",
+  "result_record_sha256": "4984ece6360f4dab7db04be197c6eacb73b4a1c1bf0e7f67962840f5397eb475",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-pyadh-rftn-shah",
+    "item_sha256": "d35598fe4db8d2e6b03819f170b594602f05f1a5a028eb6248d81ddfd4f15e7e",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "5995ab98a9807edfafbbe2acb95e4529e8be4308263db8b9f9d7d94141d86389",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical narrative is now grouped with its continuation and classified as a note."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical report continues from r00001 and introduces a poem; note fits."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first quoted Persian couplet is correctly classified as quotation."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second quoted Persian couplet is correctly classified as quotation."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical account is now correctly classified as note."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative introduction to the next verse is a note."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first verse of the cited poem is a quotation."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second verse of the cited poem is a quotation."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The short connective introducing a later extract is a note."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The cited chronogram couplet is a quotation."
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The bracketed year explanation is a note."
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical narrative is now a note; its continuation in r00013 is still not correctly classified or grouped."
+      },
+      {
+        "row": "r00013",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The joined historical narrative and inscription introduction are classified as note without the former split inside the list."
+      },
+      {
+        "row": "r00014",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first part of the Arabic inscription is a quotation paired with its existing rendering and continues into r00015."
+      },
+      {
+        "row": "r00014",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian inscription rendering is correctly paired with r00014/ar and continues in r00015/fa."
+      },
+      {
+        "row": "r00015",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic inscription is back in Arabic and paired with its existing Persian rendering."
+      },
+      {
+        "row": "r00015",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing rendering is paired with the Arabic inscription without creating a translation."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The Arabic r00015 witness is restored to the Arabic destination and paired with the existing Persian rendering; source wording remains unchanged."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The historical narratives are grouped and correctly marked note; r00015 Arabic and Persian inscription are paired. Existing wording and historical links remain intact; no external historical claim is certified."
+  },
+  "spacing_review": [
+    {
+      "row": "m4ce7d17863ad185d4eb41c84",
+      "language": "fa",
+      "target_start": 146,
+      "value": " ",
+      "left": "r00012",
+      "right": "r00013-s579535577e8a6fbf",
+      "reason": "Complete the historical source report, preserving attributed history and existing row links.",
+      "decision": "accept",
+      "note": "The adjective and following verb are distinct words."
+    },
+    {
+      "row": "m2cd1d730c8288e258e1ff763",
+      "language": "fa",
+      "target_start": 433,
+      "value": " ",
+      "left": "m7645b194dc96728f453647f6",
+      "right": "r00002",
+      "reason": "Complete the attributed historical account while preserving source and prior anchors.",
+      "decision": "accept",
+      "note": "The destination and following verb require a space."
+    }
+  ]
+}

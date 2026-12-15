@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "fazilat-svrhnba",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "f192ee09ff1ce44e2af895e0930116c9db305d2b",
+  "plan_sha256": "e04f91a9a925173ac11bd5694f867ee59b176fbc226960d61692150cd9c016a5",
+  "layout_sha256": "61e7fee55bcc3f5c8dc65f47f11aa0b1d8c9b95642f3cdbca20132232ce3c2aa",
+  "result_item_sha256": "1856eebc035ba67120d36a924d38be4f1e178b2991734234cbac67d59639c448",
+  "result_record_sha256": "91043b5922437093c514df641d76ba63c3b5fafde452779448a276bc1f1777b6",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "fazilat-svrhnba",
+    "item_sha256": "4fe2af8fdb35b441f8c3bcd652bcef91502242e69b73d98dd694fbda5c815989",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "12ddff67e5b77d3da8522bf96d89f6721f7e34c104908391ab84ae4a921f0a83",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot f192ee09. The Arabic sentence is cut out of the Persian field and stands in the Arabic slot. The Persian that follows it in the same field is its rendering and is paired with it by an exact merge of the two pieces (same source field, different slots, so no character is added). The narration before it is one note row. Quotation fits: the sentence is quoted inside the narration."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read both output rows at snapshot f192ee09. The narration is a note row, and the quoted Arabic sentence stands in the Arabic slot beside its own Persian. The pairing is an exact merge inside one source field; no space is proposed and none is needed."
+  }
+}

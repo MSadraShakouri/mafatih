@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-item",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "b81241ae49f3a7ec96275ba3950b6af7f4f0b842",
+  "plan_sha256": "ba81ad04f61f542d8a4cc41060f4368ebe0df8a1a107f993ee80d675a9742fe4",
+  "layout_sha256": "e9fdf02de214619953212ab91e41ffcc37c06ce89e410c063be317ef6b457fcf",
+  "result_item_sha256": "e1b116da03197352afcdb5a2da16b6136ae61423ab71ecb32c046bc2fec96d36",
+  "result_record_sha256": "97f90fdca62a03c5ec325b604c30f3b2069f014c1e5a41b63cdf23abe07a6151",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-item",
+    "item_sha256": "f635ad0997585aad21fd204f68a3070a5b47859605d0f667bd70ef93fd51d388",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "45644491df6c10d1a6f0a97360df56fa01ea5ed2b888e8b7712bfa7f0bc2bd07",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot b81241ae. Two pieces: the end of the narration (note) and the transition that announces the next prayer (note)."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 3 output rows at snapshot b81241ae. The narration and the transition to the next prayer are separate rows. No join and no proposed space."
+  }
+}

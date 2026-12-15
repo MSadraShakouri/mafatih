@@ -1,0 +1,78 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-nvr",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "9681a7fa0d7991cdb534e68f0d233b25a47f74568ce5152ed9508897d53227ed",
+  "layout_sha256": "21b71eedde718c28e7c60525a00cc36f0449032ca1f1d1b6b9a7e3db075e1b10",
+  "result_item_sha256": "6eda02216af7e1b823da54d15648dd9f7c4775bc646b9691af499bd78dc5c540",
+  "result_record_sha256": "2c9394ce570ade3a583714fcadc0b307354af1740a857056479d47d9f5f2986c",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-nvr",
+    "item_sha256": "c896718acd59db3228798f5201ec49c5da1ff43404aec5c395a41f6f5a49e892",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "e8a45d8a5e1e4700c9e9a79fac3975a947553f02d8aed30f0ca01095d88a98a7",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 1 output row (1 audio-reciter). Kind is now audio-reciter, as asked."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. Persian prose is not judged by length. Read again at 4aae1ccd: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 2 output rows (2 recitation). The basmala and its rendering are now their own row. The rest is one passage of short rhymed clauses kept whole. My length finding on it is withdrawn: the row is now cut, so a further cut would renumber its split ids, and it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 2 output rows (2 recitation). The basmala and its rendering are now their own row. The rest is one passage of short rhymed clauses kept whole. My length finding on it is withdrawn: the row is now cut, so a further cut would renumber its split ids, and it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Row 2 pairs the basmala with its rendering and row 3 the remaining passage with its whole rendering. Withdrawn: my request to re-pair r00004 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}

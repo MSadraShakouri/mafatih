@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-saat-9",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "e90db4bb4afbb421c5047998c4616187c53d4b45",
+  "plan_sha256": "08b53e1f4baf13185d55eafbde91ae3f6b244c098242c0bccaa99e367231bf22",
+  "layout_sha256": "d1b2a9f889bea8571d73a1aa91d05245772897cf674ad7d860a54bfd34d4c572",
+  "result_item_sha256": "8cbcf582979e492cf0ffbb09107c4b2d02cd6bed4459d28b4f872efe1bb28986",
+  "result_record_sha256": "bf8be15256588669aa2f5f85ce171e651b0b5a371f0b7de459dc8f64bd014931",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-saat-9",
+    "item_sha256": "2edf53e3fb194a810e83ed33fdc2a7c5b628c1e99764ef976dbfcf609f4ae529",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "7828e1d0f7ae0a2c86f0ec5b4f80afe0dda55092370ea1938cb3826b343a5bb5",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The ninth-hour timing and attribution are source context. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Reviewed ar source and the actual grouped result; the interrupted continuation is now coherent, all original characters and mapped IDs remain, with the recorded separate space reviewed."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Reviewed fa source and the actual grouped result; the interrupted continuation is now coherent, all original characters and mapped IDs remain, with the recorded separate space reviewed."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Reviewed ar source and the actual grouped result; the interrupted continuation is now coherent, all original characters and mapped IDs remain, with the recorded separate space reviewed."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Reviewed fa source and the actual grouped result; the interrupted continuation is now coherent, all original characters and mapped IDs remain, with the recorded separate space reviewed."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The grouped invocation preserves the Arabic/Persian asymmetry in the honorific without adding a rendering. The surrounding address and recitation roles remain appropriate; earlier IDs map exactly."
+  },
+  "spacing_review": [
+    {
+      "row": "m6a26264e84c7022fc3e4d0ef",
+      "language": "ar",
+      "target_start": 53,
+      "value": " ",
+      "left": "r00002-s85aa1380ba79f059",
+      "right": "r00003",
+      "reason": "Distinct words at a reviewed bilingual continuation; retain source honorific asymmetry and add one reviewed space per language.",
+      "decision": "accept",
+      "note": "One U+0020 at ar 53 separates the two words of the honorific without doubling whitespace."
+    },
+    {
+      "row": "m6a26264e84c7022fc3e4d0ef",
+      "language": "fa",
+      "target_start": 58,
+      "value": " ",
+      "left": "r00002-s85aa1380ba79f059",
+      "right": "r00003",
+      "reason": "Distinct words at a reviewed bilingual continuation; retain source honorific asymmetry and add one reviewed space per language.",
+      "decision": "accept",
+      "note": "One U+0020 at fa 58 separates the existing parenthetical honorific from the following description; asymmetry is retained."
+    }
+  ]
+}

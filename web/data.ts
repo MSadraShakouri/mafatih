@@ -36,6 +36,8 @@ export interface ItemRow {
   ar: string;
   fa: string;
   kind?: string;
+  /** Two separately anchored source witnesses, not two consecutive actions. */
+  parallel_direction?: {group:string;position:1|2};
   /** Next original source row, absent across an excluded audio row. */
   searchNext?: string;
 }

@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-tavyz-btlan-shr",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "cbad6d8400f229fd592e64fa14a94f433133905efb7dc61320e3ab0b928654b6",
+  "layout_sha256": "1f0681a40f01357db6f0314ac6bcc0fb3b5ed95bd43e453b0a7e0505e96409ec",
+  "result_item_sha256": "8848191a9e798934324ad8220cf13039bf27e9f268344b7c6aace8d33d260c2c",
+  "result_record_sha256": "13c63e47434e2b319cb1d6ad5a971fd62ff137ab43319f196bba6b859bc02ee1",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-tavyz-btlan-shr",
+    "item_sha256": "449f7bc46830fc9ecf741787ecec65c36fb48f02895cefe6088ba2425e31c4e3",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "851a7cd03ec6abfb75da1fc806c4367ec3fe52fdf4f3eb64970f010b71c699b2",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind heading+instruction; single-language; 2 in a row the source stores in this language only; lengths 16/90. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 8 pieces (7 cuts), kind recitation; 8 paired with the other language in the same output rows; lengths 29/36/61/13/57/51/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 8 pieces (7 cuts), kind recitation; 8 paired with the other language in the same output rows; lengths 22/28/45/10/54/34/…. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 3 sources are placed once, in order: 10 output rows, 8 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

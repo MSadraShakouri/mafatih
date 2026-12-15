@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-rqah-hajt",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "b81241ae49f3a7ec96275ba3950b6af7f4f0b842",
+  "plan_sha256": "5c305bb23395c159f284ac49ad5efa655b6793b61c5f1142245cdd6604dc7e50",
+  "layout_sha256": "5fa3231d066f702a775962476c2fbbd2e465a55fe7957b2a218e4bf15d5e616b",
+  "result_item_sha256": "e4964f368fac6e7078ad6d7fe25e6bbe038109efba36a7f2170868313f98bc8d",
+  "result_record_sha256": "3f90ffaf65a5d6ccd3cb0014246c11b99312f59321ec1f2d7f62d49ec7263084",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-rqah-hajt",
+    "item_sha256": "4cc57ead678066e19077b8ba8240c1a6e6d072583e4aaca3c7fd214d7066e061",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "e7f83065a2fd5c92552209bb9c17d67089a2f919c36b460d8bda66f18db002b3",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot b81241ae. Two pieces: the compiler's remark (note) and the direction with its source (instruction)."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot b81241ae. The basmala is its own piece, paired with its Persian rendering; the first clause of the petition is the next pair."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot b81241ae. The rendering of the basmala is its own piece beside the Arabic basmala; the rendering of the first clause is the next pair."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Checked the output: the field has no physical separator and no earlier separator is restored. Whether the earlier break position should also be a cut is judged in the split decision for this source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 5 output rows at snapshot b81241ae. The compiler's remark and the direction are separate rows, and the basmala with its rendering is its own pair before the petition. No join and no proposed space."
+  }
+}

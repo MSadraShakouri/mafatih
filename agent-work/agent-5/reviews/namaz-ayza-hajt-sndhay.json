@@ -1,0 +1,147 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-ayza-hajt-sndhay",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d5b21f01a0e5ab9d23fb241211f52d7b8f38b6cf280e0010c5def8b6a8b34a3b",
+  "layout_sha256": "705f1b74ab29163564b49ebc20fc16742ded0283a9ffbd76de0cffbbfbd25d78",
+  "result_item_sha256": "5d4ee91ff685aafb8793b4850c7a590114021701abaaefa4e18738e7683b77c3",
+  "result_record_sha256": "6fc4f26c21368aed6c63151ff5b383fa121595eaa88fdedbfe16baa03f31d9c8",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-ayza-hajt-sndhay",
+    "item_sha256": "61bbd8b48fdf870eb5815fd48ef04234cb0438cf51a5229694e439bc99e3461a",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "c968660fc69061c66ff307f0ba076a7aa228b383d419d378316b034e4d77fdc2",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The instruction explains the placeholder without altering it. Reviewed fa source."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Arabic and Persian are paired and cross-row prayer is grouped; preserve the source omission and placeholder."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution or prayer is now grouped and paired, with the supplied source omission preserved."
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian procedural prefix is moved and classified as instruction; the following prayer is paired. Reviewed ar source."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian procedural prefix is moved and classified as instruction; the following prayer is paired. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The Persian procedural prefix was correctly moved to Persian and marked instruction, with the Arabic prayer paired to its supplied rendering."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The attribution is grouped, directions distinguished, prayer renderings paired, and r00005/06 grouped. The Persian name omission and placeholder remain unaltered; no missing translation was invented."
+  },
+  "spacing_review": [
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "ar",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation.",
+      "decision": "accept",
+      "note": "The Arabic noun and following verb are separate."
+    },
+    {
+      "row": "m85bb1f26593e522b20180dfc",
+      "language": "fa",
+      "target_start": 237,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006",
+      "reason": "Complete the interrupted Arabic and Persian prayer; preserve the differing name lists without adding translation.",
+      "decision": "accept",
+      "note": "The Persian noun and following clause are separate."
+    },
+    {
+      "row": "m29e43a3c31a9f88e931a2140",
+      "language": "fa",
+      "target_start": 85,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s8e592520cf9db137",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian pronoun and preposition are separate."
+    }
+  ]
+}

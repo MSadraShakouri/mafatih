@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-kyfyt-astkharh-tsbyh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "c9fa191acade1f72ab36e05f39ea931d4cb9cb5d",
+  "plan_sha256": "d40d06e2de85858a4d60a86cd31118e0e6c3c07632058efeaa43e349efb861d6",
+  "layout_sha256": "ba65e67566eb66106bfedc1e776a21bca8a91f58a006c9af686283072c9f2bf6",
+  "result_item_sha256": "3a6bb03210ccc0452a37a65f6ca8bc9dea4d735fc8a25ce889d80d56d680d180",
+  "result_record_sha256": "13a22213481c3a8a94bb9d9e126772fc9987bc4efd143205c76a10c9c78bf9de",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-kyfyt-astkharh-tsbyh",
+    "item_sha256": "90f0d9081d2bf993f66970dff2aa866117bc4b8e502fcfb1d461e9b21a100bd7",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "0818e28dbb6131bb10674a77f71d0199c096918e0eff49eeff362a34f28ea3a3",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrated instruction ends with a number that continues in r00002/fa. The interrupted Persian instruction is now joined to the adjacent source row."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first word completes the count begun in r00001/fa and continues the same instruction. The interrupted Persian instruction is now joined to the adjacent source row."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The interrupted Persian count is now joined within the instruction; its proposed space is individually accepted."
+  },
+  "spacing_review": [
+    {
+      "row": "m194e5b45e984e2679dfd6ab0",
+      "language": "fa",
+      "target_start": 217,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Join the instruction the source split across r00001 and r00002",
+      "decision": "accept",
+      "note": "Separate the Persian count from its following unit. The U+0020 is a proposed editorial correction, not an original source character."
+    }
+  ]
+}

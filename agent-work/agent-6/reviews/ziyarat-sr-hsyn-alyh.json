@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-sr-hsyn-alyh",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "05a4126a9a9fa7fbd76a566adbd1acd38bbf6295a5b85bcd10d490ad94a269f0",
+  "layout_sha256": "bd028fd3b560e01a0c4c7ccd9306da32c05f16aebc3ecb85217acb2f1243a3e8",
+  "result_item_sha256": "42588008c7395acb7a7b93e57d9aca568741da5b0173a685f8f7a2186b403ea3",
+  "result_record_sha256": "54175728f0bbe1cc1156ef38a5ffc4db55f2979cff4aab0df9aadd2cc2ead77e",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-sr-hsyn-alyh",
+    "item_sha256": "9fda55d1f292b182710fa514ef2f9062a4723dbbe5d4bbfa0683bea785195d6e",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "ac1c33d715d85af349c6b1a51f2c33b38ff4cadb3276ddd90ee82de17bb2d89b",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 368 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 685 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation. Optional, not blocking: the long prose could be cut where a new narration begins."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: recitation piece 0 (246 code points) could be cut once more, or kept if it is a single sentence."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: the recitation pieces here stay under 220 code points but hold several clauses each; they could be cut finer, toward the short rows of the manual-v1 items."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Withdrawn: my request to re-pair r00002 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}

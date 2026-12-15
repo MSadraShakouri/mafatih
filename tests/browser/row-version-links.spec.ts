@@ -255,3 +255,21 @@ test('a cached older item without the safety register cannot bypass a known reus
   await expect(reader.locator('[data-row-version-warning="invalid-data"]')).toBeVisible();
   await expect(reader).not.toHaveAttribute('data-anchor-row',/.+/);
 });
+
+test('a historically shifted source offset warns and never opens an unverified old target',async ({page})=>{
+  const item='amal-aamal-arfh-2',row='r00008',snapshot='0b7c11083dfc10ca0cfc8fc11cc21e2298e5fad6';
+  const reader=page.locator('main[data-screen="reader"]');
+  await page.goto(`./#/item/${item}?row=${row}&lang=ar&offset=128`);
+  await expect(reader.locator('[data-row-version-warning="ambiguous"]')).toBeVisible();
+  await expect(reader).not.toHaveAttribute('data-anchor-row',/.+/);
+  await page.goto(`./#/item/${item}?row=${row}&lang=ar&offset=128&version=${snapshot}`);
+  await expect(reader.locator('[data-row-version-warning="unavailable"]')).toBeVisible();
+  await expect(reader).not.toHaveAttribute('data-anchor-row',/.+/);
+  const runtime=JSON.parse(readFileSync(`dist/data/items/${item}.json`,'utf8')) as {row_version_links:Array<{id:string;historical:unknown[]}>};
+  const entry=runtime.row_version_links.find(x=>x.id===row)!;entry.historical=[];
+  await page.route(`**/data/items/${item}.json`,route=>route.fulfill({status:200,contentType:'application/json',body:JSON.stringify(runtime)}));
+  await page.goto(`./#/item/${item}?row=${row}&lang=ar&offset=128`);
+  await page.reload(); // Clear the SPA's already-fetched item cache.
+  await expect(reader.locator('[data-row-version-warning="invalid-data"]')).toBeVisible();
+  await expect(reader).not.toHaveAttribute('data-anchor-row',/.+/);
+});

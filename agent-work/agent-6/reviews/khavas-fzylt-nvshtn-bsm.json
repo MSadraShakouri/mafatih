@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-fzylt-nvshtn-bsm",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "ac8bca5638dc8b74949d76767a7572f12c60dc18f79683f5ad29eaac7442a0fa",
+  "layout_sha256": "683087d22f0d0aa9ee34d2442bb64afbe11125fd714a2437dda020b9fbd24a6a",
+  "result_item_sha256": "32f9a7fdf125fe040661170086780b5b0097da78f2717b76148e90ffcce10bbc",
+  "result_record_sha256": "a0aaa446ffab644b30a7a8f87a256382fb00b392afc8fc33be36be650ca584b3",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-fzylt-nvshtn-bsm",
+    "item_sha256": "ecf37596269810407c22b1ff482a954399eb50fb9192ac524b87aa4eb6276b52",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "a8182f1173b0384cd753c85cd8930ba32c687c29fcab1cfe43ff990dcc75a6d5",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 412 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Persian only; nothing to pair."
+  }
+}

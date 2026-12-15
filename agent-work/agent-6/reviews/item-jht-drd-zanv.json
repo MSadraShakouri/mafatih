@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-jht-drd-zanv",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "cfa6c7ff9c302502a8f063a5c3c87e0bd2e015012aba2e9702d638380a865781",
+  "layout_sha256": "f641bd4605021aecb7f90c5778763a14ebddc57152c9feb11de720f4f398f84a",
+  "result_item_sha256": "e2409961b39bc50672ef578aeafa21cd803c66d1a13fc7578a8314c7a5d1f047",
+  "result_record_sha256": "b4fa0fc5caeb5abf6174e2e15826a3beda6a559d86d5105eff152096f21a5e7a",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-jht-drd-zanv",
+    "item_sha256": "7b9cc2b9a69a72e51d6b6087a38bea0b092834b8f6c6ea4ea27c0d3b63a8c24b",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "05de802cbbe7f0ad843339a88edbbeb422bb1a144b4641bc61559bbcdbff245a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 288 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation. The piece opens with a section label that stays joined to its passage; that is the form of the base corpus and of the reviewer's own items, so the earlier request to cut it is withdrawn (optional: the label could stand alone as a heading)."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: the recitation pieces here stay under 220 code points but hold several clauses each; they could be cut finer, toward the short rows of the manual-v1 items."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. Optional, not blocking: the recitation pieces here stay under 220 code points but hold several clauses each; they could be cut finer, toward the short rows of the manual-v1 items."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Checked: the first piece is Persian narration that only names the opening and closing words of a Quran passage; short Arabic fragments inside Persian prose stay, so keeping it as one note piece in the fa slot is right."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read again after recalibration: every Arabic passage sits beside its own translation and single-language rows are in the right slot. The earlier revise rested on length findings that are now withdrawn or optional. Source findings that remain do not change the pairing."
+  }
+}

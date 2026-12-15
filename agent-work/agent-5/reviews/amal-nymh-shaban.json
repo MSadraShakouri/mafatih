@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-nymh-shaban",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "3e3bb4e6a1c69164f38ed70389afce9d050f9da07b2c3a5c6392b218e44f2043",
+  "layout_sha256": "e0ab34c3852dffeb355782085aec909994b92b9610dca69d79857f7bcaf8f9eb",
+  "result_item_sha256": "1b66b06afe4255abdcac7fc38defe1e1dd92e6a0818366d22ec36feda7796b9b",
+  "result_record_sha256": "d419876eb54c9fba21384baf42847402beb643559b287297d80f220fe7298fa4",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-nymh-shaban",
+    "item_sha256": "6b78991bdb0285849c421cb9b56aa1b752d0260ea91178d9d97b2e730d51bf1a",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "1791d0f6d3e15d12ea0080e3de59ddfc77779e363053e2e5ad0dcc5192ec9620",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The date heading, birth context, recommendations and reported eschatological context now have distinct roles; the source quotation is preserved."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed fasting report now joins its continuation."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the report; the later report and direction stay distinct."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The short prayer and its existing rendering correspond. Reviewed ar source."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The short prayer and its existing rendering correspond. Reviewed fa source."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The final explanation belongs to the source’s context, not independent verification. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Date heading, context and recommendations are distinguished, and the interrupted attributed report is coherent. Claims remain attributed and source punctuation is preserved; available historical IDs were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "m50c851b78f8599b75cd95c6d",
+      "language": "fa",
+      "target_start": 145,
+      "value": " ",
+      "left": "r00002-s7912db66cde98eb8",
+      "right": "r00003-s1828851db03b603e",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The number phrase and following Persian modifier are distinct words."
+    }
+  ]
+}

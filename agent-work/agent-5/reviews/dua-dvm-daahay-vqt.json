@@ -1,0 +1,249 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-dvm-daahay-vqt",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "95d96c43f195936a73c38c6178b8bb773192b079f7c515aa18a2b654f45967c0",
+  "layout_sha256": "498bc641b4a1186cae8e1f397bdb9ba8e198091327af3a3f36977584313c5038",
+  "result_item_sha256": "539c75f65fbee653a5160544e90915ecb64de017c4e81bedfa196d1d7d382715",
+  "result_record_sha256": "58867383b8b011c2b3e6bbe6488024a7c0724c8ccb592b9ffc90a428dcdde577",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-dvm-daahay-vqt",
+    "item_sha256": "d6adc03c4722b3be6cadc6353fd558f56d7ea4ef1956b0b214592397d6fd32dc",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "6d132c11eaef543f90682ce1492f65b66d1c8f73bb4664314e3eb9216ea13bd1",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian introduction is separated into its destination and the Arabic praise is isolated; its final phrase continues in r00002."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic finishes the previous praise phrase and continues the prayer, with matching Persian present."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The report, numbered heading and next attributed narrative are distinguished."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired Arabic prayer corresponds to the existing Persian."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired Persian renders the Arabic prayer."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian introduction is moved into the correct slot; the Arabic recitation ends with a phrase continued into r00006."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic completes the preceding phrase and has matching Persian in this source row."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Separate adjacent numbered practices and a direct instruction are preserved as distinct parts; no new translation is made."
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired Arabic prayer matches the existing Persian."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired Persian renders the Arabic prayer."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The previous report and next numbered attribution are separate; the latter is grouped with its continuation."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "This introduces a reported instruction and completes r00009/fa; inspect a safe continuation join."
+      },
+      {
+        "row": "r00011",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The praise is Arabic recitation and has a corresponding Persian portion."
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative introduction to the seventh prayer is a note."
+      },
+      {
+        "row": "r00013",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic prayer has a corresponding Persian rendering."
+      },
+      {
+        "row": "r00013",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian recitation is paired and the relevant continuation or narrative boundary is distinguished."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Historical LF preceded final punctuation; the current source and documented correction were inspected without restoring it or certifying that correction."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Mixed-language transition was inspected; Persian instruction is moved to its destination and outstanding role/pairing issues are recorded per source."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "Mixed-language transition was inspected; Persian instruction is moved to its destination and outstanding role/pairing issues are recorded per source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The report/heading boundaries and r00009/10 attribution are repaired. Pre-frozen r00002/fa and r00004/ar variants and the documented historical LF remain version-aware editorial holds."
+  },
+  "spacing_review": [
+    {
+      "row": "ma00aafef2ac547637becb290",
+      "language": "ar",
+      "target_start": 78,
+      "value": " ",
+      "left": "r00001-s1c3eddaf647bdfb3",
+      "right": "r00002",
+      "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
+      "decision": "accept",
+      "note": "The Arabic verbs are separate words."
+    },
+    {
+      "row": "ma00aafef2ac547637becb290",
+      "language": "fa",
+      "target_start": 65,
+      "value": " ",
+      "left": "r00001-s1c3eddaf647bdfb3",
+      "right": "r00002",
+      "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins the following clause."
+    },
+    {
+      "row": "m9889b0af16baf18236b345e7",
+      "language": "ar",
+      "target_start": 97,
+      "value": " ",
+      "left": "r00005-s43eb5e9b2992d81f",
+      "right": "r00006",
+      "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
+      "decision": "accept",
+      "note": "The Arabic verb and preposition are separate words."
+    },
+    {
+      "row": "m9889b0af16baf18236b345e7",
+      "language": "fa",
+      "target_start": 93,
+      "value": " ",
+      "left": "r00005-s43eb5e9b2992d81f",
+      "right": "r00006",
+      "reason": "Complete the source passage and preserve the existing wording, reported claims, both witnesses and all old anchors; any proposed separator requires independent review.",
+      "decision": "accept",
+      "note": "The Persian verb and preposition are separate words."
+    },
+    {
+      "row": "m6d34698ab1d57c5c4d375332",
+      "language": "fa",
+      "target_start": 7,
+      "value": " ",
+      "left": "r00009-s7a82363a24801c0a",
+      "right": "r00010-sa0a450a0c06be6fc",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian demonstrative and following noun require separation."
+    }
+  ]
+}

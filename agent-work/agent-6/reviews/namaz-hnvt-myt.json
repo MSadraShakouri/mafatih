@@ -1,0 +1,169 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-hnvt-myt",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "c80916eb88ad77c13ccba2cf74ddac61257180c825848c94d8604da1fc63d590",
+  "layout_sha256": "93787701fd685bf88f16f04b60a636559643931d8a6eca309fb42a69c7f36d0e",
+  "result_item_sha256": "b23401241408fa7ae6447b56baccbc808ece43fee43ee1bb61cee9f85c02394b",
+  "result_record_sha256": "2faed84e107211bb09f155b92658b1404632895d520454aa2b1059cb9e05dd67",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-hnvt-myt",
+    "item_sha256": "f45627fbfc54342dbea56d639627ac5071cc7cdc37db50a91f1e409094c87986",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "256b89698fa3059a31cc3f57276d83daecaf0c78a7b1efc12cc899d34501ae6a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. Persian prose is not judged by length. Read again at 4aae1ccd: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 9 output rows (5 recitation, 4 instruction). Cut as asked: the four short Arabic formulae stand in the ar slot as recitation, separated from the Persian directions between them (instruction, fa slot); the longer formula of the fuller form is paired with its rendering."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 9 output rows (5 recitation, 4 instruction). Cut as asked: the four short Arabic formulae stand in the ar slot as recitation, separated from the Persian directions between them (instruction, fa slot); the longer formula of the fuller form is paired with its rendering."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 307 code points, 5 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 307 code points, 5 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the Persian skips from the middle of the second supplication to the end of the third (the feminine form in r00010 renders the same passage in full), so two Arabic clauses have no Persian. A cut cannot supply a missing rendering."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the Persian skips from the middle of the second supplication to the end of the third (the feminine form in r00010 renders the same passage in full), so two Arabic clauses have no Persian. A cut cannot supply a missing rendering."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 4 output rows (1 instruction, 3 recitation). Cut as asked into the direction and three recitation rows at the sentence ends; the last piece is completed in r00011 with the Persian cut at the matching point (join held by the pinned test, r00011/ar is punctuation-normalized)."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 4 output rows (1 instruction, 3 recitation). Cut as asked into the direction and three recitation rows at the sentence ends; the last piece is completed in r00011 with the Persian cut at the matching point (join held by the pinned test, r00011/ar is punctuation-normalized)."
+      },
+      {
+        "row": "r00011",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 4 output rows (2 instruction, 2 recitation). Cut as asked into two directions and two Arabic formulae (ar slot, unpaired because the source gives them no Persian)."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read rows 2 to 10 and 20 to 28: directions and formulae alternate in the right slots and the paired rows match. Withdrawn: my request to re-pair r00008 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}

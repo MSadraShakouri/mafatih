@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-khbr-sfvan-fzylt",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "2ebbe584082268f70717050c2adabbc8a84d20255b77eb417776f19a5f7c9851",
+  "layout_sha256": "9a903af4409747aeedb321a95e327524d48343f86b5fa763d04e803c13deffe0",
+  "result_item_sha256": "85fe9c958ccfc342f3e89b2d217c05afa97e02d4a6fc1110c13c6852f9938970",
+  "result_record_sha256": "d13884d186584f97868fa7f0dde439b836ab5a1851199cf3e35a771699d1c9a4",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-khbr-sfvan-fzylt",
+    "item_sha256": "2470b7b6f11619ee4c9ca38dcb298d688dafdf0a1713678d531573747f4514ad",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "86cc99f4b6f3a43365e2efea8ad21779cb36c0af5f89b402fcc185dc64ee2f78",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 924 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation. Optional, not blocking: the long prose could be cut where a new narration begins."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 1082 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation. Optional, not blocking: the long prose could be cut where a new narration begins."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 459 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Persian only; nothing to pair."
+  }
+}

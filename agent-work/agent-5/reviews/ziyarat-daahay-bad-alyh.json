@@ -1,0 +1,143 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-daahay-bad-alyh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "0b36db0b1a02d20759033b86cd84d9b8185d91cfe85bbc41061266741dbcbae3",
+  "layout_sha256": "07ee39967bcea66274c8d6a112c378c67ba30674f2dc1d8a4d2d398428403af9",
+  "result_item_sha256": "0bc8f47c8fe5c8b3618fd635ec8dccdbaf7437e1810882114b25a85ff665f318",
+  "result_record_sha256": "fce47b3f015ad1e043b285dead420f3e4f6f71f12f5a5758ffa1ae8ad9fe9ff0",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-daahay-bad-alyh",
+    "item_sha256": "220e7682cd2b8bec5a8b7de8cc966a7d0ea8c12244aa98d4695e8c7e0ded5a8a",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "e12a2a65250b8feea5c37e53508b72c10cd0080bdc7bbc753e575bcc8020f43f",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening directs the reader to say the prayer after prayer; instruction fits."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer clauses are grouped at corresponding bilingual boundaries, preserving source wording."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer clauses are grouped at corresponding bilingual boundaries, preserving source wording."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Prayer text and corresponding Persian are paired; final phrase continues in r00004."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Prayer rendering is paired; its final phrase continues in r00004/fa."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Arabic recitation pieces correspond to two Persian portions, and the opening completes r00003."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian witnesses are paired with the Arabic, including the continuation."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer clauses are grouped at corresponding bilingual boundaries, preserving source wording."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer clauses are grouped at corresponding bilingual boundaries, preserving source wording."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic supplication has a Persian rendering in the same source row."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied rendering is now paired with Arabic and correctly marked recitation."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing narrative introduction and subsequent reference are notes; the quoted Arabic invocation is correctly moved out into the Arabic quotation slot."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The recorded mixed-language transition and destination were inspected; the remaining classification and pairing concerns are recorded on the affected sources."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The previously detached prayers are paired at corresponding boundaries and the cross-row continuation is grouped; all supplied text and links remain."
+  },
+  "spacing_review": [
+    {
+      "row": "m21f8a807a5a9d1fbbaf6e3f0",
+      "language": "ar",
+      "target_start": 229,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s0a4cc5ba84b6aea2",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Arabic noun and its complement are separate."
+    },
+    {
+      "row": "m21f8a807a5a9d1fbbaf6e3f0",
+      "language": "fa",
+      "target_start": 154,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s0a4cc5ba84b6aea2",
+      "reason": "Complete matching source prayer or testimony across its frozen row boundary, preserving source variants.",
+      "decision": "accept",
+      "note": "The Persian noun and its complement are separate."
+    }
+  ]
+}

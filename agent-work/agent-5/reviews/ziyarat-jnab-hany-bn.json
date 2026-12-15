@@ -1,0 +1,95 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-jnab-hany-bn",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "2a09cc4fec046e7aca2d48f6f4ead75bd16ff66ed10b682961b129962e17f79d",
+  "layout_sha256": "a543cb6616297c85c8f3d3b52ea2841b9e3c39b4722483a8b8c212a6522d17c6",
+  "result_item_sha256": "8e2c3ac0705f03b3baef5799170ebaedc787cb6ecb9ad6db152ee446c2409371",
+  "result_record_sha256": "21ea8d06bbbdd5222d5bf0db2c9f4d03fef4bf13e8f3793528da40945ae0a3f3",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-jnab-hany-bn",
+    "item_sha256": "c234f9369e658170ae26f95c4d0176752dae9b73fa1c224913f9bf10308a5778",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "2f600e7f652ebb1eeb28840e5aec8fd74e65c6965e3973052985bd3e2f157947",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The direction to stand near the grave and recite is distinct. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The salutation is paired and its interrupted testimony is joined with r00003."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Persian salutation is paired and its testimony continuation is joined."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The testimony continuation is grouped and the remaining Arabic prayer sections are paired in order."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The testimony and subsequent Persian sections are paired with corresponding Arabic; preserve differences and apparent omission."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The concluding prayer and farewell directions are separate instructions. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Existing prayers and their renderings are paired, including the previously interrupted testimony. Source differences are preserved rather than translated anew; available isolated-history IDs were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "m179ed1cbe5dcfc6810c2484f",
+      "language": "ar",
+      "target_start": 170,
+      "value": " ",
+      "left": "r00002-s35f3eab1f8a5bb20",
+      "right": "r00003-s52eef1bddbca12d2",
+      "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Arabic testimony verb and following particle require a space."
+    },
+    {
+      "row": "m179ed1cbe5dcfc6810c2484f",
+      "language": "fa",
+      "target_start": 115,
+      "value": " ",
+      "left": "r00002-s35f3eab1f8a5bb20",
+      "right": "r00003-s52eef1bddbca12d2",
+      "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian testimony phrase and following conjunction are distinct words."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-mvsy-kazm-rza",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "bae5beb3ce47f81dcf2eb4e27b6afeaa3456f4d4",
+  "plan_sha256": "72f567ba4c61c9e0bf3b3149672bbef68a1df811341c0c2faa6277e0c8db9698",
+  "layout_sha256": "2a3090ef0564dc55a347cfd8d5a7f0968672893eaef44a6ea764557870f370a8",
+  "result_item_sha256": "75b725d47a8b84d51a838e29562f9808f6a949ab99d36009f3d1ed0161ae8893",
+  "result_record_sha256": "497be1e737e889e4e4db6d261252e7d64dc865fd02ed6a84976e2433acf26902",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-mvsy-kazm-rza",
+    "item_sha256": "e907deddb15bd91a5ef4a4cfa03a94620a4fc992096b03d11b76b0acac9bba00",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "6d2677facd18ebd2c175dbff1a2d8b5a7ec42aa8a26adb1348daf9e47ac00752",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Question closed at snapshot f192ee09. The statement is now whole in one row, joined with the first piece of r00002, and it stands as the title line of the item, so heading is acceptable (note could also be defended). The sibling items of the other weekdays, ziyarat-hsn-askry-alyh and ziyarat-zyn-alaabdyn-baqr, are not agent-5's; keeping the same kind there is a point for the coordinator, not for the author."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot f192ee09. The end of the statement is joined to r00001 as one heading row, with one proposed Persian space reviewed separately, and the direction is its own instruction row."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The uncertainty goes away with a cut after the first sentence (see the split decision for r00002/fa); a single dominant kind is not needed."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 3 output rows at snapshot bae5beb3. The join I offered is made: r00003 and r00004 are one recitation row, so the phrase … بآل بيتكم الطیبین الطاهرین is whole beside … به حقّ خاندان پاکیزه و پاکتان. Three proposed spaces in the item (two new, one from the earlier snapshot), each reviewed separately and accepted."
+  },
+  "spacing_review": [
+    {
+      "row": "m8984a8d78522bdc38982521e",
+      "language": "fa",
+      "target_start": 44,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-scbcad34ad2773d20",
+      "reason": "Separate the complete words at the original source-row boundary while grouping the interrupted passage; preserve the original text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with حضرت and the right piece begins with رضا; حضرت is the title before the name رضا, as it is before the other three names in the same row, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 44 of 100; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The row is Persian prose and has no Arabic field, so only this one space is in question."
+    },
+    {
+      "row": "md48ed3fca39a9da9108ab16f",
+      "language": "ar",
+      "target_start": 940,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Complete Arabic and Persian descriptions of the household across source-row boundaries.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with بيتكم and the right piece begins with الطیبین; بيتكم is followed by its two adjectives الطیبین الطاهرین, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 940 of 969; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Persian field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    },
+    {
+      "row": "md48ed3fca39a9da9108ab16f",
+      "language": "fa",
+      "target_start": 731,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Complete Arabic and Persian descriptions of the household across source-row boundaries.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with خاندان and the right piece begins with پاکیزه; خاندان is followed by its two adjectives پاکیزه و پاکتان, so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 731 of 748; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The Arabic field of the same row is joined at the same point of the phrase and has its own space, reviewed in its own entry; the two fields still correspond."
+    }
+  ]
+}

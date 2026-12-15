@@ -1,0 +1,119 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-nv-ayd",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "60020dd01230d886e713b2c0c886bc8e42403e0a",
+  "plan_sha256": "9540600b9ca50e4b1034908a3a81618e29d6baf1f10338c3916734ef8d6e9ceb",
+  "layout_sha256": "16ab6071e814dd95c87dc74ab54a14a89d8935423acc57f66a872196e6eb5bb9",
+  "result_item_sha256": "25631b685c0806339ff39473a90ab12e22dc0c75f933629bffb27489059e3b73",
+  "result_record_sha256": "b8727603cb9dda19303f0bc36544a09f0d7d01f4efc20d17028316805648afac",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-nv-ayd",
+    "item_sha256": "23ebfad4762c988f32b3aea6198a7c90e8947638035c8a669f28a50435131251",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "e683fdc46aa55a17c81b52fdee8404a373b60e4880523a15f6e2cbac478f5422",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first practice now joins its continuation."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The condition and its outcome are grouped in an attributed note, separate from the practice instruction; the join preserves the existing space and both prior aliases."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer and charity direction is separated from the attributed explanatory claim."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian instruction and existing verse rendering are preserved; the second Arabic verse now joins its continuation."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second Persian verse now joins its continuation and is paired."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The first fragment completes the joined verse and the remaining supplied Arabic portions are paired with their renderings."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied Persian portions are paired in order; retain the source omission and prior LF provenance."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "escalate",
+        "note": "Inspected historical Persian LF in r00005 at offset 155 between the end of one quotation and the start of the next basmala. This is a meaningful devotional transition; prior removal remains AI-assisted and unreviewed, so retain its provenance for adjudication rather than silently restoring it."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The conditional report and outcome are joined as an attributed note without an inserted separator. Historical LF and earlier r00004/ar, r00005/ar and r00005/fa source variants remain independently held for version-aware adjudication."
+  },
+  "spacing_review": [
+    {
+      "row": "mf0cf4f0d16f38972fdacbb01",
+      "language": "fa",
+      "target_start": 132,
+      "value": " ",
+      "left": "r00001-sa3fbdb6fa458720f",
+      "right": "r00002-s419c36cd24318c4e",
+      "reason": "Complete the practice reference while retaining historical line-break provenance.",
+      "decision": "accept",
+      "note": "The Persian month word and its name are separate words."
+    },
+    {
+      "row": "m5f6a035bfcab60f8fc668354",
+      "language": "ar",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00004-s9139a499aa920ed2",
+      "right": "r00005-s49a0157da90fa1f7",
+      "reason": "Complete the paired verse while preserving both source texts and historical links.",
+      "decision": "accept",
+      "note": "The Arabic predicate and following preposition are distinct words."
+    },
+    {
+      "row": "m5f6a035bfcab60f8fc668354",
+      "language": "fa",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00004-s9139a499aa920ed2",
+      "right": "r00005-s49a0157da90fa1f7",
+      "reason": "Complete the paired verse while preserving both source texts and historical links.",
+      "decision": "accept",
+      "note": "The pronoun and following subject require word separation."
+    }
+  ]
+}

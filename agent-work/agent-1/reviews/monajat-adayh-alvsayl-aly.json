@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "monajat-adayh-alvsayl-aly",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "ea89e58b6eceef174082d177254c0be6c51fe0b0cb389ea057a11b70cb768b02",
+  "layout_sha256": "7411daec8bd5781f1aad13ee003608ccdb5052516c248680e214f77ce373a294",
+  "result_item_sha256": "ee6f9773548dcd32c3e3c74e18bc7fb43258c02adda359492533ef1dbdf9f697",
+  "result_record_sha256": "539c14ab3b732025967fdad89c28c1a22ab5453139af395bf6cfc1ac7e70ca76",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "monajat-adayh-alvsayl-aly",
+    "item_sha256": "05f27e132cb904ae2dde926cf6ab192b97705177971b8dd019caebf458650b6f",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "6f301f3fe37b19a3afb8b060a4930434f6bcb4ba82335c3044a2364925ae3d8f",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 3 pieces (2 cuts), kind note; single-language; 3 in a row the source stores in this language only; lengths 233/489/286. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 121. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 2 sources are placed once, in order: 4 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

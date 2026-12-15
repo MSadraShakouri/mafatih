@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-fzylt-taqyb",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "ebb12bd61dd479d9cafe95ac1ce633dcfccc75faaa7b82e4caf4f9001b4aeda3",
+  "layout_sha256": "ab0b32645aedbf573e910ca7098c76ee1bd13ed13499b0b63c320c1810391403",
+  "result_item_sha256": "253a6db36b88c082adcba920db8cd37f043c664d03d37f34886b85e5859f67b2",
+  "result_record_sha256": "b64c5814f89a30c4c84bdce94bc1502d7a06ac736e91df4ae862d4d30abb12a1",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-fzylt-taqyb",
+    "item_sha256": "0f4479422daf4b7cc0fb73586270cfba64d4d1f9031ebe222122551bd9725164",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "243fe39e8c2153a8a07444176081225aaffc62bbea4c7e4f30df4ceba9f70b7e",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The post-prayer direction and explanation are now separate."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic quotation and its existing Persian rendering are paired. Reviewed ar source."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic quotation and its existing Persian rendering are paired. Reviewed fa source."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed discussion is grouped across the prior interruption."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The practical recommendations are grouped and separated from the attributed account and scholarly commentary."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The attributed discussion and practical recommendations are distinguished and the source-run continuation is grouped; available historical IDs remain mapped."
+  },
+  "spacing_review": [
+    {
+      "row": "m82e472c71e5caefea1737a5c",
+      "language": "fa",
+      "target_start": 3,
+      "value": " ",
+      "left": "r00003-s6420def4a19c7ce8",
+      "right": "r00004-sa4413dedbc8ace49",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian conjunction is separated from the following comparative phrase."
+    }
+  ]
+}

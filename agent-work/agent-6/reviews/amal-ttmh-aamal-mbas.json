@@ -1,0 +1,201 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-ttmh-aamal-mbas",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "2a3c9030b3dad398d881549444309fefde3438a8f2dc81edccb0f1d3db44de68",
+  "layout_sha256": "c2b8b5457d06201bf701fc91a67bce5bd7ca6f74c7e3f203c55259316d9cfa16",
+  "result_item_sha256": "f8515c7c758e265df807c1fec00b45f657202042d80553006dbd66bbe1633477",
+  "result_record_sha256": "728ba6e24e68ce8514e37d0bdfeedaea1ea321b15bf6adf3bc9fad402292818d",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-ttmh-aamal-mbas",
+    "item_sha256": "533dc27287a5356bee25f051c384a0a073567601a4a254cc8ae07069dfe35e6e",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "6deee053cefc9b3307a69429c448c214a3548c9c586c7ed72da50ea34e8cc0db",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. Persian prose is not judged by length. Read again at 4aae1ccd: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 1 output row (1 note). The Arabic sentence introducing the verses is now a note in the ar slot, as asked."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 2 output rows (1 note, 1 quotation). Cut as asked: the Persian rendering of the lead-in of r00003 is its own note row, and the couplet is a quotation paired with its own rendering."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 2 output rows (1 note, 1 quotation). Cut as asked: the Persian rendering of the lead-in of r00003 is its own note row, and the couplet is a quotation paired with its own rendering."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 1 output row (1 quotation). Kind is now quotation, as asked; the couplet is paired with its own rendering."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 1 output row (1 quotation). Kind is now quotation, as asked; the couplet is paired with its own rendering."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the last word of the Persian field is the vocative that renders the first word of the Arabic of r00008 (the source row break falls one word apart in the two languages)."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the last word of the Persian field is the vocative that renders the first word of the Arabic of r00008 (the source row break falls one word apart in the two languages)."
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the rendering of the opening vocative of this Arabic stands at the end of the Persian of r00007."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: the rendering of the opening vocative of this Arabic stands at the end of the Persian of r00007."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: near its end the Arabic repeats one sentence (a dangling vocative, then the request written twice), which the Persian renders once. A cut cannot repair a repetition in the source."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside, in the same order. The split is accepted as it stands. Source property recorded, no cut asked: near its end the Arabic repeats one sentence (a dangling vocative, then the request written twice), which the Persian renders once. A cut cannot repair a repetition in the source."
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00011",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00011",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00012",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 204 code points, 5 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00012",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My earlier finding on this field rested on a length and punctuation screen (largest Arabic piece now 204 code points, 5 internal clause marks). The row is already cut into 2 output rows, so a further cut would renumber its published split ids; under the round's shared instruction it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00013",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00013",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00014",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Checked: the output field has no physical separator and no earlier separator is restored (the line-break guard reports none). Whether the earlier break position should also be a cut is covered by the split decision for this source."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Checked: the output field has no physical separator and no earlier separator is restored (the line-break guard reports none). Whether the earlier break position should also be a cut is covered by the split decision for this source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read rows 2 to 5: the lead-in, its rendering and the two couplets are placed and paired correctly. Optional: the Arabic lead-in (r00003) and its Persian rendering (first piece of r00004) are two adjacent note rows that a join would turn into one paired row. Withdrawn: my request to re-pair r00007, r00008, r00009, r00010 part by part after a first cut rested on sentence and clause counts alone; those rows are accepted as paired."
+  }
+}

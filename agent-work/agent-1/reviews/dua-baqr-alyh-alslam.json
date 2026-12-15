@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-baqr-alyh-alslam",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "11e7075f74405a9656017a2213a8a5c31f437058f6be96352129afdf90e87e6b",
+  "layout_sha256": "150b6eb07adf928b85955fd5942b592b9c13dd795f6a909770051937b1acf87e",
+  "result_item_sha256": "3f1288b5a18487e0060e87c1265cc70b223e8fb1c4b556a1ab53a112ea0f553c",
+  "result_record_sha256": "c48a60e9433add9d9c0e0d7cb44709489f3f35ded28edbd386a068f537c756aa",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-baqr-alyh-alslam",
+    "item_sha256": "272c716f202b3b5d98cfe22d053b551bde9543c8f46d3c498c1d03b461d5fe86",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "f82c76c8d2b61ef585e9b28cb7bae34c11e427c5a70b03abed4a6bd86a02045a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind heading+note; single-language; 2 in a row the source stores in this language only; lengths 54/444; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 3 pieces (3 cuts), kind recitation; single-language; 3 in a row the source stores in this language only; lengths 39/45/55. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 0 pieces (0 cuts), kind ; single-language; lengths . Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 3 sources are placed once, in order: 6 output rows, 0 of them carrying Arabic and Persian together. 1 proposed space from 1 row-pair join is decided one by one above; each sits exactly between the two pieces it joins, so no character of either piece moves. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  },
+  "spacing_review": [
+    {
+      "row": "m0b12d09adf80a6fda179e2cc",
+      "language": "ar",
+      "target_start": 37,
+      "value": " ",
+      "left": "r00002-seb6222a3827d90b5",
+      "right": "r00003",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 37 between «يِ الدُّنْيا» and «وَ عَذَابِ ا», the point where r00002-seb6222a3827d90b5 ends and r00003 begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    }
+  ]
+}

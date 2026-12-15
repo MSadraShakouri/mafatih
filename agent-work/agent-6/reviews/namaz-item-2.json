@@ -1,0 +1,105 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-item-2",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "b81241ae49f3a7ec96275ba3950b6af7f4f0b842",
+  "plan_sha256": "14614b44cdb0ca0d4eb155386fd1445d243fde30c46eab4138dbb82923eb9866",
+  "layout_sha256": "3146004cdaf03372e91536d83070571fd30f0c41e609d4cf41410af91bda08ba",
+  "result_item_sha256": "7a8636f703ccd007319aaf518c3aaf274a8052bc90b985b8189297ce91410ea0",
+  "result_record_sha256": "038e0bd007f41c50a33dd66027a16df739d0e89b366f59b11d00f2ca71730031",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-item-2",
+    "item_sha256": "be8fae7a1429a2deef944dd5e35495d9d36a099e15716f974ba93c34f39b9fae",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "822397597f4bdd2b6114dd76fb642d0debadc7634b4b0d27c6ee6b0e0a93197a",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 543 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Fixed at snapshot b81241ae. The Arabic invocation is now its own recitation row in the Arabic slot (the source gives no Persian for it); the direction before it is an instruction row; the directions after it are joined to the direction that opens r00005 as one instruction row, with one proposed space reviewed separately. Small remark, no change asked: the cut after the invocation leaves the following space at the head of the merged row, so its Persian begins with a space; elsewhere the space stays with the piece on the left. The words are not affected."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 330 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all 8 output rows at snapshot b81241ae. The Arabic invocation of r00004 is in the Arabic slot as its own row, and the directions around it are Persian instruction rows; the directions broken between r00004 and r00005 are one row. One proposed Persian space, reviewed separately and accepted."
+  },
+  "spacing_review": [
+    {
+      "row": "m84503e1793cfda16fbd208ef",
+      "language": "fa",
+      "target_start": 348,
+      "value": " ",
+      "left": "r00004-sb6675ab1151072b8",
+      "right": "r00005-s1461543daf3ad696",
+      "reason": "Separate complete Persian words at the original row boundary while grouping the interrupted prose; preserve the original source text.",
+      "decision": "accept",
+      "note": "Accepted. Read against the two joined pieces: the left piece ends with خود and the right piece begins with را; خود and the object marker را are separate words (محاسن خود را با دست چپ می گیری), so without the space two words would run together. Checked by code point: the inserted character is U+0020 at index 348 of 421; a character that is not a space stands on each side of it; the field has no doubled space; and the mapped pieces of the two sources lie directly before and after it, so the space is the only character added. The row is Persian prose and has no Arabic field, so only this one space is in question."
+    }
+  ]
+}

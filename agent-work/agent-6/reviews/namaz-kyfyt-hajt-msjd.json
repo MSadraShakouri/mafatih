@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-kyfyt-hajt-msjd",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "1bfe4cf20afad0046743d94d649efe0c88c70d3fd3180c41fbcd278670c6ad29",
+  "layout_sha256": "6983bc993057034a08676febd68849d408597d85056a66262d952a053c0061a6",
+  "result_item_sha256": "23c7018fc848c1ce14a6908024129544fc320a4e428017053a8c3b533d660772",
+  "result_record_sha256": "7050028dc76ae1d80629ad87d6d6ead84554208c355c6f5d5c0be9be288c4f42",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-kyfyt-hajt-msjd",
+    "item_sha256": "5423f5b58641044c7dc3027fab8af8eae78bfc270ccd758c6fd3c8a788e3c7e1",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "ced738356d9382b88db7ade8a29972ce998f1aabc8944829c5e5f9899ab21407",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 391 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Length finding withdrawn after recalibration. The prose here (up to 460 code points) is one passage; Persian-only rows of the manual-v1 items reach 410 code points at the 90th percentile and 1043 at most, and the reviewer's own accepted items keep prose of this size whole. Read again: no numbered section starts inside it and it holds no complete Arabic recitation. The piece opens with a section label that stays joined to its passage; that is the form of the base corpus and of the reviewer's own items, so the earlier request to cut it is withdrawn (optional: the label could stand alone as a heading)."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Persian only; nothing to pair."
+  }
+}

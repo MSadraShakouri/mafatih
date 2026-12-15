@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-fzylt-kyfyt-sjdh",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "eecedb6067fec3b620b543de9f9d1bc76cb4ec5d5d162c20432c10f146be3f6a",
+  "layout_sha256": "f2d6f1351e2dc8408ba57936ed762d6114ca148f1b07c658f3749220be597590",
+  "result_item_sha256": "73cef23c073580a59a598833dcb2e0cdbda9a843a2aece8877da75bf2bc41a06",
+  "result_record_sha256": "f725600734ab60f57793d2ffa2b6886e2f277e4ac01d5c7e52e7ca6e5361def4",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-fzylt-kyfyt-sjdh",
+    "item_sha256": "bb65bd04f8d2c50f4cebc2a8fcc8901d7043066cf9ae73ed3a73c293443c5113",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "7d0d2a02364f226dc079bbbace3fba466fc71bd988f2f5666ccdd496bc96df6f",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind instruction+note; single-language; 5 in a row the source stores in this language only; lengths 46/145/310/227/156. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 6 pieces (5 cuts), kind note; single-language; 6 in a row the source stores in this language only; lengths 68/105/160/264/172/152; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind note; single-language; 5 in a row the source stores in this language only; lengths 112/159/378/360/6; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind note+instruction; single-language; 5 in a row the source stores in this language only; lengths 225/317/307/115/21; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note+instruction; single-language; 2 in a row the source stores in this language only; lengths 27/186. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 5 sources are placed once, in order: 23 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

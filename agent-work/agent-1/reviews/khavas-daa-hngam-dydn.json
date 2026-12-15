@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-daa-hngam-dydn",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "3274f4d6a23a393f15fffd21d9b5807226ce57b8508fa261fb1b5af3afa9dd22",
+  "layout_sha256": "feb3a572b3f0bcb661b5ee62f664937ad5f092aa0f564c7baf5628927acda290",
+  "result_item_sha256": "d07b4479e6aa07e3d893df1efa85657a78538c3ed4cf405d430809a997e42be2",
+  "result_record_sha256": "2935b5eb1344db444d56f475aed8bf349161833dede0b7e135540a5417777558",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-daa-hngam-dydn",
+    "item_sha256": "dd424019b1a0256341298b12c7dff11b5d97a621a27a2c6a69cbb47775cdb3f4",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "881c7a3defef3bc22729a2b04f96f5f44e77078b8981c410ec9e280c8f64d463",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (1 cut), kind note; single-language; 1 in a row the source stores in this language only; lengths 117. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 0 pieces (0 cuts), kind ; single-language; lengths . Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note+instruction; single-language; 2 in a row the source stores in this language only; lengths 38/27. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind recitation; single-language; 1 in a row the source stores in this language only; lengths 114. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 4 sources are placed once, in order: 5 output rows, 0 of them carrying Arabic and Persian together. 1 proposed space from 1 row-pair join is decided one by one above; each sits exactly between the two pieces it joins, so no character of either piece moves. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  },
+  "spacing_review": [
+    {
+      "row": "me1016dafbd305c0c62111e8f",
+      "language": "ar",
+      "target_start": 41,
+      "value": " ",
+      "left": "r00001-s3c4bebd45bdc4b10",
+      "right": "r00002",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 41 between «فانِی مِمَّا» and «ابْتَلاكَ بِ», the point where r00001-s3c4bebd45bdc4b10 ends and r00002 begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    }
+  ]
+}

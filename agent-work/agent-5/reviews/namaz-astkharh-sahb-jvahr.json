@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-astkharh-sahb-jvahr",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "161a98dc9821801e041efb8180ca65afb9697cc841ee2a31c79430498d870bb0",
+  "layout_sha256": "b639d2ff050dafde27dda8d43632ad72c740fb09110d4bbe61b2c13d394ae484",
+  "result_item_sha256": "e54ae3babc331d6e4bb031f9c347ff7d1276391a4ff45488b127bd52964577a2",
+  "result_record_sha256": "6e0aab7e6c399cf0443d31f1a9c6280992078cbf0798e604948ff6a08772a24e",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-astkharh-sahb-jvahr",
+    "item_sha256": "f29dffcf176e42ec7a31df0e4530d1d2fbee0638b08794b171350267b9ee9f04",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "a6a6ddd6335cb92d7a4963ebe62d5742f8ec019e5436de6d555103700e480fe5",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and uncertain report are separated from the instructions and the compiler’s closing note; preserve the attributed procedure and stated outcome variants."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The report, procedure, outcome descriptions and closing reference retain their roles; do not certify the attributed claims. Available historical IDs and fields were checked."
+  }
+}

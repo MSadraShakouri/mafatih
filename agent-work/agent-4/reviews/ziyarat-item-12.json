@@ -1,0 +1,78 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-item-12",
+  "author": "agent-3",
+  "reviewer": "agent-4",
+  "author_commit": "6ded46b3e894d1dd2ed901157b821ea2d5a4139e",
+  "plan_sha256": "71fe9bcb018e8c1c6813d963f0e72dd24fe2d9778e06813f034261b8968bd08c",
+  "layout_sha256": "85b4c1e56b028ba55029100ffd18dc552f680b50183744bd4c0f2db587dd628f",
+  "result_item_sha256": "9ba14dd367c95a73ab0495e493259038a33a2e77f1cfdca6624bec312aa4979e",
+  "result_record_sha256": "98cf675e4033554fbc7398cdedab3bb3bd249b80e96c2a402c6f9c791f04f2e9",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-item-12",
+    "item_sha256": "c0a0861d1fa147edd6904ba8424967dee3fa73bf301e97210181649293fe329d",
+    "author": "agent-3",
+    "reviewer": "agent-4",
+    "preview_sha256": "417787f5c2015ef6c73af237f742199291fd3e621b5e63a91084c880368c7da2",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Snapshot 434d4c7a: title now appears in the fa slot as heading; source text is unchanged. Prior child ID remains mapped to this field. Earlier slot and role findings resolved for this snapshot."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (instruction 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00005/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 2 paired outputs, 3 unpaired outputs, 1 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "At 434d4c7a the r00001 Persian heading occupies the correct slot; prior published child is mapped exactly. The other previously reviewed sources are unchanged from 68031722. No editorial-space insertions are proposed. Mechanical and independent agent review only, not scholarly or rights certification. The item, mapping, plan and layout are byte-identical at 6ded46b3; this valid review is carried forward without re-review."
+  }
+}

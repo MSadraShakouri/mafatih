@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-saat-7",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "062d71beb8767ca0afd4b1bdf634cb967e26e14c0bddc22a078b41e3fb246b12",
+  "layout_sha256": "1d2665fa8a7bc93b1cc7022a51ac1b29d2bfe882da477dae1abe879088afeb60",
+  "result_item_sha256": "e0739a719aa7e14099ba712dcffba40065896000d338e7b2bcfbe8e311f5b314",
+  "result_record_sha256": "6ceacf31d4da25cd2ab72f53a966b8e3e59722f2d3b679cd30ecf4f6ce87ef94",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-saat-7",
+    "item_sha256": "46e8cf7e0bedf6d44489a4f5a0ac3bffe6099487e11a0a7b05811181aa53e10c",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "0b1b340a75c82a0e16b4bc2fcc60d8dca8176f45828176026e1bb13d28557b21",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind heading+note; single-language; 2 in a row the source stores in this language only; lengths 11/106. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 13 pieces (12 cuts), kind recitation; 13 paired with the other language in the same output rows; lengths 47/43/41/35/34/28/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 13 pieces (12 cuts), kind recitation; 13 paired with the other language in the same output rows; lengths 35/31/36/29/30/24/…. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 3 sources are placed once, in order: 15 output rows, 13 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

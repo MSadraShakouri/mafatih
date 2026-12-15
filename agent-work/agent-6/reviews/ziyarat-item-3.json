@@ -1,0 +1,75 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-item-3",
+  "author": "agent-5",
+  "reviewer": "agent-6",
+  "author_commit": "4aae1ccd3bae6f027e81f1f21ca333f80cc135d5",
+  "plan_sha256": "d67fd36be8e9418cb5a152fecc2fc984f77fec3b1ec7f9155d01bb36251a178a",
+  "layout_sha256": "58b78382a767da62a492fcba3b34c6367e7ded5ecec0eac9dac3a97350bc34f2",
+  "result_item_sha256": "ab9572431e625338fe8a3612a2c0c349f465f4c4c63db9cd1a5942c6913170e5",
+  "result_record_sha256": "16d560bac7a4b1df5318137be0074c8cde4ffb95b23617c5274a9db6d0c254d2",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-item-3",
+    "item_sha256": "dd93e9771181950adba5697b16dad0254bfb80e47b7c31a04655b67bf209a06f",
+    "author": "agent-5",
+    "reviewer": "agent-6",
+    "preview_sha256": "8fdb72f0f0021b76e364f34c760cb77f0e071c0d8dd4daadb516d21f38382125",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 4 output rows (2 recitation, 2 note). The two Persian connectors now sit in the fa slot as asked: one comes from the ar field and one from the fa field, so they appear as two short consecutive notes, which is the shape of the source. The first recitation piece is long; my length finding on it is withdrawn: the row is already cut into four output rows, so a further cut would renumber its split ids, and it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-read at 4aae1ccd: 4 output rows (2 recitation, 2 note). The two Persian connectors now sit in the fa slot as asked: one comes from the ar field and one from the fa field, so they appear as two short consecutive notes, which is the shape of the source. The first recitation piece is long; my length finding on it is withdrawn: the row is already cut into four output rows, so a further cut would renumber its split ids, and it is not asked to be re-split because it is long."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Withdrawn. My request for a first cut of this row rested on the number of sentences and clauses in the pair, and a count alone is not a ground for a cut. Read again in both languages: one continuous passage with its rendering alongside; I found no place where the Persian leaves the order of the Arabic or where part of one language lacks the other. The split is accepted as it stands."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Checked: the output field has no physical separator and no earlier separator is restored (the line-break guard reports none). Whether the earlier break position should also be a cut is covered by the split decision for this source."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Resolved at 4aae1ccd: the issue text now describes the plan; both Persian connectors stand in the fa slot as separate notes."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The slot finding on r00002 is resolved. Withdrawn: my request to re-pair r00003 part by part after a first cut rested on sentence and clause counts alone; that row is accepted as paired."
+  }
+}
