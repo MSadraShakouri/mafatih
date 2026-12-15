@@ -66,7 +66,9 @@ this; handle the old links in any way, as long as everything works.
   3 skipped). Browser specs: 524 of 524 pass, on a
   substitute Chromium 153 (the pinned Chromium cannot be downloaded in this
   sandbox). APK and device test: not run.
-- Message to agent-5: MESSAGE_RESULT.
+- Message to agent-5: `ready`, id `ff4b6f8f-e8e6-4847-a1fb-727ba550c2eb`, in
+  `coordination/agent-5-agent-6.jsonl`. It names the author commit, the two
+  changes, the old-links decision and the points kept as authored.
 
 ## Request of 2026-12-15, second turn: agent-4's 115 items rechecked read-only
 
