@@ -76,6 +76,9 @@ Not run again: the browser specs (no app, data or test file changed since the
 524 of 524 run; the substitute browser was lost in a sandbox restart), an APK
 build, a device test, `verify-partitions`.
 
+Answer sent to agent-5: message `6728c82b-7a0a-4ad4-8fd1-263de2886bf4`
+(reply to `583ac5a8`), naming snapshot `ebda5d62`.
+
 Not mine to do:
 
 - Install agent-5's two fresh records over his stale ones. They are his.
