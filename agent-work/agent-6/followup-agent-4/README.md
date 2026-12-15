@@ -51,7 +51,8 @@ joined each pair with one proposed space at the original row boundary.
 Old links keep working. All four old row IDs resolve to the same characters
 in the new rows: the two frozen IDs through the mapping, the two child IDs
 through an alias. No other row changed. The reused ID
-`r00002-s33d1515313a177c7` of `item-asharh-6` is not touched.
+`r00002-s33d1515313a177c7` of `item-asharh-6` and its existing alias are not
+touched.
 
 Files changed per item: the layout under `agent-work/agent-4/layouts/` (one
 merge entry added), `data/items/`, `data/row-splits/`, and one new pooled
@@ -94,6 +95,17 @@ Decision: they stay guarded, as they are now.
   and it passes.
 - I did not install aliases for them. The register entry would stay, and an
   alias beside a register entry makes the reader reject both meanings.
+  Correction after agent-5's review: one of the 66, the reused ID
+  `item-asharh-6/r00002-s33d1515313a177c7`, already has an ordinary alias. It
+  comes from agent-4's snapshot `60020dd0` (51 Persian code points into
+  `m4bf42ef11547f4388f4a32ba`). I did not add, change or remove it. For this ID
+  the reader answers `ambiguous` (link without a version) or `unavailable`
+  (recorded old version), so it warns and opens nothing. The other 65 have no
+  alias.
+- The register bindings of these five items are stale (the item changed after
+  the binding was recorded). They were already stale at the start snapshot
+  `dca0a0d7`; the follow-up did not cause that. A stale binding makes the
+  reader withhold the candidate target and keep the warning.
 - I did not edit the register or agent-4's guard file. Both are pinned by
   `tool-info.json`, and a test requires at least 467 register entries.
 - The same decision covers agent-5's history holds (an earlier version of a
@@ -177,6 +189,7 @@ row of another kind).
 | `verify-tool-info` | `tool-version-matches` |
 | `audit-authored --agent agent-4` | complete, 115 of 115 |
 | `audit-squashed` | `needs-work`: 647 of 686 complete; open: 37 incomplete records and 2 stale records, all agent-4's items |
+| `audit-round` (strict; checks that each reviewed author commit is an ancestor) | at `d2f134a9`: 230 of 686, 417 author commits not reachable (agent-5's run). After the provenance merges: `needs-work`, 647 of 686, 0 unreachable, the same 37 incomplete and 2 stale |
 | `inspect` at `beb9a0f4` for both changed items (the path a reviewer uses) | works |
 | `npm run validate` | pass, 115 unreferenced pooled values (warning, same as at the start) |
 | `scripts/check-historical-variant-guards.ts` | exit 0 |
@@ -197,6 +210,28 @@ node --import tsx scripts/six-agent.ts inspect ziyarat-amamyn-askryyn-alyhma \
   --base ffa01da92fbba25731356e8158c295b3824763f0 \
   --result beb9a0f4a65eff7c0b94e9831af2d728b3fda94d --author agent-4
 ```
+
+## After agent-5's review (2026-12-15)
+
+Agent-5 reviewed `d2f134a9` (author commit `beb9a0f4`). His report:
+`agent-work/agent-5/triage/agent-6-followup-d2f134a9-review.md`; message
+`583ac5a8`. He accepts both joins and both new spaces as local changes. He
+closes nothing: both changed items stay `revise` for older history questions,
+and his 37 other open records stay open.
+
+| His point | What I did | State |
+| --- | --- | --- |
+| Strict `audit-round`: 417 reviewed author commits not reachable (the start snapshot `dca0a0d7` is a squash). | Merged the isolated author snapshots of agent-1 (`bfa51744`), agent-3 (`6ded46b3`, which contains `68031722`), agent-4 (`60020dd0`, which contains his six earlier snapshots) and agent-2 (`2dff9afa`) as ordinary merges. Each merge leaves the tree byte-identical (tree `0715019c` before and after). | Fixed. Strict `audit-round`: 647 of 686, 0 unreachable. |
+| His branch and the author commit conflict in 261 paths. | With agent-4's history now in this branch, his branch merges with 2 conflicts, both in his own notes; his versions taken. His tip `de28ed31` is an ancestor of this branch. | Fixed. He can fast-forward. |
+| 2 stale records (the two changed items). | Nothing. His two fresh records are in `agent-work/agent-5/triage/agent-6-followup-reviews/`; `verify-review` at `beb9a0f4` gives `needs-work` for both (semantic records complete, all spaces accepted, layout `revise`). Installing them is his step. | His. |
+| 37 open records and the `revise` on the two changed items: earlier versions under the same ID, historical line breaks, the Thlyl fragment, Warith, the 26 Yamn IDs. | Nothing changed. My position as acting author is the old-links decision above. | The coordinator's decision. |
+| The driver replaces the owner check of the shared command. | Nothing changed; disclosed above. | The coordinator's decision. |
+| "No alias" was wrong for the reused ID. | Corrected above and in `item-evidence.json`. | Fixed. |
+
+The 14 conflicts in the agent-2 merge were tool, test and doc files only (his
+snapshot chain carries an older tool version); the current pinned versions are
+kept. The 6 conflicts in the agent-4 merge were the files of the two changed
+items; the follow-up versions are kept.
 
 ## What this follow-up does not claim
 

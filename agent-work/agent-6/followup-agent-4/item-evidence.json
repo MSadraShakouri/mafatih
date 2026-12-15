@@ -2015,7 +2015,7 @@
     "state": "stale (item changed; fresh review needed)"
    },
    "held": [
-    "16 published IDs of earlier versions cannot be followed, and the reused child ID r00002-s33d1515313a177c7 opens other text at fa offset 51. Decision: kept guard-only. The coordinator left the handling of old links to the acting author on 2026-12-15, provided the reader works. For these IDs the reader shows a warning and opens no other text. No alias is installed and the provisional register is not edited (it is pinned by tool-info.json, and an alias beside a register entry makes the reader reject both)."
+    "16 published IDs of earlier versions cannot be followed, and the reused child ID r00002-s33d1515313a177c7 has two meanings. Decision: kept guard-only. The coordinator left the handling of old links to the acting author on 2026-12-15, provided the reader works. For these IDs the reader shows a warning and opens no other text. Corrected after agent-5's review (message 583ac5a8): the 16 IDs have no alias, but the reused ID has had an ordinary alias since agent-4's snapshot 60020dd0 (51 fa code points into m4bf42ef11547f4388f4a32ba); the follow-up did not add, change or remove it. Because that ID is also in the register, the reader answers ambiguous for a link without a version and unavailable for the recorded old version (agent-5's agent-6-followup-anchor-check.mjs, rerun here). The provisional register is not edited (it is pinned by tool-info.json)."
    ],
    "observations": [
     "r00004-s1786b621a7e04471 is the Persian gloss of the book title named at the end of the row before it and is marked heading. A judgement call; no change."

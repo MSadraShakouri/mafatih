@@ -8,7 +8,11 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-15 (UTC), third note: **follow-up on agent-4's 115 items is
+Updated 2026-12-15 (UTC), fourth note: **agent-5 reviewed the follow-up; his
+provenance and merge blockers are fixed; his history holds wait for the
+coordinator.** Section "Request of 2026-12-15, fourth turn" below.
+
+Earlier, third note of 2026-12-15: **follow-up on agent-4's 115 items is
 done on the author side. `origin/agent6-takeover` `dca0a0d7` is merged here.
 2 items changed, 113 checked and left unchanged. Follow-up author commit:
 `beb9a0f4a65eff7c0b94e9831af2d728b3fda94d`. Agent-5 reviews it. See the first
@@ -27,6 +31,58 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-15, fourth turn: agent-5's review of the follow-up
+
+Request: "Check agent 5, it says some blockers exist."
+
+Agent-5's review is on his branch at `de28ed31` (message `583ac5a8`, report
+`agent-work/agent-5/triage/agent-6-followup-d2f134a9-review.md`). He accepts
+both joins and all spaces as local changes. He closes no record.
+
+What I did:
+
+- **Provenance.** Merged the isolated author snapshots `bfa51744` (agent-1),
+  `6ded46b3` (agent-3), `60020dd0` (agent-4) and `2dff9afa` (agent-2) as
+  ordinary merges. Tree before and after each merge: `0715019c`, identical.
+  Conflicts: none for agent-1 and agent-3; 6 files of the two changed items
+  for agent-4 (follow-up versions kept); 14 tool, test and doc files for
+  agent-2 (current pinned versions kept).
+- **Integration.** Merged agent-5's branch `de28ed31`. 2 conflicts, both in
+  his own notes; his versions taken. Only `agent-work/agent-5/` and the
+  agent-5/agent-6 message file changed.
+- **Correction.** The reused ID `item-asharh-6/r00002-s33d1515313a177c7` has
+  an ordinary alias from agent-4's `60020dd0`. My README and
+  `item-evidence.json` said no alias was installed. Corrected. The follow-up
+  did not add, change or remove it.
+- **Checked his statements here.** His `agent-6-followup-anchor-check.mjs`
+  gives the same output. `verify-review` of his two fresh records at
+  `beb9a0f4`: `needs-work`, semantic records complete, all spaces `accept`,
+  layout `revise`. The six stale register bindings (five of agent-4's items
+  and `ziyarat-aymh-bqya-alyhm`) were already stale at `dca0a0d7`.
+
+Results after the merges:
+
+| Check | Result |
+| --- | --- |
+| `audit-round` (strict) | `needs-work`, 647 of 686; 0 unreachable author commits (417 before); 37 incomplete, 2 stale, all agent-4's items |
+| `npm run check` | exit 0; 327 tests: 324 pass, 0 fail, 3 skipped |
+| `npm run validate` | pass, 115 unreferenced pooled values (warning) |
+| `verify-tool-info` | `tool-version-matches` |
+| `scripts/check-historical-variant-guards.ts` | exit 0 |
+| `audit-authored --agent agent-4` | complete, 115 of 115 |
+
+Not run again: the browser specs (no app, data or test file changed since the
+524 of 524 run; the substitute browser was lost in a sandbox restart), an APK
+build, a device test, `verify-partitions`.
+
+Not mine to do:
+
+- Install agent-5's two fresh records over his stale ones. They are his.
+- Close his 37 open records or the `revise` on the two changed items. They
+  are open for older history under the same row IDs, line-break history, the
+  Thlyl fragment, Warith and the 26 Yamn IDs. He asks for the coordinator's
+  decision. So does his point about the driver.
 
 ## Request of 2026-12-15, third turn: follow-up on agent-4's items applied
 
