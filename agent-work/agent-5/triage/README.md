@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current Agent 6 follow-up review
+## Current Agent 6 provenance follow-up
+
+`agent-6-provenance-d97b0c29-review.md` independently verifies the provenance-only merges, fast-forward integration, refreshed two review records and strict 647/686 audit. All 39 remaining findings are incomplete rather than stale; no historical, source-rights, human-review or release hold was closed. The full strict audit JSON is alongside the report.
+
+## Earlier Agent 6 follow-up review
 
 `agent-6-followup-d2f134a9-review.md` independently assesses the exact Agent 6 follow-up, both revised joins and all 39 prior open/stale records. The two separately saved fresh review records remain needs-work and do not overwrite prior evidence. Strict snapshot audit is 230/686 complete with 417 ancestry failures, 37 incomplete and two stale; the 647/686 squashed result does not verify provenance. The follow-up is not merged, and no ownership guard, historical hold or alias migration was bypassed. Read-only lineage and resolver reproductions and both audit outputs are alongside the report.
 

@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Agent 6 follow-up review — current
+## Agent 6 provenance follow-up — current
+
+Integrated Agent 6 tip `d97b0c29ac01ff425e4792edb2c1f06d2867163b` by fast-forward after independently checking that its four provenance merges preserve the prior integrated tree. Strict `audit-round` now verifies **647/686 complete**, zero unreachable author commits and 39 still-incomplete Agent 4 records. The two freshly reviewed records are installed under `reviews/`, so there are zero stale findings; both remain needs-work. Details, tests, limitations and full audit: `triage/agent-6-provenance-d97b0c29-review.md`. The 26 Yamn candidates, reused ID, Thlyl fragment, Warith, historical editorial questions, ownership-guard process, rights and human-review holds remain. No guard bypass, historical migration, or release approval.
+
+## Earlier Agent 6 follow-up review — historical snapshot
 
 The exact follow-up `d2f134a9aa6fa061b2dd8f27b6d790d75ca18622`, author `beb9a0f4a65eff7c0b94e9831af2d728b3fda94d`, is independently reviewed without merging or bypassing a guard. Both changed joins and spaces are acceptable locally, but their historical holds remain; 37 other open items remain open. Fresh needs-work review records are saved separately in `triage/agent-6-followup-reviews/` without overwriting the 115 original records. Full per-item comparison, guard/alias example, lineage checks and ownership-bypass assessment: `triage/agent-6-followup-d2f134a9-review.md`.
 

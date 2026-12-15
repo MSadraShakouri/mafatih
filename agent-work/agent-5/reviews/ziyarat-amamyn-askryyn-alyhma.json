@@ -4,11 +4,11 @@
   "item": "ziyarat-amamyn-askryyn-alyhma",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "author_commit": "beb9a0f4a65eff7c0b94e9831af2d728b3fda94d",
   "plan_sha256": "0c2799865d9d4128c9f23991b4360da026719dae735bbab41cb6f7b106c8832d",
-  "layout_sha256": "6af1dcd51cd1f38cb0736661e15c132c8905596e03c62be1668603ea2f464dc3",
-  "result_item_sha256": "1d0ca10566d0f03d68a9e813b363846827b946466a4229032a04072c612f97f3",
-  "result_record_sha256": "47b392a02c179fd5f2d60a763aeaf8bd88e318ee8c5990554b6d0a4e4c03eed9",
+  "layout_sha256": "1e2b5f910a2c6c56dac951dbc4f4f12e49ce91a54160d42f3827a4e757bb93da",
+  "result_item_sha256": "b048c94881f59cea58acc4933a25782812b28bfbc4efa44e15c5524c019167ca",
+  "result_record_sha256": "30775192df07c064661038a9209d05cec8c4631c2242dc9b33b6c80e9a7ecba0",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -72,14 +72,14 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "The instruction to pray for oneself and parents continues in r00006; preserve the continuation when regrouping."
+        "note": "The direction to pray for oneself and parents continues into the imperative بکوش in r00006. The one inserted U+0020 is accepted; the following compiler note remains separate."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Practical directions and compiler account are distinguished."
+        "note": "The direction to pray for oneself and parents continues into the imperative بکوش in r00006. The one inserted U+0020 is accepted; the following compiler note remains separate."
       },
       {
         "row": "r00007",
@@ -128,7 +128,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Previously interrupted and detached passages are paired, the heading and roles distinguished, and the book title grouped. Earlier r00006/fa and r00008/ar versions remain version-aware historical holds."
+    "note": "The direction continuation is joined and the compiler account remains separate. Earlier r00006/fa and r00008/ar versions remain version-aware historical holds; the guard does not establish exact old offsets."
   },
   "spacing_review": [
     {
@@ -196,6 +196,17 @@
       "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
       "decision": "accept",
       "note": "The two words of the book title are separate."
+    },
+    {
+      "row": "m5aa3a99582b697e165cc8769",
+      "language": "fa",
+      "target_start": 37,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006-sbcf4ce50eb4869fa",
+      "reason": "Follow-up by agent-6: r00005 is the object clause of the verb that opens r00006; join the one instruction sentence at the original row boundary.",
+      "decision": "accept",
+      "note": "One U+0020 is appropriate between separate Persian words at the original row boundary; it is an explicitly proposed insertion, not a source character."
     }
   ]
 }

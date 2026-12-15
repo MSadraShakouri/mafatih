@@ -4,11 +4,11 @@
   "item": "item-asharh-6",
   "author": "agent-4",
   "reviewer": "agent-5",
-  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "author_commit": "beb9a0f4a65eff7c0b94e9831af2d728b3fda94d",
   "plan_sha256": "5b8ee8992c680f78d8733eb2396e2a49b2d4cdc8a1359e632a6b49e9d584d6fc",
-  "layout_sha256": "f0e8307440195a0fbbc87cd92965dafb2c1fc8977f77b995abea956c6a511ef6",
-  "result_item_sha256": "075d29de6efb5e456f5cefd851cada069a5ec77036320d0ae15dcfe81573efd5",
-  "result_record_sha256": "1723b4a2d2697c5d8f6e1607ee94cd00aa59feb5e20256e21605a820ca7b1403",
+  "layout_sha256": "4c2d7b2279217814fbc07bae8f4416f737d75c19ede0a245ccda2a6bfb983267",
+  "result_item_sha256": "0b1c7e7ba2261f0147b2ce7577e50a517cab88381d4d314c8c05913bbd9121a3",
+  "result_record_sha256": "655443c14dac0d8c71b81ed7b5cb22673a425dcd7f6f8f04c5cae6d147ef7b8d",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -44,14 +44,14 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Inspected source, output role and placement."
+        "note": "The Persian note continues across the original row boundary: r00003 ends تا, followed by به from r00004/ar. The one inserted U+0020 is accepted; source wording and direction into the Persian field are preserved."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Inspected source, output role and placement."
+        "note": "The Persian note continues across the original row boundary: r00003 ends تا, followed by به from r00004/ar. The one inserted U+0020 is accepted; source wording and direction into the Persian field are preserved."
       },
       {
         "row": "r00004",
@@ -181,7 +181,7 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "The introductory formula and quotation are now appropriately paired and distinct. The reused r00002 child ID remains a separate version-aware historical-link hold; do not install an ordinary alias."
+    "note": "The note continuation is joined and introductory formula and quotation remain distinct. Existing alias r00002-s33d1515313a177c7 is ambiguous across versions; the current guard withholds the stale historical target. Preserve the version-aware hold and do not add an ordinary alias."
   },
   "spacing_review": [
     {
@@ -194,6 +194,17 @@
       "reason": "Join interrupted r00012/r00013 heading at original boundary",
       "decision": "accept",
       "note": "One ordinary space is needed between the words at the original r00012/r00013 Persian boundary; recorded as a proposed correction, not a source character."
+    },
+    {
+      "row": "m6f4d4a7bfda92f1b378c7c1d",
+      "language": "fa",
+      "target_start": 353,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s86898f86de8b9f04",
+      "reason": "Follow-up by agent-6: r00003 ends with a conjunction whose clause opens r00004; join the one note sentence at the original row boundary.",
+      "decision": "accept",
+      "note": "One U+0020 is appropriate between separate Persian words at the original row boundary; it is an explicitly proposed insertion, not a source character."
     }
   ]
 }
