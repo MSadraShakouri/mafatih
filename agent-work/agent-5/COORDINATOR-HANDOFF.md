@@ -1,6 +1,12 @@
 # Agent 5 coordinator handoff
 
-## Second corrected successor review — current
+## Agent 6 follow-up review — current
+
+The exact follow-up `d2f134a9aa6fa061b2dd8f27b6d790d75ca18622`, author `beb9a0f4a65eff7c0b94e9831af2d728b3fda94d`, is independently reviewed without merging or bypassing a guard. Both changed joins and spaces are acceptable locally, but their historical holds remain; 37 other open items remain open. Fresh needs-work review records are saved separately in `triage/agent-6-followup-reviews/` without overwriting the 115 original records. Full per-item comparison, guard/alias example, lineage checks and ownership-bypass assessment: `triage/agent-6-followup-d2f134a9-review.md`.
+
+Strict `audit-round` on the exact follow-up snapshot is **230/686 complete**: 417 reviewed author commits unreachable, 37 incomplete, two stale. `audit-squashed` 647/686 does not check provenance and is not the strict result. Current branch remains 76/686 complete with 39 Agent 4 open and 571 other-agent records absent. The 26 Yamn candidates, reused `item-asharh-6` ID, Thlyl fragment, Warith, historical, rights and human-review holds remain. Agent 3's follow-up findings were not found. The coordinator must determine a supported integration/ownership route and preserve author ancestry; no migration or release approval is implied.
+
+## Second corrected successor review — historical
 
 Agent 4 isolated successor `60020dd01230d886e713b2c0c886bc8e42403e0a` is independently reviewed: `khavas-tshya-jnazh` complete, `amal-aamal-nv-ayd` remains held for historical LF and old-version adjudication. Branch-local total: 76 complete / 39 open of 115, plus 571 absent other-agent records. Details, cross-language/alias checks, safe pool union and tests are in `triage/agent-4-successor-60020dd0-review.md` and `reviews/`. Provisional Yamn, rights, human-review and other historical holds remain.
 

@@ -1,0 +1,212 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-amamyn-askryyn-alyhma",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "beb9a0f4a65eff7c0b94e9831af2d728b3fda94d",
+  "plan_sha256": "0c2799865d9d4128c9f23991b4360da026719dae735bbab41cb6f7b106c8832d",
+  "layout_sha256": "1e2b5f910a2c6c56dac951dbc4f4f12e49ce91a54160d42f3827a4e757bb93da",
+  "result_item_sha256": "b048c94881f59cea58acc4933a25782812b28bfbc4efa44e15c5524c019167ca",
+  "result_record_sha256": "30775192df07c064661038a9209d05cec8c4631c2242dc9b33b6c80e9a7ecba0",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-amamyn-askryyn-alyhma",
+    "item_sha256": "152f0b110907d07c9487137c74f455c6cdbb9edc66ab53d2a53e2c9b183795b1",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "2499d643288130aef1c0c67e5a4bf174c8407ff214efc07863f84e447dd28030",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The introductory heading and directions are separated."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continued matched ziyarat and prayer passages are paired and grouped at corresponding semantic boundaries."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The direction to pray for oneself and parents continues into the imperative بکوش in r00006. The one inserted U+0020 is accepted; the following compiler note remains separate."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The direction to pray for oneself and parents continues into the imperative بکوش in r00006. The one inserted U+0020 is accepted; the following compiler note remains separate."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The historical narrative and advice are distinguished and book title joined."
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The book title and compiler narrative are grouped, instruction separate and request paired."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing request rendering is paired with Arabic."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic request to the angels has its Persian rendering in the same original row but is currently detached."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian request is now paired as recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The mixed Persian introductory text is moved from the original Arabic source field to a Persian instruction slot; its separation was inspected, with any remaining source-role findings recorded above."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The direction continuation is joined and the compiler account remains separate. Earlier r00006/fa and r00008/ar versions remain version-aware historical holds; the guard does not establish exact old offsets."
+  },
+  "spacing_review": [
+    {
+      "row": "m8f008b9c1cd2799e9625a114",
+      "language": "ar",
+      "target_start": 258,
+      "value": " ",
+      "left": "r00002-s036183ff94dfa81a",
+      "right": "r00003-s7870970570114823",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Arabic adjective and relative phrase are separate."
+    },
+    {
+      "row": "m8f008b9c1cd2799e9625a114",
+      "language": "fa",
+      "target_start": 270,
+      "value": " ",
+      "left": "r00002-s036183ff94dfa81a",
+      "right": "r00003-s7870970570114823",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Persian verb and following relative phrase are separate."
+    },
+    {
+      "row": "m4bdd2b5105809b9195e1ce5f",
+      "language": "ar",
+      "target_start": 297,
+      "value": " ",
+      "left": "r00003-s5cd12d8512f7af0d",
+      "right": "r00004-sd67f8c3a3e9944bb",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Arabic conjunction begins the next clause."
+    },
+    {
+      "row": "m4bdd2b5105809b9195e1ce5f",
+      "language": "fa",
+      "target_start": 263,
+      "value": " ",
+      "left": "r00003-s5cd12d8512f7af0d",
+      "right": "r00004-sd67f8c3a3e9944bb",
+      "reason": "Complete the corresponding interrupted prayer clauses; retain the source witness differences.",
+      "decision": "accept",
+      "note": "The Persian conjunction begins the next clause."
+    },
+    {
+      "row": "mf1f3e6fdaea200463456af85",
+      "language": "fa",
+      "target_start": 218,
+      "value": " ",
+      "left": "r00006-sa70401d310ed4096",
+      "right": "r00007-s57e36aed2203dcf4",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian noun and following verb are separate."
+    },
+    {
+      "row": "m006164a6375d458a2d3a02fe",
+      "language": "fa",
+      "target_start": 187,
+      "value": " ",
+      "left": "r00007-sfd5fdc8c5d821d56",
+      "right": "r00008-sbde47fba80191c03",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The two words of the book title are separate."
+    },
+    {
+      "row": "m5aa3a99582b697e165cc8769",
+      "language": "fa",
+      "target_start": 37,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006-sbcf4ce50eb4869fa",
+      "reason": "Follow-up by agent-6: r00005 is the object clause of the verb that opens r00006; join the one instruction sentence at the original row boundary.",
+      "decision": "accept",
+      "note": "One U+0020 is appropriate between separate Persian words at the original row boundary; it is an explicitly proposed insertion, not a source character."
+    }
+  ]
+}
