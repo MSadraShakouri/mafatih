@@ -1,0 +1,162 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-fzylt-thlyl-masvr",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "813ae1f868f2a4861fe1789c2b00d3c36b6ecfeafdb42afa19a88c6a9946f0c9",
+  "layout_sha256": "64f05cfc88ee00018452c1004c442df1a265b5b1dd8c70f2e0ee2e8eececc606",
+  "result_item_sha256": "52fdda92d51b423b28de0d0c095d5d0a7c402b3fb504101cd906a69aefec0805",
+  "result_record_sha256": "592904cec10a0f9b3256c8350cb893209385fd71dfbbd57afbd5de8029937428",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-fzylt-thlyl-masvr",
+    "item_sha256": "6ad94874ba7c91ad5e13c5160c002626075287719d3a81ade24dc6418e085196",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "1bd5c4c3d020ba2f88cccdd8ccb323227a147aba221052b7851687a29b95ec2d",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The complete numbered label is separated, and the interrupted reported account is continuous as a note; the source anomaly is preserved."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The declaration is recitation, with corresponding Persian in the same source row."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian formula is paired as recitation."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Persian report is moved to its language slot and the following Arabic prayer separated; review the report role and pair the prayer with r00003/fa."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian supplication is paired as recitation."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian lead-in is moved correctly and the Arabic supplication isolated; pair with the existing rendering."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian supplication is paired as recitation."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The narrative report includes a direction to say a prayer; instruction is a defensible combined role."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Arabic prayer has an existing Persian counterpart."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian prayer is paired as recitation."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The brief narrative lead-in to the next report is a note."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Reported speech and source information are now classified as note; other unpaired renderings remain open."
+      },
+      {
+        "row": "r00009",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Persian lead-in moved to Persian, with Arabic formula correctly isolated; the lead-in continues in r00010/ar source."
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied formula is paired as recitation; its additional Persian descriptors remain an explicit source difference."
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "revise",
+        "kind": "accept",
+        "note": "The numbered heading and attribution are separate, but r00010-s725732b1cb28e1b0 remains the isolated completion of r00009."
+      },
+      {
+        "row": "r00010",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian prayer is paired with Arabic and marked recitation; source spelling remains."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The mixed-language transition was inspected and the Persian introduction moved to its language slot; remaining role and layout findings are documented per source."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "The mixed-language transition was inspected and the Persian introduction moved to its language slot; remaining role and layout findings are documented per source."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "The mixed-language transition was inspected and the Persian introduction moved to its language slot; remaining role and layout findings are documented per source."
+      },
+      {
+        "index": 3,
+        "decision": "addressed",
+        "note": "The mixed-language transition was inspected and the Persian introduction moved to its language slot; remaining role and layout findings are documented per source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The next heading and attribution are separate, but r00010-s725732b1cb28e1b0 still completes the preceding report as an isolated fragment. Preserve the supplied Persian descriptors and do not invent Arabic."
+  }
+}

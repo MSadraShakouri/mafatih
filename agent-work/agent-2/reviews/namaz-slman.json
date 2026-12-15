@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-slman",
+  "author": "agent-1",
+  "reviewer": "agent-2",
+  "author_commit": "bfa51744f09c5ac4ad7283942776038645d4503b",
+  "plan_sha256": "565841b7df82c9ac30252f0e30fc428f6c9e15e653dcde1e8f4fb088c71a5e7d",
+  "layout_sha256": "213effab711cafbe00102aa9d25ce90caeef4b122523b71500f34d1aba92f726",
+  "result_item_sha256": "884b726363e63ecdb29ee8357dd8f958996a87e4286e47a973109986ec75e27b",
+  "result_record_sha256": "bcbc447dfa683eb1fe43e0e42cd61b7fa241c6425d18e7ffe330ba9ae2164652",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-slman",
+    "item_sha256": "f562cc9ae868fb0249751734c24549d947a3bd2af385c0734988fb61744ef94d",
+    "author": "agent-1",
+    "reviewer": "agent-2",
+    "preview_sha256": "5cd0e8b84829e25a634dbd6ce218e17cdad54d1ae724d12e6d0ffb6f6214d968",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00009",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": ""
+      },
+      {
+        "row": "r00010",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Re-reviewed against bfa51744: the r00010 Persian prose now sits in the fa slot with kind note and the mixed-language finding recorded, matching r00001 and r00006; the pooled text ref is unchanged so the wording is byte-identical, and the split is unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Verified against the original and applied rows: the Persian piece is re-homed to the fa field with wording unchanged, matching the treatment of the other mixed-language rows."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Verified against the original and applied rows: the Persian piece is re-homed to the fa field with wording unchanged, matching the treatment of the other mixed-language rows."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "Verified against the original and applied rows: the Persian piece is re-homed to the fa field with wording unchanged, matching the treatment of the other mixed-language rows."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Row pairings and reconstruction verified exact for every row including r00010, whose Persian piece is now correctly on the fa side with kind note. The revise finding from my reviews of 9439f6a/8d9704b/ab1dbfb4 is resolved; all pairings, re-homes and kinds are correct."
+  }
+}

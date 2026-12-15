@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-dfa-shytan-jadvgran",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "3e952df7ef33de6db2910e76505a4277158be295338d96c699e8086d93b45d07",
+  "layout_sha256": "51a5cc60ea6c75d107c09b9fdcba4af7eb671aa246f607cb100d453e4e72f6bc",
+  "result_item_sha256": "e46948a961632e272cf17718f32e9b423869ae89b882ea52a74ea603e71e3134",
+  "result_record_sha256": "59da2d32393d51e5be7048077d640e7353d83af596b58e5960351dc95fa5f2df",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-dfa-shytan-jadvgran",
+    "item_sha256": "71db5fbd9020975223d4702fe1e761440ef1d440588fc43a404300ed1dd8449f",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "0dfd08adae2dc3247fc7f31036fddb306f13c4c0a375287649b8a2ff362f6f8f",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 116. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 1 sources are placed once, in order: 1 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

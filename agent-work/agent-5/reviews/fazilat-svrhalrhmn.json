@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "fazilat-svrhalrhmn",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "7cd3f354190c746b5bd329c0ed29b3224def3928",
+  "plan_sha256": "931ed5ff8e2a776689b534c55b5f562b4e11d2554af07119d5a7baecd43c56b1",
+  "layout_sha256": "8a669204a11ffcd3dbb1b8e2fd25d5893e97317f3c3c43c525467655b9cc9628",
+  "result_item_sha256": "f363c477d8f2908a047822afa2ad56c9fd1bf96b6c62fc0e6da05ea85deca1ae",
+  "result_record_sha256": "623f3a2347d9c2283224f26308728236c5bed9b2944001d4ec998c980a7f06a0",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "fazilat-svrhalrhmn",
+    "item_sha256": "d18c9382e17c9dcc832e851eaf1909d97ae2f1b2c9a31376dd8989585ee1533d",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "ab1bc073362f2eb896f1e32fe10a393bfe4b74c5402fb8272efd130aee1d7245",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The previously interrupted attributed report is now coherent; the distinct source reports remain separate, with source text and directly resolvable links preserved."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The previously interrupted attributed report is now coherent; the distinct source reports remain separate, with source text and directly resolvable links preserved."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The interrupted attributed report is now coherent; the second report remains separate. Claims remain attributed and unverified. Historical source and previously resolvable links reconstruct."
+  },
+  "spacing_review": [
+    {
+      "row": "m91266de17c4ad153541e6faf",
+      "language": "fa",
+      "target_start": 422,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Complete the same attributed report with one proposed Persian space.",
+      "decision": "accept",
+      "note": "Persian U+0020 at 422 separates the end of the report from its continuation without doubling source whitespace."
+    }
+  ]
+}

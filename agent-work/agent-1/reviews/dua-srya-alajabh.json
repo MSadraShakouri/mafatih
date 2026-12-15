@@ -1,0 +1,85 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "dua-srya-alajabh",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "b6086a6fb93b844a8d2604dea154ac7f8b01e58bee5d794ec6808fa3b195a93f",
+  "layout_sha256": "068b50a9445103477df8a886043cda3c4596344def84445454f767750028b1f7",
+  "result_item_sha256": "fdef42540d74806bcd72777960b7815c1cdef9924c5764d122303999c8df659c",
+  "result_record_sha256": "b74171ac1cec681e339cabb0adc940b2f08fed14cddfb6df000cab20fb9d6a41",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "dua-srya-alajabh",
+    "item_sha256": "887e06aef60a2b50725e93a0586b6e98ace9ab62b4bb2bf4d5a61b85d98588dd",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "31967d2f7b883971960edf53da343e03cec21ad59f10d5d5002ba93133344bea",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note; single-language; 2 in a row the source stores in this language only; lengths 147/17. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind recitation; 5 paired with the other language in the same output rows; lengths 84/72/31/28/40. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind recitation; 5 paired with the other language in the same output rows; lengths 69/55/47/37/47. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 7 pieces (6 cuts), kind recitation; 7 paired with the other language in the same output rows; lengths 52/44/30/33/29/27/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 7 pieces (6 cuts), kind recitation; 7 paired with the other language in the same output rows; lengths 52/33/33/19/20/19/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 104/76/61/34/28/50/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 122/61/55/22/20/44/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind instruction; single-language; 1 in a row the source stores in this language only; lengths 27. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 8 sources are placed once, in order: 25 output rows, 22 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-fzylt-qbvr-pyambran",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "0554e4eef73ff754ea7786a73e6bffb81e35aaf6a2da08436fd7bf171a648b3d",
+  "layout_sha256": "cadd868404a1f22466426be169256d16dfa5a5c8565e24e814a6220b061511fc",
+  "result_item_sha256": "71414f601ee822bb3be5127fc8c37a96b77893ce15c7e088efd108a3dcf0246a",
+  "result_record_sha256": "ec8af4f1b042c1cc3ef3b86e921711927d74e08ae4b6a6dad233ac1dc7229cbb",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-fzylt-qbvr-pyambran",
+    "item_sha256": "0f0a277324584c7f798ce61400bab8963913a5a3d122d171ff43560e0fb8c727",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "18a59018486cf69c65b68ae37d1a8289d9170f34a449ffbe2ef3a4b337bf4c32",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (3 cuts), kind heading+note; single-language; 4 in a row the source stores in this language only; lengths 37/329/434/56; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note; single-language; 2 in a row the source stores in this language only; lengths 131/676; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 2 sources are placed once, in order: 6 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

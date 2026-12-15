@@ -170,8 +170,13 @@ export function renderItem(item: ReaderItem, actions: RenderActions): HTMLElemen
     block.dataset.rowId = row.id;
     if (row.kind) block.dataset.kind = row.kind;
     if (display.kind === 'instruction' || row.kind === 'note') {
-      block.append(element('span', 'reader-kind-label', display.kind === 'instruction' ? 'راهنما' : 'توضیح'));
-      if (display.kind === 'instruction') block.setAttribute('aria-label', 'راهنما');
+      const label = display.kind === 'instruction'
+        ? row.parallel_direction?.position === 1 ? 'راهنما (دو بیان)'
+          : row.parallel_direction?.position === 2 ? 'بیان دیگر همان راهنما' : 'راهنما'
+        : 'توضیح';
+      block.append(element('span', 'reader-kind-label', label));
+      if (display.kind === 'instruction') block.setAttribute('aria-label', label);
+      if (row.parallel_direction) { block.dataset.parallelDirection = row.parallel_direction.group; block.dataset.variantPosition = String(row.parallel_direction.position); }
     }
     for (const [language, value] of [['ar', row.ar], ['fa', row.fa]] as const) {
       if (!value) continue;

@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-hsn-alyh-alslam",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "b8643137468aae3be7c8d18b2114002718e674e61d1fb1e3b2400f941db06dbf",
+  "layout_sha256": "e7ec6a80310013fc45a2d9b21707397a38c9eb28b7e1e417111fa8702ab7761d",
+  "result_item_sha256": "5564207562284c09af5fd4b4c44ba2f69c990f42651ee7280d99d0c3b6d67808",
+  "result_record_sha256": "0d8ff4109bbedf432e8cdd5f8b9bc1d1bcccd9ac0b150c5eb0bbf1557f215119",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-hsn-alyh-alslam",
+    "item_sha256": "e2ce497f8adbf01a96bcb786551bbf5a1775e88546a4893781cd6e8a7d6a7b7c",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "62f5a0a8774baf97b83b1fb8310d8dfd05427a6ecafe5bc47bb6fb2a9a934937",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note+instruction; single-language; 2 in a row the source stores in this language only; lengths 65/52. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 13 pieces (12 cuts), kind recitation; 13 paired with the other language in the same output rows; lengths 58/53/53/38/39/38/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 13 pieces (12 cuts), kind recitation; 13 paired with the other language in the same output rows; lengths 45/33/32/25/27/24/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 8 pieces (7 cuts), kind recitation; 8 paired with the other language in the same output rows; lengths 12/56/53/52/52/50/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 8 pieces (7 cuts), kind recitation; 8 paired with the other language in the same output rows; lengths 6/29/33/28/32/36/…. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 5 sources are placed once, in order: 23 output rows, 21 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

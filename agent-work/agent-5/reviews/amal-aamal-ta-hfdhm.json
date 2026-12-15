@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-ta-hfdhm",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "03815bdb00fa1de4278d6114c567ebe8db0f7828e8157e0979e01c35d3755564",
+  "layout_sha256": "dd625f98e7c59ebd6a310be42cf281396e6cc65bb008ceb233fd7ff140e2bf82",
+  "result_item_sha256": "d185de6e4ec7c7214b2403046aa0b400d4909778b9148e013f834b36279bc29c",
+  "result_record_sha256": "9a081dd3b1ceae353cbf7253964fbd7b967a09f9f772a60b95a4226ab8a90381",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-ta-hfdhm",
+    "item_sha256": "e3b2006ac27237bcbd8c2fb980407c56ae61e50879d15979dfffb493d801dd7b",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "9f7a61b20c84e172bcc26c611bede5a7bc16961a79644879218e3a7a138f2c50",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The dated heading, attributed birth report and practical prayer direction are separate; the later report joins r00002."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the preceding historical report; subsequent attribution is retained as a note."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The fourteenth-day heading and attributed report are distinct."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The seventeenth-night heading and attributed account are distinct."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Date headings, reports and practical prayer instruction have distinct roles; the interrupted report is grouped. Claims remain attributed; available historical IDs were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "m2ab7a23f6aa07a562f0b2137",
+      "language": "fa",
+      "target_start": 64,
+      "value": " ",
+      "left": "r00001-s6293118522084e62",
+      "right": "r00002",
+      "reason": "Complete the interrupted historical report while preserving the source attribution and old row links.",
+      "decision": "accept",
+      "note": "The honorific and following Persian preposition are separate words."
+    }
+  ]
+}

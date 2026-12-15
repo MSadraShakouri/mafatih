@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-mzmt-trashydn-rysh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "093b74e9414c6cb37c15e102e19d8738f0177f2ece8da21b5dc6509b28666f2c",
+  "layout_sha256": "7a35d937d39ea350c0037dd2c65292e1e893a0eb3f3fc79c4ec3a971dafac007",
+  "result_item_sha256": "6d4b14c52b1a3f2c5ec4c599bba1050b9f37b3ad9b429b57ee1376cc3298e0d6",
+  "result_record_sha256": "af5b3893ed4db12b57ba8cbf4f38329e853c108447c0396b785a92bcf20ad417",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-mzmt-trashydn-rysh",
+    "item_sha256": "d4e4eaad4094d2e95ed297241d9625e0ea12daaf4f6c51f262da91af11fbd8dd",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "14ce22d8fd5cc39ac6ba81c754c769792616a120d198287946e595edd4d82f14",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attributed statement is joined to the continuation without merging the later distinct report."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the earlier report; the distinct later historical report stays separate as a note."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The joined report and the distinct later report remain separate notes. All claims remain attributed; available isolated-history IDs and fields were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "m453ab4ac65155a95bd719aad",
+      "language": "fa",
+      "target_start": 158,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Complete the attributed report with one proposed Persian space, retaining its source characterization.",
+      "decision": "accept",
+      "note": "One U+0020 separates the honorific from the following Persian verb."
+    }
+  ]
+}

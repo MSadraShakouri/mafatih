@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-sadq-alyh-alslam",
+  "author": "agent-2",
+  "reviewer": "agent-3",
+  "author_commit": "2dff9afad203b27078676ba2aba4a6361e710d97",
+  "plan_sha256": "f504c4b4c298862f9bd061dab259d6c9ad1c41fdbbdf4db3b767ea911d543d57",
+  "layout_sha256": "d84b91df67b9864bbb4b186e234d1a873e1b0ca499e3bd4e5251e018318e7eb0",
+  "result_item_sha256": "b547dbd4b1237b1c9b6798a27e3b92eee69ccd61febd61af7ec084cc0e3093eb",
+  "result_record_sha256": "739fd8b475be14828c4e22f4daa4d78d2752f902c0d4219444f80dceabe90373",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-sadq-alyh-alslam",
+    "item_sha256": "c2fbb8c3da7af8154330a411141a403bc982fa08f9c3ada106c0fbb7d128931a",
+    "author": "agent-2",
+    "reviewer": "agent-3",
+    "preview_sha256": "c12422480aea35d10fb2ec042a580383ebfaa31904dd0acbd4f74abbdbbac55c",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "1 part(s), 136 code points reconstructed exactly; kinds instruction fit the text"
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "2 part(s), 331 code points reconstructed exactly; kinds heading/recitation fit the text"
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "1 part(s), 186 code points reconstructed exactly; kinds recitation fit the text"
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "1/2 cut(s) not after sentence punctuation (checked against context)"
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "historical hint inspected; no old break offset silently restored and no marker moved in this field"
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "historical hint inspected; no marker moved"
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "partially paired where piece counts differ (no invented translation): r00003: 1 paired + 0 ar-only + 1 fa-only"
+  }
+}

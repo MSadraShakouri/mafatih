@@ -1,0 +1,204 @@
+{
+  "format_version": 3,
+  "item": "amal-fzylt-shaban",
+  "author": "agent-4",
+  "baseline_item_sha256": "d5f58bbc348601480b405faa3761dbcc968dcc1ac0d87547782e75cde5c997d3",
+  "plan_sha256": "0a1a8a6056f1acc8cee0162a28d1122d825d768f03492b8c9a4a0fc296feccaf",
+  "layout_sha256": "bd8f14ed00b5a4159a0ec0f53faa26591f0b1382536dd531751a353b2d366c65",
+  "rows": [
+    {
+      "original": {
+        "id": "r00001",
+        "ar": null,
+        "fa": "t41f6195b4897d47e2f2ae0fa"
+      },
+      "results": [
+        "r00001-sc5e9d9539705078a",
+        "m482588e2d649f7d3f9e7c2f3"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-sc5e9d9539705078a",
+          "language": "fa",
+          "start": 0,
+          "end": 280,
+          "target_start": 0
+        },
+        {
+          "row": "m482588e2d649f7d3f9e7c2f3",
+          "language": "fa",
+          "start": 280,
+          "end": 972,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002",
+        "ar": null,
+        "fa": "ted52c2650f421246dbff92ec"
+      },
+      "results": [
+        "m482588e2d649f7d3f9e7c2f3"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m482588e2d649f7d3f9e7c2f3",
+          "language": "fa",
+          "start": 0,
+          "end": 26,
+          "target_start": 693
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003",
+        "ar": null,
+        "fa": "t554332c86f3a9dfa678636c5"
+      },
+      "results": [
+        "r00003"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00003",
+          "language": "fa",
+          "start": 0,
+          "end": 594,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004",
+        "ar": null,
+        "fa": "ta2cbcd95c0cff77c6dd30bb0"
+      },
+      "results": [
+        "r00004"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00004",
+          "language": "fa",
+          "start": 0,
+          "end": 286,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00005",
+        "ar": null,
+        "fa": "tba909956833e500d9f60f21e"
+      },
+      "results": [
+        "m5a58a6a3120d8e333bb01a13"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5a58a6a3120d8e333bb01a13",
+          "language": "fa",
+          "start": 0,
+          "end": 165,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00006",
+        "ar": null,
+        "fa": "t08749b77ad8d57e7c5ce3c5c"
+      },
+      "results": [
+        "m5a58a6a3120d8e333bb01a13",
+        "r00006-s99b2880b659f859b"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5a58a6a3120d8e333bb01a13",
+          "language": "fa",
+          "start": 0,
+          "end": 113,
+          "target_start": 166
+        },
+        {
+          "row": "r00006-s99b2880b659f859b",
+          "language": "fa",
+          "start": 113,
+          "end": 180,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-sd0076416ed435839",
+        "ar": null,
+        "fa": "tbe0efb589a5e211f2591ea85",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m482588e2d649f7d3f9e7c2f3",
+          "language": "fa",
+          "start": 0,
+          "end": 692,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00006-s6b2b0ff07b4b8ae2",
+        "ar": null,
+        "fa": "t6b2108eade905e6a09ec88c2",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5a58a6a3120d8e333bb01a13",
+          "language": "fa",
+          "start": 0,
+          "end": 113,
+          "target_start": 166
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m482588e2d649f7d3f9e7c2f3",
+      "language": "fa",
+      "target_start": 692,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002",
+      "reason": "Complete the same attributed report with one proposed Persian space."
+    },
+    {
+      "row": "m5a58a6a3120d8e333bb01a13",
+      "language": "fa",
+      "target_start": 165,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006-s6b2b0ff07b4b8ae2",
+      "reason": "Complete the same attributed report with one proposed Persian space; keep the later practices note separate."
+    }
+  ]
+}

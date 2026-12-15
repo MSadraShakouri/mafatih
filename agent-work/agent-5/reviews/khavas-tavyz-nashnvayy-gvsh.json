@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-tavyz-nashnvayy-gvsh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "c9fa191acade1f72ab36e05f39ea931d4cb9cb5d",
+  "plan_sha256": "63c7b09d71e2141e1028b9dea5956ad2117c0c3e7acc70a76cfe408067e971a3",
+  "layout_sha256": "cd605cacb66210c5c631ff095400c4b49a845ee46312c00f06ea5c6d3d9e843a",
+  "result_item_sha256": "be67afe0ed1d108b218d9a24654be020616d3d25560aaae894c9fdbcc6567ee7",
+  "result_record_sha256": "a827c1612c0d9d54607e05a964c1a5cd65c26079bb4f34f7176e4d8854d64d36",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-tavyz-nashnvayy-gvsh",
+    "item_sha256": "6632f1d68431ab50dec0b977ad3d8f773e82924668d29713f52714ba5f60ed0c",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "1fc8d7044be477cc09fdb5066ed1d46c51f9a4941e0989025bf82288fcc85b1f",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The field contains Persian instruction, a quoted Arabic opening of a Quranic passage and a Persian continuation instruction. All three are separated into appropriate language slots; the source provides no Persian rendering of the excerpt."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "Read all three parts: the excerpt is retained as a quotation without an invented translation, between two Persian instructions."
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "sahifa-hllal-shyfh-mkrmh",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "a172702aa5e9ee06d4e7195c96659211142577a86a7428bbc4c54e65e5165e6d",
+  "layout_sha256": "24cb559cb5a394aba5599b0dab3ac5a283bccce91680e234208e2dab6fd8ab62",
+  "result_item_sha256": "8310648e06654df8de9132b3232ab7ea703cb94633ac23d6d61847216377883c",
+  "result_record_sha256": "140c58907e81701f53e98bb388c92ef78bcc05f5a063bf0b35e3f97d25f3d217",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "sahifa-hllal-shyfh-mkrmh",
+    "item_sha256": "5f7a7c14379388d6e31598f11e3824e6e3fc4c273954b06fef7d61bb1e4d28ba",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "a1549b228ea65304f00e7e253cef7d06a22e55faf04a7e6b7400ef91410be893",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind instruction+note; single-language; 2 in a row the source stores in this language only; lengths 71/127. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 14 pieces (14 cuts), kind recitation; 14 paired with the other language in the same output rows; lengths 31/23/42/40/39/28/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 14 pieces (14 cuts), kind recitation; 14 paired with the other language in the same output rows; lengths 22/21/36/29/53/45/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 18 pieces (18 cuts), kind recitation; 18 paired with the other language in the same output rows; lengths 36/26/30/30/50/36/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 18 pieces (18 cuts), kind recitation; 18 paired with the other language in the same output rows; lengths 38/22/41/20/43/28/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 9 pieces (9 cuts), kind recitation; 9 paired with the other language in the same output rows; lengths 32/39/60/49/40/40/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 9 pieces (9 cuts), kind recitation; 9 paired with the other language in the same output rows; lengths 43/57/40/51/37/33/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (4 cuts), kind recitation; 4 paired with the other language in the same output rows; lengths 73/40/35/33. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (4 cuts), kind recitation; 4 paired with the other language in the same output rows; lengths 67/30/27/30. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 9 sources are placed once, in order: 49 output rows, 47 of them carrying Arabic and Persian together. 4 proposed spaces from 2 row-pair joins are decided one by one above; each sits exactly between the two pieces it joins, so no character of either piece moves. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  },
+  "spacing_review": [
+    {
+      "row": "m5f39607b2b0456ec48b1cbf1",
+      "language": "ar",
+      "target_start": 24,
+      "value": " ",
+      "left": "r00002-se75ae941fe753f53",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 24 between «ْتاحَ شَهْرٍ» and «حَادِثٍ، لِأ», the point where r00002-se75ae941fe753f53 ends and r00003-s3a5c66537d9f28c5 begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    },
+    {
+      "row": "m5f39607b2b0456ec48b1cbf1",
+      "language": "fa",
+      "target_start": 15,
+      "value": " ",
+      "left": "r00002-se75ae941fe753f53",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 15 between «را کلید ماهی» and «نو برای کاره», the point where r00002-se75ae941fe753f53 ends and r00003-s3a5c66537d9f28c5 begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    },
+    {
+      "row": "m2f88dbc29b41d08040bbbf27",
+      "language": "ar",
+      "target_start": 10,
+      "value": " ",
+      "left": "r00004-sc59b0790dbb79e98",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 10 between «وَ اجْعَلْ» and «لَنا فِيهِ ع», the point where r00004-sc59b0790dbb79e98 ends and r00005-sf75a34654a0b51be begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    },
+    {
+      "row": "m2f88dbc29b41d08040bbbf27",
+      "language": "fa",
+      "target_start": 9,
+      "value": " ",
+      "left": "r00004-sc59b0790dbb79e98",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 9 between «و برای ما» and «از جانب خود », the point where r00004-sc59b0790dbb79e98 ends and r00005-sf75a34654a0b51be begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    }
+  ]
+}

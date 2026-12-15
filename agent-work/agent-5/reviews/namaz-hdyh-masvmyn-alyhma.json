@@ -1,0 +1,77 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-hdyh-masvmyn-alyhma",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "1f6efb5af3a34c04c04e62b82a69fba23fa446ba92c0679af136b14496ac197b",
+  "layout_sha256": "86b05ad71f0c876d6a79ad20ef3e45b4a9d23b3e631c5b3baaf826598488a126",
+  "result_item_sha256": "11b88e1d950131ddad0b9e808b1be86cbb3b7a7b529737d542e0344bce487836",
+  "result_record_sha256": "1873a052c944807ae68c87299a789726fac0d1423761ab331963bf962d0d6e8e",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-hdyh-masvmyn-alyhma",
+    "item_sha256": "8f62197437553d68cd8b0f0f94368a58046f8cb379be2f556ca6bb1ef9550f71",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "987d14417b1fac659efdc4ac23da96c3c7f5f19a03e508821355fa9f0b1f4ce1",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution and joined prayer instruction are distinct."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes r00001 and preserves the source ordering."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The prayer is paired with its supplied rendering; retain the placeholder and existing source differences."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The supplied rendering is paired, including its apparent source omission; do not invent a translation."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The subsequent action and placeholder direction remain instruction."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The attribution is separated, the procedure remains joined, and the absent translation is not invented."
+  },
+  "spacing_review": [
+    {
+      "row": "m78c5d9ea21ffddc9a861c04c",
+      "language": "fa",
+      "target_start": 340,
+      "value": " ",
+      "left": "r00001-sbb7988ec44f61408",
+      "right": "r00002",
+      "reason": "Complete the interrupted source passage while retaining source order, attribution and prior links; each proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian verb and following phrase require separation."
+    }
+  ]
+}

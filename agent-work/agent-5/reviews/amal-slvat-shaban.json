@@ -1,0 +1,201 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-slvat-shaban",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "edd19aec5fb3188b728b7a913e68ab430cef09b552854e738ba11e8f7490c936",
+  "layout_sha256": "726b98ae98213ad789b66e375fba802657304d828bc5a8fcbc1fb8a7e11fdb6f",
+  "result_item_sha256": "3470c5b0e16294ab64777f73a169f97783b43f7c35a3c60251c84890d1ca9cdf",
+  "result_record_sha256": "c87921f99d4de48d58d376f99501f966c86561b362a4214265a01508e914ac5f",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-slvat-shaban",
+    "item_sha256": "c85b38038000a660c7395d9a8a32bdc34e1be5164abb465008524437c5ae3a20",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "20251b1a3224e2fd6d54c9f94b1a073632f5eba88e5e78e55b7b52e713844168",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Name-only audio reciter."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Procedure continues in r00003; grouping and proposed boundary space inspected."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Procedure, narrative, and next numbered instruction are separated; inspect pending layout granularity separately."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "On rereading the complete paired merged recitation, the successive blessings are coherent and aligned in both languages. The internal boundary is possible but not required; a transition alone does not justify another cut. Preserve the published merged ID."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "On rereading the complete paired merged recitation, the successive blessings are coherent and aligned in both languages. The internal boundary is possible but not required; a transition alone does not justify another cut. Preserve the published merged ID."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "On rereading the complete paired merged recitation, the successive blessings are coherent and aligned in both languages. The internal boundary is possible but not required; a transition alone does not justify another cut. Preserve the published merged ID."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "On rereading the complete paired merged recitation, the successive blessings are coherent and aligned in both languages. The internal boundary is possible but not required; a transition alone does not justify another cut. Preserve the published merged ID."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing comma and following space now remain with the preceding Persian clause, preserving both paired recitations and historical mappings."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing comma and following space now remain with the preceding Persian clause, preserving both paired recitations and historical mappings."
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The remaining separately introduced blessings are coherent paired units. Withdraw any request for finer subdivision based merely on length; preserve their current wording and links."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The remaining separately introduced blessings are coherent paired units. Withdraw any request for finer subdivision based merely on length; preserve their current wording and links."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "Original row boundary and both corresponding fields inspected; proposed insertion decisions recorded separately."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "Original row boundary and both corresponding fields inspected; proposed insertion decisions recorded separately."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "Original row boundary and both corresponding fields inspected; proposed insertion decisions recorded separately."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The stranded Persian punctuation is now attached to the prior phrase without adding or deleting punctuation; the blessing remains coherent and prior IDs preserved."
+  },
+  "spacing_review": [
+    {
+      "row": "m0a65bb84f22990a314437199",
+      "language": "fa",
+      "target_start": 143,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003-sa84854240323e3e5",
+      "reason": "Separate words at r00002/r00003 fa boundary",
+      "decision": "accept",
+      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+    },
+    {
+      "row": "mfc62a9fa6de76a4527937b07",
+      "language": "ar",
+      "target_start": 344,
+      "value": " ",
+      "left": "r00004-se656eb44999bf14d",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at r00004/r00005 ar/fa boundary",
+      "decision": "accept",
+      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+    },
+    {
+      "row": "mfc62a9fa6de76a4527937b07",
+      "language": "fa",
+      "target_start": 269,
+      "value": " ",
+      "left": "r00004-se656eb44999bf14d",
+      "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at r00004/r00005 ar/fa boundary",
+      "decision": "accept",
+      "note": "At this original row break, a single ordinary space separates the adjacent words; assessed as an editorial proposal, not a source character."
+    },
+    {
+      "row": "maf23d2500375050bd005046d",
+      "language": "ar",
+      "target_start": 176,
+      "value": " ",
+      "left": "r00005-s43c86915aa88b706",
+      "right": "r00006-s428000f0edc3227b",
+      "reason": "Separate words at r00005/r00006 ar/fa boundary",
+      "decision": "accept",
+      "note": "The Arabic predicate and preposition need separation."
+    },
+    {
+      "row": "maf23d2500375050bd005046d",
+      "language": "fa",
+      "target_start": 145,
+      "value": " ",
+      "left": "r00005-s43c86915aa88b706",
+      "right": "r00006-s428000f0edc3227b",
+      "reason": "Separate words at r00005/r00006 ar/fa boundary",
+      "decision": "accept",
+      "note": "The Persian clause and prepositional phrase require separation."
+    },
+    {
+      "row": "m31281ff3a1c0c3f534fc6b15",
+      "language": "ar",
+      "target_start": 203,
+      "value": " ",
+      "left": "r00006-s81fb669ed512dce5",
+      "right": "r00007-sb13bc65dd76f169b",
+      "reason": "Separate words at r00006/r00007 ar/fa boundary",
+      "decision": "accept",
+      "note": "The Arabic conjunction follows a separate noun."
+    },
+    {
+      "row": "m31281ff3a1c0c3f534fc6b15",
+      "language": "fa",
+      "target_start": 142,
+      "value": " ",
+      "left": "r00006-s81fb669ed512dce5",
+      "right": "r00007-sb13bc65dd76f169b",
+      "reason": "Separate words at r00006/r00007 ar/fa boundary",
+      "decision": "accept",
+      "note": "The Persian conjunction follows a separate noun."
+    }
+  ]
+}

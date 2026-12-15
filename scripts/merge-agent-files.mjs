@@ -33,6 +33,11 @@ function mergeTexts(pathname){
     if(added.has(id) && added.get(id)!==text)fail(`Conflicting text addition: ${id}`);
     added.set(id,text);
   }
+  // Both sides and the frozen base have already been hash/shard checked and
+  // every base value preserved. When ours already contains every incoming
+  // value, retain its exact bytes rather than perturbing a branch solely by
+  // reordering JSON keys. A genuine incoming addition still takes the union.
+  if(Object.entries(theirs).every(([id,text])=>Object.hasOwn(ours,id)&&ours[id]===text))return read(oursFile);
   const merged={...base};for(const [id,text] of [...added.entries()].sort(([a],[b])=>a<b?-1:a>b?1:0))merged[id]=text;
   return JSON.stringify(merged,null,2)+'\n';
 }

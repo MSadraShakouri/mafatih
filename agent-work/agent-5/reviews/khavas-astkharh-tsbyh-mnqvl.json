@@ -1,0 +1,88 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "khavas-astkharh-tsbyh-mnqvl",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "3b91ae41c992caf8c26192c8a2118486b5817d86b25c28bbc6f9158cc07cfd35",
+  "layout_sha256": "423d8802b0fef887c11d158f48b5964ada692e729dd3b3d9e60c06a4deb552f0",
+  "result_item_sha256": "092d4edf705d370c391aa35ebc6ab8d667770493b4cae9d42a1cf21c04574f30",
+  "result_record_sha256": "9db288718a112cba58bbfd05db2ac716599d726e195c62e8a709e5de3b103e77",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "khavas-astkharh-tsbyh-mnqvl",
+    "item_sha256": "a96031506fdfd188bbc0893b22c1aba4ab83b7c326d7e6af95e75aa9e167c2fa",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "b1ae4f3e7d028e0308048e51f4920ac279c593cc6b1f7e9e311b0e5178306830",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution chain is joined across the source rows, separate from the directions."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution is grouped, directions separate, and supplied prayer sections remain paired."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The attribution chain is grouped and the recitation directions are distinct."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The decision rule now continues into r00004."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the decision rule; the author explanation stays separate."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The cross-row attribution is grouped and distinguished from directions; four corresponding prayer sections remain paired."
+  },
+  "spacing_review": [
+    {
+      "row": "mb031c3fc555ed48e8f4f811f",
+      "language": "fa",
+      "target_start": 149,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004-s1c27c3072f6239a1",
+      "reason": "Complete the decision rule and preserve both source alternatives.",
+      "decision": "accept",
+      "note": "The explanatory connective and following verb phrase require a space."
+    },
+    {
+      "row": "m6585a7a1b286a921ebe8ae58",
+      "language": "fa",
+      "target_start": 302,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002-s26cfec294e642fcd",
+      "reason": "Complete the attributed account across the source boundary; preserve reported claims.",
+      "decision": "accept",
+      "note": "The Persian preposition begins a separate phrase after punctuation."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-rvyt-hlal",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "7d366e5c40096bff8a6adae6489cbcb053b268f4b45b2fb86d30c832bfb1ec77",
+  "layout_sha256": "77cea4a6f28b042608eca6e86256f5a974a32fca93e33d1b843df61ee50cecbc",
+  "result_item_sha256": "4ca481ce4f7d8e4cd38c3d5b0a336819881a62431f97803dbf4b8b35bb0c42e8",
+  "result_record_sha256": "078e3ee69cbcd123e727e18746e54df5e06c3dee2102d5696e36bde7de0e2fec",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-rvyt-hlal",
+    "item_sha256": "a1a3dad0142593ac861f7949a561f6c130b6567ab6790ff38ecb36ecf400f1a0",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "876f8816efa5bde4c5cf2368fc713e92f4e085d97bc9cae195d348322be27dc0",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The full opening label is now a heading, with explanation and practice distinguished."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The second practice directs how to face and address the crescent; instruction fits."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The paired prayer is grouped with its continuation, preserving the source asymmetry."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Narrative report introducing the next prayer is a note."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Both sentence-level Arabic prayer parts have corresponding Persian in r00006/fa."
+      },
+      {
+        "row": "r00006",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Both Persian prayer sentences are paired with the corresponding Arabic and marked recitation."
+      },
+      {
+        "row": "r00007",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Persian direction is moved to Persian instruction, followed by the Arabic prayer; exact transition is appropriate."
+      },
+      {
+        "row": "r00007",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Persian rendering belongs with the Arabic prayer; the source contains a singular/plural discrepancy near the end, which is not corrected here."
+      },
+      {
+        "row": "r00008",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Arabic prayer continuation has a Persian counterpart in this original row."
+      },
+      {
+        "row": "r00008",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continuation is paired with the Arabic and classified as recitation."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The mixed-language transition is preserved and the Persian portion is moved into the Persian destination; remaining classification and pairing findings are recorded per source."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The paired prayer and continuation are grouped; the remaining r00007 source asymmetry remains intact."
+  },
+  "spacing_review": [
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "ar",
+      "target_start": 169,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary",
+      "decision": "accept",
+      "note": "The Arabic conjunction is separate from the preceding verb."
+    },
+    {
+      "row": "md2a785a95ea129ccae6cb5cb",
+      "language": "fa",
+      "target_start": 143,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Prayer continuation across original row boundary; separate words at boundary",
+      "decision": "accept",
+      "note": "The Persian conjunction is separate from the preceding verb."
+    }
+  ]
+}

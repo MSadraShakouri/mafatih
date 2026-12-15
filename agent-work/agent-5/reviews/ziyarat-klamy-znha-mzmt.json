@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "ziyarat-klamy-znha-mzmt",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "d9e326a4a3bcd9edd350ad9129396ae7a1cfeaa477cf9cf85df9446d9ecd1039",
+  "layout_sha256": "95565165792af75d99203cd4bb48cc0139e6f2af78915984bb4f943b41d46f16",
+  "result_item_sha256": "0f8a92080de0ee7ac9286807211b6dea7a07e4c756cf1ca937208456240c6056",
+  "result_record_sha256": "bcb0e23a6d66395992f4ffd4e1646034aaca2671ca72385a8cdaf9ff97cdaf4a",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "ziyarat-klamy-znha-mzmt",
+    "item_sha256": "895c1eb8dc9f927a29b9ea7fdb706ce1a331086ac9a32acf9a82a9c7df2bd277",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "4cfb567c033bee73ae021c1544b24e12f0cb2c6887b2145fb6b91fea3015b8be",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The author’s criticism remains attributed opinion and should not be represented as verified fact. Reviewed fa source."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The introduction attributes the subsequent quotations. Reviewed fa source."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The three Arabic quotations and the two attribution phrases are paired with their supplied Persian counterparts; roles and source differences are retained."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The three supplied translations and two attributions correspond to their Arabic partners; no source differences are normalized."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The numbered heading and practical instruction are separate."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the author note."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The numbered heading and instruction are separated. Earlier r00003/ar has a source variant needing version-aware offsets; preserve the attributed views without endorsement."
+  },
+  "spacing_review": [
+    {
+      "row": "mfba4cc29b6f97cbd4060b92f",
+      "language": "fa",
+      "target_start": 22,
+      "value": " ",
+      "left": "r00004-s1eea81343f83a892",
+      "right": "r00005",
+      "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian noun and following phrase require separation."
+    }
+  ]
+}

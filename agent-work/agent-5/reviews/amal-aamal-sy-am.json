@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-sy-am",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "d265151bd911aff5d1756abf77b082f41b67414e",
+  "plan_sha256": "dec15e17297785d045052bde98f59dcbff71f730b51f3c3585095c2323a04713",
+  "layout_sha256": "521c7e0051dddd978c2c9a6fede2ca838a4d48b15e0ebf6133da7a74ecded11b",
+  "result_item_sha256": "1af03ee031df0031fc95514760939923fc83cfb129ff4cef27c96277fcba593c",
+  "result_record_sha256": "97a63a3d854048071d952755bc7b80ee7912da3e49d577691ae47350624c1eef",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-sy-am",
+    "item_sha256": "5c7fdf4d7515cb9f261b3e82f452820694ce2e4d1aa65e05b4bc4002a90b7995",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "ebe43e87c2be4cb816302f0002691614d0c7e6532ee7e028ed1eba876ed2459c",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The title remains moved to Persian and the final Arabic invocation is joined with the continuation."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The title and supplied Persian rendering remain correctly placed; the final prayer is now paired with its complete rendering."
+      },
+      {
+        "row": "r00002",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The continuation completes the prior Arabic prayer; the bracketed variant is retained."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The complete Persian rendering is paired with the joined Arabic request; source wording is unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "The final paired invocation is coherent and the bracketed variant and source asymmetry are retained. Available historical IDs were checked."
+  },
+  "spacing_review": [
+    {
+      "row": "md92fb4be3f2e22abd57eff93",
+      "language": "ar",
+      "target_start": 118,
+      "value": " ",
+      "left": "r00001-sbec4b2d569e949d9",
+      "right": "r00002",
+      "reason": "Complete the Arabic clause and preserve the supplied whole Persian rendering and both historical links.",
+      "decision": "accept",
+      "note": "The preposition and following Arabic verb are distinct words and require U+0020."
+    }
+  ]
+}

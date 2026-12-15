@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "fazilat-svrhzlzal",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "141b3f8f5ad0b245b7310472a7addc938eb3e43109b70f35221b578453f42591",
+  "layout_sha256": "52498bda3bbfacb8dcb57aa1464d0aa31f4f0884a3a6bdb625c4524d03a93567",
+  "result_item_sha256": "a63dbd7bbf5889957a882564cffa1ca26696476e60f7707b1a4d75b8870198c1",
+  "result_record_sha256": "2d7a2499b79fcd5d95b4cd8621477e88f17e900d165730b46e94b26cb9901de9",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "fazilat-svrhzlzal",
+    "item_sha256": "f8183f9292d3b7f47d34da3bffa836090650ccfdab4eb9254f4ed31357bc9bdf",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "a5abe521e51efbaa61ba6f1e76037f31ddab6a26443d633d383362e1fc9db6ad",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note; single-language; 2 in a row the source stores in this language only; lengths 475/183; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 1 sources are placed once, in order: 2 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

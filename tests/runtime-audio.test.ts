@@ -6,6 +6,7 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {loadCorpus,text} from '../src/corpus.js';
 import {normalizeSearch} from '../src/normalize.js';
+import {compileParallelDirections} from '../src/parallel-directions.js';
 import {IncrementalSearch,type SearchIndex,type SearchShard} from '../src/search.js';
 import {corpusBeforeRowSplits,currentPieces,historicalRow} from './helpers/row-split-history.js';
 import {codePoints,slicePoints} from '../src/text-ids.js';
@@ -117,7 +118,8 @@ test('row adjacency metadata follows immediate source rows only, without crossin
   const records=[...index.records,...shards.flatMap(shard=>shard.records)];
   const byKey=new Map(records.map(r=>[r.key,r]));
   for(const toc of index.records)assert.equal(toc.next,undefined);
-  let links=0;
+  const variants=compileParallelDirections(c,JSON.parse(fs.readFileSync(path.resolve('agent-work/agent-4/proposals/parallel-directions.json'),'utf8')) as unknown);
+  let links=0, variantBoundaries=0;
   for(const [id,item] of c.items)for(let i=0;i<item.rows.length;i+=1){
     const row=item.rows[i]!;if(row.kind==='audio-reciter')continue;
     for(const lang of ['ar','fa'] as const){
@@ -125,12 +127,16 @@ test('row adjacency metadata follows immediate source rows only, without crossin
       const current=byKey.get(`row:${id}:${row.id}:${lang}`)!;assert.ok(current);
       const following=item.rows[i+1];
       const nextText=following&&following.kind!=='audio-reciter'?text(c,following[lang]):'';
-      const expected=following&&nextText&&normalizeSearch(nextText)?`row:${id}:${following.id}:${lang}`:undefined;
+      const first=variants.get(id)?.get(row.id), second=following&&variants.get(id)?.get(following.id);
+      const alternative=first?.position===1&&second?.group===first.group;
+      if(alternative)variantBoundaries++;
+      const expected=following&&nextText&&normalizeSearch(nextText)&&!alternative?`row:${id}:${following.id}:${lang}`:undefined;
       assert.equal(current.next,expected,`${id}/${row.id}/${lang}`);
       if(current.next){links++;const next=byKey.get(current.next);assert.ok(next);assert.equal(next.item,id);assert.equal(next.language,lang);}
     }
   }
   assert.ok(links>0, 'exercise actual current adjacency links');
+  assert.equal(variantBoundaries,2, 'do not join alternative source directions in search');
 });
 
 test('local diagnostic probe reports the actual current combined ranking and continuation',()=>{

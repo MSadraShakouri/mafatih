@@ -1,0 +1,115 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-rsvl-sly-allh",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "b8be09ceb0e6e4343d3b5de1ef998e92bfdbab2a23c47520baf2fa1e68703920",
+  "layout_sha256": "c4fa1f3abc17a8fd19fe4bad1f085441fa562e59dd568a558ac77088c509bc47",
+  "result_item_sha256": "2462e5874bb737f98139539f829db567f9725c90790e754f1ee80ca8314b7455",
+  "result_record_sha256": "8f7099ab30a8eefcd052ae69fad826d539bb8b32f181dad8e6ce4d0f5d50c88f",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-rsvl-sly-allh",
+    "item_sha256": "f3cf8d558e3d9ed732e00e83ab6706c967fe7443ad93da7f881db6905e89001d",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "9efbf5fbbbcf9fc0c942fb7e0e09bec620a87a38e95fb4f3c7a49f7531ad7440",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 358; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (3 cuts), kind note+instruction; single-language; 4 in a row the source stores in this language only; lengths 86/270/109/31; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 12 pieces (12 cuts), kind recitation; 12 paired with the other language in the same output rows; lengths 26/41/69/52/57/53/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 12 pieces (12 cuts), kind recitation; 12 paired with the other language in the same output rows; lengths 27/25/69/48/60/45/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 17 pieces (17 cuts), kind recitation; 17 paired with the other language in the same output rows; lengths 81/20/29/18/22/21/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 17 pieces (17 cuts), kind recitation; 17 paired with the other language in the same output rows; lengths 79/10/13/12/10/11/…; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 265. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00006",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 0 pieces (0 cuts), kind ; single-language; lengths . Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The ar field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 8 sources are placed once, in order: 37 output rows, 30 of them carrying Arabic and Persian together. 2 proposed spaces from 1 row-pair join are decided one by one above; each sits exactly between the two pieces it joins, so no character of either piece moves. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  },
+  "spacing_review": [
+    {
+      "row": "mb84306f3696231cd0915f6d4",
+      "language": "ar",
+      "target_start": 24,
+      "value": " ",
+      "left": "r00003-s78c3441e400eeaee",
+      "right": "r00004-s2d6fcdaf315ab02c",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 24 between «أَنْتَ نُورُ» and «السَّمَاوَات», the point where r00003-s78c3441e400eeaee ends and r00004-s2d6fcdaf315ab02c begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    },
+    {
+      "row": "mb84306f3696231cd0915f6d4",
+      "language": "fa",
+      "target_start": 15,
+      "value": " ",
+      "left": "r00003-s78c3441e400eeaee",
+      "right": "r00004-s2d6fcdaf315ab02c",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 15 between «یا تویی! نور» and «آسمان‌ها و ز», the point where r00003-s78c3441e400eeaee ends and r00004-s2d6fcdaf315ab02c begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    }
+  ]
+}

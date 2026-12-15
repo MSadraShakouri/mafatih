@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "amal-aamal-msjd-sasah",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "1a8313a2e1d089ec3c64e4f624c5e6e56abe7987e56b661b08ba6745ec2cdef4",
+  "layout_sha256": "ce011d3ef91b861874aa1888f18534beb5def91fb4349e45551d489f7844e601",
+  "result_item_sha256": "e28d17549646628466ccf7ced0138e2956d245f4ba35730a958a1eb066ea21ef",
+  "result_record_sha256": "007576fe694f2b94d40d4f2a7c566d50cca46bbe27dcdc291f4f816177e9ae6f",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "amal-aamal-msjd-sasah",
+    "item_sha256": "14f678099e7484b1a9712cb4d8aca8da6361063eb345f8f94ddfb2991ea0765c",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "fc7caa32e7927a907ec5b40302841f1a3a4bad8a8af49521c86bd73b7efd4ecf",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 3 pieces (2 cuts), kind note; single-language; 3 in a row the source stores in this language only; lengths 192/70/155. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (3 cuts), kind note; single-language; 4 in a row the source stores in this language only; lengths 256/284/234/247. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 4 pieces (4 cuts), kind note; single-language; 4 in a row the source stores in this language only; lengths 210/183/110/310. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 3 sources are placed once, in order: 12 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

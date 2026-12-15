@@ -1,0 +1,93 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-hajt-3",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "c404794d4b2cf54b79614d41b7965c142573bba357c63636acf9c211820ed9de",
+  "layout_sha256": "7b60442973ea35fc6022b1822e06dafea0ae63fa4dc139a9079b8fe8cc49e166",
+  "result_item_sha256": "48edc3de0cc480b23489cf400f4bdb54ff1f2c65251317d79526dad9b703288b",
+  "result_record_sha256": "925579f42b397ea4de3c81fb1de506acfb78f690043c980731539099c7196eb8",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-hajt-3",
+    "item_sha256": "e12ec2deae572e1cf873902f1e61d89afde98ddf2d4ecc31aa56d2ec82581249",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "eb914a7e55f8b2ac0cfd9fcec58526b9811df96350be0fe19fe4edc152b91e7c",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 2 pieces (1 cut), kind note+instruction; single-language; 2 in a row the source stores in this language only; lengths 171/430. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (2 cuts), kind instruction; single-language; 1 in a row the source stores in this language only; lengths 11. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 9 pieces (9 cuts), kind recitation; 9 paired with the other language in the same output rows; lengths 30/60/68/31/32/66/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 9 pieces (9 cuts), kind recitation; 9 paired with the other language in the same output rows; lengths 31/42/84/34/27/54/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind instruction; single-language; 1 in a row the source stores in this language only; lengths 21. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      },
+      {
+        "index": 1,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      },
+      {
+        "index": 2,
+        "decision": "addressed",
+        "note": "Left as recorded: the piece keeps its own kind and position, and no wording or punctuation is invented to settle it."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 5 sources are placed once, in order: 15 output rows, 10 of them carrying Arabic and Persian together. 1 proposed space from 1 row-pair join is decided one by one above; each sits exactly between the two pieces it joins, so no character of either piece moves. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  },
+  "spacing_review": [
+    {
+      "row": "m9a9deb8cb7369448606dfb92",
+      "language": "ar",
+      "target_start": 18,
+      "value": " ",
+      "left": "r00002-sdcec279899cee7de",
+      "right": "r00003-s3a5c66537d9f28c5",
+      "reason": "Separate words at the original row boundary",
+      "decision": "accept",
+      "note": "Accepted: one U+0020 at code point 18 between «ّه الْمانِعُ» and «قُدْرَتَهُ خ», the point where r00002-sdcec279899cee7de ends and r00003-s3a5c66537d9f28c5 begins; removing it rejoins the two pieces with nothing else changed, and neither neighbour is a space."
+    }
+  ]
+}

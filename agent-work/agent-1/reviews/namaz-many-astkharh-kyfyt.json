@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-many-astkharh-kyfyt",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "3f94b3df313c615be25067f3dc13a13d690bf70dc59b0eb49ced80844df8fc59",
+  "layout_sha256": "7efd235af57012946800fdaf95310fc649ecc4fa2bda2a1c13a4663ea670e966",
+  "result_item_sha256": "1ecd122e47e6781c530a17fd2a58db13ad758a48c19fe343dfdcfd2ffb6fb3e4",
+  "result_record_sha256": "060238eb1c001f5f91631fe6d479cef914c2a8dbc23c8a49a7090ba58e15e42a",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-many-astkharh-kyfyt",
+    "item_sha256": "6854e1ea8baf346fd50147dcf5e985977f2cd99e8306ff4edc3312c7f52ba546",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "bff8c6addd48049a08b6a3e19a821cdbc6283e9e95290ee7d2a7570d4dcd335d",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 3 pieces (3 cuts), kind note+instruction; single-language; 3 in a row the source stores in this language only; lengths 108/63/97; 1 piece carry more than one sentence and stand as one passage in the manual-v1 style. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": [
+      {
+        "index": 0,
+        "decision": "addressed",
+        "note": "The fa field holds text in the other language here; it sits in that language's slot, with wording and word order untouched, so nothing is translated or reordered."
+      }
+    ]
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 1 sources are placed once, in order: 4 output rows, 0 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

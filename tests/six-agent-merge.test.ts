@@ -78,3 +78,40 @@ test('merge driver rejects changed pool values and colliding message IDs without
     assert.notEqual(conflict.status,0);assert.equal(fs.readFileSync(path.join(dir,'ours'),'utf8'),ours);
   } finally {fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+test('validated incoming subset preserves ours bytes, but additions and conflicts are never discarded', () => {
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'mafatih-pool-order-'));
+  try {
+    const original='stable frozen value',prefix=textId(original).slice(1,3),found:string[]=[];
+    for(let n=0;found.length<3;n++){const s=`synthetic pool ${n}`;if(textId(s).slice(1,3)===prefix)found.push(s);}
+    const [a,b,c]=found as [string,string,string],id=textId(original),ia=textId(a),ib=textId(b),ic=textId(c),shard=`data/texts/${prefix}.json`;
+    const base=JSON.stringify({[id]:original},null,2)+'\n';
+    const ours=JSON.stringify({[id]:original,[ib]:b,[ia]:a},null,2)+'\n';
+    put(dir,'base',base);put(dir,'ours',ours);put(dir,'theirs',JSON.stringify({[id]:original,[ia]:a},null,2)+'\n');
+    run(dir,process.execPath,driver,'texts','base','ours','theirs',shard);
+    assert.equal(fs.readFileSync(path.join(dir,'ours'),'utf8'),ours,'valid subset must preserve exact key ordering and bytes');
+    put(dir,'ours',ours);put(dir,'theirs',JSON.stringify({[id]:original,[ia]:a,[ic]:c})+'\n');
+    run(dir,process.execPath,driver,'texts','base','ours','theirs',shard);
+    const union=JSON.parse(fs.readFileSync(path.join(dir,'ours'),'utf8')) as Record<string,string>;
+    assert.equal(union[ic],c,'a genuine incoming addition must survive');assert.equal(union[ib],b);
+    put(dir,'ours',ours);put(dir,'theirs',JSON.stringify({[ia]:a})+'\n');
+    const missingBase=spawnSync(process.execPath,[driver,'texts','base','ours','theirs',shard],{cwd:dir,encoding:'utf8'});
+    assert.notEqual(missingBase.status,0,'subset shortcut must not permit deletion of base entries');
+    assert.equal(fs.readFileSync(path.join(dir,'ours'),'utf8'),ours);
+    put(dir,'theirs',JSON.stringify({[id]:original,[ia]:'wrong'})+'\n');
+    const badHash=spawnSync(process.execPath,[driver,'texts','base','ours','theirs',shard],{cwd:dir,encoding:'utf8'});
+    assert.notEqual(badHash.status,0,'subset shortcut must not hide bad hashes');assert.equal(fs.readFileSync(path.join(dir,'ours'),'utf8'),ours);
+    // Verify the real merge-tree result is the original branch tree, not just
+    // a map comparison, with divergent but semantically overlapping additions.
+    git(dir,'init','-q');git(dir,'config','user.name','Synthetic Test');git(dir,'config','user.email','test@example.test');
+    git(dir,'config','merge.mafatih-texts.driver',`${process.execPath} ${driver} texts %O %A %B %P`);
+    put(dir,'.gitattributes','data/texts/*.json merge=mafatih-texts\n');put(dir,shard,base);
+    git(dir,'add','.gitattributes',shard);git(dir,'commit','-qm','base');const parent=git(dir,'rev-parse','HEAD');
+    git(dir,'switch','-qc','incoming');put(dir,shard,JSON.stringify({[id]:original,[ia]:a},null,2)+'\n');git(dir,'add',shard);git(dir,'commit','-qm','incoming');const incoming=git(dir,'rev-parse','HEAD');
+    git(dir,'switch','-qc','current',parent);put(dir,shard,ours);git(dir,'add',shard);git(dir,'commit','-qm','current');
+    const currentTree=git(dir,'rev-parse','HEAD^{tree}'),mergeTree=git(dir,'merge-tree','--write-tree','HEAD',incoming).split('\n')[0];
+    assert.equal(mergeTree,currentTree,'preflight should preserve the branch tree byte-for-byte');
+    git(dir,'merge','-q','--no-ff','-m','attach incoming',incoming);
+    assert.equal(git(dir,'rev-parse','HEAD^{tree}'),currentTree);assert.equal(fs.readFileSync(path.join(dir,shard),'utf8'),ours);
+  } finally {fs.rmSync(dir,{recursive:true,force:true});}
+});

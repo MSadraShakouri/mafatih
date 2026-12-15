@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "item-slvat-br-jafr",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "2be62cb301bc88c1a0e771a4e163f3368eeac56ed9b392cd49b7e89149b94442",
+  "layout_sha256": "2ce54e407c7af65b20f1b9b5ea0fe3905be26d7a38f88d2695efb396342f7ac7",
+  "result_item_sha256": "a68889b03dce5003896399f79c48e27e982cdb6758376ccb8b9786fe5769a5c3",
+  "result_record_sha256": "5bed7658107cfed9aa2d2288808f2a5e2ff92d91221806b0514a42f1a2095da4",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "item-slvat-br-jafr",
+    "item_sha256": "9d01744f6b215939320d64dac2143b900f5ab796634a4381b360f797fe1ca23e",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "8cfea7f3b5bbed8b056c42b66dab5904449eb57f1d86682f8f4f089826e6dfc2",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 61/18/31/21/62/20/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 40/16/32/13/51/19/…. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 2 sources are placed once, in order: 10 output rows, 10 of them carrying Arabic and Persian together. No crossed pairings, no orphaned one-word heading rows and no detached section labels were left behind. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}

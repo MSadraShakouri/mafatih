@@ -1,0 +1,84 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-fzylt-hmd-ayh",
+  "author": "agent-4",
+  "reviewer": "agent-5",
+  "author_commit": "91cde18566e57345223bc9a9c82bc0d0cd57a213",
+  "plan_sha256": "cb03d090a8112740109825b7bb12cb9287fdcbbd267d54949fb72c7d758438bd",
+  "layout_sha256": "15d261c5e6329e1f860cb653a449ea4bf534969e2facf8495a49c780faa8cafb",
+  "result_item_sha256": "88d09254e36eda9e8d0cab6044e99acbe88058660f5a2adf603999749ffab797",
+  "result_record_sha256": "429bf9d31705d141653f6dbdc5fd1767252709ae8eb3f094de1ca1bc1194eef5",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-fzylt-hmd-ayh",
+    "item_sha256": "e91f4d718822861fff05be7be20b9b1224e0cb83831d7c1a774fbab7f23bf03b",
+    "author": "agent-4",
+    "reviewer": "agent-5",
+    "preview_sha256": "f1ac97fd8f4995cc794ae55a61b7f2ff91c2117f9ce2d057c82ad37363bc8072",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The ordinal is now a heading separate from its attributed report."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The opening completes the preceding direction and introduces the verse."
+      },
+      {
+        "row": "r00003",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The two Arabic verse units are paired with corresponding Persian renderings."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The existing Persian renderings are paired with the two Arabic verse units."
+      },
+      {
+        "row": "r00004",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian direction is correctly moved from the Arabic field and the two subsequent verse passages align with their existing renderings. Reviewed ar source."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "The Persian direction is correctly moved from the Arabic field and the two subsequent verse passages align with their existing renderings. Reviewed fa source."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "revise",
+    "note": "The ordinal heading is separated and the direction joined. Earlier r00003/ar and r00004/ar source versions need version-aware offsets; attributed claims remain claims."
+  },
+  "spacing_review": [
+    {
+      "row": "m76d7a6b173410d0d739a9355",
+      "language": "fa",
+      "target_start": 35,
+      "value": " ",
+      "left": "r00001-sd5653c4c45655497",
+      "right": "r00002",
+      "reason": "Complete the identified interrupted source passage and preserve historical anchors, original claims, variants and existing line-break decisions; every proposed space requires independent review.",
+      "decision": "accept",
+      "note": "The Persian title and following preposition require separation."
+    }
+  ]
+}

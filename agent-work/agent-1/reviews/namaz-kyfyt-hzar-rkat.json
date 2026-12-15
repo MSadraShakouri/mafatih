@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "protocol": "ar-fa-canonical-review-v1",
+  "item": "namaz-kyfyt-hzar-rkat",
+  "author": "agent-6",
+  "reviewer": "agent-1",
+  "author_commit": "f8dca07be7536bf19ea17c869bf098385002099a",
+  "plan_sha256": "cd451299dc3fb08e8e879a0263b658e4e3d49e164d0a0bb5c5fb12e61ca818b1",
+  "layout_sha256": "dc8940a77230539141f1a7f6f53531dc1a15dedb9640ffb64401229fe11eda52",
+  "result_item_sha256": "c7c2bb72db0c5399c889128f219b8cf0589f512add62d547290d84b79f61f0f1",
+  "result_record_sha256": "7090738c8be3a3a9a421de2eb7a581edbf77297e339ed53c3b16720c15b299f7",
+  "semantic_review": {
+    "format_version": 1,
+    "protocol": "ar-fa-split-preflight-v1",
+    "item": "namaz-kyfyt-hzar-rkat",
+    "item_sha256": "cfba7d26af6f1896bc2b23936d12cce6457cd2ff173f094f31490ce280ed5299",
+    "author": "agent-6",
+    "reviewer": "agent-1",
+    "preview_sha256": "4022e997f68273dac50cad635616ed77aa2e669e45ca491e57dc6cfbabcf09dd",
+    "sources": [
+      {
+        "row": "r00001",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 151; a section label opens the passage in the same row, as in the base corpus. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00002",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 5 pieces (4 cuts), kind note+instruction; single-language; 5 in a row the source stores in this language only; lengths 203/202/186/313/54. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00003",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind note; single-language; 1 in a row the source stores in this language only; lengths 158. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00004",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 1 piece (0 cuts), kind instruction; single-language; 1 in a row the source stores in this language only; lengths 71. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "ar",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 48/29/68/51/24/25/…. Wording, diacritics, protected markers and repetition are unchanged."
+      },
+      {
+        "row": "r00005",
+        "language": "fa",
+        "split": "accept",
+        "kind": "accept",
+        "note": "Accepted: 10 pieces (9 cuts), kind recitation; 10 paired with the other language in the same output rows; lengths 42/18/51/51/31/21/…. Wording, diacritics, protected markers and repetition are unchanged."
+      }
+    ],
+    "punctuation": [],
+    "issues": []
+  },
+  "layout": {
+    "decision": "accept",
+    "note": "All 6 sources are placed once, in order: 18 output rows, 10 of them carrying Arabic and Persian together. Section labels open their passage inside the same row at r00001/fa; that is the base corpus's dominant style, so it is accepted. Rows were checked against the source in sampled groups by genre, and every item against the corpus-wide statistics."
+  }
+}
