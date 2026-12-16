@@ -24,7 +24,7 @@ test('all recorded historical variants warn and never propose an unverified targ
       assert.ok(['unavailable','invalid-data'].includes(old.status),`${id}/${obs.row}`);
     }
   }
-  assert.equal(observations,199);
+  assert.equal(observations,208);
 });
 
 test('known changed historical offset fails closed while explicit current meaning still works',()=>{

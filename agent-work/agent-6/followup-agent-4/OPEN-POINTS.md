@@ -72,8 +72,9 @@ Evidence:
   recorded edits of the same kinds. 199 are guarded. 9 are not: 5 rows of
   `namaz-taqyb-sbh-nql` (`r00001`, `r00002`, `r00014`, `r00022`,
   `r00024`) and `amal-adab-srmh-kshydn/r00002`. For these 6 rows a link
-  without a version opens the current text directly; a link that names the old
-  commit gets a warning.
+  without a version opened the current text directly, with no warning; a link
+  that named the old commit got "unknown version". **Corrected and fixed on
+  2026-12-16, see section 8.**
 
 Decision: keep. Nothing is restored, rebound or migrated.
 
@@ -84,8 +85,10 @@ Decision: keep. Nothing is restored, rebound or migrated.
 - The guard file cannot carry a target. Its schema forbids it, and the file is
   pinned by `tool-info.json`. So the exact shift is recorded here, and the
   reader keeps the warning.
-- I add no guard for the 6 rows. The file is pinned, and opening the current
-  text is the right result for them.
+- ~~I add no guard for the 6 rows. The file is pinned, and opening the current
+  text is the right result for them.~~ **This was wrong.** Agent-5 showed with
+  the real resolver that 772 of 3,348 old offsets landed on a different
+  character. The 6 rows are guarded now (section 8).
 
 ## 2. Historical line breaks
 

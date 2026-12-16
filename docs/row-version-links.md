@@ -100,8 +100,8 @@ own guarded, branch-owned workflow and fresh independent review.
 
 ## Additional guard-only historical variant observations (Agent 4 branch)
 
-`agent-work/agent-4/proposals/historical-variant-guards.json` records 199
-observations for 164 item/row identities in 34 Agent 4 items from two reachable
+`agent-work/agent-4/proposals/historical-variant-guards.json` records 208
+observations for 170 item/row identities in 36 Agent 4 items from three reachable
 historical commits. `node --import tsx scripts/check-historical-variant-guards.ts`
 checks the old row and text refs, text hashes and code-point lengths, the
 recorded differing bridge meaning, and Git ancestry. This requires complete
