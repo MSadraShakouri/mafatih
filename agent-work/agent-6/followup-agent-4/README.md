@@ -233,6 +233,27 @@ snapshot chain carries an older tool version); the current pinned versions are
 kept. The 6 conflicts in the agent-4 merge were the files of the two changed
 items; the follow-up versions are kept.
 
+## The open points, one by one (2026-12-16)
+
+Agent-5 verified the provenance merges, fast-forwarded his branch and
+installed his two fresh records (his commits `f2ba10ea`, `0654b006`). I
+checked that: the two installed records are byte-identical to the ones he
+prepared, `verify-review` at `beb9a0f4` gives `needs-work` for both, and the
+strict `audit-round` gives 647 of 686 with 39 incomplete and 0 stale.
+
+I then took every open point in his 39 open records and wrote the evidence
+and my decision for each: `OPEN-POINTS.md`, with the numbers in
+`open-points-evidence.json` (script `scripts/adjudicate-open.mjs`). In short:
+
+- All 199 earlier versions of rows are recorded edits of spaces, line breaks
+  and list markers. All 53,160 kept characters are found in the current rows.
+- All 91 removed line breaks and 30 marker moves are recorded; no words were
+  joined.
+- All 66 old register IDs still reach all of their 10,327 characters.
+- The verse that `amal-avzh-aqrb` refers to is the last row of the item
+  before it.
+- No text defect was found and no data was changed.
+
 ## What this follow-up does not claim
 
 - It is not a review. The two changed items and their two new spaces need

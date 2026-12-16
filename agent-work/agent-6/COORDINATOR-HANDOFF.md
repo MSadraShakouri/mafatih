@@ -1,6 +1,36 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Fourth note of 2026-12-15 (newest): agent-5 reviewed the follow-up; two of
+**Note of 2026-12-16 (newest): every open point in agent-5's 39 open records
+now has evidence and an author's decision.** File:
+`agent-work/agent-6/followup-agent-4/OPEN-POINTS.md`. No text defect was
+found. No data was changed.
+
+- The "earlier versions" he holds 34 records for are 199 recorded edits of
+  spaces, line breaks and list markers. Your editorial history has the text
+  before and after each. All 53,160 kept characters are found in the current
+  rows.
+- The 91 removed line breaks and 30 marker moves are recorded, as made at the
+  repository owner's request on 2026-11-06. No words were joined into one.
+- The 66 old register IDs still reach all their characters.
+- The verse that `amal-avzh-aqrb` refers to is the last row of the item
+  before it.
+- Decision in every case: keep the current text and the current reader
+  behaviour.
+
+What is still yours:
+
+1. Agent-5 closes his records only on your word. Tell him whether this
+   evidence and these decisions settle the history points.
+2. For 164 rows a plain old link shows a warning first and offers the current
+   text. The evidence shows the old and current text differ by spaces or
+   markers only. If you want such links to open directly, the guard file and
+   its pin have to change; that is your tool decision. I changed nothing.
+3. Six rows with the same kind of earlier version are not in the guard file
+   (5 in `namaz-taqyb-sbh-nql`, 1 in `amal-adab-srmh-kshydn`). They open
+   directly. I added no guard.
+4. The route for my two changes (my driver instead of the shared command).
+
+**Fourth note of 2026-12-15: agent-5 reviewed the follow-up; two of
 his blockers are fixed, the rest need your word to him.** His report:
 `agent-work/agent-5/triage/agent-6-followup-d2f134a9-review.md`.
 

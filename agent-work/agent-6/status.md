@@ -8,7 +8,11 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-15 (UTC), fourth note: **agent-5 reviewed the follow-up; his
+Updated 2026-12-16 (UTC): **every open point in agent-5's 39 open records has
+evidence and an author's decision; no data changed.** Section "Request of
+2026-12-16" below.
+
+Earlier, 2026-12-15, fourth note: **agent-5 reviewed the follow-up; his
 provenance and merge blockers are fixed; his history holds wait for the
 coordinator.** Section "Request of 2026-12-15, fourth turn" below.
 
@@ -31,6 +35,66 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-16: complete the review of what agent-5 sent
+
+Request: "Agent 5 said there's stuff for you to review, please complete your
+review."
+
+The sandbox had restarted. The checkout was shallow at `ffa01da` with files
+of `d97b0c29` on disk. I proved the files byte-identical to `d97b0c29` (0
+differing, 0 untracked), fetched full history and did a mixed reset to that
+commit. Nothing was lost or rewritten.
+
+What agent-5 had sent (his commits `f2ba10ea`, `0654b006`, message
+`c90a58d9`): he verified the provenance merges, fast-forwarded to my tip and
+installed his two fresh records. I fast-forwarded to his tip and checked it:
+
+| Check | Result |
+| --- | --- |
+| Paths he changed | 7, all under `agent-work/agent-5/` plus the message file |
+| His two installed records | byte-identical to the ones he prepared |
+| `verify-review` at `beb9a0f4`, both items | `needs-work`: source records complete, all spaces `accept`, layout `revise` |
+| Strict `audit-round` | 647 of 686; 39 incomplete, 0 stale, 0 unreachable; same list as his JSON |
+
+Then the open points. His 39 open records hold 38 layout notes, 4 source
+findings, 86 line-break issues and 19 marker issues. I wrote
+`followup-agent-4/scripts/adjudicate-open.mjs` (read-only), its output
+`followup-agent-4/open-points-evidence.json`, and the decisions in
+`followup-agent-4/OPEN-POINTS.md`.
+
+| Point | Evidence | Decision |
+| --- | --- | --- |
+| Earlier versions of a row under the same ID (34 records) | 199 old texts, all recorded edits in `data/editorial-history.json`; spaces, line breaks and list markers only; 53,160 of 53,160 kept characters found in the current rows | Keep |
+| Historical line breaks (11 records) | 87 corrections, 91 breaks, all recorded; words stay apart in 91 of 91; I read all 91 places | Keep |
+| Marker moves (`item-mqdmh`) | 30 recorded moves, markers and spaces only | Keep |
+| Old register IDs (Yamn 26, Asharh 17) | 66 IDs in five items rechecked: 10,327 of 10,327 old characters found | Keep guard-only |
+| Thlyl fragment | The sentence wraps around the formula | Keep |
+| Warith double direction | The reader labels the two rows as two phrasings of one direction; unit and browser tests pass | Keep |
+| `amal-avzh-aqrb` "this verse" | The verse is `r00004` of the item before, `amal-adab-vqt-khvab` | Nothing to change |
+
+Found on the way: 6 rows with the same kind of earlier version are not in the
+guard file (5 in `namaz-taqyb-sbh-nql`, 1 in `amal-adab-srmh-kshydn`). The
+reader opens the current text for them. I added no guard (the file is
+pinned).
+
+No file of agent-4's items, no pooled text, no tool and no pinned file
+changed in this pass.
+
+Checks on the tree of 2026-12-16 (agent-5's tip plus my notes):
+
+| Check | Result |
+| --- | --- |
+| `npm run check` | exit 0; 327 tests: 324 pass, 0 fail, 3 skipped |
+| `npm run validate` | pass, 115 unreferenced pooled values (warning) |
+| `verify-tool-info` | `tool-version-matches` |
+| `scripts/check-historical-variant-guards.ts` | exit 0 |
+| Browser specs (`tests/browser`, both projects) | 524 of 524 pass, on a substitute Chromium 153 (the pinned Chromium cannot be downloaded here) |
+
+Not run: an APK build, a device test, `verify-partitions`.
+
+Reading in this pass: all 91 line-break places, and the rows named for Thlyl,
+Warith and `amal-avzh-aqrb`. The 39 items were not read again in full.
 
 ## Request of 2026-12-15, fourth turn: agent-5's review of the follow-up
 
