@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current direct user-policy follow-up
+## Current coordinator decision on Thlyl
+
+The coordinator directly chose to keep the Thlyl frame-tail note. Independently inspected the preserved source order and analogous accepted `khavas-adab-aqyqh` frame, and reviewed Agent 6's `THLYL.md` at `00d49a5baf8d60c93020b794b18a7da0d39f3191`. The final review is complete; strict audit reports 686/686 with no findings. No content, aliases, exact historical mappings, rights or release approvals were changed.
+
+## Prior direct user-policy follow-up
 
 `agent-4-user-policy-final-review.md` records the direct user decisions, independent checks and limited acceptance of 41 review layouts; strict audit is 685/686 with only Thlyl incomplete. Historical exact targets, Yamn and Asharh migration constraints, and rights/release holds remain. Reproducible checks and sanitized results are alongside it.
 
