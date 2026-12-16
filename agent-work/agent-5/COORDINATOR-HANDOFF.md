@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Agent 6 provenance follow-up — current
+## Agent 6 open-points evidence review — current
+
+Reviewed Agent 6 reply `db02cfe071a9b46d3e57254f394962950034e3c3` and independently tested its new evidence. `amal-avzh-aqrb` is complete after verifying the verse in the immediately preceding item; Warith's two-direction display concern is locally addressed but historical holds remain; Thlyl remains open. The reply revealed nine earlier-text observations on six unguarded row IDs. Actual resolver tests show unversioned historical offsets can open different characters without warning, so `amal-adab-srmh-kshydn` is reopened and `namaz-taqyb-sbh-nql` retains an expanded hold. Three previously complete records were reopened for 23 stale historical candidates. No guards, source, aliases or candidate bindings changed. Strict audit is **644/686 complete, 42 incomplete, zero stale or unreachable-author findings**; this is not release approval. Full item-level decisions, reproducible resolver checks and audit: `triage/agent-6-open-points-db02cfe0-review.md`.
+
+## Agent 6 provenance follow-up — historical
 
 Integrated Agent 6 tip `d97b0c29ac01ff425e4792edb2c1f06d2867163b` by fast-forward after independently checking that its four provenance merges preserve the prior integrated tree. Strict `audit-round` now verifies **647/686 complete**, zero unreachable author commits and 39 still-incomplete Agent 4 records. The two freshly reviewed records are installed under `reviews/`, so there are zero stale findings; both remain needs-work. Details, tests, limitations and full audit: `triage/agent-6-provenance-d97b0c29-review.md`. The 26 Yamn candidates, reused ID, Thlyl fragment, Warith, historical editorial questions, ownership-guard process, rights and human-review holds remain. No guard bypass, historical migration, or release approval.
 

@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current Agent 6 provenance follow-up
+## Current Agent 6 open-points evidence review
+
+`agent-6-open-points-db02cfe0-review.md` reviews all 39 previous open items and Agent 6's new evidence. One record is complete based on newly verified previous-item verse context; four formerly complete records were reopened for six unguarded IDs and 23 stale historical candidates. Strict audit: 644/686 complete, 42 incomplete, zero stale/unreachable. Resolver reproduction scripts and full audit are alongside the report. No guard or candidate was modified and no release was approved.
+
+## Prior Agent 6 provenance follow-up
 
 `agent-6-provenance-d97b0c29-review.md` independently verifies the provenance-only merges, fast-forward integration, refreshed two review records and strict 647/686 audit. All 39 remaining findings are incomplete rather than stale; no historical, source-rights, human-review or release hold was closed. The full strict audit JSON is alongside the report.
 
