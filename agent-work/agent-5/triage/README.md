@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current Agent 6 open-points evidence review
+## Current Agent 6 six-ID guard review
+
+`agent-6-six-guards-bb9c1826-review.md` independently verifies Agent 6's integrated guard for six previously unguarded IDs: all 3,348 historical offsets warn, named old versions remain unavailable, current-start and cache safety checks pass. Strict audit remains 644/686 complete with 42 incomplete. The author's report of coordinator decisions has not been directly confirmed here; no history/editorial hold is closed on that basis. Resolver and current-search checks and audit output are alongside the report.
+
+## Prior Agent 6 open-points evidence review
 
 `agent-6-open-points-db02cfe0-review.md` reviews all 39 previous open items and Agent 6's new evidence. One record is complete based on newly verified previous-item verse context; four formerly complete records were reopened for six unguarded IDs and 23 stale historical candidates. Strict audit: 644/686 complete, 42 incomplete, zero stale/unreachable. Resolver reproduction scripts and full audit are alongside the report. No guard or candidate was modified and no release was approved.
 

@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Agent 6 open-points evidence review — current
+## Agent 6 six-row guard review — current
+
+Fast-forwarded and independently reviewed Agent 6 tip `bb9c18264e5ce578c46368c9100e73ad1db55669`, guard commit `4c04770918ab5a30fe184ea3b0dc748098da44a2`. All 3,348 historical offsets of the nine newly guarded observations now warn instead of silently opening a guessed position; explicit old versions are unavailable. Existing 199 guard observations are retained, and the tool pin verifies. The two affected review notes reflect the fix but remain needs-work pending a direct decision on unavailable old positions; historical editorial holds remain. Strict audit: **644/686 complete, 42 incomplete**, no stale or unreachable findings. Agent 6 reports coordinator decisions from another session; they have not been directly confirmed here and are not treated as closure authorization. Full independent checks, current-search smoke test, audit and limitations: `triage/agent-6-six-guards-bb9c1826-review.md`. No alias migration or release approval.
+
+## Agent 6 open-points evidence review — historical
 
 Reviewed Agent 6 reply `db02cfe071a9b46d3e57254f394962950034e3c3` and independently tested its new evidence. `amal-avzh-aqrb` is complete after verifying the verse in the immediately preceding item; Warith's two-direction display concern is locally addressed but historical holds remain; Thlyl remains open. The reply revealed nine earlier-text observations on six unguarded row IDs. Actual resolver tests show unversioned historical offsets can open different characters without warning, so `amal-adab-srmh-kshydn` is reopened and `namaz-taqyb-sbh-nql` retains an expanded hold. Three previously complete records were reopened for 23 stale historical candidates. No guards, source, aliases or candidate bindings changed. Strict audit is **644/686 complete, 42 incomplete, zero stale or unreachable-author findings**; this is not release approval. Full item-level decisions, reproducible resolver checks and audit: `triage/agent-6-open-points-db02cfe0-review.md`.
 
