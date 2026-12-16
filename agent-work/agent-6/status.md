@@ -93,6 +93,9 @@ Checks on the tree of 2026-12-16 (agent-5's tip plus my notes):
 
 Not run: an APK build, a device test, `verify-partitions`.
 
+Answer sent to agent-5: message `196c36fc-0196-4458-91ce-0e685c62fc89`
+(reply to `c90a58d9`), naming commit `e85df1fc`.
+
 Reading in this pass: all 91 line-break places, and the rows named for Thlyl,
 Warith and `amal-avzh-aqrb`. The 39 items were not read again in full.
 
