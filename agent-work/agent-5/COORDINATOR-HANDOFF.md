@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Agent 6 six-row guard review — current
+## Direct user-policy decisions — current
+
+The user directly accepted warning/unavailable for historical positions this round and directed review-and-keep of justified pre-round LF/marker edits. After independent context, history and exhaustive real-resolver checks, 41 Agent 4 review layouts are complete under that bounded policy; original notes/evidence and correction history are preserved. Strict audit: **685/686 complete, one incomplete** (`amal-fzylt-thlyl-masvr`), no stale or unreachable-author findings. Exact positions remain unavailable; no aliases or candidate bindings changed. Preserve the 26 Yamn candidate hold (no blind refresh), Asharh reused-ID hold (no ordinary alias), and Thlyl fragment hold. No release, rights or scholarly approval. Complete decisions, checks and limitations: `triage/agent-4-user-policy-final-review.md`.
+
+## Agent 6 six-row guard review — historical
 
 Fast-forwarded and independently reviewed Agent 6 tip `bb9c18264e5ce578c46368c9100e73ad1db55669`, guard commit `4c04770918ab5a30fe184ea3b0dc748098da44a2`. All 3,348 historical offsets of the nine newly guarded observations now warn instead of silently opening a guessed position; explicit old versions are unavailable. Existing 199 guard observations are retained, and the tool pin verifies. The two affected review notes reflect the fix but remain needs-work pending a direct decision on unavailable old positions; historical editorial holds remain. Strict audit: **644/686 complete, 42 incomplete**, no stale or unreachable findings. Agent 6 reports coordinator decisions from another session; they have not been directly confirmed here and are not treated as closure authorization. Full independent checks, current-search smoke test, audit and limitations: `triage/agent-6-six-guards-bb9c1826-review.md`. No alias migration or release approval.
 

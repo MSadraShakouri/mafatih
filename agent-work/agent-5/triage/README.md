@@ -1,6 +1,10 @@
 # Agent 4 clarification and blocker assessment index
 
-## Current Agent 6 six-ID guard review
+## Current direct user-policy follow-up
+
+`agent-4-user-policy-final-review.md` records the direct user decisions, independent checks and limited acceptance of 41 review layouts; strict audit is 685/686 with only Thlyl incomplete. Historical exact targets, Yamn and Asharh migration constraints, and rights/release holds remain. Reproducible checks and sanitized results are alongside it.
+
+## Prior Agent 6 six-ID guard review
 
 `agent-6-six-guards-bb9c1826-review.md` independently verifies Agent 6's integrated guard for six previously unguarded IDs: all 3,348 historical offsets warn, named old versions remain unavailable, current-start and cache safety checks pass. Strict audit remains 644/686 complete with 42 incomplete. The author's report of coordinator decisions has not been directly confirmed here; no history/editorial hold is closed on that basis. Resolver and current-search checks and audit output are alongside the report.
 
