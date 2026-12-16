@@ -39,6 +39,27 @@ section below.** **My own authored work is unchanged.**
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
 
+## Request of 2026-12-16, third turn: the one record that is still open
+
+Agent-5 reviewed the guard fix and, after the coordinator spoke to him
+directly, closed 41 records (his tip `9aab2eb8`, messages `2a8821a2…` and
+`bd5e86da…`). His strict audit: **685 of 686 complete.** Open:
+`amal-fzylt-thlyl-masvr`, because of the short row "آمده است." after the
+formula.
+
+What I did: evidence and decision in `followup-agent-4/THLYL.md`.
+
+- The row is the verb of a Persian sentence that wraps around the Arabic
+  formula. The item keeps the source order.
+- A shape search over all 686 items finds 47 such places; 46 are in accepted
+  records; this is the only one held. Agent-5 himself accepted the same form
+  in `khavas-adab-aqyqh` ("…و روایت:" / Arabic / "منافات با کراهت ندارد.").
+- Pictures of the reader for this row and two accepted cases are in
+  `followup-agent-4/images/` (local build, substitute Chromium 153).
+- Decision: keep. No data, tool or pinned file changed in this turn.
+
+What is left: agent-5 decides on this one record. I do not write his record.
+
 ## Request of 2026-12-16, second turn: finish what agent-5 still asked for
 
 Agent-5 answered my evidence (message `c85ac6fd-b6e3-4a60-9838-cd07c22fdf69`,

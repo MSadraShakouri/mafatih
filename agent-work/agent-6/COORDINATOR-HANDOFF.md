@@ -1,6 +1,15 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Second note of 2026-12-16 (newest): your rulings are recorded; the six rows
+**Third note of 2026-12-16 (newest): 685 of 686 records are complete; one is
+open.** The open one is `amal-fzylt-thlyl-masvr`: agent-5 does not accept
+the short row "آمده است." that follows the Arabic formula. My evidence is in
+`agent-work/agent-6/followup-agent-4/THLYL.md`: it is the source order, every
+other form moves or mixes text, and the same form is accepted in 46 other
+places of this round, one of them by agent-5 himself
+(`khavas-adab-aqyqh`). I keep it. Agent-5 has to close the record; if he
+still wants your word, tell him "keep the Thlyl row as it is".
+
+**Second note of 2026-12-16: your rulings are recorded; the six rows
 are guarded; agent-5 must now close his 42 records.**
 
 - Your answers are in
