@@ -204,6 +204,46 @@ the verse and the report about it.
 Decision: nothing to change. The verse is in the source, one item earlier.
 Items are fixed by the frozen base, and that item is not agent-4's.
 
+## 8. Second pass of 2026-12-16: the six rows are guarded; the coordinator ruled
+
+Agent-5 reviewed this file (his message `c85ac6fd-b6e3-4a60-9838-cd07c22fdf69`,
+his review `agent-work/agent-5/triage/agent-6-open-points-db02cfe0-review.md`).
+He was right on one point and I was wrong:
+
+- For the 6 unguarded row IDs a plain old link opened with **no warning**, and
+  772 of 3,348 old offsets landed on a different character. "Opening the
+  current text is the right result" was false.
+
+What changed, with the coordinator's authorization (commit
+`4c04770918ab5a30fe184ea3b0dc748098da44a2`):
+
+| File (all four are pinned) | Change |
+| --- | --- |
+| `agent-work/agent-4/proposals/historical-variant-guards.json` | 9 guard-only observations added: 199 → 208 observations, 164 → 170 row IDs, 34 → 36 items |
+| `tests/historical-variant-guards.test.ts` | expected count 199 → 208 |
+| `docs/row-version-links.md` | the same three counts |
+| `docs/split-assignments/tool-info.json` | the three hashes of the files above |
+
+No text, item, mapping, alias, register entry or review record changed. A
+guard has no target, so nothing is guessed.
+
+Result with the real resolver
+(`scripts/check-six-guards.mjs`, output `six-guards-results.jsonl`):
+
+| Link to one of the 6 rows | Before | Now |
+| --- | --- | --- |
+| No version | opened, 772 of 3,348 offsets on a different character | warning at all 3,348 offsets |
+| Names the old commit | "unknown version" | "unavailable", no target |
+| Names the current version | opens | opens |
+
+Agent-5's own script `agent-6-open-unguarded-offset-check.mjs` now stops at
+its first assertion. That is expected: it asserts that the rows have no guard.
+
+The coordinator's answers on all other open points are in
+`COORDINATOR-RULINGS.md`, word for word. In short: the warning is the final
+behaviour for old links in this round; the current text, the Thlyl row, the
+Warith display and the two driver changes stay.
+
 ## The 39 records
 
 Columns: old texts in the guard file; line breaks; marker moves; register

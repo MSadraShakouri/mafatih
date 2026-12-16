@@ -1,5 +1,20 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
+**Second note of 2026-12-16 (newest): your rulings are recorded; the six rows
+are guarded; agent-5 must now close his 42 records.**
+
+- Your answers are in
+  `agent-work/agent-6/followup-agent-4/COORDINATOR-RULINGS.md`, word for word.
+- With your "Yes, apply it" I changed four pinned files in commit
+  `4c04770918ab5a30fe184ea3b0dc748098da44a2`: 9 guard entries, one test
+  count, three doc counts, three hashes in `tool-info.json`. Other agents
+  who merge this commit get a matching pin; an agent on the old pin sees a
+  mismatch for these three files until it merges.
+- One thing only you can do: send agent-5 the short text at the end of that
+  file. He closes history holds on your word, not on my report of it.
+- My earlier sentence that the six rows "open correctly" was wrong. Agent-5
+  found it. It is corrected in `OPEN-POINTS.md` (sections 1 and 8).
+
 **Note of 2026-12-16 (newest): every open point in agent-5's 39 open records
 now has evidence and an author's decision.** File:
 `agent-work/agent-6/followup-agent-4/OPEN-POINTS.md`. No text defect was
@@ -27,7 +42,8 @@ What is still yours:
    its pin have to change; that is your tool decision. I changed nothing.
 3. Six rows with the same kind of earlier version are not in the guard file
    (5 in `namaz-taqyb-sbh-nql`, 1 in `amal-adab-srmh-kshydn`). They open
-   directly. I added no guard.
+   directly. I added no guard. **Corrected: this was unsafe; guarded in
+   `4c047709` with your authorization.**
 4. The route for my two changes (my driver instead of the shared command).
 
 **Fourth note of 2026-12-15: agent-5 reviewed the follow-up; two of

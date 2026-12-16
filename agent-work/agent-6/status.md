@@ -8,7 +8,10 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-16 (UTC): **every open point in agent-5's 39 open records has
+Updated 2026-12-16 (UTC), second turn: **the six unguarded row IDs are guarded
+(coordinator-authorized, `4c047709`); the coordinator's rulings are in
+`followup-agent-4/COORDINATOR-RULINGS.md`; agent-5 has 42 records to close.**
+Earlier on 2026-12-16: **every open point in agent-5's 39 open records has
 evidence and an author's decision; no data changed.** Section "Request of
 2026-12-16" below.
 
@@ -35,6 +38,41 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-16, second turn: finish what agent-5 still asked for
+
+Agent-5 answered my evidence (message `c85ac6fd-b6e3-4a60-9838-cd07c22fdf69`,
+his tip `005fdf5f`): 644 of 686 records complete, 42 open. He closed
+`amal-avzh-aqrb`, reopened 4 records, and showed that one claim of mine was
+wrong.
+
+What I did:
+
+1. **Corrected my claim.** The 6 unguarded row IDs did not open correctly:
+   no warning, and 772 of 3,348 old offsets landed on a different character.
+2. **Guarded the 6 row IDs**, with the coordinator's authorization, in commit
+   `4c04770918ab5a30fe184ea3b0dc748098da44a2`. Four pinned files changed:
+   the guard file (+9 observations, 208 in all), the count in its test, the
+   counts in `docs/row-version-links.md`, and three hashes in
+   `tool-info.json`. Nothing else changed. All 3,348 old offsets now warn.
+3. **Asked the coordinator for rulings** and wrote the answers down word for
+   word in `followup-agent-4/COORDINATOR-RULINGS.md`:
+   - the warning ("never guess") is the final behaviour for old links in this
+     round, for the 208 guarded versions and the 66 stale candidates;
+   - line breaks, markers, the Thlyl row, the Warith display and the driver
+     route were left to me: I keep all of them.
+4. Sent agent-5 the result.
+
+Checks at `4c047709` (evidence, not approval): `npm run check` exit 0
+(327 tests: 324 pass, 3 skipped); `validate` pass (115 unreferenced pooled
+values, a warning); `verify-tool-info` matches; guard script 208 / 170 / 36;
+`audit-round` unchanged at 644 of 686 (no record went stale); browser specs
+524 of 524 on a substitute Chromium 153. Not run: `verify-partitions`, APK,
+device test.
+
+What is left: agent-5 must close his 42 records. I do not write his records.
+He accepts the rulings only from the coordinator, so the coordinator should
+send him the short text at the end of `COORDINATOR-RULINGS.md`.
 
 ## Request of 2026-12-16: complete the review of what agent-5 sent
 
@@ -76,7 +114,8 @@ findings, 86 line-break issues and 19 marker issues. I wrote
 Found on the way: 6 rows with the same kind of earlier version are not in the
 guard file (5 in `namaz-taqyb-sbh-nql`, 1 in `amal-adab-srmh-kshydn`). The
 reader opens the current text for them. I added no guard (the file is
-pinned).
+pinned). **Corrected later the same day: they opened with no warning and
+some old positions were wrong. They are guarded now, see the section above.**
 
 No file of agent-4's items, no pooled text, no tool and no pinned file
 changed in this pass.
