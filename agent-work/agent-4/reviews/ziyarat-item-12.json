@@ -4,11 +4,11 @@
   "item": "ziyarat-item-12",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "6ded46b3e894d1dd2ed901157b821ea2d5a4139e",
+  "author_commit": "c992081dd30f54b1eb4873a167ec5e6de4827935",
   "plan_sha256": "71fe9bcb018e8c1c6813d963f0e72dd24fe2d9778e06813f034261b8968bd08c",
-  "layout_sha256": "85b4c1e56b028ba55029100ffd18dc552f680b50183744bd4c0f2db587dd628f",
-  "result_item_sha256": "9ba14dd367c95a73ab0495e493259038a33a2e77f1cfdca6624bec312aa4979e",
-  "result_record_sha256": "98cf675e4033554fbc7398cdedab3bb3bd249b80e96c2a402c6f9c791f04f2e9",
+  "layout_sha256": "54c26926f8d8e92fad5177d5a8331b00c876aa86a46cf759b434afe90ef25c98",
+  "result_item_sha256": "6cec9c2eeaf6dd157521a6f95c8ad495825e71bc4f8c3efe0f30145d92bff4e8",
+  "result_record_sha256": "614885b592eb5b4ea997ad2cbf288d748a81e72907c53a2076ec851079f4355b",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,56 +23,80 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00001/fa: Read in full; role and pairing fit the content."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00001/fa: Read in full; role and pairing fit the content. Unchanged since the earlier snapshot."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00002/fa: Read in full; role and pairing fit the content."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00002/fa: Read in full; role and pairing fit the content. Unchanged since the earlier snapshot."
       },
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00003/ar: The row ends with a hanging اَلسَّلامُ; the greeting goes on with عَلَيْكَ at the start of r00004. Join the two recitation rows with a guarded merge (a space is needed and then needs its own spacing decision)."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00003/ar: Now in row m6eaad4532c96304df5b4cf94 at [0,249), text unchanged. Its last word opens the greeting that base r00004 continues; the two are in one row now. The earlier finding is answered."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00003/fa: Complete; it ends before the cut greeting and goes with its Arabic in a join."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00003/fa: Now in row m6eaad4532c96304df5b4cf94 at [0,156), text unchanged; paired with its Arabic."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00004/ar: Begins with عَلَيْكَ, the second half of the greeting that r00003 opens. See r00003/ar."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00004/ar: Now in row m6eaad4532c96304df5b4cf94 at [250,1084), text unchanged. The earlier finding is answered."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00004/fa: Starts 'ای آن‌که…' without 'سلام بر تو', and has one clause for the two Arabic clauses مِمَّنْ قَتَلَكَ and مِمَّنْ قاتَلَكَ. Both are differences of the source translation; keep the wording."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00004/fa: Now in row m6eaad4532c96304df5b4cf94 at [157,864), text unchanged. It starts 'ای آن‌که…' without 'سلام بر تو' and has one clause for the two Arabic clauses مِمَّنْ قَتَلَكَ and مِمَّنْ قاتَلَكَ. Both are differences of the source translation; the wording is kept, as it must be."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 6ded46b3e894d1dd2ed901157b821ea2d5a4139e, r00005/fa: Read in full; role and pairing fit the content."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00005/fa: Read in full; role and pairing fit the content. Unchanged since the earlier snapshot."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 6ded46b3e894d1dd2ed901157b821ea2d5a4139e: one greeting is cut between two reader rows: r00003 ends with a hanging اَلسَّلامُ and r00004 begins عَلَيْكَ يَا مَنْ رِضَاهُ. Heading, instruction, both Persian texts and the closing note are in order. Remedy: a guarded join of r00003 and r00004 (both recitation, with the needed space), or an equal author-side change; the frozen base boundary itself is not moved. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot c992081dd30f54b1eb4873a167ec5e6de4827935: the earlier finding is answered. Base rows r00003 and r00004 are now one recitation row, m6eaad4532c96304df5b4cf94, so the greeting that was cut ('اَلسَّلامُ' at the end of r00003, 'عَلَيْكَ' at the start of r00004) is whole. Heading, instruction, the joined Arabic with its Persian and the closing note are in order; all 4 rows were read in full, the long row from start to end in both languages but not word against word. Both base IDs map to the new row; the earlier alias is kept. The long row is not a finding. The two added spaces have their own decisions below. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "m6eaad4532c96304df5b4cf94",
+      "language": "ar",
+      "target_start": 249,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Separate words at the source-row boundary",
+      "decision": "accept",
+      "note": "Spacing review at c992081dd30f54b1eb4873a167ec5e6de4827935: Decided on its own, apart from the layout and apart from the Persian space. Base r00003/ar ends with 'اَلسَّلامُ' and base r00004/ar begins with 'عَلَيْكَ'; neither side has whitespace, so an exact join would fuse the two words. The same greeting stands five more times in this row, each time with one space between the two words. The record adds exactly one U+0020 at destination offset 249 and nothing else; [0,249) and [250,1084) equal the two base texts character for character. An editorial space proposed by the author, not a source character. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    },
+    {
+      "row": "m6eaad4532c96304df5b4cf94",
+      "language": "fa",
+      "target_start": 156,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Separate words at the source-row boundary",
+      "decision": "accept",
+      "note": "Spacing review at c992081dd30f54b1eb4873a167ec5e6de4827935: Decided on its own, apart from the layout and apart from the Arabic space. Base r00003/fa ends with 'باد' and base r00004/fa begins with 'ای'; neither side has whitespace, so an exact join would fuse the two words. One space is the smallest separator; no punctuation and no word is added, and the missing 'سلام بر تو' of the source translation is not supplied. The record adds exactly one U+0020 at destination offset 156 and nothing else; [0,156) and [157,864) equal the two base texts character for character. An editorial space proposed by the author, not a source character. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }

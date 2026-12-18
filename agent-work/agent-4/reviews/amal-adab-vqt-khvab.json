@@ -4,11 +4,11 @@
   "item": "amal-adab-vqt-khvab",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "c992081dd30f54b1eb4873a167ec5e6de4827935",
   "plan_sha256": "e4edc32938fa24158f0abfd4e2e33ec730138b652886a532e15f510c804cab82",
-  "layout_sha256": "7fe81ffaef2b784aa337d20d005521d39c0bbbe1085f62802691062abce4a86f",
-  "result_item_sha256": "61735281f5bcbc56d352de52ffa41a26fd3556abdca193829df78574b4459b60",
-  "result_record_sha256": "dbe7fef94789c29dbc9c5b91fdc6c66cb8982db84c8c964e68c88c605b5c51b2",
+  "layout_sha256": "58a38d336ba8076f3ee83a17a046eee6894c6eccfe26f61e9a63a25d870e1a89",
+  "result_item_sha256": "a776477400316b1ed742bef9d4ecdb54e54c07cc7fb1d5a1489856f63764cfb1",
+  "result_record_sha256": "4d57587cfc92ef41ccd88892cfca51d60338625fdd0c136ea05b5fdba36b6b62",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -21,44 +21,44 @@
       {
         "row": "r00001",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has cuts [345], 2 pieces (note 2), parts [0, 1]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00001/fa: The cut at 345 is at a sentence end and stays. The second piece [345,407) (row r00001-sd0076416ed435839) is the first half of a sentence: it names what to recite, and the verb comes in the first piece of r00002/ar. It is a direction to the reader, so `note` does not fit; class it instruction and join it to r00002-sb9f57278a5910780 (guarded merge; the pieces touch without whitespace, so a Persian space will be proposed and decided separately). The first piece [0,345) is advice and `note` fits."
       },
       {
         "row": "r00002",
         "language": "ar",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/ar has cuts [33], 2 pieces (instruction 1, recitation 1), parts [0, 1]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00002: Arabic recitation output(s) r00002-s93ed69e2ceaad8b5 and supplied Persian rendering output(s) r00002-s33d1515313a177c7 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00002/ar: Two things. Answered: the Arabic praise [33,251) is now paired with its Persian in row md0c332b4c0fce32cf6f9ccfc; the join is exact, and the leading space after the colon is a source character and is kept. Open: the first piece [0,33) (row r00002-sb9f57278a5910780, Persian, instruction) is the second half of the sentence that the last piece of r00001/fa begins; see r00001/fa. The cut at 33 itself is right."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00002: Arabic recitation output(s) r00002-s93ed69e2ceaad8b5 and supplied Persian rendering output(s) r00002-s33d1515313a177c7 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00002/fa: Now in row md0c332b4c0fce32cf6f9ccfc beside its Arabic; whole text, unchanged. Agent-4's finding is answered."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/fa has cuts [171, 325, 371], 4 pieces (instruction 1, note 3), parts [0, 1, 2, 3]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00003/fa: Cuts [171, 325, 371]. The cut at 325 is at a sentence end and stays. The cut at 371 divides one conditional sentence ('اگر خواستی … بیدار شوی.' | 'ولی … بخوان:'); remove it or join the two pieces, the result is an instruction. The cut at 171 is one clause late: [114,171) is the topic of the remark that follows in [171,325); cut at 114 instead. Then [0,114) is a plain direction ('می‌گویی … می‌خوابی') and should be instruction, not note; [114,325) is a remark and `note` fits. Keep every prior row ID reachable (aliases) when the pieces change."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00004/ar: The last verse of sura al-Kahf, whole, paired with its Persian; recitation fits."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 1 paired outputs, 9 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at c992081dd30f54b1eb4873a167ec5e6de4827935, r00004/fa: Persian of the verse, whole, paired; recitation fits."
       }
     ],
     "punctuation": [],
@@ -66,6 +66,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Follow-up independent content review of exact author snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: The Arabic praise formula and supplied Persian rendering are the same continuous passage; retain the preceding repetition direction and any source asymmetry. r00002: Arabic recitation output(s) r00002-s93ed69e2ceaad8b5 and supplied Persian rendering output(s) r00002-s33d1515313a177c7 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations. Earlier structural acceptance did not decide semantic alignment; this finding supersedes that layout acceptance. No source or rights certification."
+    "note": "Content review of exact snapshot c992081dd30f54b1eb4873a167ec5e6de4827935: agent-4's finding is answered, but the full reading of this snapshot found three more places of the same kind, so the item stays open. Answered: the Arabic praise and its Persian (base r00002) are now one recitation row, md0c332b4c0fce32cf6f9ccfc, joined exactly with no added character; the two earlier IDs are aliases. Still open: (1) one sentence runs over two rows with different roles: r00001-sd0076416ed435839 (note; names the suras to recite) and r00002-sb9f57278a5910780 (instruction; holds the verb and 'then say three times'). The first row is a direction too. Remedy: class the first row instruction and join the two with a guarded merge; a Persian space will be needed and then needs its own spacing decision. (2) The cut at 371 in r00003/fa divides one conditional sentence: r00003-s2fd8d78ba1da248f (note) is the 'if' half, r00003-se2af0fcb7e3f5164 (instruction) is the main clause. The full stop between them is source punctuation; it stays, but the two halves belong in one instruction row. (3) The cut at 171 in r00003/fa is one clause late: the words from offset 114 ('اما خوابیدن به صورت محتضر […].') open the remark of r00003-s1b27bb8c75bc48e1, whose 'آن را' points back to them; and [0,114) is a direction to the reader but is classed note. Remedy: cut at 114 instead of 171, [0,114) as instruction. Points 1 to 3 are new in this pass; agent-4 had not read these rows for content. All 9 rows were read in full. Source wording stays (for example 'بخوانی' in the first row). Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

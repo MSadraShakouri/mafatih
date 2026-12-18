@@ -1,0 +1,83 @@
+{
+  "note": "Findings of agent-6, acting for agent-4, on agent-3's partial successor. Exact author snapshot c992081dd30f54b1eb4873a167ec5e6de4827935; frozen base ffa01da92fbba25731356e8158c295b3824763f0. Each of the four items was read in full at that snapshot. scripts/write-successor-reviews.mjs writes these decisions into the four records under agent-work/agent-4/reviews/. An independent agent review; not human, scholarly, translation, medical or rights approval.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "c992081dd30f54b1eb4873a167ec5e6de4827935",
+  "items": {
+    "tasbihat-zahra": {
+      "decision": "accept",
+      "layout": "the earlier finding is answered. Base rows r00001 and r00002 are now one instruction row, m40f9e6805070cda061d27f85, which holds the whole opening sentence. The 22 tasbih lines are each paired with their Persian and the closing note is source content; all 24 rows were read in full. Both base IDs map to the new row and both base texts are kept in the mapping. The one added space has its own decision below. That the title of the item and its id differ is a matter for the identity hold, not for this review.",
+      "default": "Read in full; the tasbih line and its Persian are paired; role fits. Unchanged since the earlier snapshot.",
+      "sources": {
+        "r00001/fa": { "note": "First half of the opening sentence; now in row m40f9e6805070cda061d27f85 at [0,17), text unchanged. The earlier finding is answered." },
+        "r00002/fa": { "note": "Second half of the opening sentence; now in row m40f9e6805070cda061d27f85 at [18,49), text unchanged. The earlier finding is answered." },
+        "r00025/fa": { "note": "Closing remark on the fasting intention and the night prayer; source content, role note fits. Unchanged." }
+      },
+      "spacing": {
+        "m40f9e6805070cda061d27f85/fa/17": {
+          "decision": "accept",
+          "note": "Decided on its own, apart from the layout. Base r00001 ends with the letter of 'تسبیحات' and base r00002 begins with 'را'; neither side has whitespace, so an exact join would fuse two words. 'را' is written as a separate word everywhere else in this item (for example in r00003/fa and r00025/fa). The record adds exactly one U+0020 at destination offset 17 and nothing else; [0,17) and [18,49) equal the two base texts character for character, and both base texts stay recorded. This is an editorial space proposed by the author, not a source character."
+        }
+      }
+    },
+    "ziyarat-item-12": {
+      "decision": "accept",
+      "layout": "the earlier finding is answered. Base rows r00003 and r00004 are now one recitation row, m6eaad4532c96304df5b4cf94, so the greeting that was cut ('اَلسَّلامُ' at the end of r00003, 'عَلَيْكَ' at the start of r00004) is whole. Heading, instruction, the joined Arabic with its Persian and the closing note are in order; all 4 rows were read in full, the long row from start to end in both languages but not word against word. Both base IDs map to the new row; the earlier alias is kept. The long row is not a finding. The two added spaces have their own decisions below.",
+      "default": "Read in full; role and pairing fit the content. Unchanged since the earlier snapshot.",
+      "sources": {
+        "r00003/ar": { "note": "Now in row m6eaad4532c96304df5b4cf94 at [0,249), text unchanged. Its last word opens the greeting that base r00004 continues; the two are in one row now. The earlier finding is answered." },
+        "r00004/ar": { "note": "Now in row m6eaad4532c96304df5b4cf94 at [250,1084), text unchanged. The earlier finding is answered." },
+        "r00003/fa": { "note": "Now in row m6eaad4532c96304df5b4cf94 at [0,156), text unchanged; paired with its Arabic." },
+        "r00004/fa": { "note": "Now in row m6eaad4532c96304df5b4cf94 at [157,864), text unchanged. It starts 'ای آن‌که…' without 'سلام بر تو' and has one clause for the two Arabic clauses مِمَّنْ قَتَلَكَ and مِمَّنْ قاتَلَكَ. Both are differences of the source translation; the wording is kept, as it must be." }
+      },
+      "spacing": {
+        "m6eaad4532c96304df5b4cf94/ar/249": {
+          "decision": "accept",
+          "note": "Decided on its own, apart from the layout and apart from the Persian space. Base r00003/ar ends with 'اَلسَّلامُ' and base r00004/ar begins with 'عَلَيْكَ'; neither side has whitespace, so an exact join would fuse the two words. The same greeting stands five more times in this row, each time with one space between the two words. The record adds exactly one U+0020 at destination offset 249 and nothing else; [0,249) and [250,1084) equal the two base texts character for character. An editorial space proposed by the author, not a source character."
+        },
+        "m6eaad4532c96304df5b4cf94/fa/156": {
+          "decision": "accept",
+          "note": "Decided on its own, apart from the layout and apart from the Arabic space. Base r00003/fa ends with 'باد' and base r00004/fa begins with 'ای'; neither side has whitespace, so an exact join would fuse the two words. One space is the smallest separator; no punctuation and no word is added, and the missing 'سلام بر تو' of the source translation is not supplied. The record adds exactly one U+0020 at destination offset 156 and nothing else; [0,156) and [157,864) equal the two base texts character for character. An editorial space proposed by the author, not a source character."
+        }
+      }
+    },
+    "amal-adab-vqt-khvab": {
+      "decision": "revise",
+      "layout": "agent-4's finding is answered, but the full reading of this snapshot found three more places of the same kind, so the item stays open. Answered: the Arabic praise and its Persian (base r00002) are now one recitation row, md0c332b4c0fce32cf6f9ccfc, joined exactly with no added character; the two earlier IDs are aliases. Still open: (1) one sentence runs over two rows with different roles: r00001-sd0076416ed435839 (note; names the suras to recite) and r00002-sb9f57278a5910780 (instruction; holds the verb and 'then say three times'). The first row is a direction too. Remedy: class the first row instruction and join the two with a guarded merge; a Persian space will be needed and then needs its own spacing decision. (2) The cut at 371 in r00003/fa divides one conditional sentence: r00003-s2fd8d78ba1da248f (note) is the 'if' half, r00003-se2af0fcb7e3f5164 (instruction) is the main clause. The full stop between them is source punctuation; it stays, but the two halves belong in one instruction row. (3) The cut at 171 in r00003/fa is one clause late: the words from offset 114 ('اما خوابیدن به صورت محتضر […].') open the remark of r00003-s1b27bb8c75bc48e1, whose 'آن را' points back to them; and [0,114) is a direction to the reader but is classed note. Remedy: cut at 114 instead of 171, [0,114) as instruction. Points 1 to 3 are new in this pass; agent-4 had not read these rows for content. All 9 rows were read in full. Source wording stays (for example 'بخوانی' in the first row).",
+      "default": "Read in full; role and pairing fit the content. Unchanged since the earlier snapshot.",
+      "sources": {
+        "r00001/fa": { "split": "revise", "kind": "revise", "note": "The cut at 345 is at a sentence end and stays. The second piece [345,407) (row r00001-sd0076416ed435839) is the first half of a sentence: it names what to recite, and the verb comes in the first piece of r00002/ar. It is a direction to the reader, so `note` does not fit; class it instruction and join it to r00002-sb9f57278a5910780 (guarded merge; the pieces touch without whitespace, so a Persian space will be proposed and decided separately). The first piece [0,345) is advice and `note` fits." },
+        "r00002/ar": { "split": "revise", "note": "Two things. Answered: the Arabic praise [33,251) is now paired with its Persian in row md0c332b4c0fce32cf6f9ccfc; the join is exact, and the leading space after the colon is a source character and is kept. Open: the first piece [0,33) (row r00002-sb9f57278a5910780, Persian, instruction) is the second half of the sentence that the last piece of r00001/fa begins; see r00001/fa. The cut at 33 itself is right." },
+        "r00002/fa": { "note": "Now in row md0c332b4c0fce32cf6f9ccfc beside its Arabic; whole text, unchanged. Agent-4's finding is answered." },
+        "r00003/fa": { "split": "revise", "kind": "revise", "note": "Cuts [171, 325, 371]. The cut at 325 is at a sentence end and stays. The cut at 371 divides one conditional sentence ('اگر خواستی … بیدار شوی.' | 'ولی … بخوان:'); remove it or join the two pieces, the result is an instruction. The cut at 171 is one clause late: [114,171) is the topic of the remark that follows in [171,325); cut at 114 instead. Then [0,114) is a plain direction ('می‌گویی … می‌خوابی') and should be instruction, not note; [114,325) is a remark and `note` fits. Keep every prior row ID reachable (aliases) when the pieces change." },
+        "r00004/ar": { "note": "The last verse of sura al-Kahf, whole, paired with its Persian; recitation fits." },
+        "r00004/fa": { "note": "Persian of the verse, whole, paired; recitation fits." }
+      }
+    },
+    "ziyarat-aymh-bqya-alyhm": {
+      "decision": "revise",
+      "layout": "two of agent-4's three findings are answered; the third stands, and the full reading of this snapshot found more places of the same kinds, so the item stays open. Answered: base r00005 (greeting) is row m579a2ba3913fed79e5129056 and base r00012 (farewell) is row m2787901279c6c495cfc1702b, each Arabic beside its Persian, joined exactly with no added character; the four earlier IDs are aliases. Still open from agent-4: (1) r00004: the Arabic (r00004-sa44b8f05e3e4e602) and its Persian (r00004-s0243d87b86c35021) are still two rows. The Persian has no words for 'وَ سُبْحانَ اللّٰهِ'. That is a gap of the source translation and stays as it is; it does not prevent pairing. Both rows hold the same passage from its first to its last clause, so the exact join used for r00005 and r00012 applies, with no change of wording. New in this pass: (2) r00009: the two Arabic parts (r00009-s7fbd166334eb6372, r00009-sf1c014573b64cabc) and the one Persian row (r00009-sf45ae3f7757f3e0b) are detached. The Persian of the first part is exactly [0,128) of r00009/fa; a cut at 128 lets each Arabic part stand beside its Persian, with the instruction r00009-sba719dcfd0d476bf between them as now. This does not undo the accepted role decision for that instruction. (3) The salawat is cut over two rows: r00009 ends 'وَ صَلَّى اللّٰهُ' / 'و درود خدا' and r00010 holds the rest, in both languages. (4) r00007 ends inside a clause ('… رَحْمَةً لَنا') and r00008 begins with its second half ('وَكَفَّارَةً لِذُنُوبِنا'); in the Persian the verb of the clause is in r00008. (5) One note sentence runs over three rows: r00013-s2bdfbac9196cec41 ends inside a bracket, r00013-s494d354cc1102a80 begins with the closing bracket, and the sentence ends only with the first words of r00014-s0664d81fe572e4e0. Remedy for 3 to 5: guarded joins; where the pieces touch without whitespace a space will be proposed and each needs its own decision. Not reopened: the role decisions that agent-4 accepted at 6ded46b3 for r00001, r00002, r00009 (the instruction), r00011, r00013 [0,120) and the instruction pieces of r00014. All 30 rows were read in full; long rows from start to end in both languages but not word against word.",
+      "default": "Read in full; role and pairing fit the content. Unchanged since the earlier snapshot.",
+      "sources": {
+        "r00001/fa": { "note": "Gloss on the title in the fa slot, classed note; accepted by agent-4 at an earlier snapshot, unchanged, read again." },
+        "r00002/fa": { "note": "Two instruction rows, cut at a sentence end; accepted by agent-4 at 6ded46b3, unchanged, read again." },
+        "r00004/ar": { "split": "revise", "note": "The cut at 76 between the Persian instruction and the Arabic is right. Open: the Arabic piece (row r00004-sa44b8f05e3e4e602) is still not beside its Persian (row r00004-s0243d87b86c35021). The Persian leaves 'وَ سُبْحانَ اللّٰهِ' untranslated; that source gap stays and needs no harmonising. Join the two rows exactly, as was done for r00005 and r00012." },
+        "r00004/fa": { "split": "revise", "note": "Persian of the whole Arabic passage of r00004, from the takbir to the last clause, but in a row of its own. See r00004/ar. Wording unchanged, and it must stay so." },
+        "r00005/ar": { "note": "Instruction [0,68) and greeting [68,109). The greeting is now paired with its Persian in row m579a2ba3913fed79e5129056; exact join, the leading source space is kept. Agent-4's finding is answered." },
+        "r00005/fa": { "note": "Now in row m579a2ba3913fed79e5129056 beside its Arabic; whole text, unchanged. Agent-4's finding is answered." },
+        "r00007/ar": { "split": "revise", "note": "New in this pass. The row ends inside a clause: 'وَ جَعَلَ صَلاتَنا عَلَيْكُمْ رَحْمَةً لَنا' goes on with 'وَكَفَّارَةً لِذُنُوبِنا' at the start of r00008. Guarded join of r00007 and r00008 (the pieces touch without whitespace; a space will be proposed and decided separately), or an equal author-side change." },
+        "r00007/fa": { "split": "revise", "note": "New in this pass. Ends 'رحمت برای ما'; the verb of the clause ('قرار داد') is in r00008/fa. Cut at the same place as the Arabic, so the pairing is right; the finding is the cut clause. See r00007/ar." },
+        "r00008/ar": { "split": "revise", "note": "New in this pass. Begins with the second half of the clause that r00007 leaves open. See r00007/ar. The end of the row, at a comma before 'فَقَدْ وَفَدْتُ', is a clause end and is accepted." },
+        "r00008/fa": { "split": "revise", "note": "New in this pass. Begins with the second half of the clause that r00007 leaves open. See r00007/ar." },
+        "r00009/ar": { "split": "revise", "note": "The role decision accepted by agent-4 stands: [0,126) recitation, [126,153) the Persian instruction in the fa slot, [153,707) recitation. New in this pass: (a) neither Arabic part is beside its Persian; (b) the row ends with the first two words of the salawat, which r00010 finishes. See r00009/fa and r00010/ar." },
+        "r00009/fa": { "split": "revise", "note": "New in this pass. One Persian row of 680 characters, detached from both Arabic parts. [0,128) is the Persian of the first Arabic part and [128,680) of the second; a cut at 128 and two guarded joins put each beside its Arabic. The row ends 'و درود خدا', the first half of the salawat that r00010/fa finishes." },
+        "r00010/ar": { "split": "revise", "note": "New in this pass. The second half of the salawat; the first half ('وَ صَلَّى اللّٰهُ') ends r00009. Guarded join with the last r00009 row (spaces will be proposed and decided separately)." },
+        "r00010/fa": { "split": "revise", "note": "New in this pass. The second half of the Persian salawat; see r00010/ar." },
+        "r00011/fa": { "note": "Instruction, attribution note, instruction, attribution note; accepted by agent-4 at 6ded46b3, unchanged, read again and not reopened." },
+        "r00012/ar": { "note": "Instruction [0,34) and farewell [34,296). The farewell is now paired with its Persian in row m2787901279c6c495cfc1702b; exact join. The two full stops at the end are source characters. Agent-4's finding is answered." },
+        "r00012/fa": { "note": "Now in row m2787901279c6c495cfc1702b beside its Arabic; whole text, unchanged. Agent-4's finding is answered." },
+        "r00013/fa": { "split": "revise", "note": "The instruction [0,120) accepted by agent-4 stands. New in this pass: the cut at 390 falls between the bracketed gloss and its closing bracket, so one note row ends inside a bracket and the next begins with ']'; and the sentence does not end in this base row but with the first words of r00014. Join the two note pieces exactly (they are adjacent source text), then join with the first piece of r00014 (a Persian space will be proposed and decided separately)." },
+        "r00014/fa": { "split": "revise", "note": "The four roles accepted by agent-4 stand. New in this pass: the first piece opens with 'ان شاء اللّه،', which is the end of the sentence from r00013; see r00013/fa. The doubled comma at 233–234 is a source character and stays." }
+      }
+    }
+  }
+}
