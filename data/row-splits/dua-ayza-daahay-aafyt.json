@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 2,
   "item": "dua-ayza-daahay-aafyt",
   "author": "agent-3",
   "baseline_item_sha256": "58cc22c38bc660248902832be19ff57d5bb33f4bfa1fe05e49d520f414f117b6",
   "plan_sha256": "0fb5f7613e9c31b0f49cb110d3993aca86c0828307fcdbfb1b80d2974b7a71ed",
-  "layout_sha256": "68ec599a4194a08330a2b233b0c7ad1314359947e56a1ecfdc0b960756cbb09a",
+  "layout_sha256": "1c1aa305a1847b13eabc34ae64a4e2702c5790e1346433f5694d3b1af60f6e83",
   "rows": [
     {
       "original": {
@@ -21,7 +21,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 82
+          "end": 82,
+          "target_start": 0
         }
       ]
     },
@@ -39,7 +40,8 @@
           "row": "r00002",
           "language": "ar",
           "start": 0,
-          "end": 128
+          "end": 128,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -47,7 +49,8 @@
           "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 132
+          "end": 132,
+          "target_start": 0
         }
       ]
     },
@@ -59,29 +62,69 @@
       },
       "results": [
         "r00003-s77194eb67ae6c13d",
-        "r00003-se283c95e6594ac46",
-        "r00003-sa800142d710dfc87"
+        "mbe0db5425999acff74feeff1"
       ],
       "ar": [
         {
           "row": "r00003-s77194eb67ae6c13d",
           "language": "fa",
           "start": 0,
-          "end": 120
+          "end": 120,
+          "target_start": 0
         },
         {
-          "row": "r00003-se283c95e6594ac46",
+          "row": "mbe0db5425999acff74feeff1",
           "language": "ar",
           "start": 120,
-          "end": 425
+          "end": 425,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00003-sa800142d710dfc87",
+          "row": "mbe0db5425999acff74feeff1",
           "language": "fa",
           "start": 0,
-          "end": 268
+          "end": 268,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00003-se283c95e6594ac46",
+        "ar": "t05ac7d838ee07f290f5ecbcf",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "mbe0db5425999acff74feeff1",
+          "language": "ar",
+          "start": 0,
+          "end": 305,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00003-sa800142d710dfc87",
+        "ar": null,
+        "fa": "tc87922bc0c8a28f1924308a0",
+        "kind": "recitation"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mbe0db5425999acff74feeff1",
+          "language": "fa",
+          "start": 0,
+          "end": 268,
+          "target_start": 0
         }
       ]
     }

@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 2,
   "item": "khavas-tfal-qran-mjyd",
   "author": "agent-3",
   "baseline_item_sha256": "b532b1f10def6b071f66fbb54ae03746796a029fb036c1e28f9cdc33af844aa8",
   "plan_sha256": "287ad98b430481fe382547744dcf371916a3e276524b6435cf3c8a586eb05e2c",
-  "layout_sha256": "d2f43846e102bbf4c524551a4a8b794a7e74d1cfc6c692f96610e83d7a9e8f1c",
+  "layout_sha256": "18e18766caf6c1ff344a001dcccfe1ad93e3426d029b5f0b876094fd042608b4",
   "rows": [
     {
       "original": {
@@ -14,29 +14,31 @@
       },
       "results": [
         "r00001-saa3ec3f116259495",
-        "r00001-sccd769a9e29adea8",
-        "r00001-s633a7c61dc1b47ae"
+        "m5c23dc0749038ddb07dc1453"
       ],
       "ar": [
         {
           "row": "r00001-saa3ec3f116259495",
           "language": "fa",
           "start": 0,
-          "end": 264
+          "end": 264,
+          "target_start": 0
         },
         {
-          "row": "r00001-sccd769a9e29adea8",
+          "row": "m5c23dc0749038ddb07dc1453",
           "language": "ar",
           "start": 264,
-          "end": 412
+          "end": 412,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00001-s633a7c61dc1b47ae",
+          "row": "m5c23dc0749038ddb07dc1453",
           "language": "fa",
           "start": 0,
-          "end": 112
+          "end": 112,
+          "target_start": 0
         }
       ]
     },
@@ -55,7 +57,8 @@
           "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 22
+          "end": 22,
+          "target_start": 0
         }
       ]
     },
@@ -74,7 +77,46 @@
           "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 107
+          "end": 107,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-sccd769a9e29adea8",
+        "ar": "t693c937acb57f7ba8c698b6e",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m5c23dc0749038ddb07dc1453",
+          "language": "ar",
+          "start": 0,
+          "end": 148,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    },
+    {
+      "original": {
+        "id": "r00001-s633a7c61dc1b47ae",
+        "ar": null,
+        "fa": "te6e11bd0f73df1d299df0a77",
+        "kind": "recitation"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5c23dc0749038ddb07dc1453",
+          "language": "fa",
+          "start": 0,
+          "end": 112,
+          "target_start": 0
         }
       ]
     }
