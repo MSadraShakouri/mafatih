@@ -1,6 +1,10 @@
 # Agent 5 coordinator handoff
 
-## Direct user-policy decisions — current
+## Coordinator decision on Thlyl — current
+
+The coordinator directly directed keeping the existing `amal-fzylt-thlyl-masvr` short note. Agent 6's `THLYL.md` evidence at `00d49a5baf8d60c93020b794b18a7da0d39f3191` and independent inspection show the Persian frame surrounds the intervening paired formula; the earlier accepted `khavas-adab-aqyqh` uses the analogous structure. Both remaining Thlyl decisions now accept that presentation, with prior findings preserved. Strict round audit: **686/686 complete, no findings**, author provenance reachable and content checked. This is agent-review completeness, not scholarly, rights, historical-position migration or release approval. Yamn candidate and Asharh alias restrictions remain.
+
+## Direct user-policy decisions — historical
 
 The user directly accepted warning/unavailable for historical positions this round and directed review-and-keep of justified pre-round LF/marker edits. After independent context, history and exhaustive real-resolver checks, 41 Agent 4 review layouts are complete under that bounded policy; original notes/evidence and correction history are preserved. Strict audit: **685/686 complete, one incomplete** (`amal-fzylt-thlyl-masvr`), no stale or unreachable-author findings. Exact positions remain unavailable; no aliases or candidate bindings changed. Preserve the 26 Yamn candidate hold (no blind refresh), Asharh reused-ID hold (no ordinary alias), and Thlyl fragment hold. No release, rights or scholarly approval. Complete decisions, checks and limitations: `triage/agent-4-user-policy-final-review.md`.
 
