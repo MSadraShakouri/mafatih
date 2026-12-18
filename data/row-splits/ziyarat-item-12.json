@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "ziyarat-item-12",
   "author": "agent-3",
   "baseline_item_sha256": "c0a0861d1fa147edd6904ba8424967dee3fa73bf301e97210181649293fe329d",
   "plan_sha256": "71fe9bcb018e8c1c6813d963f0e72dd24fe2d9778e06813f034261b8968bd08c",
-  "layout_sha256": "85b4c1e56b028ba55029100ffd18dc552f680b50183744bd4c0f2db587dd628f",
+  "layout_sha256": "54c26926f8d8e92fad5177d5a8331b00c876aa86a46cf759b434afe90ef25c98",
   "rows": [
     {
       "original": {
@@ -53,11 +53,11 @@
         "fa": "t7840a6ff4b4fb6dce2593a58"
       },
       "results": [
-        "r00003"
+        "m6eaad4532c96304df5b4cf94"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "m6eaad4532c96304df5b4cf94",
           "language": "ar",
           "start": 0,
           "end": 249,
@@ -66,7 +66,7 @@
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m6eaad4532c96304df5b4cf94",
           "language": "fa",
           "start": 0,
           "end": 156,
@@ -81,24 +81,24 @@
         "fa": "tdde26021e748f5af3093b909"
       },
       "results": [
-        "r00004"
+        "m6eaad4532c96304df5b4cf94"
       ],
       "ar": [
         {
-          "row": "r00004",
+          "row": "m6eaad4532c96304df5b4cf94",
           "language": "ar",
           "start": 0,
           "end": 834,
-          "target_start": 0
+          "target_start": 250
         }
       ],
       "fa": [
         {
-          "row": "r00004",
+          "row": "m6eaad4532c96304df5b4cf94",
           "language": "fa",
           "start": 0,
           "end": 707,
-          "target_start": 0
+          "target_start": 157
         }
       ]
     },
@@ -141,6 +141,26 @@
         }
       ],
       "fa": []
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m6eaad4532c96304df5b4cf94",
+      "language": "ar",
+      "target_start": 249,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Separate words at the source-row boundary"
+    },
+    {
+      "row": "m6eaad4532c96304df5b4cf94",
+      "language": "fa",
+      "target_start": 156,
+      "value": " ",
+      "left": "r00003",
+      "right": "r00004",
+      "reason": "Separate words at the source-row boundary"
     }
   ]
 }
