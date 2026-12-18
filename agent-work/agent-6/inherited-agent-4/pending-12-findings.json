@@ -1,0 +1,166 @@
+{
+  "note": "agent-6, acting reviewer for agent-3's items after agent-4 ceased to exist. Findings of the substantive reading of the 12 items that agent-4 left with a structural-only record. Keys of `sources` are BASE-ROW/LANGUAGE as in the review record. Applied by scripts/write-pending-reviews.mjs.",
+  "items": {
+    "ziyarat-item-12": {
+      "result": "6ded46b3e894d1dd2ed901157b821ea2d5a4139e", "decision": "revise",
+      "layout": "one greeting is cut between two reader rows: r00003 ends with a hanging اَلسَّلامُ and r00004 begins عَلَيْكَ يَا مَنْ رِضَاهُ. Heading, instruction, both Persian texts and the closing note are in order. Remedy: a guarded join of r00003 and r00004 (both recitation, with the needed space), or an equal author-side change; the frozen base boundary itself is not moved.",
+      "default": "Read in full; role and pairing fit the content.",
+      "sources": {
+        "r00003/ar": { "split": "revise", "note": "The row ends with a hanging اَلسَّلامُ; the greeting goes on with عَلَيْكَ at the start of r00004. Join the two recitation rows with a guarded merge (a space is needed and then needs its own spacing decision)." },
+        "r00004/ar": { "split": "revise", "note": "Begins with عَلَيْكَ, the second half of the greeting that r00003 opens. See r00003/ar." },
+        "r00003/fa": { "note": "Complete; it ends before the cut greeting and goes with its Arabic in a join." },
+        "r00004/fa": { "note": "Starts 'ای آن‌که…' without 'سلام بر تو', and has one clause for the two Arabic clauses مِمَّنْ قَتَلَكَ and مِمَّنْ قاتَلَكَ. Both are differences of the source translation; keep the wording." }
+      }
+    },
+    "ziyarat-chharm-daayy-bad": {
+      "decision": "revise",
+      "layout": "(1) the Persian cut inside r00003 is one clause early, so the Persian of the second piece begins with the end of the first; (2) three phrases run over a row boundary (r00009|r00010, r00012|r00013, r00013|r00014); (3) r00015 is a direction to the reader but is classed note. Cut points and both ends of every row were read; the insides of long rows were not compared word by word.",
+      "default": "Cut points and both ends of the row were read; role and pairing fit.",
+      "sources": {
+        "r00003/fa": { "split": "revise", "note": "The cut between the first and second Persian piece is one clause early. Arabic piece 1 ends '…إِلىٰ رَأْفَتِكَ وَ غُفْرانِكَ.' but its Persian ends at 'رحمت و خشنودی‌ات.'; 'و سببی به جانب مهر و آمرزشت،' opens the Persian of piece 2 (r00003-sf9cbb0785d5f5447) although it translates the end of piece 1. Move the Persian cut to after 'آمرزشت،'. The bracketed practice remark inside the Persian of piece 1 is source content; keep it." },
+        "r00003/ar": { "note": "The Arabic cuts fall at sentence ends." },
+        "r00009/ar": { "split": "revise", "note": "The last piece (r00009-sbf64e62444fe25d3) ends '…وَ أَوْلِيائِكَ، الْمُخْلَصِينَ' and r00010 begins 'مِنْ عِبادِكَ': one phrase in two rows. Guarded join candidate. The cut inside r00009 is at a sentence end." },
+        "r00009/fa": { "split": "revise", "note": "Same boundary as the Arabic: 'دوستان با اخلاص' | 'از بندگانت'." },
+        "r00010/ar": { "split": "revise", "note": "Begins with the tail of the phrase from r00009 (مِنْ عِبادِكَ). The punctuation 'فِيَّ،.' is from the source; keep it." },
+        "r00010/fa": { "split": "revise", "note": "Begins with 'از بندگانت', the tail of the phrase from r00009." },
+        "r00012/ar": { "split": "revise", "note": "Ends '…وَ أَوْلادِهِمْ،' and r00013 begins 'وَ ذَرارِيهِمْ': the list of relatives runs over the boundary. Guarded join candidate." },
+        "r00012/fa": { "split": "revise", "note": "Ends with a hanging 'و فرزندان'; 'و نژادشان' opens r00013." },
+        "r00013/ar": { "split": "revise", "note": "The first piece begins with the tail from r00012 (وَ ذَرارِيهِمْ); the last piece (r00013-s97df0bc172edd1d0) ends 'لِمَشْهَدِ حُجَّتِكَ' and r00014 begins 'وَوَلِيِّكَ'. The cut inside r00013 is at a sentence end." },
+        "r00013/fa": { "split": "revise", "note": "Same two boundaries as the Arabic: 'و نژادشان' at the start, 'زیارتگاه حجّت' | 'و ولیّ ات' at the end." },
+        "r00014/ar": { "split": "revise", "note": "Begins 'وَوَلِيِّكَ', the tail of the phrase from r00013. It ends with the placeholder 'يَا فلان بن فلان', which r00015 explains." },
+        "r00014/fa": { "split": "revise", "note": "Begins 'و ولیّ ات', the tail of the phrase from r00013." },
+        "r00015/fa": { "kind": "revise", "note": "A direction to the reader inside the recitation (say the name of the visited Imam and of his father in place of the placeholder). `instruction` fits better than `note`." }
+      }
+    },
+    "sura-shams": {
+      "decision": "accept",
+      "layout": "the basmala and verses 1–15 stand in order, one verse per row; each Arabic verse is paired with its Persian rendering and both carry the same verse number. Read in full and checked with a verse-number sequence check. The reciter label stays `audio-reciter` as in the frozen base.",
+      "default": "The basmala or numbered verse and its Persian rendering are paired in order; verse numbers agree; no cut.",
+      "sources": { "r00001/fa": { "note": "Reciter label; `audio-reciter` as in the frozen base, not shown in the reader." } }
+    },
+    "sura-muzzammil": {
+      "decision": "accept",
+      "layout": "the basmala and verses 1–20 stand in order, one verse per row; each Arabic verse is paired with its Persian rendering and both carry the same verse number. Read in full and checked with a verse-number sequence check. Bracketed additions and joined words in the Persian (for example in r00006, r00013) are source wording.",
+      "default": "The basmala or numbered verse and its Persian rendering are paired in order; verse numbers agree; no cut.",
+      "sources": {}
+    },
+    "sura-maryam": {
+      "decision": "accept",
+      "layout": "the basmala and verses 1–98 stand in order, one verse per row; each Arabic verse is paired with a Persian rendering that carries the same verse number. All 99 rows passed a verse-number sequence and pairing check; rows with an unusual Persian/Arabic length ratio (r00069, r00079, r00081, r00085, r00090, r00095) were read and hold bracketed translator additions, which are source wording. The other verses were not compared word by word.",
+      "default": "The basmala or numbered verse and its Persian rendering are paired in order; verse numbers agree; no cut.",
+      "sources": {}
+    },
+    "amal-aamal-arfh": {
+      "decision": "revise",
+      "layout": "(1) the base rows of the dua are text chunks, and six of their boundaries fall inside a phrase: r00003|r00004 (لَيْلٌ | داجٍ), r00005|r00006 (كَما | مَشىٰ), r00007|r00008 (تُنْجِى | الْمُؤْمِنِینَ), r00008|r00009 (inside one quoted verse), r00014|r00015 (ذَنْبٍ | وَ خَطِیئَةٍ), r00018|r00019 (يَا | سَيِّدِى, with the Persian half a clause ahead); (2) the last instruction row holds two numbered practices (سوّم and چهارم); (3) the four numbered practices have mixed roles. Remedy: cuts inside the base rows and guarded joins across the six boundaries, so that the words go to the row of their phrase. Cut points and both ends of every row were read; the insides of long rows were not compared word by word.",
+      "default": "Both ends of the row and its cut points were read; role and pairing fit.",
+      "sources": {
+        "r00003/ar": { "split": "revise", "note": "Ends 'يَا مَنْ لَايُوارِى مِنْهُ لَيْلٌ'; the adjective 'داجٍ' opens r00004. Noun and adjective are in two rows." },
+        "r00003/fa": { "split": "revise", "note": "Ends 'نه شب'; 'تار' opens r00004. Same boundary as the Arabic." },
+        "r00004/ar": { "split": "revise", "note": "Begins with 'داجٍ،', the last word of the phrase from r00003. The end of the row is at a clause end." },
+        "r00004/fa": { "split": "revise", "note": "Begins with 'تار،', the last word of the phrase from r00003." },
+        "r00005/ar": { "split": "revise", "note": "Ends with a hanging 'كَما'; 'مَشىٰ بِهِ عَلَىٰ جَدَدِ الْأَرْضِ' opens r00006." },
+        "r00005/fa": { "split": "revise", "note": "Ends with a hanging 'چنان‌که'; the clause opens r00006." },
+        "r00006/ar": { "split": "revise", "note": "Begins with the clause that 'كَما' in r00005 opens." },
+        "r00006/fa": { "split": "revise", "note": "Begins with the clause that 'چنان‌که' in r00005 opens." },
+        "r00007/ar": { "split": "revise", "note": "Ends 'وَ كَذَلِكَ تُنْجِى'; the object 'الْمُؤْمِنِینَ' opens r00008." },
+        "r00007/fa": { "split": "revise", "note": "Ends with a hanging 'و اینچنین'; 'مردم با ایمان را نجات می‌دهی' opens r00008." },
+        "r00008/ar": { "split": "revise", "note": "Begins with 'الْمُؤْمِنِینَ،' from the phrase of r00007. It ends inside a quoted verse: the quotation mark opens at 'سُبْحَانَ الَّذِی سَخَّرَ لَنَا هَذَا،' and the verse goes on in r00009." },
+        "r00008/fa": { "split": "revise", "note": "Same two boundaries as the Arabic." },
+        "r00009/ar": { "split": "revise", "note": "Begins 'وَ مٰا كُنّٰا لَهُ مُقْرِنِينَ', the second half of the verse quoted at the end of r00008." },
+        "r00009/fa": { "split": "revise", "note": "Begins with the second half of the quoted verse." },
+        "r00014/ar": { "split": "revise", "note": "The cut inside r00014 is at a sentence end. The last piece (r00014-s2e4517c14020d2c1) ends 'يَا غافِرَ كُلِّ ذَنْبٍ' and 'وَ خَطِیئَةٍ' opens r00015." },
+        "r00014/fa": { "split": "revise", "note": "The last piece ends 'ای آمرزنده هر گناه'; 'و خطا' opens r00015." },
+        "r00015/ar": { "split": "revise", "note": "Begins 'وَ خَطِیئَةٍ،', the tail of the phrase from r00014." },
+        "r00015/fa": { "split": "revise", "note": "Begins 'و خطا،', the tail of the phrase from r00014." },
+        "r00018/ar": { "split": "revise", "note": "Ends 'وَ كَمْ مِنْ غَمٍّ يَا'; 'سَيِّدِى قَدْ نَفَّسْتَهُ' opens the first piece of r00019." },
+        "r00018/fa": { "split": "revise", "note": "The Persian already ends with the whole clause 'و چه بسیار اندوهی که زدودی،', so at this boundary the Persian is half a clause ahead of the Arabic." },
+        "r00019/ar": { "split": "revise", "note": "The first piece (r00019-sc7b8176c24b34b43) begins 'سَيِّدِى قَدْ نَفَّسْتَهُ', the tail of the clause from r00018. The cut inside r00019 is at a sentence end." },
+        "r00019/fa": { "split": "revise", "note": "The first piece begins one clause after its Arabic (see r00018/fa)." },
+        "r00020/fa": { "split": "revise", "kind": "revise", "note": "The second piece (r00020-sfbb079b5b539900f) holds two numbered practices, 'سوّم: …' and 'چهارم: …'; cut at 'چهارم'. The four numbered practices of this night have mixed roles: 'اوّل' (r00002) and 'دوّم' (first piece of r00020) are `note`, 'سوّم' and 'چهارم' are `instruction`; use one treatment. The incipit 'اللّهمَّ مَنْ تَعَبَّأَ وَ تَهَیَّأَ' is a reference to another dua and stays in the sentence." },
+        "r00002/fa": { "note": "Lead-in to the dua with its reported merit. The role should agree with the other numbered practices (see r00020/fa)." }
+      }
+    },
+    "tasbihat-zahra": {
+      "decision": "revise",
+      "layout": "small: the opening sentence is in two instruction rows, r00001 'هشتم: این تسبیحات' and r00002 'را که در کتاب اقبال آمده بخوان:'. The 22 tasbih lines are each paired with their Persian and the closing note is source content; all read in full. Remedy: a guarded join of r00001 and r00002. That the title of the item and its id differ is a matter for the identity hold, not for this review.",
+      "default": "Read in full; the tasbih line and its Persian are paired; role fits.",
+      "sources": {
+        "r00001/fa": { "split": "revise", "note": "'هشتم: این تسبیحات' is the first half of one sentence; r00002 has the second half. Join the two instruction rows with a guarded merge (a space is needed and then needs its own spacing decision)." },
+        "r00002/fa": { "split": "revise", "note": "'را که در کتاب اقبال آمده بخوان:' is the second half of the sentence that r00001 begins." },
+        "r00025/fa": { "note": "Closing remark on the fasting intention and the night prayer; source content, role note fits." }
+      }
+    },
+    "dua-faraj": {
+      "decision": "revise",
+      "layout": "(1) r00001 'ولید المزیدی' is a reciter label but is classed note, so the reader shows the name as the first line of the dua; the same name is `audio-reciter` (hidden) elsewhere in the corpus; (2) the opening sentence runs over r00002 and the first piece of r00003. The invocation lines, the instruction and the second short dua are in order; all read in full.",
+      "default": "Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order.",
+      "sources": {
+        "r00001/fa": { "kind": "revise", "note": "'ولید المزیدی' is the name of a reciter, not text of the book. As `note` it is shown in the reader above the dua. Class it `audio-reciter` (plan kind and layout output kind), as the same label is classed elsewhere in the corpus." },
+        "r00002/fa": { "split": "revise", "note": "'چهارم: شیخ کفعمی … دعایی نقل کرده' goes on in the first piece of r00003 ('به روایت از حضرت امیر المؤمنین …'): one sentence in two note rows. Guarded join candidate." },
+        "r00003/fa": { "split": "revise", "note": "The first piece is the second half of the sentence from r00002. The cut before 'و آن دعا این است:' is good." },
+        "r00027/fa": { "note": "Direction after the dua; role instruction fits." },
+        "r00028/fa": { "note": "The compiler's lead-in to the second dhikr; role note fits." }
+      }
+    },
+    "monajat-mnajat-hshtm-raz": {
+      "decision": "revise",
+      "layout": "(1) r00001 is the title of the monajat in Arabic and Persian but is classed recitation; (2) the opening (basmala and first sentence) is detached: the Arabic is alone in r00002 and its Persian translation is alone in r00003 and classed note. The move of the Arabic from the Persian field to the Arabic field is right. Rows r00004–r00058 are paired phrase by phrase; all read in full. Remedy: heading for r00001; recitation for r00003 and a guarded join of r00002 and r00003 so that the opening is one bilingual row.",
+      "default": "Read in full; the Arabic phrase and its Persian are paired. Where a Persian sentence runs over several rows (for example r00009–r00010, r00043–r00046) it follows the Arabic phrase order.",
+      "sources": {
+        "r00001/ar": { "kind": "revise", "note": "The Arabic title of the monajat, not recited text. `heading` fits better than `recitation`." },
+        "r00001/fa": { "kind": "revise", "note": "The Persian title of the monajat. `heading` fits better than `recitation`." },
+        "r00002/fa": { "split": "revise", "note": "Arabic text (basmala and first sentence) that stood in the Persian field of the base; the move to the Arabic field is right and recitation fits. But the row has no Persian: its translation is r00003. Pair the two (guarded join of r00002 and r00003)." },
+        "r00003/fa": { "split": "revise", "kind": "revise", "note": "This is the Persian translation of the Arabic in r00002, not a note. Class it `recitation` and pair it with r00002." }
+      },
+      "issue": "Read the recorded history for this field: the earlier value had one line break inside the phrase, the recorded one-space join equals the present value, and the row is one whole phrase with its Persian. Nothing to restore."
+    },
+    "dua-mujir": {
+      "decision": "revise",
+      "layout": "small: one sentence of the introduction runs over two note rows (r00002 ends 'و برگ‌های', the first piece of r00003 is 'درختان و ریگ‌های بیابان باشد.'). The basmala, all refrain lines and the closing lines are each paired with their Persian; all read in full. Spelling slips in the Persian (for example r00016, r00038, r00094) are source wording and are not changed. Remedy: a guarded join of r00002 and the first piece of r00003.",
+      "default": "Read in full; the refrain line and its Persian are paired; role fits.",
+      "sources": {
+        "r00001/fa": { "note": "Reciter label; `audio-reciter` as in the frozen base, not shown in the reader." },
+        "r00002/fa": { "split": "revise", "note": "Ends '…هرچند به عدد دانه‌های باران و برگ‌های'; the sentence ends in the first piece of r00003. Guarded join candidate (check whether a space is needed)." },
+        "r00003/fa": { "split": "revise", "note": "The first piece 'درختان و ریگ‌های بیابان باشد.' is the end of the sentence from r00002. The other two cuts are at sentence ends." },
+        "r00059/ar": { "note": "Holds the variant '(عَالِی)' and then the refrain a second time. A source witness; keep it. Paired with one Persian line." }
+      },
+      "issue": "Read the recorded history for this field: the earlier value had one line break inside the refrain line, and the recorded one-space join equals the present value. The line is whole. Nothing to restore."
+    },
+    "dua-sbah-amyr-almvmnyn": {
+      "decision": "revise",
+      "layout": "(1) r00001 'فاضل المالکی' and r00002 'الشیخ المقدسی' are reciter labels but are classed note, so the reader shows two names above the dua; (2) three phrases are in two rows each: r00035|r00036 (الَّتِى | امْتَطَتْ), r00053|r00054 (دَرَأْتُها | بِعَفْوِکَ, Persian 'به پیشگاه' hanging), r00073|r00074 (مِنَ الْمُعْصِراتِ | ماءً ثَجَّاجاً). The other rows are paired phrase by phrase, the quoted verses r00060–r00065 are in order, and the instruction and closing notes fit; all read in full. Rows without closing punctuation (r00029, r00068, r00084) are whole clauses. Remedy: `audio-reciter` for the two labels and three guarded joins.",
+      "default": "Read in full; the Arabic phrase and its Persian are paired; role fits.",
+      "sources": {
+        "r00001/fa": { "kind": "revise", "note": "'فاضل المالکی' is the name of a reciter, not text of the book. Class it `audio-reciter` (plan kind and layout output kind), as the same label is classed elsewhere in the corpus; as `note` the reader shows it." },
+        "r00002/fa": { "kind": "revise", "note": "'الشیخ المقدسی' is the name of a reciter. Class it `audio-reciter`; see r00001/fa." },
+        "r00035/ar": { "split": "revise", "note": "'فَبِئْسَ الْمَطِيَّةُ الَّتِى' ends with the relative pronoun; its clause 'امْتَطَتْ نَفْسِى مِنْ هَوَاها،' is r00036. Guarded join candidate." },
+        "r00035/fa": { "split": "revise", "note": "Goes with its Arabic in a join with r00036." },
+        "r00036/ar": { "split": "revise", "note": "The clause of the relative pronoun that ends r00035." },
+        "r00036/fa": { "split": "revise", "note": "Goes with its Arabic in a join with r00035." },
+        "r00053/ar": { "split": "revise", "note": "Ends with the verb 'دَرَأْتُها'; its complement 'بِعَفْوِکَ وَ رَحْمَتِکَ،' is r00054. Guarded join candidate." },
+        "r00053/fa": { "split": "revise", "note": "Ends with a hanging 'به پیشگاه'; the phrase ends in r00054." },
+        "r00054/ar": { "split": "revise", "note": "The complement of the verb that ends r00053." },
+        "r00054/fa": { "split": "revise", "note": "The end of the phrase from r00053." },
+        "r00073/ar": { "split": "revise", "note": "'وَ أَنْزَلْتَ مِنَ الْمُعْصِراتِ' has its object 'ماءً ثَجَّاجاً،' in r00074. Guarded join candidate." },
+        "r00073/fa": { "split": "revise", "note": "'و از ابرهای گران' goes on in r00074." },
+        "r00074/ar": { "split": "revise", "note": "The object of the verb in r00073." },
+        "r00074/fa": { "split": "revise", "note": "The end of the phrase from r00073." },
+        "r00089/fa": { "note": "Direction to prostrate and say the following; role instruction fits." },
+        "r00104/fa": { "note": "The compiler's closing remarks, cut at the sentence end; role note fits." }
+      },
+      "issue": "Read the recorded history for this field: the earlier value had one line break inside the phrase, and the recorded one-space join equals the present value. The row is one whole phrase. Nothing to restore."
+    },
+    "ziyarat-nahiyya": {
+      "decision": "revise",
+      "layout": "small: the first piece of r00123 is an instruction that also holds the Arabic dhikr to be said forty times ('سُبْحانَ اللّهِ … اَکْبَرُ.'); it is shown as instruction text. Remedy: cut after 'بگو:' and give the dhikr its own Arabic recitation row; the instruction text stays. All else is in order: the four editorial notes are cut at sentence ends, rows r00002–r00077 were read in full and are paired, and for the longer rows from r00078 on both ends were read and agree; the base rows are not cut, so their pairing is that of the frozen base. Not blocking: rows r00038–r00046 hold two or three greetings each and many rows from r00086 on are long passages; finer cuts would read better, but long paired rows are accepted across this round. The source credit in r00001 bears on the rights hold and is not judged here.",
+      "default": "Both ends of the row were read (short rows in full); Arabic and Persian agree; role fits.",
+      "sources": {
+        "r00001/fa": { "note": "Four editorial notes cut at sentence ends: transmission, occasion, a source credit ('منبع متن و ترجمه: جماران.') and a remark that the row layout is approximate. Role note fits. The source credit is kept; it bears on the rights hold and is not judged here." },
+        "r00095/ar": { "note": "Holds the doubled 'وَ لَزِمَکَ أَلْزَمَکَ' (two readings side by side, also in the Persian). A source witness; keep it." },
+        "r00121/fa": { "note": "Direction for the two-rak'at prayer before the qunut text; role instruction fits." },
+        "r00123/fa": { "split": "revise", "kind": "revise", "note": "The first piece (r00123-s39dd54511b9ea716) ends with the Arabic dhikr 'سُبْحانَ اللّهِ وَ الْحَمْدُ لِلّهِ وَ لا اِلهَ اِلَّا اللّهُ وَ اللّهُ اَکْبَرُ.' that the reader is told to say forty times. Cut after 'بگو:' and place the dhikr in the Arabic field of its own recitation row (mixed-field rule). The cut before 'آنگاه برای خود…' is good." }
+      }
+    }
+  }
+}
