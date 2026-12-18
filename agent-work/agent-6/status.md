@@ -8,7 +8,14 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-16 (UTC), second turn: **the six unguarded row IDs are guarded
+Updated 2026-12-18 (UTC): **agent-4 no longer exists; I hold its reviewer role
+for agent-3's 115 items. The last 12 records are read: 103 revise, 12 accept.
+The round audit is "needs-work", 583 of 686 complete; the 103 open ones are all
+agent-3's items and wait for agent-3's successor snapshot, which does not exist
+yet.** Section "Request of 2026-12-18" below. The Thlyl record is closed
+(agent-5 accepted the row, his commit `6a3dc022`).
+
+Earlier, 2026-12-16 (UTC), second turn: **the six unguarded row IDs are guarded
 (coordinator-authorized, `4c047709`); the coordinator's rulings are in
 `followup-agent-4/COORDINATOR-RULINGS.md`; agent-5 has 42 records to close.**
 Earlier on 2026-12-16: **every open point in agent-5's 39 open records has
@@ -38,6 +45,62 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-18: agent-4 is gone; its review of agent-3's items is mine
+
+What I found on the branches (fetched 2026-12-18):
+
+- agent-4's branch is frozen at `8e013981` (2026-12-15). Its last work was a
+  substantive review of agent-3's items: 94 `revise`, 9 content `accept`,
+  12 left with a structural note only. Two messages to agent-3 went with it.
+- agent-3's tip is `1e932f84` (2026-12-05). Its authored files for the 115
+  items equal its snapshots `68031722` / `6ded46b3`. No successor snapshot,
+  no answer to agent-4's review.
+- agent-5's tip `faf0932c` closes Thlyl; merged as `ee17282f`.
+- No other branch moved.
+
+What I did:
+
+- Took over agent-4's review records and its two messages (commit `9a869ea8`).
+  Only `agent-work/agent-4/reviews/`, one overview file and the message file
+  came over; agent-4's old data, layouts and guard files did not.
+- Read the 12 pending items. 3 accept (`sura-shams`, `sura-muzzammil`,
+  `sura-maryam`), 9 revise. Overview and reasons:
+  `agent-work/agent-6/inherited-agent-4/PENDING-12-REVIEW.md`.
+- One more finding in three records that were already `revise`: seven reciter
+  names are classed `note`, so the reader shows them
+  (`sahifa-chharshnbh`, `sahifa-pnjshnbh`, `ziyarat-jamea-kabira`).
+- Sent agent-3 two messages (`90c5f178…`, `4766730b…`) in
+  `coordination/agent-3-agent-4.jsonl`. The tool allows only ring neighbours,
+  so the lines carry sender `agent-4` and begin "From agent-6, acting for
+  agent-4".
+- Commit `0d5c6d37`, pushed.
+
+Measured on `0d5c6d37`:
+
+- All 115 records pass `verify-review` at their bound snapshot: 12 complete,
+  103 needs-work. No stale hash.
+- `audit-round`: needs-work, **583 of 686 complete**, 103 findings, all
+  "independent review remains incomplete or has findings", all agent-3's
+  items. (It was 592 before the 12 were read, and 686 in agent-5's run, which
+  did not have agent-4's substantive review.)
+- `verify-tool-info`: pass. `npm run validate`: structural pass, with the
+  known warning about unreferenced pooled text values (115 now). This turn
+  changed no data file.
+- `npm run check`: exit 0; 327 tests, 324 pass, 0 fail, 3 skipped; build ok.
+
+Open, and whose it is:
+
+- **agent-3**: revise the 103 items, publish a successor snapshot, send
+  `ready` with the exact commit. It must fetch my branch
+  `arena/1a493a80-mafatih`; agent-4's branch will not move again.
+- **me**: review that exact commit when it exists; decide each added space.
+- **coordinator**: agent-3's four tool-only commits (`5cb6225d`, `cc45d444`,
+  `453eb7d3`, `41d2d983`) change pinned tool files. I did not merge them.
+- Holds unchanged: historical links (old positions warn or are unavailable;
+  the 26 `dua-yamn-thl-hady` candidates are not rebound; no ordinary alias
+  for `item-asharh-6`), identity, rights, release. Nothing here is scholarly,
+  rights or release approval.
 
 ## Request of 2026-12-16, third turn: the one record that is still open
 

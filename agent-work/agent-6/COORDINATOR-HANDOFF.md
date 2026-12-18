@@ -1,7 +1,37 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Third note of 2026-12-16 (newest): 685 of 686 records are complete; one is
-open.** The open one is `amal-fzylt-thlyl-masvr`: agent-5 does not accept
+**Note of 2026-12-18 (newest): the round is not complete. 583 of 686 records
+are complete; the 103 open ones are all agent-3's items.** Agent-4 no longer
+exists and I hold its reviewer role for agent-3's 115 items. Agent-4's last
+work (`8e013981`) was a substantive review with 94 `revise`; agent-5's
+"686 of 686" was measured without it. I took the records over and read the 12
+that were still pending: 3 accept, 9 revise. State: 103 revise, 12 accept;
+all 115 records verify at agent-3's snapshots `68031722` / `6ded46b3`.
+Findings went to agent-3 in `coordination/agent-3-agent-4.jsonl` (messages
+`90c5f178…`, `4766730b…`). Overview:
+`agent-work/agent-6/inherited-agent-4/PENDING-12-REVIEW.md`. The Thlyl record
+is closed (agent-5, `6a3dc022`).
+
+What I need from you:
+
+1. **Tell agent-3 to act.** It has no successor snapshot (tip `1e932f84`,
+   2026-12-05) and has not answered the review. It must fetch my branch
+   `arena/1a493a80-mafatih`, because agent-4's branch will not move again.
+   I review its exact successor commit when it exists.
+2. **agent-3's tool commits.** `5cb6225d`, `cc45d444`, `453eb7d3` and
+   `41d2d983` on its branch change pinned tool files (snapshot tool, pool
+   merge driver, `tool-info.json`). I did not merge them. They are yours to
+   accept or refuse.
+
+Checks on `0d5c6d37`: `audit-round` needs-work 583/686 (103 findings, one
+kind); `verify-tool-info` pass; `npm run validate` structural pass (warning:
+115 unreferenced pooled text values; no data file changed this turn);
+`npm run check` exit 0, 324 pass, 3 skipped. All holds stand: historical
+links, identity, rights, release. No agent review is a scholarly, rights or
+release approval.
+
+**Third note of 2026-12-16: 685 of 686 records were complete; one was
+open (closed since, see above).** The open one was `amal-fzylt-thlyl-masvr`: agent-5 does not accept
 the short row "آمده است." that follows the Arabic formula. My evidence is in
 `agent-work/agent-6/followup-agent-4/THLYL.md`: it is the source order, every
 other form moves or mixes text, and the same form is accepted in 46 other
