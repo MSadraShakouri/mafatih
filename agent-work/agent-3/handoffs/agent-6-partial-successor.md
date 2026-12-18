@@ -1,5 +1,7 @@
 # Agent 3 partial successor — for Agent 6 independent review
 
+> **Important correction:** This snapshot inadvertently retired the version-ambiguous live ID `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a` and created an ordinary alias for one version. That alias is unsafe for version-ambiguous links. Do not accept it as a historical-link fix or release this item. See `agent-work/agent-3/handoffs/agent-6-successor-2.md` for the evidence and continuing hold. The prior claim below that all 23 reused-ID holds were preserved was incorrect in this respect.
+
 - Frozen base: `ffa01da92fbba25731356e8158c295b3824763f0`
 - Inherited review tip: `fa31b3e161db9596ff8c8e1a9f8ce19b98bbf27f`; Agent 6 inherited the Agent 4 role. The original review records remain at that tip under `agent-work/agent-4/reviews/`.
 - Isolated successor: `c992081dd30f54b1eb4873a167ec5e6de4827935` (ancestor of this branch's attachment commit). Earlier review baselines: `680317220f161994082132d8fb9aeb8dcc4d48e1` and `6ded46b3e894d1dd2ed901157b821ea2d5a4139e`.
