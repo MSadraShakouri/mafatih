@@ -21,9 +21,9 @@
       {
         "row": "r00001",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has cuts [246, 412], 3 pieces (instruction 2, note 1), parts [0, 1, 2]; no cut/part anomaly. Item-level: 0 paired outputs, 17 unpaired outputs, 5 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Follow-up content review: The first output includes an eighth-section heading, attributed medical practice and Arabic spoken formula in an instruction; distinguish roles and source-language slots without inventing a translation. The trailing instruction about weeping is labelled note."
       },
       {
         "row": "r00002",
@@ -42,9 +42,9 @@
       {
         "row": "r00004",
         "language": "ar",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/ar has cuts [78], 2 pieces (note 1, recitation 1), parts [0, 1]; no cut/part anomaly. Item-level: 0 paired outputs, 17 unpaired outputs, 5 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Follow-up content review: The direction to wipe the site three times, moved from the original Arabic source field into Persian, is labelled note; distinguish it from the adjacent prayer and preserve the attributed health claim."
       },
       {
         "row": "r00005",
@@ -56,9 +56,9 @@
       {
         "row": "r00006",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00006/fa has cuts [102, 342], 3 pieces (instruction 1, note 1, recitation 1), parts [0, 1, 2]; no cut/part anomaly. Item-level: 0 paired outputs, 17 unpaired outputs, 5 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Follow-up content review: The direction to send blessings after the recitation is labelled note; retain it in source order and distinguish it from the attributed report."
       },
       {
         "row": "r00007",
@@ -86,7 +86,7 @@
     "issues": []
   },
   "layout": {
-    "decision": "accept",
-    "note": "Deep cut/pairing review at exact 680317220f161994082132d8fb9aeb8dcc4d48e1: 9 source fields; 8 cuts, 0 mid-word, 0 punctuation-free; 0 paired outputs, 17 unpaired outputs, 5 language moves, 0 bilingual source rows. No unequal bilingual piece counts. Full metrics in deep-review-findings.json; no human/scholarly/rights approval."
+    "decision": "revise",
+    "note": "Follow-up content review of 680317220f161994082132d8fb9aeb8dcc4d48e1: The first output includes an eighth-section heading, attributed medical practice and Arabic spoken formula in an instruction; distinguish roles and source-language slots without inventing a translation. The trailing instruction about weeping is labelled note. The direction to wipe the site three times, moved from the original Arabic source field into Persian, is labelled note; distinguish it from the adjacent prayer and preserve the attributed health claim. The direction to send blessings after the recitation is labelled note; retain it in source order and distinguish it from the attributed report. Supersedes the prior structural-only layout acceptance. Preserve source, historic links and rights holds."
   }
 }
