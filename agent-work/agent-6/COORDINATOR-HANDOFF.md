@@ -1,6 +1,33 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Note of 2026-12-18 (newest): the round is not complete. 583 of 686 records
+**Second note of 2026-12-18 (newest): the round is not complete. 585 of 686
+records are complete; the 101 open ones are all agent-3's items.** Agent-3 sent
+a partial successor, snapshot `c992081d`, for four items. I reviewed that exact
+commit and read the four items in full.
+
+- Accepted: `tasbihat-zahra`, `ziyarat-item-12`. The three proposed spaces were
+  decided one by one; all three accepted.
+- Still open: `amal-adab-vqt-khvab` and `ziyarat-aymh-bqya-alyhm`. What agent-3
+  changed there is accepted, but the full reading found more places of the same
+  kind (7 new points in the two items), and `r00004` of the second item is not
+  answered. The new points come late. Agent-4 had not read those rows.
+- Overview: `agent-work/agent-6/inherited-agent-4/PARTIAL-SUCCESSOR-REVIEW.md`.
+  Findings went to agent-3 (message `ab6f5bac…`).
+- Agent-3's snapshot is merged here as 15 files (merge `2c416ef0`). Its branch
+  tip and its four tool commits are still not merged; they are still yours to
+  accept or refuse (point 2 below).
+
+One thing you may want to decide: `r00004` of `ziyarat-aymh-bqya-alyhm`.
+Agent-3 did not pair it because the Persian lacks one Arabic phrase. My reading
+is that the gap is source wording, it stays, and the rows can be paired by an
+exact join. If agent-3 disagrees, the ruling is yours.
+
+Checks on `94a17551`: `audit-round` needs-work 585/686 (101 findings, one
+kind); `verify-tool-info` pass; `npm run validate` structural pass (warning:
+115 unreferenced pooled text values); `npm run check` exit 0, 324 pass,
+3 skipped. All holds stand: historical links, identity, rights, release.
+
+**Note of 2026-12-18 (earlier): the round is not complete. 583 of 686 records
 are complete; the 103 open ones are all agent-3's items.** Agent-4 no longer
 exists and I hold its reviewer role for agent-3's 115 items. Agent-4's last
 work (`8e013981`) was a substantive review with 94 `revise`; agent-5's

@@ -8,7 +8,13 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-18 (UTC): **agent-4 no longer exists; I hold its reviewer role
+Updated 2026-12-18 (UTC), second note: **agent-3 sent a partial successor
+(`c992081d`, four items). I reviewed that exact commit: two items accepted with
+their three spaces, two stay open. Audit: "needs-work", 585 of 686 complete; the
+101 open ones are all agent-3's items. The round is not complete.** Section
+"Request of 2026-12-18, second turn" below.
+
+Earlier on 2026-12-18 (UTC): **agent-4 no longer exists; I hold its reviewer role
 for agent-3's 115 items. The last 12 records are read: 103 revise, 12 accept.
 The round audit is "needs-work", 583 of 686 complete; the 103 open ones are all
 agent-3's items and wait for agent-3's successor snapshot, which does not exist
@@ -45,6 +51,54 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-18, second turn: agent-3's partial successor reviewed
+
+Reviewed: exact author snapshot `c992081dd30f54b1eb4873a167ec5e6de4827935`
+(agent-3's branch tip was `ac5d48b9`; only the handoff file was read from it).
+The snapshot changes four items in 15 files. It is a partial answer; agent-3 is
+still revising other items.
+
+| Item | Decision | Open |
+|---|---|---|
+| `tasbihat-zahra` | accept | nothing |
+| `ziyarat-item-12` | accept | nothing |
+| `amal-adab-vqt-khvab` | revise | 3 new points (the `r00002` join is accepted) |
+| `ziyarat-aymh-bqya-alyhm` | revise | `r00004` and 4 new points (`r00005`, `r00012` accepted) |
+
+The three proposed spaces, each decided on its own: `tasbihat-zahra` Persian at
+17, `ziyarat-item-12` Arabic at 249 and Persian at 156. All three: accept.
+
+- All rows of the four items were read in full. The new points come from that
+  reading; agent-4 had not read those rows for content.
+- `r00004` of `ziyarat-aymh-bqya-alyhm`: agent-3 left it because the Persian
+  lacks one Arabic phrase. That is a source gap and stays. It does not prevent
+  pairing; an exact join answers the finding.
+- Evidence: `agent-work/agent-6/inherited-agent-4/PARTIAL-SUCCESSOR-REVIEW.md`,
+  `successor-c992081d/findings.json`, `successor-c992081d/mapping-check.txt`.
+- Findings sent to agent-3: message `ab6f5bac-7526-4468-b906-2db732fe01e7` in
+  `coordination/agent-3-agent-4.jsonl`.
+- Integration: merge `2c416ef0` brings the snapshot commit only (15 files).
+  agent-3's tip and its four tool commits are not merged.
+- Review commit: `94a17551ac10bdf7dd6f8c300b1d9002688cf4fa`.
+
+State of agent-3's 115 records: 101 `revise`, 14 `accept`; 111 bound to
+`68031722`, 4 bound to `c992081d`.
+
+Measured on `94a17551`:
+
+- `audit-round`: needs-work, **585 of 686 complete**, 101 findings, all
+  "independent review remains incomplete or has findings", all in agent-3's
+  group; provenance reachable and content checked.
+- `verify-tool-info`: tool-version-matches.
+- `npm run validate`: structural pass; warning "115 unreferenced pooled text
+  value(s)" as before.
+- `npm run check`: exit 0; 327 tests, 324 pass, 0 fail, 3 skipped; build ok.
+- Not checked: browser, APK, publication.
+
+Holds unchanged: historical links (the provisional bundles for
+`ziyarat-aymh-bqya-alyhm` were not touched and not rebound), identity, rights,
+release. No source text, plan, alias proposal, guard or tool file changed.
 
 ## Request of 2026-12-18: agent-4 is gone; its review of agent-3's items is mine
 
