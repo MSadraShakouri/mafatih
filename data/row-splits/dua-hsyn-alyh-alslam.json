@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "dua-hsyn-alyh-alslam",
   "author": "agent-3",
   "baseline_item_sha256": "beef611c346e8ee581246874f78cbd0ad104e477272d0463e34f5b9d60cf9678",
   "plan_sha256": "700772e7c6c59c510200efd2fc4e53c99006c4540040538545b84c749e8d3124",
-  "layout_sha256": "31202af61fc21de6880c847373b6e8086291d57b5fb302f7fddf96d94c53faac",
+  "layout_sha256": "298494ee3d06c2bb205a4a5c4dfccb07bff07481d91234cd6383014d338d7e84",
   "rows": [
     {
       "original": {
@@ -405,7 +405,7 @@
       },
       "results": [
         "r00016-s86221518179a9778",
-        "r00016-s172712fee122023f"
+        "m02f486d96274da00330f0b6d"
       ],
       "ar": [],
       "fa": [
@@ -417,7 +417,7 @@
           "target_start": 0
         },
         {
-          "row": "r00016-s172712fee122023f",
+          "row": "m02f486d96274da00330f0b6d",
           "language": "ar",
           "start": 216,
           "end": 230,
@@ -432,20 +432,20 @@
         "fa": "taf132a6d49eb13450be988df"
       },
       "results": [
-        "r00017"
+        "m02f486d96274da00330f0b6d"
       ],
       "ar": [
         {
-          "row": "r00017",
+          "row": "m02f486d96274da00330f0b6d",
           "language": "ar",
           "start": 0,
           "end": 1074,
-          "target_start": 0
+          "target_start": 15
         }
       ],
       "fa": [
         {
-          "row": "r00017",
+          "row": "m02f486d96274da00330f0b6d",
           "language": "fa",
           "start": 0,
           "end": 758,
@@ -546,6 +546,35 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00016-s172712fee122023f",
+        "ar": "taaab32ca4c796a9a16d4cd65",
+        "fa": null,
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m02f486d96274da00330f0b6d",
+          "language": "ar",
+          "start": 0,
+          "end": 14,
+          "target_start": 0
+        }
+      ],
+      "fa": []
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m02f486d96274da00330f0b6d",
+      "language": "ar",
+      "target_start": 14,
+      "value": " ",
+      "left": "r00016-s172712fee122023f",
+      "right": "r00017",
+      "reason": "Separate words at a source row boundary"
     }
   ]
 }
