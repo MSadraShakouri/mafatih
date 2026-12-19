@@ -4,11 +4,11 @@
   "item": "sura-khvas-svrh-qdr",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "bfc2a213b1aaf24486217592baf6074efa55bc60",
   "plan_sha256": "7b5e61de15fe2cde8ae86d397ef80572b1f335713774123f8987e57821e49944",
-  "layout_sha256": "5628385abe67854b8c929376c02cb26bf16f82da2825109685b59b6313a4cfae",
-  "result_item_sha256": "d2f7257d7f27758f51d6e8c5399c895afdca4c20dd4aa5e0dcf2605caac79458",
-  "result_record_sha256": "a62ce709429156c638300395d3f283494c6fd10d0395e7d994847931344fd259",
+  "layout_sha256": "bde302f50b6f721c7d4a48df88d22e0fb03274186a278a3962e8d67c804b6339",
+  "result_item_sha256": "c8f99fa6fffae63ad3e4c00d2895ff873a43066e2f4f821c28cbef5b60cc3cf2",
+  "result_record_sha256": "6fc64ee8ccea9c13eb3a366650ffe9a93b84e3976ea408531425407bd7597073",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -21,23 +21,36 @@
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: Separate the two numbered attributed reports and preserve the incomplete end of the third report."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00001/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001-sd0076416ed435839 with r00002 into ma16c440b1d970d29d3112dc1 with one U+0020 at fa@317. The join is accepted."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: گناهانش را محو کند completes the prior sentence; do not treat this as an independent report or silently alter the source."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00002/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001-sd0076416ed435839 with r00002 into ma16c440b1d970d29d3112dc1 with one U+0020 at fa@317. The join is accepted."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: Two ordinal merit reports remain combined with their headings; the second report is interrupted across r00001/02 in the middle of the word گناهانش. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot bfc2a213b1aaf24486217592baf6074efa55bc60: Successor 8 joins r00001-sd0076416ed435839 with r00002 into ma16c440b1d970d29d3112dc1 with one U+0020 at fa@317 (Persian: `… هزار گناه از` | `گناهانش را محو کند.`). Joining restores `هزار گناه از گناهانش`; the base row boundary had swallowed that space, and the word itself was never broken. The join is accepted: one U+0020 between non-space characters, byte-identical to left + right, neither retired ID is guarded or a register target. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "ma16c440b1d970d29d3112dc1",
+      "language": "fa",
+      "target_start": 317,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020.",
+      "decision": "accept",
+      "note": "Spacing review at bfc2a213b1aaf24486217592baf6074efa55bc60: Accepted successor-8 space. One U+0020 between 'هزار گناه از' and 'گناهانش را محو کند.' at the place where r00001-sd0076416ed435839 and r00002 were joined; both sides are whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }

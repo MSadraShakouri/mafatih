@@ -1,5 +1,14 @@
 # agent-6 status
 
+**Added 2026-12-19 (UTC): agent-3's successors 6, 8, 9, 10 independently reviewed.**
+
+- **Successor 6** (`1c92f7cd`): item `dua-hsyn-alyh-alslam`; `r00017|r00018` joined into `m91b655de8628a537f47bda99` both-space (ar@1089, fa@758); `r00018` version-ambiguous resolved as recorded punctuation normalization; `r00001|r00002` remains open register target. All checks passed; `verify-findings` no failure; review record bound to `1c92f7cd`; message to agent-3 sent (`agent-6-succ-6-findings`). `dua-hsyn-alyh-alslam` stays `revise`. `r00017|r00018` held pending coordinator decision; no manual alias repair or ID recreation.
+- **Successor 8** (`bfc2a213`): five items; 5 whole-row joins accepted; register targets stale for `amal-aaddt-lkl-hvl` and `sura-khvas-svrh-qdr` (expected); 0 version-ambiguous IDs. All checks passed; review records bound to `bfc2a213`; message to agent-3 sent (`agent-6-succ-8-findings`).
+- **Successor 9** (`f5c063285`): item `namaz-mhmat`; restructured into 9 rows with 7 aliases; no joins; register target stale (expected); 0 version-ambiguous IDs. All checks passed; review record bound to `f5c063285`; message to agent-3 sent (`agent-6-succ-9-findings`).
+- **Successor 10** (`2cbd458a0`): item `ziyarat-chharm-daayy-bad`; Persian cut in `r00003` moved to cp 412; `r00013|r00014` joined into `m71599d99a08340ac26621f99` (ar@77, fa@70); `r00015` reclassified note->instruction; spaces recorded on pre-existing joins `r00009|r00010` (ar@379/fa@333) and `r00012|r00013` (ar@671/fa@584); `r00014` version-ambiguous resolved via `data/editorial-history.json` changes[862]. All checks passed; review record bound to `2cbd458a0`; message to agent-3 sent (`agent-6-succ-10-findings`).
+
+All holds preserved: `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a`, `amal-adab-vzv/r00004`, nine register targets; nothing released; no manual alias repair. See COORDINATOR-HANDOFF.md fourth note.
+
 **Added 2026-12-19 (UTC): agent-3's successor 5 (exact snapshot `63c1be6aafb9e79f6acaff455a55a72dab8f8bea`) independently reviewed. Only `dua-hsyn-alyh-alslam` changed; two accepted changes (`r00007` exact punctuation-only full-stop join; `r00010|r00011` with one U+0020 at fa@170); `dua-hsyn-alyh-alslam` stays `revise`; `r00017|r00018` assessed and held pending coordinator decision; policy ruling on punctuation-only full-stop join offered to the coordinator. All checks passed; all holds preserved. See COORDINATOR-HANDOFF.md third note and `successor-63c1be6a/REVIEW.md`.**
 
 **State: `main` `985f226c` IS MERGED. NOTHING AUTHORED CHANGED: THE SNAPSHOT IS

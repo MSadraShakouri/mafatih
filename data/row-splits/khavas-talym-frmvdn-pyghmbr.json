@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "khavas-talym-frmvdn-pyghmbr",
   "author": "agent-3",
   "baseline_item_sha256": "638775b54dec5e943da822dde074771c52459ec117720efb576d7bf2d7557220",
   "plan_sha256": "eb79692a03b169dda17fc28be3a264b420994fee9b4f9eeac931f3fa183a789e",
-  "layout_sha256": "831ea165f5239cf04a63a6817cf1b7f46fc7a9fe8ca98d093f70e1a42e1999a5",
+  "layout_sha256": "cbf3212b7f54ec3d1831f5d0c621e13a3719170b843890c6b3b4173c8148120b",
   "rows": [
     {
       "original": {
@@ -13,15 +13,16 @@
         "fa": "t080421b7ed401aed8d095bb8"
       },
       "results": [
-        "r00001"
+        "m8609a06cfef8a29cdbbaa878"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "m8609a06cfef8a29cdbbaa878",
           "language": "fa",
           "start": 0,
-          "end": 623
+          "end": 623,
+          "target_start": 0
         }
       ]
     },
@@ -32,15 +33,16 @@
         "fa": "t5b452c294f3839537f4403b8"
       },
       "results": [
-        "r00002"
+        "m8609a06cfef8a29cdbbaa878"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m8609a06cfef8a29cdbbaa878",
           "language": "fa",
           "start": 0,
-          "end": 60
+          "end": 60,
+          "target_start": 624
         }
       ]
     },
@@ -59,9 +61,22 @@
           "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 109
+          "end": 109,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "m8609a06cfef8a29cdbbaa878",
+      "language": "fa",
+      "target_start": 623,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     }
   ]
 }

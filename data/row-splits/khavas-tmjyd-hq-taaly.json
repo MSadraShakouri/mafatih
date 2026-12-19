@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "khavas-tmjyd-hq-taaly",
   "author": "agent-3",
   "baseline_item_sha256": "d6f4b8a086e959e886d73b9dfcaf8c4e088915fceabdf17aa572b5d500ccf95f",
   "plan_sha256": "2f31211034715acba43981b411f39896898166f2090db4124ea1e6285a3c29b3",
-  "layout_sha256": "eccb82c3c4bc72f7c46d94ed7d2584ab7e6fcf8b0cfa2d2039859f6af0cdf57b",
+  "layout_sha256": "bcde6e03131775cfcb3e8676dd84e53170f9714417deb6d757349b6293736214",
   "rows": [
     {
       "original": {
@@ -13,15 +13,16 @@
         "fa": "tbb03c80cdee43a44e62827d8"
       },
       "results": [
-        "r00001"
+        "m6bb9f1fcf719b57da1089642"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "m6bb9f1fcf719b57da1089642",
           "language": "fa",
           "start": 0,
-          "end": 181
+          "end": 181,
+          "target_start": 0
         }
       ]
     },
@@ -32,22 +33,24 @@
         "fa": "t634fc9560a88fc8405fc4d56"
       },
       "results": [
-        "r00002-s16b235f3fb54b1a5",
+        "m6bb9f1fcf719b57da1089642",
         "r00002-s7912db66cde98eb8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002-s16b235f3fb54b1a5",
+          "row": "m6bb9f1fcf719b57da1089642",
           "language": "fa",
           "start": 0,
-          "end": 6
+          "end": 6,
+          "target_start": 182
         },
         {
           "row": "r00002-s7912db66cde98eb8",
           "language": "fa",
           "start": 6,
-          "end": 12
+          "end": 12,
+          "target_start": 0
         }
       ]
     },
@@ -65,7 +68,8 @@
           "row": "r00003",
           "language": "ar",
           "start": 0,
-          "end": 223
+          "end": 223,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -73,9 +77,41 @@
           "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 152
+          "end": 152,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-s16b235f3fb54b1a5",
+        "ar": null,
+        "fa": "tab5b5607d428c8bfba8c775b",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m6bb9f1fcf719b57da1089642",
+          "language": "fa",
+          "start": 0,
+          "end": 6,
+          "target_start": 182
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m6bb9f1fcf719b57da1089642",
+      "language": "fa",
+      "target_start": 181,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 9: exact snapshot f5c063285603978d3475be08e484e266613a0bac (parent b21681786eee7aee24f62fb278600ad977fd17c3 = successor 8; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: namaz-mhmat. No joins; instead a restructure separating practice from spoken quotation. Seven prior live rows retired into aliases (all with exactly one meaning in history), nine output rows. Zero insertions. Register target r00003-s2fd8d78ba1da248f retired but in a stale register group (fail-closed); no register hash refreshed. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "f5c063285603978d3475be08e484e266613a0bac",
+  "items": {
+    "namaz-mhmat": {
+      "decision": "accept",
+      "default": "Read in full at this snapshot, Arabic and Persian. Successor 9 restructures namaz-mhmat: each unit publishes its Persian instruction and Arabic du'a as distinct rows (note for instruction, recitation for quotation), with embedded Arabic quotations cut out of Persian procedure text. No joins; zero insertions. The earlier whole-row join hold (r00001-sc5e9d9539705078a | r00002-s16b235f3fb54b1a5) is resolved by the restructure: those two rows are now two different du'a recitations, not two halves of one sentence. Register target r00003-s2fd8d78ba1da248f retired into alias; register group is stale (fail-closed).",
+      "layout": "Successor 9 restructures namaz-mhmat from 7 rows to 9 rows, with no insertions. Each unit publishes Persian instruction (kind note) and Arabic du'a (kind recitation) as separate rows. The first two recitations are bilingual pairs (Arabic plus Persian in one row); the third and fourth are Arabic-only (source has no Persian translation). The second unit's Persian translation ends mid-sentence at the base row boundary; this truncation is the source's own and is retained as-is. Seven prior live rows retired into aliases; each alias carries the exact previous text and reaches new rows through source lineage. Plan cuts: r00001/ar at 105, r00002/ar at 46, r00003/fa at 42, 114, 157, 221 - all at grapheme boundaries.",
+      "spacing": {},
+      "sources": {
+        "r00001/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Restructured: first unit Persian instruction cut at 105; first du'a Arabic quotation is r00001/ar [105,140), kind recitation."
+        },
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Restructured: first unit Persian instruction is r00001/fa [0,105), kind note; first du'a Persian translation is r00001/fa [105,140), kind recitation."
+        },
+        "r00002/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Restructured: second unit Persian instruction cut at 46; second du'a Arabic quotation is r00002/ar [46,135), kind recitation."
+        },
+        "r00002/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Restructured: second unit Persian instruction is r00002/fa [0,46), kind note; second du'a Persian translation (truncated mid-sentence at source boundary, retained as-is) is r00002/fa [46,135), kind recitation."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Restructured: third unit Persian instruction [0,42), kind note; third du'a Arabic quotation [42,114), kind recitation; fourth unit Persian instruction [114,157), kind note; fourth du'a Arabic quotation [157,221), kind recitation; closing direction [221, end), kind note. All cuts at grapheme boundaries."
+        }
+      }
+    }
+  }
+}

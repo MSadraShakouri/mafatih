@@ -1,0 +1,115 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 10: exact snapshot 2cbd458a0c2ca9cac78594254df5915c91116483 (parent 712701d0efa7443fa95f40dbee817621a2077363; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: ziyarat-chharm-daayy-bad. Three changes per the review: (1) Persian cut moved in r00003 from code point 383 to 412 (clause-by-clause pairing); (2) r00013 | r00014 joined into m71599d99a08340ac26621f99 with ar@77 and fa@70 (one U+0020 each); (3) r00015 reclassified note -> instruction. Additionally, two pre-existing joins (r00009|r00010, r00012|r00013) from successor 7 now have explicit spaces recorded (ar@379/fa@333 and ar@671/fa@584). r00014 was version-ambiguous (two textual meanings) but both are a recorded editorial punctuation normalization (one deleted U+0020 before U+061B semicolon), the frozen base carries the normalized text, and r00014 keeps a base-row mapping (not an ordinary alias). No register group for this item. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "2cbd458a0c2ca9cac78594254df5915c91116483",
+  "items": {
+    "ziyarat-chharm-daayy-bad": {
+      "decision": "accept",
+      "default": "Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization.",
+      "layout": "Change 1: Persian cut in r00003 moves from code point 383 to 412, so the two Persian pieces pair clause by clause with their Arabic counterparts. The bracketed practice remark stays inside the first Persian piece. Change 2: r00013 joined with r00014 into m71599d99a08340ac26621f99 with one U+0020 at ar@77 and fa@70 at the phrase boundary between the two rows. Change 3: r00015 reclassified from note to instruction (same ID, same text; it is a direction to the reader). Additionally, spaces are recorded on two pre-existing joins from successor 7: r00009|r00010 (ar@379, fa@333) and r00012|r00013 (ar@671, fa@584). All insertions: one U+0020 each between non-space characters, byte-identical to left + right. r00014 was version-ambiguous (two historical text meanings) but both meanings are a recorded editorial punctuation normalization in data/editorial-history.json (one deleted U+0020 before U+061B), the frozen base carries the normalized text, and r00014 keeps a base-row mapping onto the joined row - not an ordinary alias. No register group for this item.",
+      "spacing": {
+        "m99f1046187756682861ef6ae/ar/379": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space on pre-existing join r00009 | r00010 (merged into m99f1046187756682861ef6ae). One U+0020 between Arabic sides; both whole words."
+        },
+        "m99f1046187756682861ef6ae/fa/333": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space on pre-existing join r00009 | r00010 (merged into m99f1046187756682861ef6ae). One U+0020 between Persian sides; both whole words."
+        },
+        "mc0118b64d3eb147bc135f2ac/ar/671": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space on pre-existing join r00012 | r00013 (merged into mc0118b64d3eb147bc135f2ac). One U+0020 between Arabic sides; both whole words."
+        },
+        "mc0118b64d3eb147bc135f2ac/fa/584": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space on pre-existing join r00012 | r00013 (merged into mc0118b64d3eb147bc135f2ac). One U+0020 between Persian sides; both whole words."
+        },
+        "m71599d99a08340ac26621f99/ar/77": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space. One U+0020 between r00013 and r00014 at the phrase boundary; both whole words."
+        },
+        "m71599d99a08340ac26621f99/fa/70": {
+          "decision": "accept",
+          "note": "Accepted successor-10 space. One U+0020 between r00013 and r00014 at the Persian phrase boundary; both whole words."
+        }
+      },
+      "sources": {
+        "r00003/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: Persian cut moved to 412; clause-by-clause pairing with Arabic now correct."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: Persian pieces re-paired clause by clause after cut move to 412. Bracketed practice remark retained."
+        },
+        "r00013/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: joined with r00014 into m71599d99a08340ac26621f99 (accepted, ar-space at 77). r00014 keeps a base-row mapping; version-ambiguity resolved as punctuation normalization."
+        },
+        "r00013/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: joined with r00014 into m71599d99a08340ac26621f99 (accepted, fa-space at 70)."
+        },
+        "r00014/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: r00014 joined with r00013 into m71599d99a08340ac26621f99 (accepted, ar-space at 77). r00014 keeps a base-row mapping (not an ordinary alias); version-ambiguity resolved as recorded punctuation normalization."
+        },
+        "r00014/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: same join as r00014/ar; Persian space at fa@70."
+        },
+        "r00015/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 10: r00015 reclassified from note to instruction (same ID, same text). It is a direction to the reader (say the name of the visited Imam and of his father in place of the placeholder), so instruction fits better than note."
+        },
+        "r00009/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at ar@379. Accepted."
+        },
+        "r00009/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at fa@333. Accepted."
+        },
+        "r00010/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at ar@379. Accepted."
+        },
+        "r00010/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at fa@333. Accepted."
+        },
+        "r00012/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at ar@671. Accepted."
+        },
+        "r00012/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at fa@584. Accepted."
+        },
+        "r00013/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at ar@671. Accepted."
+        },
+        "r00013/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Pre-existing join (successor 7) with space now recorded at fa@584. Accepted."
+        }
+      }
+    }
+  }
+}

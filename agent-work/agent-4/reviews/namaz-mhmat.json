@@ -4,11 +4,11 @@
   "item": "namaz-mhmat",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
-  "plan_sha256": "1be0aaeb1954cc38c41b4d4f0dc8701aa5be53e94aa7ce3189908cf1a9cc0356",
-  "layout_sha256": "f389ff45dce6ca730cafe786f565acd2c156ff11318b562cff2939bf2b3ccb12",
-  "result_item_sha256": "b57599e3387cbcc12b806a091e54f4ac5bc20fdbe72826a1477b54f1b5306602",
-  "result_record_sha256": "50adfa6b926ebf1384cef1097dea02e9cd7d1d180cfeb37df7949677196b0771",
+  "author_commit": "f5c063285603978d3475be08e484e266613a0bac",
+  "plan_sha256": "4cb5a20a77ae8e240c1be04218dc9d8b9ad23f6a55569276b797ded08af62baa",
+  "layout_sha256": "41fab06c1ac8b2ace189a05c6c56f2580eb6e6161e5d305e81769bc95d831857",
+  "result_item_sha256": "329e3f847eef1e676cadf5b3ebb3d4e630452b6127cc7741728e1a216c3e3019",
+  "result_record_sha256": "d4b87bcc5613029ad41da5acf58a69b136f821867b7c0d11672a580279e12711",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,49 +16,49 @@
     "item_sha256": "36917f46fb2e0229f026f9d306cd4bdbf58f623d7b29978fb8c82e47bd058ce3",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "40fcff8f0ce7c97ff3e75065233a876ac44aaacfa2fa2c9211864b3173a61e03",
+    "preview_sha256": "3f15dd20bd3d4440b9db3441697c93673f06e90cd597c950b52ade3f9727de50",
     "sources": [
       {
         "row": "r00001",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/ar has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 7 unpaired outputs, 2 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at f5c063285603978d3475be08e484e266613a0bac, r00001/ar: Restructured: first unit Persian instruction cut at 105; first du'a Arabic quotation is r00001/ar [105,140), kind recitation."
       },
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 7 unpaired outputs, 2 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at f5c063285603978d3475be08e484e266613a0bac, r00001/fa: Restructured: first unit Persian instruction is r00001/fa [0,105), kind note; first du'a Persian translation is r00001/fa [105,140), kind recitation."
       },
       {
         "row": "r00002",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Follow-up content review: The second-unit procedure and embedded Arabic verse, moved from the original Arabic source field into Persian, occupy a note and continue across a source boundary. Separate practice from spoken quotation and retain source text."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f5c063285603978d3475be08e484e266613a0bac, r00002/ar: Restructured: second unit Persian instruction cut at 46; second du'a Arabic quotation is r00002/ar [46,135), kind recitation."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 7 unpaired outputs, 2 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at f5c063285603978d3475be08e484e266613a0bac, r00002/fa: Restructured: second unit Persian instruction is r00002/fa [0,46), kind note; second du'a Persian translation (truncated mid-sentence at source boundary, retained as-is) is r00002/fa [46,135), kind recitation."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Follow-up content review: Distinct third and fourth units plus the concluding direction are all notes, with embedded Arabic quotations. Distinguish each practical step and spoken text without changing supplied wording."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f5c063285603978d3475be08e484e266613a0bac, r00003/fa: Restructured: third unit Persian instruction [0,42), kind note; third du'a Arabic quotation [42,114), kind recitation; fourth unit Persian instruction [114,157), kind note; fourth du'a Arabic quotation [157,221), kind recitation; closing direction [221, end), kind note. All cuts at grapheme boundaries."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Follow-up content review of 680317220f161994082132d8fb9aeb8dcc4d48e1: The second-unit procedure and embedded Arabic verse, moved from the original Arabic source field into Persian, occupy a note and continue across a source boundary. Separate practice from spoken quotation and retain source text. Distinct third and fourth units plus the concluding direction are all notes, with embedded Arabic quotations. Distinguish each practical step and spoken text without changing supplied wording. Supersedes the prior structural-only layout acceptance. Preserve source, historic links and rights holds."
+    "decision": "accept",
+    "note": "Content review of exact snapshot f5c063285603978d3475be08e484e266613a0bac: Successor 9 restructures namaz-mhmat from 7 rows to 9 rows, with no insertions. Each unit publishes Persian instruction (kind note) and Arabic du'a (kind recitation) as separate rows. The first two recitations are bilingual pairs (Arabic plus Persian in one row); the third and fourth are Arabic-only (source has no Persian translation). The second unit's Persian translation ends mid-sentence at the base row boundary; this truncation is the source's own and is retained as-is. Seven prior live rows retired into aliases; each alias carries the exact previous text and reaches new rows through source lineage. Plan cuts: r00001/ar at 105, r00002/ar at 46, r00003/fa at 42, 114, 157, 221 - all at grapheme boundaries. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

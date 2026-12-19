@@ -4,11 +4,11 @@
   "item": "khavas-talym-frmvdn-pyghmbr",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "bfc2a213b1aaf24486217592baf6074efa55bc60",
   "plan_sha256": "eb79692a03b169dda17fc28be3a264b420994fee9b4f9eeac931f3fa183a789e",
-  "layout_sha256": "831ea165f5239cf04a63a6817cf1b7f46fc7a9fe8ca98d093f70e1a42e1999a5",
-  "result_item_sha256": "ca875efb7e3fd2453524d67459625f753cab01b448b07356a0d280b4f39e5292",
-  "result_record_sha256": "417e64e755e052b197738f5af7c6ff3f4209656a6b1497f7b4d95ec77db7659d",
+  "layout_sha256": "cbf3212b7f54ec3d1831f5d0c621e13a3719170b843890c6b3b4173c8148120b",
+  "result_item_sha256": "f831383e91bfb8856015797aeb447df41a833ffd676f142c9340c0193b3482dd",
+  "result_record_sha256": "f7105d0659d523858895273539170be0dab4d42b2ccd0947309c67ad3c9182e9",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -21,30 +21,43 @@
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The account ends mid-clause before r00002, so the historical attribution continues across rows."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00001/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002 into m8609a06cfef8a29cdbbaa878 with one U+0020 at fa@623. The join is accepted."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: This completes the reported conditional phrase about believers; it is not a separate unrelated assertion."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00002/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002 into m8609a06cfef8a29cdbbaa878 with one U+0020 at fa@623. The join is accepted."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The reported fourth act contains the spoken Arabic formula and claimed outcome; distinguish attribution and quotation without approving the claim."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00003/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002 into m8609a06cfef8a29cdbbaa878 with one U+0020 at fa@623. The join is accepted."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: Attributed dialogue continues across source rows, and the final reported formula is embedded in a note. Preserve the speaker and claimed benefits while reviewing continuous narrative and quotation roles. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot bfc2a213b1aaf24486217592baf6074efa55bc60: Successor 8 joins r00001 with r00002 into m8609a06cfef8a29cdbbaa878 with one U+0020 at fa@623 (Persian: `… بود، و هرگاه` | `برای اهل ایمان استغفار کنی، …`). Attributed dialogue continues across source rows. The join is accepted: one U+0020 between non-space characters, byte-identical to left + right, neither retired ID is guarded or a register target. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "m8609a06cfef8a29cdbbaa878",
+      "language": "fa",
+      "target_start": 623,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020.",
+      "decision": "accept",
+      "note": "Spacing review at bfc2a213b1aaf24486217592baf6074efa55bc60: Accepted successor-8 space. One U+0020 between 'بود، و هرگاه' and 'برای اهل ایمان استغفار کنی، …' at the place where r00001 and r00002 were joined; both sides are whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }

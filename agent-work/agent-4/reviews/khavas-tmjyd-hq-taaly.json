@@ -4,11 +4,11 @@
   "item": "khavas-tmjyd-hq-taaly",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "bfc2a213b1aaf24486217592baf6074efa55bc60",
   "plan_sha256": "2f31211034715acba43981b411f39896898166f2090db4124ea1e6285a3c29b3",
-  "layout_sha256": "eccb82c3c4bc72f7c46d94ed7d2584ab7e6fcf8b0cfa2d2039859f6af0cdf57b",
-  "result_item_sha256": "86d821452ee8cbef0a183d1f355228fd9af0a9cf4c104f3bfa99356221b1802c",
-  "result_record_sha256": "dcd3dbb83f238e960b8ec587b95b973dee9e92bca92f519c0baa7c7daeac9e6c",
+  "layout_sha256": "bcde6e03131775cfcb3e8676dd84e53170f9714417deb6d757349b6293736214",
+  "result_item_sha256": "12464a45bbd88540d5c0a0aee1b3eb1e28969768c8d272ecf37e7026fa382da9",
+  "result_record_sha256": "8a7005944c08b5a41f9f92dba69e644f542651aa0ca170cb1d3487e0962b9c96",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -21,37 +21,50 @@
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The ordinal and attributed question occupy a note ending before its final word; distinguish heading and preserve the reported dialogue."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00001/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002-s16b235f3fb54b1a5 into m6bb9f1fcf719b57da1089642 with one U+0020 at fa@181. The join is accepted; the separate `فرمود:` row stays separate as required."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: چیست completes the previous sentence and is isolated before فرمود; group where link-safe."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00002/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002-s16b235f3fb54b1a5 into m6bb9f1fcf719b57da1089642 with one U+0020 at fa@181. The join is accepted; the separate `فرمود:` row stays separate as required."
       },
       {
         "row": "r00003",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/ar: Arabic and Persian supplication are paired; retain the apparent Persian wording discrepancy without correction."
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00003/ar: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002-s16b235f3fb54b1a5 into m6bb9f1fcf719b57da1089642 with one U+0020 at fa@181. The join is accepted; the separate `فرمود:` row stays separate as required."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: Arabic and Persian supplication are paired; retain the apparent Persian wording discrepancy without correction."
+        "note": "Content review at bfc2a213b1aaf24486217592baf6074efa55bc60, r00003/fa: Read in full at this snapshot, Arabic and Persian. Successor 8 joins r00001 with r00002-s16b235f3fb54b1a5 into m6bb9f1fcf719b57da1089642 with one U+0020 at fa@181. The join is accepted; the separate `فرمود:` row stays separate as required."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001: The ordinal and attributed question occupy a note ending before its final word; distinguish heading and preserve the reported dialogue. r00002: چیست completes the previous sentence and is isolated before فرمود; group where link-safe. r00003: Arabic and Persian supplication are paired; retain the apparent Persian wording discrepancy without correction. Preserve existing source text, reported claims, historic IDs and any source-language asymmetry. Not human, scholarly, translation, medical or rights certification."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot bfc2a213b1aaf24486217592baf6074efa55bc60: Successor 8 joins r00001 with r00002-s16b235f3fb54b1a5 into m6bb9f1fcf719b57da1089642 with one U+0020 at fa@181 (Persian: `… کفایت می‌کند` | `چیست؟`). `چیست` completes the previous sentence and is isolated before `فرمود:`; the `فرمود:` row stays separate as the note requires. The join is accepted: one U+0020 between non-space characters, byte-identical to left + right, neither retired ID is guarded or a register target. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "m6bb9f1fcf719b57da1089642",
+      "language": "fa",
+      "target_start": 181,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002-s16b235f3fb54b1a5",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020.",
+      "decision": "accept",
+      "note": "Spacing review at bfc2a213b1aaf24486217592baf6074efa55bc60: Accepted successor-8 space. One U+0020 between 'کفایت می‌کند' and 'چیست؟' at the place where r00001 and r00002-s16b235f3fb54b1a5 were joined; both sides are whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }
