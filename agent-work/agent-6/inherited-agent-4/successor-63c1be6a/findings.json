@@ -1,0 +1,59 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 5: exact snapshot 63c1be6aafb9e79f6acaff455a55a72dab8f8bea (parent 66b6df8bc8406ae7a69f4b85bae040936542986c). Frozen base ffa01da92fbba25731356e8158c295b3824763f0. One changed item: dua-hsyn-alyh-alslam. Two accepted changes: (1) r00007, a row holding only the full stop, joined exactly to its predecessor with no character inserted (punctuation-only full stop join); (2) r00010 joined with r00011-s2159fe1d8f3043ff into m3dfd1a0 with one U+0020 at fa position 170, Persian words moved from the Arabic column to the Persian column and reclassified recitation to note. Pre-existing spacing m02f486d/ar@14 carried forward and accepted. r00001/fa stays revise (register target, held for coordinator). r00017|r00018 assessed and held pending coordinator decision (history-check obstacle resolved as punctuation normalization). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets. Independent agent assessment only; no scholarly, translation, rights or release approval.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "63c1be6aafb9e79f6acaff455a55a72dab8f8bea",
+  "items": {
+    "dua-hsyn-alyh-alslam": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. Successor 5 answers findings 1 and 2 (full-stop fragment joined exactly; Persian words moved from Arabic column to Persian column and joined to r00010). Finding 3 (r00001|r00002, register target) stays held for the coordinator. Finding 4 (r00016|r00017) was answered in successor 4 (m02f486d, ar-space at 14). Finding 5 (r00017|r00018) is assessed in the layout note below but remains held pending coordinator decision.",
+      "layout": "Change 1 joins r00007 (full-stop fragment, formerly kind note) exactly into its predecessor m2b44b19d6d5cb2497fcf391e (now m3c48fceb34ecd606a4fcf77b) with no inserted character: the boundary carries no word break, so the full stop attaches to the last word and no U+0020 is needed. Change 2 joins r00010 with r00011-s2159fe1d8f3043ff into m3dfd1a0a24eaa5ea7f017ba8 with one U+0020 at fa position 170, moving the Persian words from the Arabic column to the Persian column and reclassifying r00011 from recitation to note. Both joins accepted. r00017|r00018 remains held: the two rows are adjacent, both recitation, both live, neither guarded nor a register target, and the boundary needs one U+0020 in each language; the strict-history obstacle (r00018 has two historical text meanings) is resolved because those meanings are a recorded editorial punctuation normalization differing only by one space before the semicolon, the frozen base already carries the normalized text, and the two texts are search-equivalent. The hold is preserved pending the coordinator's decision. Policy ruling on the punctuation-only full stop join: a fragment holding only a terminal full stop that terminates the preceding word may be joined exactly with no inserted character and reclassified to match the surrounding row kind; no space is inserted where there is no word break. This is distinct from keeping a standalone punctuation row as kind other (the corpus-wide question raised for three rows in Agent 2's items, which this snapshot does not touch).",
+      "spacing": {
+        "m02f486d96274da00330f0b6d/ar/14": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space, carried forward. One U+0020 at the place where r00016-s172712fee122023f and r00017 were joined into m02f486d96274da00330f0b6d; both sides are whole words, no other character changes."
+        },
+        "m3dfd1a0a24eaa5ea7f017ba8/fa/170": {
+          "decision": "accept",
+          "note": "Accepted successor-5 space. One U+0020 between the end of r00010's Persian and the Persian words moved from r00011, at the place where two earlier rows were joined into m3dfd1a0a24eaa5ea7f017ba8; both sides are whole words, no other character changes."
+        }
+      },
+      "sources": {
+        "r00001/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward: this Persian piece is the rendering of the start of the prayer; it stops inside the phrase and goes on in r00002. Row r00001-s633a7c61dc1b47ae is a candidate target of the provisional register for older links. Leave this register-target place untouched pending the owner-led lineage review."
+        },
+        "r00007/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 5: r00007 held only the full stop of the preceding Persian sentence. It is joined exactly to its predecessor with no inserted character and reclassified from note to recitation. The retired row m2b44b19d6d5cb2497fcf391e keeps its full historical mapping as an alias. Neither retired ID is guarded or a register target."
+        },
+        "r00010/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 5: r00010 is joined with r00011-s2159fe1d8f3043ff into m3dfd1a0a24eaa5ea7f017ba8 with one U+0020 at fa position 170. Neither retired ID is guarded or a register target; neither names more than one text in the fetched history of this item."
+        },
+        "r00011/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 5: the Persian words that were in the Arabic column are shown in the Persian column as a note and joined to r00010. The same baseline source piece is used; row-split keeps the original Arabic text reference mapped with language fa onto the joined row. r00011-s2159fe1d8f3043ff is retired into a historical alias; the frozen original r00011 keeps its mapping pointing at the joined row."
+        },
+        "r00016/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the last piece is the opening words of the prayer of r00017; joined into m02f486d96274da00330f0b6d (accepted, ar-space at 14). Neither earlier row ID is guarded or a register target."
+        },
+        "r00017/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: begins with the end of the phrase from r00016; joined into m02f486d96274da00330f0b6d (accepted, ar-space at 14). Neither earlier row ID is guarded or a register target."
+        },
+        "r00017/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: joined into m02f486d96274da00330f0b6d with r00016 (accepted, ar-space at 14). Neither earlier row ID is guarded or a register target."
+        }
+      }
+    }
+  }
+}

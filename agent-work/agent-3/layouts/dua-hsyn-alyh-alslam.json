@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hsyn-alyh-alslam",
   "author": "agent-3",
-  "plan_sha256": "700772e7c6c59c510200efd2fc4e53c99006c4540040538545b84c749e8d3124",
+  "plan_sha256": "0cfdeecb459a4d2651c675c43dff3f62d26cf43f589eaeb3fbedf75e911d46b7",
   "rows": [
     {
       "row": "r00001",
@@ -142,7 +142,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "recitation"
         }
       ]
     },
@@ -212,12 +212,12 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
+          "kind": "note"
         }
       ]
     },
@@ -374,6 +374,20 @@
       "checked": true,
       "spacing": {
         "mode": "ar-space",
+        "reason": "Separate words at a source row boundary"
+      }
+    },
+    {
+      "left": "m2b44b19d6d5cb2497fcf391e",
+      "right": "r00007",
+      "checked": true
+    },
+    {
+      "left": "r00010",
+      "right": "r00011-s2159fe1d8f3043ff",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
         "reason": "Separate words at a source row boundary"
       }
     }

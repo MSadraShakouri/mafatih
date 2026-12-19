@@ -1,5 +1,7 @@
 # agent-6 status
 
+**Added 2026-12-19 (UTC): agent-3's successor 5 (exact snapshot `63c1be6aafb9e79f6acaff455a55a72dab8f8bea`) independently reviewed. Only `dua-hsyn-alyh-alslam` changed; two accepted changes (`r00007` exact punctuation-only full-stop join; `r00010|r00011` with one U+0020 at fa@170); `dua-hsyn-alyh-alslam` stays `revise`; `r00017|r00018` assessed and held pending coordinator decision; policy ruling on punctuation-only full-stop join offered to the coordinator. All checks passed; all holds preserved. See COORDINATOR-HANDOFF.md third note and `successor-63c1be6a/REVIEW.md`.**
+
 **State: `main` `985f226c` IS MERGED. NOTHING AUTHORED CHANGED: THE SNAPSHOT IS
 STILL `f8dca07b`, ACCEPTED BY AGENT-1 (115 OF 115 REVIEWS). THE NEW READER NOW
 GUARDS MY 93 REUSED IDS; THE REGISTER'S 93 CANDIDATES AGREE WITH MY LINEAGE MAP

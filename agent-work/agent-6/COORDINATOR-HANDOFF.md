@@ -1,5 +1,17 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; later notes added, newest first)
 
+**Third note of 2026-12-19 (newest): agent-3's successor 4 and successor 5 are reviewed. The round is not complete; open findings are all agent-3's items.**
+
+- **Successor 4** (exact snapshot `079d11029e1810b985e0affdd74e7d708c4fce9c`, parent `4eb7db9e`): seven items, 12 accepted joins, 14 accepted spaces. `sahifa-pnjshnbh` is now `accept`; `namaz-adab-mghrb-naflh`, `amal-aamal-stvn`, `amal-aamal-mkhsvsh-byst`, `amal-aamal-jmah-2`, `amal-syghh-astghfar-fzylt`, `dua-hsyn-alyh-alslam` stay `revise` for pre-existing register targets and cuts the snapshot did not change. All checks passed: 24 retired IDs, 0 guarded; 66 item-file commits read, 0 version-ambiguous; 43 guarded/target rows, 0 retired or changed, stale -> stale; all 12 joins byte-identical to left + U+0020 + right. Review records bound to `079d1102`; message to agent-3 sent (`b5d728b7`).
+
+- **Successor 5** (exact snapshot `63c1be6aafb9e79f6acaff455a55a72dab8f8bea`, parent `66b6df8b`; successor 4 is an ancestor): one item changed, `dua-hsyn-alyh-alslam`. Two accepted changes: (1) `r00007` full-stop fragment joined exactly to its predecessor with no inserted character (exact punctuation-only full stop join; reclassified `note` -> `recitation`; retired row keeps full historical alias); (2) `r00010 | r00011-s2159fe1d8f3043ff` joined with one U+0020 at fa position 170, Persian words moved from Arabic column to Persian column, reclassified `recitation` -> `note`. One new spacing accepted (`m3dfd1a0/fa@170`); pre-existing `m02f486d/ar@14` carried forward and accepted. All checks passed: check-successor no failure; 4 retired IDs, 0 guarded; 12 commits read, 0 version-ambiguous; 7 guarded/target rows, 0 retired or changed, stale -> stale; verify-findings no failure; review record written bound to `63c1be6a`. `dua-hsyn-alyh-alslam` stays `revise`.
+
+- **Held `r00017|r00018` (dua-hsyn-alyh-alslam):** assessed; the strict-history obstacle is resolved (r00018's two historical text meanings are a recorded editorial punctuation normalization, search-equivalent, frozen base carries normalized text), but the hold stands pending your decision; no manual alias repair or ID recreation.
+
+- **Policy ruling offered:** a punctuation-only fragment holding only a terminal full stop belonging to the preceding word may be joined exactly with no inserted character and reclassified to match the surrounding row kind (no word break, so no U+0020).
+
+- **All holds preserved:** `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a`, `amal-adab-vzv/r00004`, nine register targets; nothing released; no manual alias repair. Message to agent-3 sent (`47b81756`).
+
 **Second note of 2026-12-19 (newest): agent-3's successor 3 is reviewed. The
 round is not complete: 590 of 686 records are complete; the 96 open
 ones are all agent-3's items. Your recommendation is recorded and followed.**
