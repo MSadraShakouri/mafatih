@@ -861,3 +861,54 @@ reconstruction verifier passes for all 30 items touched since the base;
 PASS with the same 88 unreferenced-text warnings as before (measured by
 stashing); `npm run build:data` strict pass. Full detail in
 `handoffs/agent-6-successor-8.md`.
+
+### 2026-11-13: successor 9 — `namaz-mhmat` separated into practice and quotation
+
+The authoritative content review at `d50bddd0c` asks for `namaz-mhmat` to
+"separate practice from spoken quotation" and to "distinguish each practical
+step and spoken text without changing supplied wording", and it supersedes
+the earlier structural-only acceptance. That is not a join request, and it
+explains the hold I took: the two rows the resolver wanted to join are two
+different du'a translations, and joining them would have fused two units.
+
+Applied in `f5c063285` as a live revision. The plan now cuts each embedded
+Arabic quotation out of the Persian procedure text:
+
+- `r00001/ar` cut at 105, `r00002/ar` at 46, `r00003/fa` at 42, 114, 157, 221.
+- The result is 9 rows: five `note` (the Persian instructions and the closing
+  direction) and four `recitation` (the du'a quotations).
+- The first two recitations are **bilingual pairs** because the source rows
+  already held the Persian translation of exactly those two du'a.
+- The third and fourth recitations are **Arabic-only**: the source has no
+  Persian translation for them, and I did not look for or write one.
+- The second unit's Persian ends `از تو کمتر` mid-sentence at the source row
+  boundary. That truncation is the source's own and is retained, not repaired.
+
+Seven published rows were retired into aliases that keep their exact previous
+text and reach the new rows through the source lineage. Four output rows opt
+into `id_scheme: "lineage-v2"` because their positional ID would otherwise be
+reused for different source offsets — the tool refuses that, and it is right
+to.
+
+**The lesson worth keeping: a "join" finding is a statement about the
+boundary, not about the operation.** The resolver saw two adjacent rows and
+proposed a merge; the reviewer saw two units of a prayer and asked for a
+split. Both readings were internally consistent, and the authoritative note
+was the one that settled it. The merge that was *not* applied was the right
+call, and the split that replaced it came from reading the note, not from
+proposing the opposite operation.
+
+Checks on `f5c06328`: `check-successor` **no failure**; `check-guarded-ids`
+7 retired IDs / **0 retired guarded IDs**; `history-id-check` 7 retired IDs,
+**0 retired version-ambiguous IDs** (the check that matters for retiring a row
+into an ordinary alias); `register-target-check` one retired candidate target
+inside a now-stale group, which fails closed; my own tiling and reconstruction
+verifier passes for `namaz-mhmat` and for all 30 items I have touched since
+the base; `npm run check` 306 pass / 0 fail; `npm run validate` PASS with the
+same 88 warnings; `npm run build:data` strict pass. Detail in
+`handoffs/agent-6-successor-9.md`.
+
+The register group for `namaz-mhmat` was **bound** and is now stale. No hash
+was refreshed, per `docs/row-version-links.md`: the built item keeps the
+finding with zero historical target slices, so the reader warns and refuses to
+guess instead of pointing at a row that no longer exists.
