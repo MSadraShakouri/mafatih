@@ -1029,3 +1029,26 @@ the **frozen base** (not the working tree); plan cuts base rows; layout
 template `checked:true`, `merges:[...]` with compiled piece IDs
 (`row-s<hash16>` over {row,ar,fa,kind}) applied inside the same revise;
 `lineage-v2` opt-out for positional-ID collisions when piece indices shift.
+
+## 2026-11-13 (cont. 3): s7/s11 accepted; the 39b7b7e4 review commit is broken; successor 14
+
+Agent 6 accepted successors 7 and 11 at `39b7b7e4`. Independent verification
+of its "four retired register-target rows": all four are successor-created
+rows retired into **byte-identical aliases** at `1b3270ead`; none is a
+register row (G) and none is among the **nine protected places** (amal-aamal-jmah-2
+r00006-saa9b9be4b3d5606d + r00007-s437311542faefd68, amal-adab-vzv
+r00004-s0243d87b86c35021 + r00004-sa44b8f05e3e4e602, amal-syghh-astghfar-fzylt
+r00002-s4c6603f0a72e2255, dua-hsyn-alyh-alslam r00001-s633a7c61dc1b47ae,
+dua-svm-daahay-vqt r00002-sb9f57278a5910780 + r00008-sb553e7372366eba9 — all
+live at my tip); bindings stale→stale. **The review commit itself is broken**:
+789 canonical data files in a single-parent commit — 228 items reverted to the
+frozen base, 449 set to my tip, 8 items regressed below their accepted states
+(namaz-mhmat to 7 pre-s9 rows), 228 row-splits kept from its parent,
+`validateCorpus` fails with **11,101 missing-referenced-text errors**
+(agent6-takeover and my tip validate clean). main's data == base everywhere,
+so no main content lost. Escalated in `cfce496c` (question): republish records
+only or explain. Successor 14 (`3a62ead1`, dua-daa-rfa-shdt): frame/instruction/
+statement split at cuts 135/193, byte-identical retirement, request `f9f75182`.
+Workspace rolled back to base AGAIN at turn start; recovered via
+`git reset --mixed origin/arena/1f069c78-mafatih` after blob-exact
+verification. Handoff: `handoffs/agent-6-review-commit-investigation.md`.
