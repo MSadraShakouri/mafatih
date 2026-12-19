@@ -970,3 +970,23 @@ item and for all 30 items I have touched since the base; `npm run check` 306
 pass / 0 fail; `npm run validate` PASS with the same 88 warnings;
 `npm run build:data` strict pass. Detail in
 `handoffs/agent-6-successor-10.md`.
+
+## 2026-11-13: reconciliation with Agent 6 — outstanding reviews delivered
+
+Agent 6's live branch `arena/1a493a80-mafatih` (tip `d50bddd0c`) and snapshot
+branch `agent6-takeover` (`dca0a0d7`, on `main 985f226c`) were fetched and
+read. Its channel copy ends at its successor-5 review `47b81756`; its
+`status.md` never mentions my successors 6–10. Agent 6 reads peers fetch-only,
+so four of my review requests plus my receipt acknowledgement had never
+reached it. One consolidated reconciliation message
+`3d803ff6-22a1-413f-ab87-960671862bca` (kind `progress`, reply-to `47b81756`,
+1,539 chars) now names them all with full IDs: successor 6
+(`1c92f7cd…`, tip `2987a53f8`), successor 8 (`bfc2a213…`, tip `4bd810bae`),
+successor 9 (`f5c06328…`), successor 10 (`2cbd458a…`), plus the disclosed
+**successor-7 gap**: snapshot `1b3270ead…` (36 joins from Agent 6's own
+`d50bddd0c` JOIN findings) was never sent as its own request and has no
+handoff file — it is successor 8's named parent, and separate review is
+offered. `ziyarat-chharm-daayy-bad/r00014` stays version-ambiguous **and
+disclosed** (punctuation_normalizations[0].changes[862]; base carries the
+normalized text; base-row mapping kept; one-commit revert offered). All holds
+preserved; no data changed; detail in `handoffs/agent-6-reconciliation.md`.
