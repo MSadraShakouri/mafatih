@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "dua-aafyt",
   "author": "agent-3",
   "baseline_item_sha256": "643d3b8830830102e79bc6c5bb2a3f4f2a5defd5eab4dd915941d4c9f803a1f5",
   "plan_sha256": "738e86a97d830f4b1e7ff5f8abcc96998b891d6f27e01687e54c175d6b5f071f",
-  "layout_sha256": "6b8f60352e06c31cf0f525493887d40fbceb3eb8d2db54777908d867c1d83b9b",
+  "layout_sha256": "7ead6cfdcf837da04d6c772daff03fad41233a2574a4307a7113e537e77f4334",
   "rows": [
     {
       "original": {
@@ -80,7 +80,7 @@
       "results": [
         "r00003-s3dbdf5fec4f8f8e0",
         "r00003-sb8b4326ab2c2db43",
-        "m7d50fd13aa279ea10c92ad6c"
+        "m92a544a6fdbad70edd07e220"
       ],
       "ar": [
         {
@@ -98,7 +98,7 @@
           "target_start": 0
         },
         {
-          "row": "m7d50fd13aa279ea10c92ad6c",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "ar",
           "start": 205,
           "end": 462,
@@ -107,7 +107,7 @@
       ],
       "fa": [
         {
-          "row": "m7d50fd13aa279ea10c92ad6c",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "fa",
           "start": 0,
           "end": 216,
@@ -122,24 +122,24 @@
         "fa": "t189285650fdb38b8da605234"
       },
       "results": [
-        "r00004"
+        "m92a544a6fdbad70edd07e220"
       ],
       "ar": [
         {
-          "row": "r00004",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "ar",
           "start": 0,
           "end": 135,
-          "target_start": 0
+          "target_start": 258
         }
       ],
       "fa": [
         {
-          "row": "r00004",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "fa",
           "start": 0,
           "end": 141,
-          "target_start": 0
+          "target_start": 217
         }
       ]
     },
@@ -246,7 +246,7 @@
       },
       "ar": [
         {
-          "row": "m7d50fd13aa279ea10c92ad6c",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "ar",
           "start": 0,
           "end": 257,
@@ -265,7 +265,7 @@
       "ar": [],
       "fa": [
         {
-          "row": "m7d50fd13aa279ea10c92ad6c",
+          "row": "m92a544a6fdbad70edd07e220",
           "language": "fa",
           "start": 0,
           "end": 216,
@@ -308,6 +308,52 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "m7d50fd13aa279ea10c92ad6c",
+        "ar": "t5adc7942fa96f6c955aedf0c",
+        "fa": "te5c49771230f2042c4eaefd5",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m92a544a6fdbad70edd07e220",
+          "language": "ar",
+          "start": 0,
+          "end": 257,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "m92a544a6fdbad70edd07e220",
+          "language": "fa",
+          "start": 0,
+          "end": 216,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m92a544a6fdbad70edd07e220",
+      "language": "ar",
+      "target_start": 257,
+      "value": " ",
+      "left": "m7d50fd13aa279ea10c92ad6c",
+      "right": "r00004",
+      "reason": "Separate words at a source row boundary"
+    },
+    {
+      "row": "m92a544a6fdbad70edd07e220",
+      "language": "fa",
+      "target_start": 216,
+      "value": " ",
+      "left": "m7d50fd13aa279ea10c92ad6c",
+      "right": "r00004",
+      "reason": "Separate words at a source row boundary"
     }
   ]
 }

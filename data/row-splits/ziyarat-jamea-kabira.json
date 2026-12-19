@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "ziyarat-jamea-kabira",
   "author": "agent-3",
   "baseline_item_sha256": "a256d1ae0bcf239e38929b0427cbcfba0185e43159121dda9a5612a8231174fa",
   "plan_sha256": "875dbf7909fbe810bcd501e1091c1078ccc08d69fa05edf94f84abdbaa4d80bb",
-  "layout_sha256": "3962b6e48331f6a782bc0b52a78c4874fd6629fd7a3b8035342a536e1aa4aebd",
+  "layout_sha256": "517625aade55938da45ae99807e16239ea7cda88088f355fc3d3686ec1a84495",
   "rows": [
     {
       "original": {
@@ -10527,11 +10527,11 @@
         "fa": "t20a62847cb0354d3ec4c7073"
       },
       "results": [
-        "r00378"
+        "m78b8fa8c6732a07926c1be7e"
       ],
       "ar": [
         {
-          "row": "r00378",
+          "row": "m78b8fa8c6732a07926c1be7e",
           "language": "ar",
           "start": 0,
           "end": 9,
@@ -10540,7 +10540,7 @@
       ],
       "fa": [
         {
-          "row": "r00378",
+          "row": "m78b8fa8c6732a07926c1be7e",
           "language": "fa",
           "start": 0,
           "end": 9,
@@ -10555,24 +10555,24 @@
         "fa": "t9a2776f8d05f92237d3c19d8"
       },
       "results": [
-        "r00379"
+        "m78b8fa8c6732a07926c1be7e"
       ],
       "ar": [
         {
-          "row": "r00379",
+          "row": "m78b8fa8c6732a07926c1be7e",
           "language": "ar",
           "start": 0,
           "end": 34,
-          "target_start": 0
+          "target_start": 10
         }
       ],
       "fa": [
         {
-          "row": "r00379",
+          "row": "m78b8fa8c6732a07926c1be7e",
           "language": "fa",
           "start": 0,
           "end": 41,
-          "target_start": 0
+          "target_start": 10
         }
       ]
     },
@@ -11145,6 +11145,26 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m78b8fa8c6732a07926c1be7e",
+      "language": "ar",
+      "target_start": 9,
+      "value": " ",
+      "left": "r00378",
+      "right": "r00379",
+      "reason": "Separate words at a source row boundary"
+    },
+    {
+      "row": "m78b8fa8c6732a07926c1be7e",
+      "language": "fa",
+      "target_start": 9,
+      "value": " ",
+      "left": "r00378",
+      "right": "r00379",
+      "reason": "Separate words at a source row boundary"
     }
   ]
 }
