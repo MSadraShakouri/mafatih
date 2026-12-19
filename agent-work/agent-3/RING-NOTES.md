@@ -803,3 +803,61 @@ not in the split record.
 
 Only `r00001|r00002` remains open in this item, at the register target
 `r00001-s633a7c61dc1b47ae`. Every other hold stands; nothing is released.
+
+### 2026-11-13: successor 8 — the six pairs the direct-boundary resolver dropped
+
+Successor 7 (`1b3270ead`) applied 36 joins from the 39-pair direct-boundary
+rebuild. That rebuild also had a 44-pair plan, and it **dropped six pairs**
+because their boundary text failed a wording screen. The authoritative content
+review at `d50bddd0c` flags **all six** boundaries.
+
+Re-reading each against the published rows and the base rows: **five are plain
+whole-row joins**, one is not. Applied in `bfc2a213b1aaf24486217592baf6074efa55bc60`:
+
+| item | left | right | mode | merged | space |
+|---|---|---|---|---|---|
+| `amal-aaddt-lkl-hvl` | `r00009-sd005fa4b9d879a1b` | `r00010-seb219ae3b3f3af47` | fa-space | `m2542450b8e6044699d4a6b35` | `fa@291` |
+| `khavas-talym-frmvdn-pyghmbr` | `r00001` | `r00002` | fa-space | `m8609a06cfef8a29cdbbaa878` | `fa@623` |
+| `khavas-tmjyd-hq-taaly` | `r00001` | `r00002-s16b235f3fb54b1a5` | fa-space | `m6bb9f1fcf719b57da1089642` | `fa@181` |
+| `namaz-valdyn-avlad-amvat` | `r00003-s02a5ff8a59221f6c` | `r00004` | ar-space | `ma1d2a535dedd3b273d775a12` | `ar@23` |
+| `sura-khvas-svrh-qdr` | `r00001-sd0076416ed435839` | `r00002` | fa-space | `ma16c440b1d970d29d3112dc1` | `fa@317` |
+
+**The lesson, worth more than the joins: a screen is not an authority.** The
+regex was right about `namaz-mhmat` and wrong about the other five. Only the
+authoritative review note decides a boundary.
+
+`namaz-valdyn-avlad-amvat` keeps a deliberate language asymmetry: the merged row
+carries the whole Arabic supplication `رَبِّ ارْحَمْهُما کَما رَبَّیانی صَغیراً`
+and the Persian that renders the whole sentence, while the Persian lead-in row
+(`بگوید:`) stays separate. `ar-space` spaces the Arabic only; the Persian
+field is the published Persian of `r00004` unchanged, mapped `[0,62)` at
+`target_start` 0.
+
+**The sixth pair stays held.** `namaz-mhmat`
+`r00001-sc5e9d9539705078a | r00002-s16b235f3fb54b1a5` crosses a quotation
+boundary and a procedure boundary at once: the base `r00001` carries the Arabic
+first-rakat procedure with the embedded Persian of `حَسْبُنَا اللّه...`, and
+`r00002` the Arabic second-rakat procedure with the embedded Persian of
+`ماشآءَاللّه...`, while the current splits isolate those two Persian pieces.
+A whole-row merge would fuse two quotations and leave the Arabic procedures
+unpaired. It needs a finer split with kind and source representation decided
+together. Nothing in that item changed.
+
+**The register was not rehashed.** Two groups whose items I changed went stale
+(`namaz-valdyn-avlad-amvat`, `sura-khvas-svrh-qdr`; `amal-aaddt-lkl-hvl` was
+already stale from successor 7). `docs/row-version-links.md` forbids refreshing
+a hash to suppress the warning, so the stale, fail-closed state stands: I
+verified in the built data that all three items now compile with **zero
+historical target slices**, so the reader still warns and still refuses to
+guess, and simply cannot offer a destination that no longer exists. The
+lineage review that would let the register point somewhere else is still open
+and is not mine to claim.
+
+Checks on `bfc2a213b`: `check-successor` **no failure**; `check-guarded-ids`
+5 items / 10 retired IDs / **0 retired guarded IDs**; `register-target-check`
+2 retired candidate targets, both inside stale groups; my own tiling and
+reconstruction verifier passes for all 30 items touched since the base;
+`npm run check` 309 tests / 306 pass / 0 fail / 3 skipped; `npm run validate`
+PASS with the same 88 unreferenced-text warnings as before (measured by
+stashing); `npm run build:data` strict pass. Full detail in
+`handoffs/agent-6-successor-8.md`.
