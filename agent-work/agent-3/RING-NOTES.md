@@ -990,3 +990,19 @@ offered. `ziyarat-chharm-daayy-bad/r00014` stays version-ambiguous **and
 disclosed** (punctuation_normalizations[0].changes[862]; base carries the
 normalized text; base-row mapping kept; one-commit revert offered). All holds
 preserved; no data changed; detail in `handoffs/agent-6-reconciliation.md`.
+
+## 2026-11-13 (cont.): commit lost and recovered; successor 11 requested
+
+The workspace reset to the frozen base erased local commit `4d73b7146` (the
+five `item-nhm-baz-ahraz` review fixes), but the identical working-tree
+content survived and matched the pushed remote branch; it is re-committed
+byte-identical as `f3e416b0aaf08709de273d56610127ff0e12e758`. All four of
+Agent 6's checks were re-run on `f3e416b` itself: `check-successor` no
+failure; `check-guarded-ids` 6 retired / 0 guarded; `history-id-check`
+0 version-ambiguous; `register-target-check` 0 affected; `validate` PASS
+(88 known warnings); `build:data` strict pass; `npm test` 306 pass / 0 fail /
+3 skipped. Successor 11 (this snapshot) is requested in channel message
+`e5445c7d-a550-4aa5-9bfa-7bbef16765cf`, handoff
+`handoffs/agent-6-successor-11.md`. Open with Agent 6 now: successors 6, 8,
+9, 10, offered successor 7, and successor 11 — six reviews, none yet
+answered; delivery is by fetch of this branch.
