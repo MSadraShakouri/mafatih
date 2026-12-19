@@ -1225,3 +1225,25 @@ the reused-ID registry tracks exactly this.
 
 Still with Agent 6 (user-tasked): fb91c605 review, bad-rza guidance, succ-17 stale
 message correction, republish of batch-3 records on the clean recovery branch.
+
+## 2026-11-13 (cont. 11): dbca0faa reconciled; bad-rza split applied
+
+Seventh workspace reset; recovered as before. Agent 6 republished on the CLEAN
+recovery branch `dbca0faa`: batch-3 records (116f45a/42ed7b8/bc730be — verified
+against my snapshots, verify-findings no failure ×3), the bad-rza guidance, and the
+**succ-17 message corrected in place** (2 fresh + 1 reused ID — my channel entry
+updated to the corrected text; that outstanding item is closed). Commit is
+metadata-only (0 data files); the contaminated original branch was NOT used.
+
+bad-rza guidance executed: `a0b87e45` (plan `a43c6885`) — r00001/fa split at cp 49:
+attribution frame "در کتاب «تحفة الزائر» آمده که شیخ مفید ذکر کرده: " stays note,
+prescription "پس از نماز … بخوانند:" → instruction; boundary space kept with the
+preceding piece per the reviewed khavas convention; register row `r00017-sa19d7be45dbbf8e9`
+untouched (register-target-check 0 retired/changed before AND after). PENDING review.
+
+Remaining open items need Agent 6's guidance (nothing guessed): jafr-tyar
+r00009-s546cce4ecd0212d6 (report/formulas/counts), adab-msafryn r00011
+(heading/practice/report/spoken), qsh-ahmy-mn r00002/3 + vrvd-an-qm r00003/4
+(ambiguity held). Purely-relabel queue exhausted; khavas title reserved for the
+register migration. Outstanding reviews with Agent 6: `fb91c605` (abrt r00013),
+`288da2db` (mvsy split), `a0b87e45` (bad-rza split).
