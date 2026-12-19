@@ -3,8 +3,8 @@
   "item": "namaz-mvsy-bn-jafr",
   "author": "agent-3",
   "baseline_item_sha256": "642d355a386c5408c85abe21be08dd025b83c13887587b731275d76770a2633c",
-  "plan_sha256": "a4c57152617bb91abf3a01c48fd8105899d9bc5bb0d9e8f6be171aa8f163de3b",
-  "layout_sha256": "1712585df37a7da3fa3891ddbd0fe8d254ff07441bd055cf67fad3df7fe4d0a1",
+  "plan_sha256": "a83f8a75cad74a68494bd95dae5c5f2aba0f3bc706f62afc97ae95e0feb54fb7",
+  "layout_sha256": "e6604bf9821d71e005c6e04a483e501639aa2a28cfa3833b364b3a359851d608",
   "rows": [
     {
       "original": {
@@ -33,20 +33,28 @@
         "fa": "t776201be05f4d531f11e8bfc"
       },
       "results": [
-        "m57c43eea809e9cf5643ee9c9"
+        "r00002-sb24dde05abb3c251",
+        "m0ec2e0c710740db8d9c73ed4"
       ],
       "ar": [
         {
-          "row": "m57c43eea809e9cf5643ee9c9",
+          "row": "r00002-sb24dde05abb3c251",
           "language": "ar",
           "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "m0ec2e0c710740db8d9c73ed4",
+          "language": "ar",
+          "start": 13,
           "end": 621,
           "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "m57c43eea809e9cf5643ee9c9",
+          "row": "m0ec2e0c710740db8d9c73ed4",
           "language": "fa",
           "start": 0,
           "end": 560,
@@ -61,20 +69,20 @@
         "fa": "t73d3f907de7e033a69114c93"
       },
       "results": [
-        "m57c43eea809e9cf5643ee9c9"
+        "m0ec2e0c710740db8d9c73ed4"
       ],
       "ar": [
         {
-          "row": "m57c43eea809e9cf5643ee9c9",
+          "row": "m0ec2e0c710740db8d9c73ed4",
           "language": "ar",
           "start": 0,
           "end": 189,
-          "target_start": 622
+          "target_start": 609
         }
       ],
       "fa": [
         {
-          "row": "m57c43eea809e9cf5643ee9c9",
+          "row": "m0ec2e0c710740db8d9c73ed4",
           "language": "fa",
           "start": 0,
           "end": 205,
@@ -83,23 +91,83 @@
       ]
     }
   ],
-  "aliases": [],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-s1c7ff9511e88e649",
+        "ar": "t677b3691c71493e8a85fa30a",
+        "fa": "t776201be05f4d531f11e8bfc",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "m0ec2e0c710740db8d9c73ed4",
+          "language": "ar",
+          "start": 0,
+          "end": 608,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "m0ec2e0c710740db8d9c73ed4",
+          "language": "fa",
+          "start": 0,
+          "end": 560,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "m57c43eea809e9cf5643ee9c9",
+        "ar": "t1891cc43c4fb4b0e96c96e8f",
+        "fa": "t5c8f4a0d2ada30cb8834ce49",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "r00002-sb24dde05abb3c251",
+          "language": "ar",
+          "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "m0ec2e0c710740db8d9c73ed4",
+          "language": "ar",
+          "start": 13,
+          "end": 811,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "m0ec2e0c710740db8d9c73ed4",
+          "language": "fa",
+          "start": 0,
+          "end": 766,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
   "insertions": [
     {
-      "row": "m57c43eea809e9cf5643ee9c9",
+      "row": "m0ec2e0c710740db8d9c73ed4",
       "language": "ar",
-      "target_start": 621,
+      "target_start": 608,
       "value": " ",
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     },
     {
-      "row": "m57c43eea809e9cf5643ee9c9",
+      "row": "m0ec2e0c710740db8d9c73ed4",
       "language": "fa",
       "target_start": 560,
       "value": " ",
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }

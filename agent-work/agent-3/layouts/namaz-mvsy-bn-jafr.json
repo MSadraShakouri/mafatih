@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-mvsy-bn-jafr",
   "author": "agent-3",
-  "plan_sha256": "a4c57152617bb91abf3a01c48fd8105899d9bc5bb0d9e8f6be171aa8f163de3b",
+  "plan_sha256": "a83f8a75cad74a68494bd95dae5c5f2aba0f3bc706f62afc97ae95e0feb54fb7",
   "rows": [
     {
       "row": "r00001",
@@ -27,6 +27,14 @@
           "ar": {
             "source": "ar",
             "part": 0
+          },
+          "fa": null,
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
           },
           "fa": {
             "source": "fa",
@@ -56,7 +64,7 @@
   ],
   "merges": [
     {
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "checked": true,
       "spacing": {
