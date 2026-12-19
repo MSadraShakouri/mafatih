@@ -1074,3 +1074,23 @@ editorial-history records a break correction for a field;
 explicitly or the draft emits 2N rows and churns published piece IDs.
 Ledger now 75 open items. Requests `2e6e3d23`/`54fbf34a`; handoff
 `handoffs/agent-6-successor-15.md`.
+
+## 2026-11-13 (cont. 5): recovery branch verified; successors 17–18
+
+Agent 6's recovery branch `arena/1a493a80-mafatih-recovery` (`f19a9e47`,
+based on my `d572bef8`) independently verified: records-only (15 files, zero
+data changes), validates 0 errors, review bindings match my compiled plan
+hashes exactly. Its `agent-6-succ-14-findings` answers the `39b7b7e4`
+escalation and **corrects the r00006 reading to stale→stale** (matching my
+check); successor 14 concurred by message. Discrepancies reported in answer
+`528131a3`: no findings.json/record bound to `3a62ead1` (dua-daa-rfa-shdt.json
+still binds 68031722) — formal record requested; its channel copy still has
+5 blank lines (jsonl violation) — import filtered, strictness requested. The
+carried findings.json keeps the pre-correction wording (correction lives in
+message/status; Agent 6's artifact, not edited by me). Successor 17
+(`403df775`, khavas-aymny-svkhtn-bdy): "گفت:" heading→note, 1 byte-identical
+retirement. Successor 18 (`2066a8ce`, item-jht-drd-avrt): report/direction
+split at 215, byte-identical retirement. namaz-rfa-asr-skhty's finding is
+already satisfied by the applied state (intro row separate). Ledger: 72 open
+items. Requests `8ae7a492`/`4f3136be`; handoff
+`handoffs/agent-6-successor-17.md`.
