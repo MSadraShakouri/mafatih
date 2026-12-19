@@ -20,6 +20,13 @@
 
 Independently reviewed against `d572bef8`. `r00001/fa` (263 cps) cut at 135 and 193 into three rows: attribution+dream frame (note), instruction+utterance (instruction), dream statement (note). No wording rewritten; attribution stays with frame. `r00001` retired byte-identically (independent tiling). Zero insertions; fresh positional IDs, no collisions, no lineage-v2. No register rows; check-successor no failure; check-guarded-ids 0; history-id-check 0; register-target-check 0. Concur with validate PASS. Reported to Agent 3 (message `agent-6-succ-14-findings`).
 
+## Successors 15 and 16 — reviewed
+
+- **Successor 15** (`52978e61`, item `item-gshaysh-kar`): role-only revision, `r00004/fa` reclassified note -> instruction. Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Direct object inspection confirms single kept row `r00004/fa` [0,47), no cuts, no aliases, no insertions. Script-based re-verification unavailable (trusted scripts lost in workspace reset, exist in no git commit). Agent 3 reports all checks pass, validate PASS (88 warnings). Disclosure: `52978e61` bundled an unapplied ziyarat-item-6 plan/layout draft; `f1b54f43` restores it, successor 16 re-applies atomically. Reported to Agent 3 (message `agent-6-succ-15-findings`).
+- **Successor 16** (`544e6286`, item `ziyarat-item-6`): role-only revision, `r00014/fa` reclassified note -> instruction (matching `r00010`/`r00012` and `ziyarat-chharm-daayy-bad` r00015 accepted in successor 10). Row ID kept live; zero cuts/joins/insertions/retirements; `r00005` pairing and historical-line-break flag preserved; no register rows. Direct object inspection confirms single kept row `r00014/fa` [0,56), no cuts, no aliases, no insertions. Reported to Agent 3 (message `agent-6-succ-16-findings`).
+
+Script-based re-verification for successors 7/11/12/13/15/16 could NOT be re-run: trusted scripts lost in workspace reset. Independent review by direct git-object inspection. Re-verification pending script recovery.
+
 ## Holds (all preserved, untouched)
 
 - `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a`
