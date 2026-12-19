@@ -1,0 +1,827 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 2: exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f (parent c992081dd30f54b1eb4873a167ec5e6de4827935). 16 items. Every item was read at this snapshot in both languages, except that for dua-faraj and dua-sbah-amyr-almvmnyn the full reading of 2026-12-18 was reused because the mapping check shows that no row text changed. Every retired row ID was checked against the provisional register, the 23 reused IDs and the history of its item. Independent agent assessment only; no scholarly, translation, rights or release approval.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "items": {
+    "dua-ayza-daahay-aafyt": {
+      "decision": "accept",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's one finding is answered and the full reading found nothing else. Base r00003: the seven-fold refuge prayer and its Persian are one row (mbe0db5425999acff74feeff1), after its instruction. The first prayer (r00002) and the two instructions are in order. The join retired two IDs; neither is guarded.",
+      "sources": {
+        "r00003/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mbe0db5425999acff74feeff1), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00003/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mbe0db5425999acff74feeff1), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        }
+      }
+    },
+    "khavas-tfal-qran-mjyd": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's finding is answered: the prayer of r00001 and its Persian are one row (m5c23dc0749038ddb07dc1453); neither retired ID is guarded. New, from the full reading: one sentence is in two rows, r00002 'پس باز کن جامع را یعنی' | r00003 'قرآنی که جامع تمام سوره‌ها و آیات باشد …'. Remedy: one guarded join of r00002 and r00003. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "'پس باز کن جامع را یعنی' stops after 'یعنی'; the sentence goes on in r00003. Guarded join candidate."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "'قرآنی که جامع تمام سوره‌ها و آیات باشد …' is the rest of the sentence that starts in r00002."
+        }
+      }
+    },
+    "amal-syghh-astghfar-fzylt": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's finding is answered: the prayer of r00001 and its Persian are one row (m675e7c46926f8838d894796f); neither retired ID is guarded. New, from the full reading: (1) r00002, first piece 'دوزخ می گوید: خدایا او را از من پناه ده.' is the end of the narration, not a prayer to recite, but is classed recitation; (2) one sentence in two rows: r00005 'ادای شکر' | first piece of r00006 'نعمتهای گذشته و آینده را کرده است.'; (3) one sentence in two rows: last piece of r00008 '… و درهای' | first piece of r00009 'بهشت به رویش گشوده شود.'. Remedy: role note for (1); guarded joins for (2) and (3). Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m675e7c46926f8838d894796f), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m675e7c46926f8838d894796f), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00002/ar": {
+          "kind": "revise",
+          "note": "The first piece, 'دوزخ می گوید: خدایا او را از من پناه ده.', is Persian narration (what follows for the one who says the prayer). It is classed recitation and so shown as text to recite. It should be a note. The other two pieces are in order. Note: row r00002-s4c6603f0a72e2255 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00005/fa": {
+          "split": "revise",
+          "note": "'ادای شکر' is the start of a sentence; the rest is the first piece of r00006. Guarded join candidate."
+        },
+        "r00006/fa": {
+          "split": "revise",
+          "note": "The first piece, 'نعمتهای گذشته و آینده را کرده است.', is the end of the sentence from r00005. The cut after it is good."
+        },
+        "r00008/fa": {
+          "split": "revise",
+          "note": "The last piece ends '… و درهای'; the sentence ends in the first piece of r00009. Guarded join candidate. The other cuts are good."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "note": "The first piece, 'بهشت به رویش گشوده شود.', is the end of the sentence from r00008."
+        }
+      }
+    },
+    "dua-aafyt": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "Three of agent-4's findings are answered: the prayers of r00001, r00003 and r00005 are each beside their Persian (mc860e47fd3740f64fe5f623d, m7d50fd13aa279ea10c92ad6c, m701dacf336f6392d8478dd7b); no retired ID is guarded. Still open, as agent-3 itself says: the prayer of r00003 runs into r00004 inside a phrase, 'صَلِّ عَلَىٰ' | 'مُحَمَّدٍ وَ آلِهِ', Persian 'بر' | 'محمّد و خاندانش درود فرست'. Remedy: a guarded join of m7d50fd13aa279ea10c92ad6c and r00004 (neither of the two rows to join is guarded or a register target). The Arabic inside the Persian field of r00002 and the extra Persian word in r00005 are source text and stay. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00003/ar": {
+          "split": "revise",
+          "note": "The pairing is accepted: the prayer and its Persian are one row (m7d50fd13aa279ea10c92ad6c), joined exactly; neither retired ID is guarded. Open: the row ends 'صَلِّ عَلَىٰ' and the phrase ends in r00004 ('مُحَمَّدٍ وَ آلِهِ'). Guarded join candidate with r00004."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "The Persian ends with a hanging 'بر'; 'محمّد و خاندانش درود فرست' is in r00004. Goes with the Arabic."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "note": "Begins 'مُحَمَّدٍ وَ آلِهِ', the end of the phrase from r00003."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "note": "Begins 'محمّد و خاندانش درود فرست', the end of the phrase from r00003."
+        }
+      }
+    },
+    "dua-svm-daahay-vqt": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's three findings are answered: the prayers of r00003, r00005 and r00015 are each beside their Persian (md4a572154a6b9c6a0bb4976f, mfea11fecbbb5d9d903bba8cc, m194c04b55bdf673a5616ca13); no retired ID is guarded. New, from the full reading, three sentences in two rows each: (1) r00001 '… خواست از خانه خارج شود،' | first piece of r00002 'هنگام نیّت خروج سه مرتبه بگوید …'; (2) last piece of r00008 'چهارم: از حضرت امام صادق' … 'نقل' | r00009 'شده است که …'; (3) r00012 '… و تا به منزلش' | first piece of r00013 'بازگردد، …'. Remedy: guarded joins; (3) is free, (1) and (2) each touch a register target and wait for the coordinator. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00003/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md4a572154a6b9c6a0bb4976f), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00003/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md4a572154a6b9c6a0bb4976f), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mfea11fecbbb5d9d903bba8cc), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mfea11fecbbb5d9d903bba8cc), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00015/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m194c04b55bdf673a5616ca13), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00015/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m194c04b55bdf673a5616ca13), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "split": "revise",
+          "note": "Ends with a comma inside the sentence ('… خواست از خانه خارج شود،'); the sentence goes on in the first piece of r00002. Guarded join candidate. Note: row r00002-sb9f57278a5910780 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00002/ar": {
+          "split": "revise",
+          "note": "This Persian instruction (shown in the Persian column) is the rest of the sentence from r00001. Note: row r00002-sb9f57278a5910780 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00008/fa": {
+          "split": "revise",
+          "note": "The last piece, 'چهارم: از حضرت امام صادق (عَلَیهِ السَّلَامُ) نقل', stops inside the verb; 'شده است …' is r00009. Guarded join candidate. Note: row r00008-sb553e7372366eba9 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "note": "'شده است که …' is the rest of the sentence from the last piece of r00008."
+        },
+        "r00012/fa": {
+          "split": "revise",
+          "note": "Ends '… و تا به منزلش'; the sentence ends in the first piece of r00013 ('بازگردد، خدا از او محافظت نماید.'). Guarded join candidate; neither of the two rows to join is guarded or a register target."
+        },
+        "r00013/fa": {
+          "split": "revise",
+          "note": "The first piece is the end of the sentence from r00012. The cut after it is good."
+        }
+      }
+    },
+    "namaz-adab-mghrb-naflh": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's three findings are answered: the prayers of r00001, r00005 and r00007 are each beside their Persian (m06b576cc794b178b641e5e3a, m9303036d67dba85ae7860244, m6bbad427b9b0cb47087a469d); no retired ID is guarded. New, from the full reading: (1) the verse and blessing of r00003 and r00004 are one passage; the first half ('«اِنَّ اللّه وَ مَلاَّئِکَتَهُ … یا اَیُّهَا الَّذینَ آمَنُوا،') stands alone in r00003 without Persian, and the Persian of the whole is beside the second half in r00004; (2) one sentence in two rows: last piece of r00008 'و اگر مانند سایر نوافل به حَمد تنها' | first piece of r00009 'هم اکتفا کنی جایز است …'. Remedy: two guarded joins; none of these rows is guarded or a register target. The two Arabic lines of r00010 have no Persian in the source. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m06b576cc794b178b641e5e3a), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m06b576cc794b178b641e5e3a), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m9303036d67dba85ae7860244), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m9303036d67dba85ae7860244), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00007/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m6bbad427b9b0cb47087a469d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00007/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m6bbad427b9b0cb47087a469d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "This Arabic text (shown in the Arabic column) is the first half of the verse; it ends with a comma, and the second half and the Persian of the whole verse are in r00004. So the Arabic of r00003 has no Persian beside it. Guarded join candidate with r00004."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "note": "Begins 'صَلُّوا عَلَیْهِ', the second half of the verse that starts in r00003."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "note": "The Persian is the rendering of r00003 and r00004 together ('خدا و فرشتگانش بر پیامبر درود می‌فرستد …')."
+        },
+        "r00008/fa": {
+          "split": "revise",
+          "note": "The last piece, 'و اگر مانند سایر نوافل به حَمد تنها', stops inside the sentence; it goes on in the first piece of r00009. Guarded join candidate. The other cuts are good."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "note": "The first piece, 'هم اکتفا کنی جایز است …', is the rest of the sentence from r00008. The other cuts are good."
+        }
+      }
+    },
+    "amal-adab-vzv": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "Nine of agent-4's ten findings are answered: the prayers of r00005 to r00013 are each beside their Persian, joined exactly; none of the 18 retired IDs is guarded. ON HOLD, not a task for the author: r00004. Its Arabic row r00004-sa44b8f05e3e4e602 and its Persian row r00004-s0243d87b86c35021 are still two rows. The Arabic row ID is version-ambiguous (one of the 23 reused IDs, and a row and a target of the provisional register). Agent-3 was right not to join it. I do not ask for a join; the coordinator decides. New, from the full reading: one sentence in two rows, r00001 'و سزاوار است وقت وضو گرفتن به طرف قبله' | r00002 'بنشینی، و ظرف آب را …'. Remedy: one guarded join of r00001 and r00002 (neither of the two rows to join is guarded or a register target). r00014 ends with a comma because the book goes on in the next item; nothing to do. Odd letters and double full stops in the prayers are source text and stay. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m7772fff2f3a3d9c8b8b5af7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m7772fff2f3a3d9c8b8b5af7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00006/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mf78c47c7a9163f02427f39d0), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00006/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mf78c47c7a9163f02427f39d0), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00007/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m896ca327aac85f3432f12bd8), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00007/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m896ca327aac85f3432f12bd8), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00008/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m0cfc0d27f3c2bf59bdacda01), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00008/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m0cfc0d27f3c2bf59bdacda01), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00009/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m2770e011e14158bb5d746ed8), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00009/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m2770e011e14158bb5d746ed8), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00010/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m4b4e00d66fc0c21c90cf5b45), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00010/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m4b4e00d66fc0c21c90cf5b45), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00011/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m7f46ad1a909c02251063e79d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00011/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m7f46ad1a909c02251063e79d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00012/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m6e6e88907f9f25ac5aadb402), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00012/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m6e6e88907f9f25ac5aadb402), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00013/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m889fa449ef294e3ce2b39e67), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00013/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m889fa449ef294e3ce2b39e67), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "split": "revise",
+          "note": "'و سزاوار است وقت وضو گرفتن به طرف قبله' stops inside the sentence; 'بنشینی، …' is r00002. Guarded join candidate."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "'بنشینی، و ظرف آب را …' is the rest of the sentence from r00001."
+        },
+        "r00004/ar": {
+          "split": "uncertain",
+          "note": "ON HOLD; needs the coordinator's decision. The instruction piece is in order. The prayer (row r00004-sa44b8f05e3e4e602) is not beside its Persian (row r00004-s0243d87b86c35021); as a reading, the two are the same passage. But this Arabic row ID is version-ambiguous: one of the 23 reused IDs, and both a row and a candidate target of the provisional register. A join would retire it into an ordinary alias, as happened to r00012 of ziyarat-aymh-bqya-alyhm. No join is asked for. Do not repair by hand."
+        },
+        "r00004/fa": {
+          "split": "uncertain",
+          "note": "ON HOLD with r00004/ar. The Persian text is whole. It is not beside its Arabic, and it cannot be put there without retiring a version-ambiguous ID."
+        }
+      }
+    },
+    "amal-aamal-stvn": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "Two of agent-4's three findings are answered: the prayers of r00004 and r00010 are each beside their Persian (m5c117d9274d874d73e2e0b76, md8914d6817769083d242567a); no retired ID is guarded. Still open from agent-4: r00009. Its two Arabic pieces (the end of the plea, and the prayer of the prostration) and their two Persian pieces are four rows, and the Persian pieces come after both Arabic pieces. Each Arabic piece should have its own Persian beside it, with the instruction 'پس به سجده برو، و در سجده بگو:' between the two pairs. Agent-3 reports that merge-rows cannot join rows that are not next to each other; if no guarded tool can do this, say so to the coordinator. New, from the full reading, phrases in two rows: (1) r00002 | r00003, 'خاتَمِ' | 'النَّبِيِّينَ', Persian 'خاتم' | 'الانبیاء'; (2) r00008 | r00009, 'كَمَا صَلَّيْتَ عَلَىٰ' | 'مُحَمَّدٍ وَ آلِهِ', Persian 'چنان‌که بر محمّد' | 'و خاندانش درود فرستی'; (3) the Persian of the last Arabic phrase of r00007 ('وَ بِحَقِّ فاطِمَةَ عَلَيْكَ،') is the first phrase of the Persian of r00008 ('و به حق فاطمه بر تو،'); (4) one sentence in two rows: last piece of r00013 '… شصت هزار فرشته، از' | first piece of r00014 'عالم بالا نازل می‌شوند …'. None of these rows is guarded or a register target. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "issues": {
+        "0": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break before the closing comma, and the recorded join without a space equals the present value. Nothing to restore. The field is now in the joined row m5c117d9274d874d73e2e0b76 and ends with the comma."
+        }
+      },
+      "sources": {
+        "r00010/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md8914d6817769083d242567a), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00010/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md8914d6817769083d242567a), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00004/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m5c117d9274d874d73e2e0b76), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item). The Persian instruction at the head of this field is its own row in the Persian column, which is right."
+        },
+        "r00004/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m5c117d9274d874d73e2e0b76), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00002/ar": {
+          "split": "revise",
+          "note": "Ends 'خاتَمِ'; the word that completes the phrase, 'النَّبِيِّينَ', begins r00003. Guarded join candidate."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "Ends 'خاتم'; 'الانبیاء' begins r00003. Goes with the Arabic."
+        },
+        "r00003/ar": {
+          "split": "revise",
+          "note": "Begins 'النَّبِيِّينَ', the end of the phrase from r00002."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "Begins 'الانبیاء', the end of the phrase from r00002."
+        },
+        "r00007/ar": {
+          "split": "revise",
+          "note": "The last phrase, 'وَ بِحَقِّ فاطِمَةَ عَلَيْكَ،', has its Persian at the start of r00008, not here. Guarded join candidate with r00008."
+        },
+        "r00007/fa": {
+          "split": "revise",
+          "note": "The Persian ends one phrase earlier than the Arabic ('و به حقّ تو بر فاطمه،')."
+        },
+        "r00008/ar": {
+          "split": "revise",
+          "note": "Ends 'اَللّٰهُمَّ كَمَا صَلَّيْتَ عَلَىٰ'; 'مُحَمَّدٍ وَ آلِهِ' is the first piece of r00009. Guarded join candidate."
+        },
+        "r00008/fa": {
+          "split": "revise",
+          "note": "Begins with the Persian of the last phrase of r00007 ('و به حق فاطمه بر تو،') and ends 'خدایا چنان‌که بر محمّد', which goes on in r00009."
+        },
+        "r00009/ar": {
+          "split": "revise",
+          "note": "Two Arabic pieces (rows r00009-s3b3375cb23a6131d and r00009-s7c5fe2c2c368bd12) with the instruction between them. Neither has its Persian beside it; the Persian pieces follow as two more rows. The first piece is also the end of the phrase from r00008. Each Arabic piece needs its own Persian in the same row; keep the instruction between the pairs."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "note": "Two Persian pieces (rows r00009-sf45ae3f7757f3e0b and r00009-s546cce4ecd0212d6), each the rendering of one Arabic piece of r00009, but standing after both. See r00009/ar."
+        },
+        "r00013/fa": {
+          "split": "revise",
+          "note": "The last piece ends '… هر شب شصت هزار فرشته، از'; the sentence goes on in the first piece of r00014. Guarded join candidate. The other cuts are good."
+        },
+        "r00014/fa": {
+          "split": "revise",
+          "note": "The first piece begins 'عالم بالا نازل می‌شوند', the rest of the sentence from r00013. The cut after it is good."
+        }
+      }
+    },
+    "amal-aamal-mkhsvsh-byst": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's two findings are answered: the prayers of r00004 and r00005 are each beside their Persian (mbc762f8fd8d52bddd2b6fd54, mc94694255c8a9aa008e134a6); no retired ID is guarded. In r00005 the Persian names the family of the Prophet and the Arabic does not; that is a source difference and stays. New, from the full reading: (1) r00001, first piece 'بقیه اعمال شب بیست وسوم …' is an explanation but is classed recitation; (2) r00012: the Arabic field begins with the Persian words 'ششم بخواند:', shown as part of the Arabic prayer; (3) four sentences in two rows each: last piece of r00001 '… از امامان صالح' | first piece of r00002 '(عَلَیهِم السَّلَامُ) روایت کرده …'; r00007 'و دستهای' | r00008 'خود را …'; last piece of r00016 '… فضیلت بسیار نقل‌شده' | first piece of r00017 'است، …'; last piece of r00017 '… به خدمتکارانش' | r00018 'دستور داد …'. The cut r00012 | r00013 is between two clauses with both languages in step and is fine. The Arabic words inside the Persian note of r00006 are source text and stay. Remedy: role note for (1); a cut after 'بخواند:' with that piece shown as a Persian instruction for (2), as agent-3 did in amal-aamal-stvn r00004; guarded joins for (3). The role change of (1) and the first join of (3) touch register targets and wait for the coordinator; the other three joins are free. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00004/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mbc762f8fd8d52bddd2b6fd54), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00004/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mbc762f8fd8d52bddd2b6fd54), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc94694255c8a9aa008e134a6), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc94694255c8a9aa008e134a6), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Role: the first piece, 'بقیه اعمال شب بیست وسوم: …', is an explanation of the night and its acts, not text to recite; it is classed recitation and should be a note. Note: row r00001-s633a7c61dc1b47ae is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. Cut: the last piece, 'چهارم: محمّد بن عیسی به سند خود از امامان صالح', stops inside the sentence; it goes on in the first piece of r00002. Guarded join candidate. Note: row r00001-sa021c793590ec5ab is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "The first piece, '(عَلَیهِم السَّلَامُ) روایت کرده که فرمودند: …', is the rest of the sentence from r00001. The other cuts are good."
+        },
+        "r00007/fa": {
+          "split": "revise",
+          "note": "'و دستهای' is two words of a sentence that goes on in r00008. Guarded join candidate; neither of the two rows to join is guarded or a register target."
+        },
+        "r00008/ar": {
+          "split": "revise",
+          "note": "This Persian text (shown in the Persian column), 'خود را دروقت خواندن …', is the rest of the sentence from r00007."
+        },
+        "r00012/ar": {
+          "split": "revise",
+          "note": "The field begins with the Persian instruction 'ششم بخواند:' and then the Arabic prayer. There is no cut, so the instruction is shown inside the Arabic recitation. Cut after 'بخواند:' and show that piece in the Persian column as an instruction."
+        },
+        "r00016/fa": {
+          "split": "revise",
+          "note": "The last piece ends '… فضیلت بسیار نقل‌شده'; 'است، …' is the first piece of r00017. Guarded join candidate; neither of the two rows to join is guarded or a register target. The other cuts are good."
+        },
+        "r00017/fa": {
+          "split": "revise",
+          "note": "The first piece, 'است، و انجام این اعمال مورد تأکید است.', is the end of the sentence from r00016. The last piece ends '… به خدمتکارانش' and goes on in r00018. Two guarded join candidates. The cuts between are good."
+        },
+        "r00018/fa": {
+          "split": "revise",
+          "note": "'دستور داد او را به مسجد بردند، …' is the rest of the sentence from the last piece of r00017."
+        }
+      }
+    },
+    "amal-aamal-jmah-2": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's four findings are answered: the prayers of r00005, r00008, r00013 and r00023 are each beside their Persian (m824f5e0421db3bcbca08966c, md0e36a325f109d65c995605b, mc22a0e603736b2a9243a2078, m1cea8684c965026bb7701d99); none of the 8 retired IDs is guarded. New, from the full reading. Roles: (1) r00009, second piece 'ششم: سوره‌های: «اَحقاف» و «مُؤمِنون» را بخواند' … is a list of acts and reports, classed recitation; (2) r00004: the Arabic field begins with the Persian words 'نماز صبح روز جُمعه بخواند:', the end of the sentence from r00003, shown inside the Arabic prayer. Sentences in two rows: (3) last piece of r00006 'چهارم: پس از' | first piece of r00007; (4) r00014 '… و این شیوه را' | first piece of r00015; (5) last piece of r00015 '… و تفرّج' | first piece of r00016; (6) last piece of r00016 '… محمّد و آل' | first piece of r00017 'محمّد، …'; (7) last piece of r00018 '… نیز نقل' | r00019 'شده، …'; (8) r00022 'و پس از آن صد' | first piece of r00023 'مرتبه صلوات فرستد …'. Cuts of the author inside a sentence: (9) r00010, between the third and the fourth piece: the quotation that opens with '«اللّه ُ لا الهَ الاّ هُوَ الحَیُّ…' closes in the next row ('تا: هُم فیها خالِدونَ»'), and the eighth act ('هشتم: غسل جُمعه کند') then begins in the middle of that row; (10) r00016, after 'اَستَغفِرُاللّه رَبَّی وَ اَتُوبُ اِلَیهِ.': the next row begins 'گوید و …', the verb of the same sentence; (11) r00020, after 'و آیۀ «شَهِدَ اللّه.': the next row begins with the closing mark '»'; (12) the last piece of r00009 ends '… تا ظهر «آیَةُ الکُرسی»' and its sentence goes on through the first two pieces of r00010: a bracketed verse reference that opens in the first piece ('[آیه ۲۵۵ سوره بقره:' …) and closes in the second (… 'العَظیمُ»] را می‌خواند'). The first piece holds Persian words and is shown in the Arabic column as recitation. Remedy: role note for (1); cut and Persian instruction for (2), then a join with r00003; guarded joins for (3) to (8), (10), (11); move the cut in (9) to after 'خالِدونَ»'; for (12) one Persian note made of the last piece of r00009 and the first two pieces of r00010. (1), (3) and (5) touch register targets and wait for the coordinator. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00005/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m824f5e0421db3bcbca08966c), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00005/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m824f5e0421db3bcbca08966c), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00008/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md0e36a325f109d65c995605b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00008/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (md0e36a325f109d65c995605b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00013/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc22a0e603736b2a9243a2078), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00013/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (mc22a0e603736b2a9243a2078), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00023/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m1cea8684c965026bb7701d99), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00023/fa": {
+          "split": "revise",
+          "note": "The pairing is accepted (row m1cea8684c965026bb7701d99, joined exactly; neither retired ID is guarded). Open: the first piece, 'مرتبه صلوات فرستد، …', is the rest of the sentence from r00022. Guarded join candidate. The other cut is good."
+        },
+        "r00022/fa": {
+          "split": "revise",
+          "note": "'و پس از آن صد' is three words of a sentence that goes on in the first piece of r00023."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "The last piece, 'و شیخ طوسی روایت کرده: که سنّت است این دعا را در تعقیب', stops inside the sentence; its end, 'نماز صبح روز جُمعه بخواند:', is at the head of the Arabic field of r00004. See r00004/ar. The first cut is good."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "note": "The field begins with the Persian words 'نماز صبح روز جُمعه بخواند:' and then the Arabic prayer. There is no cut, so these words are shown inside the Arabic recitation. Cut after 'بخواند:', show that piece in the Persian column as an instruction, and join it to the last piece of r00003."
+        },
+        "r00006/fa": {
+          "split": "revise",
+          "note": "The last piece is 'چهارم: پس از'; the sentence goes on in the first piece of r00007. Guarded join candidate. Note: row r00006-saa9b9be4b3d5606d is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. The other cuts are good."
+        },
+        "r00007/ar": {
+          "split": "revise",
+          "note": "This Persian instruction (shown in the Persian column), 'نماز صبح سوره «اَلرَّحمن» را بخواند …', is the rest of the sentence from r00006. Note: row r00007-s437311542faefd68 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "The second piece, 'ششم: سوره‌های: «اَحقاف» و «مُؤمِنون» را بخواند، … هفتم: …', is a list of acts with reports, not text to recite; it is classed recitation and should be a note. Note: row r00009-s546cce4ecd0212d6 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. Cut: the last piece ends '… تا ظهر «آیَةُ الکُرسی»'; its sentence goes on in the first two pieces of r00010 (see r00010/fa). The other cut is good."
+        },
+        "r00010/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Two places. (a) The first two pieces are one bracketed verse reference cut in the middle: the first piece, '[آیه ۲۵۵ سوره بقره:' …, is shown in the Arabic column as recitation though it begins with Persian words, and the bracket closes in the second piece (… 'العَظیمُ»] را می‌خواند'), which also ends the sentence that starts in the last piece of r00009. Make one Persian note of these three pieces; none of them is guarded or a register target. (b) The cut between the third and the fourth piece is inside a quotation: the third piece ends with the opening words 'عبارت است از:' and the verse, and the fourth begins 'تا: هُم فیها خالِدونَ»', and only then 'هشتم: غسل جُمعه کند' begins the eighth act, in the middle of the row. Move this cut to after 'خالِدونَ»'. The last cut is good."
+        },
+        "r00014/fa": {
+          "split": "revise",
+          "note": "Ends '… و این شیوه را'; the sentence goes on in the first piece of r00015. Guarded join candidate; neither of the two rows to join is guarded or a register target."
+        },
+        "r00015/fa": {
+          "split": "revise",
+          "note": "The first piece is the rest of the sentence from r00014. The last piece ends '… به گشت و گذار، و تفرّج' and goes on in the first piece of r00016. Note: row r00015-s98c4c9888748d2c6 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. The cuts between are good."
+        },
+        "r00016/fa": {
+          "split": "revise",
+          "note": "Three places. The first piece, 'در باغها و کشتزارهای مردم،' …, is the rest of the sentence from r00015; that last piece of r00015 is a register target (see r00015/fa). The cut after 'اَستَغفِرُاللّه رَبَّی وَ اَتُوبُ اِلَیهِ.' is inside a sentence: the next piece begins 'گوید و صد مرتبه …'; join these two pieces. The last piece ends '… صلوات بر محمّد و آل' and goes on in r00017. The other cuts are good."
+        },
+        "r00017/fa": {
+          "split": "revise",
+          "note": "The first piece, 'محمّد، بین نماز ظهر و عصر …', is the rest of the sentence from the last piece of r00016. Guarded join candidate; neither of the two rows to join is guarded or a register target. The other cuts are good."
+        },
+        "r00018/fa": {
+          "split": "revise",
+          "note": "The last piece, 'البته نمازهای بسیار دیگری نیز نقل', stops inside the verb; 'شده، …' is r00019. Guarded join candidate; neither of the two rows to join is guarded or a register target. The other cuts are good."
+        },
+        "r00019/fa": {
+          "split": "revise",
+          "note": "'شده، که ذکر بعضی از آن‌ها …' is the rest of the sentence from the last piece of r00018."
+        },
+        "r00020/fa": {
+          "split": "revise",
+          "note": "The cut is inside a quotation: the first piece ends 'و آیۀ «شَهِدَ اللّه.' and the second begins with the closing mark '» [آیه ۱۸ سوره آل‌عمران] …'. The full stop belongs to the quoted words. Join the two pieces."
+        }
+      }
+    },
+    "dua-hsyn-alyh-alslam": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "agent-4's finding is answered: the prayer of r00006 and its Persian are one row (m2b44b19d6d5cb2497fcf391e); neither retired ID is guarded. New, from the full reading: (1) r00007 is a row with one full stop only; it is the end of the Persian sentence of the row before and is shown as a note of its own; (2) r00011: the Arabic field holds Persian words, 'و حسین (عَلَيهِم السَّلَامُ) می خواند.', the end of the report in r00010; they are shown in the Arabic column as recitation; (3) the prayer that begins inside the note of r00001 runs into r00002 inside a phrase, Arabic '… عَلی حَوآئِجِ' | 'السَّائِلِينَ', Persian 'ای که بر نیازهای' | 'خواهندگان توانایی'; (4) last piece of r00016, ' اللّهمَّ لَکَ', is the first two words of the prayer of r00017 and has no Persian beside it; (5) r00017 | r00018, 'فِي الْجِبالِ' | 'الْأَوْتادِ', Persian 'در کوه‌ها' | 'آن میخهای زمین'. The cut r00018 | r00019 is at a comma with both languages in step and is fine. The prayers of r00013 have no Persian in the source. Remedy: guarded joins; for (2) show the words in the Persian column as a note and join them to r00010. (3) touches a register target and waits for the coordinator. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00006/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m2b44b19d6d5cb2497fcf391e), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00006/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m2b44b19d6d5cb2497fcf391e), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00001/fa": {
+          "split": "revise",
+          "note": "This Persian piece, 'به حق یس و قرآن حکیم، … ای که بر نیازهای', is the rendering of the start of the prayer; it stops inside the phrase and goes on in the Persian of r00002. Guarded join candidate. Note: row r00001-s633a7c61dc1b47ae is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
+        },
+        "r00002/ar": {
+          "split": "revise",
+          "note": "Begins 'السَّائِلِينَ،', the end of the phrase 'یا مَنْ یَقْدِرُ عَلی حَوآئِجِ' that stands at the end of the note of r00001. The start of this prayer is inside the Persian field of r00001 in the source."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "Begins 'خواهندگان توانایی،', the end of the phrase from the Persian piece of r00001."
+        },
+        "r00007/fa": {
+          "split": "revise",
+          "note": "The whole row is '.', the full stop of the Persian sentence in the row before (m2b44b19d6d5cb2497fcf391e). As its own row it is shown as a note with one dot. Guarded join candidate with the row before; neither of the two rows to join is guarded or a register target."
+        },
+        "r00010/fa": {
+          "split": "revise",
+          "note": "Ends '… محمّد و امیر مؤمنان و فاطمه و حسن'; the sentence ends in r00011 ('و حسین … می خواند.')."
+        },
+        "r00011/ar": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "The Arabic field holds Persian words, 'و حسین (عَلَيهِم السَّلَامُ) می خواند.', the end of the report in r00010. They are shown in the Arabic column as recitation. Show them in the Persian column as a note, and join them to r00010."
+        },
+        "r00016/fa": {
+          "split": "revise",
+          "note": "The last piece, ' اللّهمَّ لَکَ' (shown in the Arabic column), is the first two words of the prayer of r00017; it has no Persian beside it, the Persian 'خدایا ستایش توراست' is in r00017. Guarded join candidate with r00017; neither of the two rows to join is guarded or a register target. The first piece is in order."
+        },
+        "r00017/ar": {
+          "split": "revise",
+          "note": "Begins 'الْحَمْدُ،', the end of the phrase ' اللّهمَّ لَکَ' from r00016, and ends 'فِي الْجِبالِ', whose adjective 'الْأَوْتادِ' begins r00018. Two guarded join candidates."
+        },
+        "r00017/fa": {
+          "split": "revise",
+          "note": "Begins with the Persian of ' اللّهمَّ لَكَ الْحَمْدُ' and ends 'در کوه‌ها', which goes on in r00018."
+        },
+        "r00018/ar": {
+          "split": "revise",
+          "note": "Begins 'الْأَوْتادِ،', the end of the phrase from r00017."
+        },
+        "r00018/fa": {
+          "split": "revise",
+          "note": "Begins 'آن میخهای زمین،', the end of the phrase from r00017."
+        }
+      }
+    },
+    "dua-faraj": {
+      "decision": "revise",
+      "default": "Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding.",
+      "layout": "One of my two findings of 2026-12-18 is answered: r00001 'ولید المزیدی' is now `audio-reciter`, with the same row ID and text. Still open: the opening sentence runs over r00002 and the first piece of r00003. Remedy: one guarded join. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00002/fa": {
+          "split": "revise",
+          "note": "'چهارم: شیخ کفعمی … دعایی نقل کرده' goes on in the first piece of r00003 ('به روایت از حضرت امیر المؤمنین …'): one sentence in two note rows. Guarded join candidate. Not changed in this snapshot."
+        },
+        "r00003/fa": {
+          "split": "revise",
+          "note": "The first piece is the second half of the sentence from r00002. The cut before 'و آن دعا این است:' is good. Not changed in this snapshot."
+        }
+      }
+    },
+    "dua-sbah-amyr-almvmnyn": {
+      "decision": "revise",
+      "default": "Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding.",
+      "layout": "One of my two findings of 2026-12-18 is answered: r00001 'فاضل المالکی' and r00002 'الشیخ المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open, three phrases in two rows each: r00035 | r00036 ('الَّتِى' | 'امْتَطَتْ'), r00053 | r00054 ('دَرَأْتُها' | 'بِعَفْوِکَ', Persian 'به پیشگاه' hanging), r00073 | r00074 ('مِنَ الْمُعْصِراتِ' | 'ماءً ثَجَّاجاً'). Remedy: three guarded joins. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "issues": {
+        "0": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break inside the phrase, and the recorded one-space join equals the present value. The row is one whole phrase, beside its own Persian. Nothing to restore."
+        },
+        "1": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break inside the phrase, and the recorded one-space join equals the present value. The row is one whole phrase, beside its own Persian. Nothing to restore."
+        },
+        "2": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break inside the phrase, and the recorded one-space join equals the present value. The row is one whole phrase, beside its own Persian. Nothing to restore."
+        }
+      },
+      "sources": {
+        "r00001/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00002/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00035/ar": {
+          "split": "revise",
+          "note": "Ends 'فَبِئْسَ الْمَطِيَّةُ الَّتِى'; the phrase ends in r00036 ('امْتَطَتْ نَفْسِى مِنْ هَوَاها،'). Guarded join candidate. Not changed in this snapshot."
+        },
+        "r00035/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00036. Not changed in this snapshot."
+        },
+        "r00036/ar": {
+          "split": "revise",
+          "note": "Begins 'امْتَطَتْ نَفْسِى مِنْ هَوَاها،', the end of the phrase from r00035. Not changed in this snapshot."
+        },
+        "r00036/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00035. Not changed in this snapshot."
+        },
+        "r00053/ar": {
+          "split": "revise",
+          "note": "Ends 'دَرَأْتُها'; the phrase ends in r00054 ('بِعَفْوِکَ وَ رَحْمَتِکَ،'). Guarded join candidate. Not changed in this snapshot. The Persian ends with a hanging 'به پیشگاه'."
+        },
+        "r00053/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00054. Not changed in this snapshot."
+        },
+        "r00054/ar": {
+          "split": "revise",
+          "note": "Begins 'بِعَفْوِکَ وَ رَحْمَتِکَ،', the end of the phrase from r00053. Not changed in this snapshot."
+        },
+        "r00054/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00053. Not changed in this snapshot."
+        },
+        "r00073/ar": {
+          "split": "revise",
+          "note": "Ends 'وَ أَنْزَلْتَ مِنَ الْمُعْصِراتِ'; the phrase ends in r00074 ('ماءً ثَجَّاجاً،'). Guarded join candidate. Not changed in this snapshot."
+        },
+        "r00073/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00074. Not changed in this snapshot."
+        },
+        "r00074/ar": {
+          "split": "revise",
+          "note": "Begins 'ماءً ثَجَّاجاً،', the end of the phrase from r00073. Not changed in this snapshot."
+        },
+        "r00074/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00073. Not changed in this snapshot."
+        }
+      }
+    },
+    "sahifa-chharshnbh": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "The label finding is answered: r00001 'مهدی منوری' and r00002 'باقر المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open from agent-4, read again: (1) r00004 ends inside a phrase, 'واشْتَدَّتْ' | 'إِلَىٰ رَحْمَتِكَ فاقَتُهُ' (first piece of r00005), Persian 'و سخت' | 'بر رحمت تو نیازمند گشته'; (2) in r00005 the Persian cut is one word early: the first piece ends 'خدایا! ', which is the rendering of 'اَللّٰهُمَّ' at the start of the second Arabic piece. Remedy: a guarded join for (1); for (2) move the Persian cut of r00005 to before 'خدایا!'. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00002/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "note": "Ends with the verb 'واشْتَدَّتْ'; its phrase ends in the first piece of r00005 ('إِلَىٰ رَحْمَتِكَ فاقَتُهُ'). Guarded join candidate. Not changed in this snapshot."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "note": "Ends with a hanging 'و سخت'; goes with its Arabic. Not changed in this snapshot."
+        },
+        "r00005/ar": {
+          "split": "revise",
+          "note": "The first piece begins with the end of the phrase from r00004. The Arabic cut before 'اَللّٰهُمَّ اقْضِ لِى فِى الْأَرْبَعاءِ' is good. Not changed in this snapshot."
+        },
+        "r00005/fa": {
+          "split": "revise",
+          "note": "The cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' that begins the second Arabic piece. Move the cut to before 'خدایا!'. Not changed in this snapshot."
+        }
+      }
+    },
+    "sahifa-pnjshnbh": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding.",
+      "layout": "The label finding is answered: r00001 'مهدی منوری' and r00002 'باقر المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open from agent-4, read again: (1) in r00004 the Persian cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' at the start of the second Arabic piece; (2) the second piece of r00004 ends inside a phrase, 'بِارْتِكَابِ' | 'الْمَحَارِمِ' (r00005), Persian 'به فاجعه' | 'انجام گناهان'. Remedy: move the Persian cut of r00004 to before 'خدایا!'; a guarded join for (2). The cut r00005 | r00006 is at a comma with both languages in step and is fine. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "sources": {
+        "r00001/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00002/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "note": "The Arabic cut before 'اَللّٰهُمَّ فَكَمَا أَبْقَيْتَنِى' is good. The second piece ends 'بِارْتِكَابِ'; the word that completes it, 'الْمَحَارِمِ', begins r00005. Guarded join candidate. Not changed in this snapshot."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "note": "The cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' that begins the second Arabic piece. Move the cut to before 'خدایا!'. The second piece ends 'به فاجعه' and goes on in r00005. Not changed in this snapshot."
+        },
+        "r00005/ar": {
+          "split": "revise",
+          "note": "Begins 'الْمَحَارِمِ،', the end of the phrase from r00004. Not changed in this snapshot."
+        },
+        "r00005/fa": {
+          "split": "revise",
+          "note": "Begins 'انجام گناهان مبتلا مساز،', the end of the phrase from r00004. Not changed in this snapshot."
+        }
+      }
+    },
+    "ziyarat-jamea-kabira": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian: each phrase stands beside its own rendering. No finding.",
+      "layout": "agent-4's finding and three of the label findings are answered. Base r00314: the alternative wording ' وَ إِلَی أَخِیکَ - بُعِثَ الرُّوحُ الْأَمِینُ،' and its Persian are one row (m4c9b32989ddafe756cb2ff0e) after their instruction; the printed dashes are where the recorded history left them; neither retired ID is guarded. r00007 'فرهمند', r00008 'صدقی' and r00009 'باقر المقدسی' are now `audio-reciter`. Still open, from the reading of all 402 rows: (1) r00006 'میرداماد' is a reciter label too and is still a note, so the reader shows the name above the ziyarat. I missed it on 2026-12-18: my check looked only for names that are `audio-reciter` elsewhere under the same spelling, and in dua-samat this reciter has his fuller name. (2) One sentence in two rows: r00004 '… گامها را نزدیک' | first piece of r00005 'یکدیگر گذار، …'. (3) Three pairs where the Persian beside the Arabic is the rendering of the neighbouring row: r00292 'وَ يُمَكَّنُ' beside 'و در روزگار شما' and r00293 'فِي أَيَّامِكُمْ،' beside 'اقتدار می‌یابند،'; r00320 'وَ أَشْرَقَتِ' beside 'و زمین' and r00321 'الْأَرْضُ بِنُورِكُمْ،' beside 'به نورتان روشن گشت،'; r00352 'وَ أُحْصِي' beside 'و آزمایش‌های' and r00353 'جَمِيلَ بَلائِكُمْ؟' beside 'زیبای شما را بشمارم،'. (4) r00378 'فَبِحَقِّ' is cut from its phrase in r00379 'مَنِ ائْتَمَنَكُمْ عَلَىٰ سِرِّهِ،'. A lighter case, not asked for: r00192 'وَ مَعْرُوفِينَ' | r00193 'بِتَصْدِیقِنَا إِیَّاکُمْ،' is one phrase in two rows, but each half has its own Persian beside it. Remedy: `audio-reciter` for r00006; guarded joins for (2) to (4). None of these rows is guarded or a register target. The other short rows are whole phrases, each beside its own Persian. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs.",
+      "issues": {
+        "0": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break before the closing comma, and the recorded join without a space equals the present value. Nothing to restore. Field r00065/fa."
+        },
+        "1": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break before the closing comma, and the recorded join without a space equals the present value. Nothing to restore. Field r00262/fa."
+        },
+        "2": {
+          "decision": "addressed",
+          "note": "Read the recorded history for r00313/ar: the earlier value was 'وَ إِلىٰ جَدِّكُمْ', a line break and a dash; the recorded change joined the line and moved the dash to the head of r00314. The present value 'وَ إِلىٰ جَدِّكُمْ' equals the recorded one. Nothing to restore."
+        },
+        "3": {
+          "decision": "addressed",
+          "note": "Read the recorded marker move from r00313 to r00314: the opening dash now stands at the head of the instruction of r00314 ('- و اگر زیارت امیر مؤمنان …'), and the closing dash is after 'وَ إِلَی أَخِیکَ'. The author did not move it again."
+        },
+        "4": {
+          "decision": "addressed",
+          "note": "Read the recorded marker move into r00314/ar: the field begins with the dash, as recorded. In this snapshot the instruction piece keeps the dash and its row ID, and the Arabic piece is joined with its Persian (m4c9b32989ddafe756cb2ff0e) with no character changed."
+        }
+      },
+      "sources": {
+        "r00007/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00008/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00009/fa": {
+          "note": "Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        },
+        "r00006/fa": {
+          "kind": "revise",
+          "note": "'میرداماد' is the name of a reciter, not text of the book: it stands with the three other reciter names between 'پس بگو:' (end of r00005) and the first line of the ziyarat, and the same reciter is `audio-reciter` in dua-samat r00003 under his fuller name. As a note the reader shows it. Class it `audio-reciter`, as r00007 to r00009 now are. I did not report this row on 2026-12-18; that was a gap in my check."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "note": "Ends '… گامها را نزدیک'; the sentence goes on in the first piece of r00005 ('یکدیگر گذار، …'). Guarded join candidate; neither of the two rows to join is guarded or a register target. Not changed in this snapshot."
+        },
+        "r00005/fa": {
+          "split": "revise",
+          "note": "The first piece is the rest of the sentence from r00004. The other two cuts are good."
+        },
+        "r00314/ar": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m4c9b32989ddafe756cb2ff0e), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item). The Persian instruction at the head of this field is its own row in the Persian column, with the dash, which is right."
+        },
+        "r00314/fa": {
+          "note": "Accepted. The Arabic and its Persian are now one row (m4c9b32989ddafe756cb2ff0e), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        },
+        "r00292/ar": {
+          "split": "revise",
+          "note": "One phrase in two rows with the Persian crossed: 'وَ يُمَكَّنُ' stands beside 'و در روزگار شما', which renders 'فِي أَيَّامِكُمْ،' of r00293, and r00293 stands beside 'اقتدار می‌یابند،', which renders 'وَ يُمَكَّنُ'. Guarded join candidate with r00293; neither of the two rows to join is guarded or a register target. Not changed in this snapshot."
+        },
+        "r00292/fa": {
+          "split": "revise",
+          "note": "See r00292/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00293/ar": {
+          "split": "revise",
+          "note": "See r00292/ar: the second half of one phrase."
+        },
+        "r00293/fa": {
+          "split": "revise",
+          "note": "See r00292/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00320/ar": {
+          "split": "revise",
+          "note": "One phrase in two rows with the Persian out of step: the verb 'وَ أَشْرَقَتِ' stands beside 'و زمین', which renders 'الْأَرْضُ' of r00321, and r00321 stands beside 'به نورتان روشن گشت،', which holds the verb. Guarded join candidate with r00321; neither of the two rows to join is guarded or a register target. Not changed in this snapshot."
+        },
+        "r00320/fa": {
+          "split": "revise",
+          "note": "See r00320/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00321/ar": {
+          "split": "revise",
+          "note": "See r00320/ar: the second half of one phrase."
+        },
+        "r00321/fa": {
+          "split": "revise",
+          "note": "See r00320/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00352/ar": {
+          "split": "revise",
+          "note": "One phrase in two rows with the Persian crossed: the verb 'وَ أُحْصِي' stands beside 'و آزمایش‌های', which renders part of 'جَمِيلَ بَلائِكُمْ؟' of r00353, and r00353 stands beside 'زیبای شما را بشمارم،', which holds the verb. Guarded join candidate with r00353; neither of the two rows to join is guarded or a register target. Not changed in this snapshot."
+        },
+        "r00352/fa": {
+          "split": "revise",
+          "note": "See r00352/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00353/ar": {
+          "split": "revise",
+          "note": "See r00352/ar: the second half of one phrase."
+        },
+        "r00353/fa": {
+          "split": "revise",
+          "note": "See r00352/ar: the Persian here is not the rendering of the Arabic beside it."
+        },
+        "r00192/ar": {
+          "note": "No finding. 'وَ مَعْرُوفِينَ' and r00193 'بِتَصْدِیقِنَا إِیَّاکُمْ،' are one phrase in two rows; each half stands beside its own Persian, so it can stay. A join with r00193 would read better."
+        },
+        "r00378/ar": {
+          "split": "revise",
+          "note": "'فَبِحَقِّ' is one word cut from its phrase; 'مَنِ ائْتَمَنَكُمْ عَلَىٰ سِرِّهِ،' is r00379. Guarded join candidate; neither of the two rows to join is guarded or a register target. Not changed in this snapshot."
+        },
+        "r00378/fa": {
+          "split": "revise",
+          "note": "'پس به حقّ' goes with its Arabic in a join with r00379."
+        },
+        "r00379/ar": {
+          "split": "revise",
+          "note": "The rest of the phrase that 'فَبِحَقِّ' of r00378 begins."
+        },
+        "r00379/fa": {
+          "split": "revise",
+          "note": "Goes with its Arabic in a join with r00378."
+        }
+      }
+    }
+  }
+}

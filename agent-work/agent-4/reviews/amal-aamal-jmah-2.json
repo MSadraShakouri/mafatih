@@ -4,11 +4,11 @@
   "item": "amal-aamal-jmah-2",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
   "plan_sha256": "8ca6d7e623a43b81a488113a7689178bf3c8906084fdaefc9f25d39aa805dd7e",
-  "layout_sha256": "a727ccfffd1177f99aea2e3a58b471b39ad35da35c166c4ab3f952a5ab84e43f",
-  "result_item_sha256": "5efbad206a4cc0c3194bc1ad7198e0e23dcdcc05d765b68abceac8666244bada",
-  "result_record_sha256": "78c2e6de83fb20d0370262ca896f053171b65f41fc2801305d84f19f70b8dc3d",
+  "layout_sha256": "9ae46e6e1510b2481b70e9613d32f4beb62cf500accc1547b231c6bc876b48d1",
+  "result_item_sha256": "b9747f56d936edf0535837f9d77d7a90fd77881ed5152910efa73cc20c7b69a8",
+  "result_record_sha256": "9693163d195fac3f3ed56f4a0b9e1c9156359bb7e6b9a13df78b836b09ce8772",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,238 +23,238 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has cuts [158], 2 pieces (instruction 1, note 1), parts [0, 1]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00002",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/fa has cuts [181], 2 pieces (instruction 1, note 1), parts [0, 1]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: The last piece, 'و شیخ طوسی روایت کرده: که سنّت است این دعا را در تعقیب', stops inside the sentence; its end, 'نماز صبح روز جُمعه بخواند:', is at the head of the Arabic field of r00004. See r00004/ar. The first cut is good."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: The field begins with the Persian words 'نماز صبح روز جُمعه بخواند:' and then the Arabic prayer. There is no cut, so these words are shown inside the Arabic recitation. Cut after 'بخواند:', show that piece in the Persian column as an instruction, and join it to the last piece of r00003."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00005/ar has cuts [80], 2 pieces (instruction 1, recitation 1), parts [0, 1]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00005: Arabic recitation output(s) r00005-s091ecf41cca5cd79 and supplied Persian rendering output(s) r00005-s123f647288df4b56 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: Accepted. The Arabic and its Persian are now one row (m824f5e0421db3bcbca08966c), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00005/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00005: Arabic recitation output(s) r00005-s091ecf41cca5cd79 and supplied Persian rendering output(s) r00005-s123f647288df4b56 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: Accepted. The Arabic and its Persian are now one row (m824f5e0421db3bcbca08966c), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00006",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00006/fa has cuts [58, 172], 3 pieces (instruction 1, note 2), parts [0, 1, 2]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/fa: The last piece is 'چهارم: پس از'; the sentence goes on in the first piece of r00007. Guarded join candidate. Note: row r00006-saa9b9be4b3d5606d is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. The other cuts are good."
       },
       {
         "row": "r00007",
         "language": "ar",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00007/ar has no cuts, 1 pieces (instruction 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00007/ar: This Persian instruction (shown in the Persian column), 'نماز صبح سوره «اَلرَّحمن» را بخواند …', is the rest of the sentence from r00006. Note: row r00007-s437311542faefd68 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined."
       },
       {
         "row": "r00007",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00007/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00007/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00008",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00008/ar has cuts [6], 2 pieces (instruction 1, recitation 1), parts [0, 1]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00008: Arabic recitation output(s) r00008-s32a6f39eb1428d59 and supplied Persian rendering output(s) r00008-s6aa777535e6a7bb4 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00008/ar: Accepted. The Arabic and its Persian are now one row (md0e36a325f109d65c995605b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00008",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00008/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00008: Arabic recitation output(s) r00008-s32a6f39eb1428d59 and supplied Persian rendering output(s) r00008-s6aa777535e6a7bb4 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00008/fa: Accepted. The Arabic and its Persian are now one row (md0e36a325f109d65c995605b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00009",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00009/fa has cuts [231, 739], 3 pieces (instruction 1, note 1, recitation 1), parts [0, 1, 2]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00009/fa: The second piece, 'ششم: سوره‌های: «اَحقاف» و «مُؤمِنون» را بخواند، … هفتم: …', is a list of acts with reports, not text to recite; it is classed recitation and should be a note. Note: row r00009-s546cce4ecd0212d6 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. Cut: the last piece ends '… تا ظهر «آیَةُ الکُرسی»'; its sentence goes on in the first two pieces of r00010 (see r00010/fa). The other cut is good."
       },
       {
         "row": "r00010",
         "language": "fa",
-        "split": "accept",
-        "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00010/fa has cuts [56, 200, 424, 648], 5 pieces (note 4, recitation 1), parts [0, 1, 2, 3, 4]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "split": "revise",
+        "kind": "revise",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00010/fa: Two places. (a) The first two pieces are one bracketed verse reference cut in the middle: the first piece, '[آیه ۲۵۵ سوره بقره:' …, is shown in the Arabic column as recitation though it begins with Persian words, and the bracket closes in the second piece (… 'العَظیمُ»] را می‌خواند'), which also ends the sentence that starts in the last piece of r00009. Make one Persian note of these three pieces; none of them is guarded or a register target. (b) The cut between the third and the fourth piece is inside a quotation: the third piece ends with the opening words 'عبارت است از:' and the verse, and the fourth begins 'تا: هُم فیها خالِدونَ»', and only then 'هشتم: غسل جُمعه کند' begins the eighth act, in the middle of the row. Move this cut to after 'خالِدونَ»'. The last cut is good."
       },
       {
         "row": "r00011",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00011/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00011/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00011",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00011/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00011/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00012",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00012/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00012/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00012",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00012/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00012/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00013",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00013/ar has cuts [154, 230, 330, 415, 642], 6 pieces (instruction 2, note 3, recitation 1), parts [0, 1, 2, 3, 4, 5]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00013: Arabic recitation output(s) r00013-s31f7c20acf072bbb and supplied Persian rendering output(s) r00013-s40fb361402b9c6af are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00013/ar: Accepted. The Arabic and its Persian are now one row (mc22a0e603736b2a9243a2078), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00013",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00013/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00013: Arabic recitation output(s) r00013-s31f7c20acf072bbb and supplied Persian rendering output(s) r00013-s40fb361402b9c6af are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00013/fa: Accepted. The Arabic and its Persian are now one row (mc22a0e603736b2a9243a2078), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00014",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00014/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00014/fa: Ends '… و این شیوه را'; the sentence goes on in the first piece of r00015. Guarded join candidate; neither of the two rows to join is guarded or a register target."
       },
       {
         "row": "r00015",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00015/fa has cuts [75, 135, 235, 338, 541, 728, 820], 8 pieces (instruction 2, note 6), parts [0, 1, 2, 3, 4, 5, 6, 7]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00015/fa: The first piece is the rest of the sentence from r00014. The last piece ends '… به گشت و گذار، و تفرّج' and goes on in the first piece of r00016. Note: row r00015-s98c4c9888748d2c6 is a candidate target of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. But do not change this row before the coordinator has said whether register targets may be joined. The cuts between are good."
       },
       {
         "row": "r00016",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00016/fa has cuts [215, 394, 569, 759, 874, 977, 1036], 8 pieces (note 8), parts [0, 1, 2, 3, 4, 5, 6, 7]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00016/fa: Three places. The first piece, 'در باغها و کشتزارهای مردم،' …, is the rest of the sentence from r00015; that last piece of r00015 is a register target (see r00015/fa). The cut after 'اَستَغفِرُاللّه رَبَّی وَ اَتُوبُ اِلَیهِ.' is inside a sentence: the next piece begins 'گوید و صد مرتبه …'; join these two pieces. The last piece ends '… صلوات بر محمّد و آل' and goes on in r00017. The other cuts are good."
       },
       {
         "row": "r00017",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00017/fa has cuts [54, 158, 252], 4 pieces (note 4), parts [0, 1, 2, 3]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00017/fa: The first piece, 'محمّد، بین نماز ظهر و عصر …', is the rest of the sentence from the last piece of r00016. Guarded join candidate; neither of the two rows to join is guarded or a register target. The other cuts are good."
       },
       {
         "row": "r00018",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00018/fa has cuts [63, 107, 197, 513], 5 pieces (instruction 1, note 4), parts [0, 1, 2, 3, 4]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00018/fa: The last piece, 'البته نمازهای بسیار دیگری نیز نقل', stops inside the verb; 'شده، …' is r00019. Guarded join candidate; neither of the two rows to join is guarded or a register target. The other cuts are good."
       },
       {
         "row": "r00019",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00019/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00019/fa: 'شده، که ذکر بعضی از آن‌ها …' is the rest of the sentence from the last piece of r00018."
       },
       {
         "row": "r00020",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00020/fa has cuts [595], 2 pieces (note 2), parts [0, 1]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00020/fa: The cut is inside a quotation: the first piece ends 'و آیۀ «شَهِدَ اللّه.' and the second begins with the closing mark '» [آیه ۱۸ سوره آل‌عمران] …'. The full stop belongs to the quoted words. Join the two pieces."
       },
       {
         "row": "r00021",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00021/ar has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00021/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00021",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00021/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00021/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00022",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00022/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00022/fa: 'و پس از آن صد' is three words of a sentence that goes on in the first piece of r00023."
       },
       {
         "row": "r00023",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00023/ar has cuts [156, 342], 3 pieces (note 2, recitation 1), parts [0, 1, 2]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00023: Arabic recitation output(s) r00023-s3bc9caa3cb9d4c62 and supplied Persian rendering output(s) r00023-sc2188a06e4f47e27 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00023/ar: Accepted. The Arabic and its Persian are now one row (m1cea8684c965026bb7701d99), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00023",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00023/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00023: Arabic recitation output(s) r00023-s3bc9caa3cb9d4c62 and supplied Persian rendering output(s) r00023-sc2188a06e4f47e27 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00023/fa: The pairing is accepted (row m1cea8684c965026bb7701d99, joined exactly; neither retired ID is guarded). Open: the first piece, 'مرتبه صلوات فرستد، …', is the rest of the sentence from r00022. Guarded join candidate. The other cut is good."
       },
       {
         "row": "r00024",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00024/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 5 paired outputs, 65 unpaired outputs, 11 language moves, 4 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00024/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       }
     ],
     "punctuation": [],
@@ -262,6 +262,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Follow-up independent content review of exact author snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: The separate prayer/rendering pairs include the salawat, the response about divine favors, the grooming formula and the closing glorification. Keep the medical and reward claims attributed; r00023 also contains a distinct prayer introduction. r00005: Arabic recitation output(s) r00005-s091ecf41cca5cd79 and supplied Persian rendering output(s) r00005-s123f647288df4b56 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations. r00008: Arabic recitation output(s) r00008-s32a6f39eb1428d59 and supplied Persian rendering output(s) r00008-s6aa777535e6a7bb4 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations. r00013: Arabic recitation output(s) r00013-s31f7c20acf072bbb and supplied Persian rendering output(s) r00013-s40fb361402b9c6af are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations. r00023: Arabic recitation output(s) r00023-s3bc9caa3cb9d4c62 and supplied Persian rendering output(s) r00023-sc2188a06e4f47e27 are separate. Inspect exact corresponding passage boundaries and preserve each published row ID; regroup only with guarded, lineage-preserving operations. Earlier structural acceptance did not decide semantic alignment; this finding supersedes that layout acceptance. No source or rights certification."
+    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: agent-4's four findings are answered: the prayers of r00005, r00008, r00013 and r00023 are each beside their Persian (m824f5e0421db3bcbca08966c, md0e36a325f109d65c995605b, mc22a0e603736b2a9243a2078, m1cea8684c965026bb7701d99); none of the 8 retired IDs is guarded. New, from the full reading. Roles: (1) r00009, second piece 'ششم: سوره‌های: «اَحقاف» و «مُؤمِنون» را بخواند' … is a list of acts and reports, classed recitation; (2) r00004: the Arabic field begins with the Persian words 'نماز صبح روز جُمعه بخواند:', the end of the sentence from r00003, shown inside the Arabic prayer. Sentences in two rows: (3) last piece of r00006 'چهارم: پس از' | first piece of r00007; (4) r00014 '… و این شیوه را' | first piece of r00015; (5) last piece of r00015 '… و تفرّج' | first piece of r00016; (6) last piece of r00016 '… محمّد و آل' | first piece of r00017 'محمّد، …'; (7) last piece of r00018 '… نیز نقل' | r00019 'شده، …'; (8) r00022 'و پس از آن صد' | first piece of r00023 'مرتبه صلوات فرستد …'. Cuts of the author inside a sentence: (9) r00010, between the third and the fourth piece: the quotation that opens with '«اللّه ُ لا الهَ الاّ هُوَ الحَیُّ…' closes in the next row ('تا: هُم فیها خالِدونَ»'), and the eighth act ('هشتم: غسل جُمعه کند') then begins in the middle of that row; (10) r00016, after 'اَستَغفِرُاللّه رَبَّی وَ اَتُوبُ اِلَیهِ.': the next row begins 'گوید و …', the verb of the same sentence; (11) r00020, after 'و آیۀ «شَهِدَ اللّه.': the next row begins with the closing mark '»'; (12) the last piece of r00009 ends '… تا ظهر «آیَةُ الکُرسی»' and its sentence goes on through the first two pieces of r00010: a bracketed verse reference that opens in the first piece ('[آیه ۲۵۵ سوره بقره:' …) and closes in the second (… 'العَظیمُ»] را می‌خواند'). The first piece holds Persian words and is shown in the Arabic column as recitation. Remedy: role note for (1); cut and Persian instruction for (2), then a join with r00003; guarded joins for (3) to (8), (10), (11); move the cut in (9) to after 'خالِدونَ»'; for (12) one Persian note made of the last piece of r00009 and the first two pieces of r00010. (1), (3) and (5) touch register targets and wait for the coordinator. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

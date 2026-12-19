@@ -9,7 +9,7 @@
 //  3. every row ID that was live in PREV is live in NEW, or is a base ID with a
 //     mapping, or is an alias whose segments reproduce the PREV text of that row;
 //  4. every alias in PREV is still an alias in NEW with the same original;
-//  5. plan file identical in PREV and NEW; pool shards keep all PREV keys/values.
+//  5. a changed plan is reported with its exact difference; pool shards keep all PREV keys/values.
 import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 const [BASE, PREV, NEW, ...items] = process.argv.slice(2);
@@ -69,9 +69,9 @@ for (const item of items) {
   // prior live IDs
   const nowIds = new Set(now.rows.map(r => r.id)), baseIds = new Set(base.rows.map(r => r.id));
   const aliases = new Map((rec.aliases ?? []).map(a => [a.original.id, a]));
-  let live = 0, viaBase = 0, viaAlias = 0;
+  let live = 0, viaBase = 0, viaAlias = 0; const kindChanges = [];
   for (const p of prev.rows) {
-    if (nowIds.has(p.id)) { const n = now.rows.find(r => r.id === p.id); if (text(NEW, n.ar) !== text(PREV, p.ar) || text(NEW, n.fa) !== text(PREV, p.fa) || n.kind !== p.kind) fail(`live row ${p.id} changed text or kind`); live++; continue; }
+    if (nowIds.has(p.id)) { const n = now.rows.find(r => r.id === p.id); if (text(NEW, n.ar) !== text(PREV, p.ar) || text(NEW, n.fa) !== text(PREV, p.fa) || n.ar !== p.ar || n.fa !== p.fa) fail(`live row ${p.id} changed text`); else if (n.kind !== p.kind) { kindChanges.push(`${p.id}: ${p.kind} -> ${n.kind}`); } live++; continue; }
     if (baseIds.has(p.id) && rec.rows.some(x => x.original.id === p.id)) { viaBase++; continue; }
     const a = aliases.get(p.id);
     if (!a) { fail(`prior live row ${p.id} is neither live, a mapped base row, nor an alias`); continue; }
@@ -85,10 +85,21 @@ for (const item of items) {
   }
   let keptAliases = 0;
   for (const a of prevRec.aliases ?? []) { const n = aliases.get(a.original.id); if (!n || JSON.stringify(n.original) !== JSON.stringify(a.original)) fail(`earlier alias ${a.original.id} lost or changed`); else keptAliases++; }
-  for (const who of ['agent-3']) { const p = `agent-work/${who}/plans/${item}.json`; if (raw(PREV, p) !== raw(NEW, p)) fail('plan file changed'); }
+  // A changed plan is reported, not failed: role corrections change the plan. The caller reads the difference.
+  for (const who of ['agent-3']) { const p = `agent-work/${who}/plans/${item}.json`; if (raw(PREV, p) !== raw(NEW, p)) {
+    const a = JSON.parse(raw(PREV, p)), b = JSON.parse(raw(NEW, p)); const diffs = [];
+    const strip = x => JSON.stringify({ ...x, sources: undefined });
+    if (strip(a) !== strip(b)) diffs.push('fields other than sources differ');
+    if (a.sources.length !== b.sources.length) diffs.push('source count differs');
+    else a.sources.forEach((s, i) => { const t = b.sources[i]; if (s.row !== t.row || s.language !== t.language || JSON.stringify(s.cuts) !== JSON.stringify(t.cuts)) diffs.push(`${s.row}/${s.language}: cuts or identity differ`); else if (JSON.stringify(s.kinds) !== JSON.stringify(t.kinds)) diffs.push(`${s.row}/${s.language}: kinds ${JSON.stringify(s.kinds)} -> ${JSON.stringify(t.kinds)}`); else if (JSON.stringify(s) !== JSON.stringify(t)) diffs.push(`${s.row}/${s.language}: other fields differ`); });
+    console.log(`  NOTE plan changed: ${diffs.join('; ')}`);
+  } }
   const gone = prev.rows.filter(p => !nowIds.has(p.id)).map(p => p.id), born = now.rows.filter(r => !prev.rows.some(p => p.id === r.id)).map(r => r.id);
   console.log(`  rows ${prev.rows.length} -> ${now.rows.length}; segments ${segs}; insertions ${ins.length}; prior live rows: ${live} still live, ${viaBase} mapped base IDs, ${viaAlias} aliases; earlier aliases kept ${keptAliases}/${(prevRec.aliases ?? []).length}; aliases now ${(rec.aliases ?? []).length}`);
   console.log(`  removed IDs: ${gone.join(', ') || '-'}\n  new IDs: ${born.join(', ') || '-'}`);
+  if (kindChanges.length) console.log(`  kind changes of live rows (same ID, same text): ${kindChanges.join('; ')}`);
+  const order = now.rows.map(r => r.id).filter(id => prev.rows.some(p => p.id === id)), was = prev.rows.map(r => r.id).filter(id => nowIds.has(id));
+  if (JSON.stringify(order) !== JSON.stringify(was)) fail('order of the rows that stayed live changed');
   report[item] = { prior_rows: prev.rows.length, rows: now.rows.length, segments: segs, insertions: ins.length, live, viaBase, viaAlias, aliases: (rec.aliases ?? []).length };
 }
 // pool shards

@@ -4,11 +4,11 @@
   "item": "dua-faraj",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
-  "plan_sha256": "9a9472b9c120035ae9dcac6c0a0adb5d409efe7562061a3e258307b1769639fe",
-  "layout_sha256": "d1c787edab4285d40d40aca2edec99e3d7c7ed4a0719e679dc24e0d70b490c00",
-  "result_item_sha256": "0eab4c6dd7f36e6e0d139f99e05dd3371e4eb5515b4c9f52727ba6ea49acca08",
-  "result_record_sha256": "d6ec2f6400f94dd80a266355925cd5cba5e6ba9f6824be7fae184eb42f554715",
+  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "plan_sha256": "c21a46d691eb64fa68f8de80493ce73d4df209de5d7206d3d4347b53800ac4ca",
+  "layout_sha256": "ac5da9deeb721cd422c166f529476b08edd77b8eda52ef16b1ff60189b80b84e",
+  "result_item_sha256": "d36cac1a5be4f7d7284abbe0abe88b3b4627e8e24951800696941377198469fd",
+  "result_record_sha256": "14885e90b574f4f4108f3e2f1144718f633d592b3bfb2bd92f6235e87717ca76",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,392 +16,392 @@
     "item_sha256": "2a89d6040b7df898874cbd5087b03cdb215dd18a369445c4b7b130b1a611151f",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "d2e5cc42bac1e3a96f37bbec4edce2fcf30315a8feffdb3fef98aa3e23225c57",
+    "preview_sha256": "b8730182c09566d0f48d2702c59ca24b47bb39ada7b579398e204ea6c6016916",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: 'ولید المزیدی' is the name of a reciter, not text of the book. As `note` it is shown in the reader above the dua. Class it `audio-reciter` (plan kind and layout output kind), as the same label is classed elsewhere in the corpus."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "revise",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: 'چهارم: شیخ کفعمی … دعایی نقل کرده' goes on in the first piece of r00003 ('به روایت از حضرت امیر المؤمنین …'): one sentence in two note rows. Guarded join candidate."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: 'چهارم: شیخ کفعمی … دعایی نقل کرده' goes on in the first piece of r00003 ('به روایت از حضرت امیر المؤمنین …'): one sentence in two note rows. Guarded join candidate. Not changed in this snapshot."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "revise",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The first piece is the second half of the sentence from r00002. The cut before 'و آن دعا این است:' is good."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: The first piece is the second half of the sentence from r00002. The cut before 'و آن دعا این است:' is good. Not changed in this snapshot."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00006",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00007",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00007/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00007/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00007",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00007/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00007/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00008",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00008/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00008/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00008",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00008/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00008/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00009",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00009/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00009/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00009",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00009/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00009/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00010",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00010/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00010/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00010",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00010/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00010/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00011",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00011/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00011/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00011",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00011/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00011/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00012",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00012/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00012/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00012",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00012/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00012/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00013",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00013/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00013/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00013",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00013/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00013/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00014",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00014/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00014/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00014",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00014/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00014/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00015",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00015/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00015/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00015",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00015/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00015/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00016",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00016/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00016/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00016",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00016/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00016/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00017",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00017/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00017/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00017",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00017/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00017/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00018",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00018/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00018/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00018",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00018/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00018/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00019",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00019/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00019/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00019",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00019/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00019/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00020",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00020/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00020/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00020",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00020/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00020/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00021",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00021/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00021/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00021",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00021/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00021/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00022",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00022/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00022/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00022",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00022/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00022/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00023",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00023/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00023/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00023",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00023/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00023/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00024",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00024/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00024/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00024",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00024/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00024/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00025",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00025/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00025/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00025",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00025/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00025/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00026",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00026/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00026/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00026",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00026/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00026/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00027",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00027/fa: Direction after the dua; role instruction fits."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00027/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00028",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00028/fa: The compiler's lead-in to the second dhikr; role note fits."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00028/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00029",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00029/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00029/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00029",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00029/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00029/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00030",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00030/ar: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00030/ar: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       },
       {
         "row": "r00030",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00030/fa: Read in full; the invocation line and its Persian are paired; role fits. Persian sentences that run over several rows (r00020–r00022) follow the Arabic line order."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00030/fa: Read in full on 2026-12-18 at 68031722; the text of this row is the same at this snapshot (mapping check). The cut and the role fit the text. No finding."
       }
     ],
     "punctuation": [],
@@ -409,6 +409,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Content review of exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: (1) r00001 'ولید المزیدی' is a reciter label but is classed note, so the reader shows the name as the first line of the dua; the same name is `audio-reciter` (hidden) elsewhere in the corpus; (2) the opening sentence runs over r00002 and the first piece of r00003. The invocation lines, the instruction and the second short dua are in order; all read in full. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: One of my two findings of 2026-12-18 is answered: r00001 'ولید المزیدی' is now `audio-reciter`, with the same row ID and text. Still open: the opening sentence runs over r00002 and the first piece of r00003. Remedy: one guarded join. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

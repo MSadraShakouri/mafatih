@@ -4,6 +4,7 @@
 // exact author commit; decisions and notes come from the findings file. A record is
 // only written when every source and every proposed space has a decision.
 // Other records are not touched.
+// Findings may also carry `issues: {"INDEX": {decision, note}}` for the plan's recorded history issues.
 //   node agent-work/agent-6/inherited-agent-4/scripts/write-successor-reviews.mjs FINDINGS [--write]
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -24,7 +25,16 @@ for (const [item, x] of Object.entries(f.items)) {
     if (s.split !== 'accept' || s.kind !== 'accept') open++;
     s.note = `Content review at ${f.result}, ${s.row}/${s.language}: ${o.note ?? x.default}`;
   }
-  if (rec.semantic_review.punctuation.length || rec.semantic_review.issues.length) throw new Error(`${item}: template has punctuation or issue entries that the findings do not cover`);
+  if (rec.semantic_review.punctuation.length) throw new Error(`${item}: template has punctuation entries that the findings do not cover`);
+  // Recorded history issues of the plan (earlier line-break joins, marker moves): each needs its own decision and note.
+  const issueKeys = new Set(Object.keys(x.issues ?? {}));
+  for (const issue of rec.semantic_review.issues) {
+    const o = x.issues?.[String(issue.index)];
+    if (!o || !['addressed', 'escalate'].includes(o.decision) || !o.note?.trim()) throw new Error(`${item}: no decision for recorded issue ${issue.index}`);
+    issue.decision = o.decision; issue.note = `Content review at ${f.result}, issue ${issue.index}: ${o.note}`; issueKeys.delete(String(issue.index));
+    if (o.decision !== 'addressed') open++;
+  }
+  if (issueKeys.size) throw new Error(`${item}: issue decisions without an issue: ${[...issueKeys].join(', ')}`);
   if ((x.decision === 'revise') !== (open > 0)) throw new Error(`${item}: decision ${x.decision} but ${open} source findings`);
   const spaces = rec.spacing_review ?? []; const given = new Set(Object.keys(x.spacing ?? {}));
   for (const s of spaces) {

@@ -4,11 +4,11 @@
   "item": "sahifa-chharshnbh",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
-  "plan_sha256": "9a60408e80b676d2f28e91afbf8339fd553b9d18ca20ad05d0c1a27aa444c36c",
-  "layout_sha256": "df1792db502a120ca1cae9aca0f5c13911f57c21fcb4aedda152faafb791b8e7",
-  "result_item_sha256": "3c8f10902be75eb4ce83f0d8e49bd7a94478f399bdd69dad212e13fb04257328",
-  "result_record_sha256": "707a67a10455881599e3fb539146e6b420b5a79f74fa8430dbab30c0559970bb",
+  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "plan_sha256": "61db47604aa27b87d5961274bfc73fdc142756de8825d98d83c91143de554e0d",
+  "layout_sha256": "65bfa1852f9e71491f4175419282c0506daf7da3e83fe463ef0487d5b7cb9af6",
+  "result_item_sha256": "2e89b006b53f70aad06579a2e7e72295c8452219ec95ef959faae3860100c35f",
+  "result_record_sha256": "79315633b11f674953df0e81d552d51919bbac4c048b1cdb8aa6c5d6d1247ee8",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,63 +16,63 @@
     "item_sha256": "45e7e5ec36d910e1964ee68affe500349d6c0b2634e935b5021170bbfaf3e52a",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "656a09d8ab10a9f8952e86030a331f6976fd00bce444c5ed01d81d75147fc1a0",
+    "preview_sha256": "e68933cd3c9ff0dcbc377eddbdb860b24bf7e277af39e68a6fef461a0d13223f",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The names are metadata, and the opening basmala and subsequent text are recitation. Addition by agent-6 (acting for agent-4): this is a reciter label. The same name is classed `audio-reciter` elsewhere in the corpus and is then not shown in the reader; as `note` it is shown. Class it `audio-reciter` (plan kind and layout output kind)."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: The names are metadata, and the opening basmala and subsequent text are recitation. Addition by agent-6 (acting for agent-4): this is a reciter label. The same name is classed `audio-reciter` elsewhere in the corpus and is then not shown in the reader; as `note` it is shown. Class it `audio-reciter` (plan kind and layout output kind)."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
       },
       {
         "row": "r00003",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/ar: The names are metadata, and the opening basmala and subsequent text are recitation."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The names are metadata, and the opening basmala and subsequent text are recitation."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/ar: The paired clause واشْتَدَّتْ / و سخت ends mid-phrase and completes in r00005."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: Ends with the verb 'واشْتَدَّتْ'; its phrase ends in the first piece of r00005 ('إِلَىٰ رَحْمَتِكَ فاقَتُهُ'). Guarded join candidate. Not changed in this snapshot."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/fa: The paired clause واشْتَدَّتْ / و سخت ends mid-phrase and completes in r00005."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: Ends with a hanging 'و سخت'; goes with its Arabic. Not changed in this snapshot."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/ar: The first phrase completes r00004; the Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split. Realign rather than lose either witness."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: The first piece begins with the end of the phrase from r00004. The Arabic cut before 'اَللّٰهُمَّ اقْضِ لِى فِى الْأَرْبَعاءِ' is good. Not changed in this snapshot."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/fa: The first phrase completes r00004; the Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split. Realign rather than lose either witness."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: The cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' that begins the second Arabic piece. Move the cut to before 'خدایا!'. Not changed in this snapshot."
       }
     ],
     "punctuation": [],
@@ -80,6 +80,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Content review at exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004: The paired clause واشْتَدَّتْ / و سخت ends mid-phrase and completes in r00005. r00005: The first phrase completes r00004; the Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split. Realign rather than lose either witness. The names are metadata, and the opening basmala and subsequent text are recitation. Preserve text, source spans and historical IDs; no scholarly, medical, rights or human certification."
+    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: The label finding is answered: r00001 'مهدی منوری' and r00002 'باقر المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open from agent-4, read again: (1) r00004 ends inside a phrase, 'واشْتَدَّتْ' | 'إِلَىٰ رَحْمَتِكَ فاقَتُهُ' (first piece of r00005), Persian 'و سخت' | 'بر رحمت تو نیازمند گشته'; (2) in r00005 the Persian cut is one word early: the first piece ends 'خدایا! ', which is the rendering of 'اَللّٰهُمَّ' at the start of the second Arabic piece. Remedy: a guarded join for (1); for (2) move the Persian cut of r00005 to before 'خدایا!'. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

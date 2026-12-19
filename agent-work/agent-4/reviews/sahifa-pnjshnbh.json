@@ -4,11 +4,11 @@
   "item": "sahifa-pnjshnbh",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
-  "plan_sha256": "25ad01a0579f7e06ec6520fa967a3d97866cb6efb5f8714192b0c332fe24cf3e",
-  "layout_sha256": "431c125ade58d141b1d5bb8fa5ce3985d906b222f1abdf71288007f03538992b",
-  "result_item_sha256": "9b2c62e35e7bd2889c6536e50055a61b80276de5a5bdc102a83a11fb48659a15",
-  "result_record_sha256": "8a928ec78edf597b9841d59a50c03cf00a738043d29ba7c9d61bd654f5fa3346",
+  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "plan_sha256": "8d757ddd71b5314f3ba7c6591305a4702da5cd21467d7285e1a9867c7ec3f06b",
+  "layout_sha256": "e6a80f5d732177790c7f57258602d2ddf1cac056d61489022c259b7abd71483d",
+  "result_item_sha256": "f8a9e9fd07320eacf56728db14c77ec62d1f6c563129a611557e44c8c051407b",
+  "result_record_sha256": "538e66f8d8cdb45f2203e08ade1f0d1bf09d8c9281de6a11d8af74f380c27650",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,77 +16,77 @@
     "item_sha256": "765e730333e7534ecc75d11515eb3d6e13879b207900bac5b1e9db1bd53de1a7",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "ff456f8573e68a5db82bd9648518137f947c79f4e514c2be5fe990a35080a4cc",
+    "preview_sha256": "40508a93990655f77a26d1024e9e2ed1b48aecc9d66f9c36532fde5b5a687e98",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The names are metadata and the remainder is paired supplication. Addition by agent-6 (acting for agent-4): this is a reciter label. The same name is classed `audio-reciter` elsewhere in the corpus and is then not shown in the reader; as `note` it is shown. Class it `audio-reciter` (plan kind and layout output kind)."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: The names are metadata and the remainder is paired supplication. Addition by agent-6 (acting for agent-4): this is a reciter label. The same name is classed `audio-reciter` elsewhere in the corpus and is then not shown in the reader; as `note` it is shown. Class it `audio-reciter` (plan kind and layout output kind)."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
       },
       {
         "row": "r00003",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/ar: The names are metadata and the remainder is paired supplication."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The names are metadata and the remainder is paired supplication."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/ar: The Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split; the second passage ends mid-phrase بِارْتِكَابِ / به فاجعه."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: The Arabic cut before 'اَللّٰهُمَّ فَكَمَا أَبْقَيْتَنِى' is good. The second piece ends 'بِارْتِكَابِ'; the word that completes it, 'الْمَحَارِمِ', begins r00005. Guarded join candidate. Not changed in this snapshot."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/fa: The Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split; the second passage ends mid-phrase بِارْتِكَابِ / به فاجعه."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: The cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' that begins the second Arabic piece. Move the cut to before 'خدایا!'. The second piece ends 'به فاجعه' and goes on in r00005. Not changed in this snapshot."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/ar: الْمَحَارِمِ / انجام گناهان completes the preceding phrase; preserve both witnesses."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: Begins 'الْمَحَارِمِ،', the end of the phrase from r00004. Not changed in this snapshot."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/fa: الْمَحَارِمِ / انجام گناهان completes the preceding phrase; preserve both witnesses."
+        "kind": "accept",
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: Begins 'انجام گناهان مبتلا مساز،', the end of the phrase from r00004. Not changed in this snapshot."
       },
       {
         "row": "r00006",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/ar: The names are metadata and the remainder is paired supplication."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/fa: The names are metadata and the remainder is paired supplication."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
       }
     ],
     "punctuation": [],
@@ -94,6 +94,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Content review at exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004: The Persian خدایا at the end of the first split corresponds to Arabic اَللّٰهُمَّ at the start of the second split; the second passage ends mid-phrase بِارْتِكَابِ / به فاجعه. r00005: الْمَحَارِمِ / انجام گناهان completes the preceding phrase; preserve both witnesses. The names are metadata and the remainder is paired supplication. Preserve text, source spans and historical IDs; no scholarly, medical, rights or human certification."
+    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: The label finding is answered: r00001 'مهدی منوری' and r00002 'باقر المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open from agent-4, read again: (1) in r00004 the Persian cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' at the start of the second Arabic piece; (2) the second piece of r00004 ends inside a phrase, 'بِارْتِكَابِ' | 'الْمَحَارِمِ' (r00005), Persian 'به فاجعه' | 'انجام گناهان'. Remedy: move the Persian cut of r00004 to before 'خدایا!'; a guarded join for (2). The cut r00005 | r00006 is at a comma with both languages in step and is fine. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

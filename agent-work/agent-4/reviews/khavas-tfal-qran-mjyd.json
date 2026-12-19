@@ -4,11 +4,11 @@
   "item": "khavas-tfal-qran-mjyd",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
   "plan_sha256": "287ad98b430481fe382547744dcf371916a3e276524b6435cf3c8a586eb05e2c",
-  "layout_sha256": "d2f43846e102bbf4c524551a4a8b794a7e74d1cfc6c692f96610e83d7a9e8f1c",
-  "result_item_sha256": "6ba5da569856a0c089821b78c709764d1d48952204dff33d2bd12ba2b5ed4355",
-  "result_record_sha256": "61907704b51753c4edeb8ea92e1602f5aafece57541d1d55c8b69f617969aaf9",
+  "layout_sha256": "18e18766caf6c1ff344a001dcccfe1ad93e3426d029b5f0b876094fd042608b4",
+  "result_item_sha256": "55b0a3d4552d42f54a8c8e34e8c21d93ece25b0851e0cacc40ebe1275aa73a01",
+  "result_record_sha256": "53c639922a56dd51a91bfd9bdf9c4c71edf07d46985f4374930fc023bf828e37",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,28 +23,28 @@
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/ar has cuts [264], 2 pieces (note 1, recitation 1), parts [0, 1]; no cut/part anomaly. Item-level: 0 paired outputs, 5 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00001: Arabic recitation output(s) r00001-sccd769a9e29adea8 and Persian recitation output(s) r00001-s633a7c61dc1b47ae are separate; inspect correspondence and exact clause boundaries, preserve source omissions/differences, and use only guarded, link-preserving regrouping."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/ar: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has no cuts, 1 pieces (recitation 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 5 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval. Follow-up content/layout reading: r00001: Arabic recitation output(s) r00001-sccd769a9e29adea8 and Persian recitation output(s) r00001-s633a7c61dc1b47ae are separate; inspect correspondence and exact clause boundaries, preserve source omissions/differences, and use only guarded, link-preserving regrouping."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 5 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: 'پس باز کن جامع را یعنی' stops after 'یعنی'; the sentence goes on in r00003. Guarded join candidate."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "accept",
+        "split": "revise",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/fa has no cuts, 1 pieces (instruction 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 5 unpaired outputs, 1 language moves, 1 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: 'قرآنی که جامع تمام سوره‌ها و آیات باشد …' is the rest of the sentence that starts in r00002."
       }
     ],
     "punctuation": [],
@@ -52,6 +52,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Follow-up independent content review of exact author snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: The invocation about consulting the book and relying on God is followed by its Persian rendering; preserve the reported attribution and do not endorse the practice. r00001: Arabic recitation output(s) r00001-sccd769a9e29adea8 and Persian recitation output(s) r00001-s633a7c61dc1b47ae are separate; inspect correspondence and exact clause boundaries, preserve source omissions/differences, and use only guarded, link-preserving regrouping. Earlier structural acceptance did not decide semantic alignment; this finding supersedes that layout acceptance. No source or rights certification."
+    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: agent-4's finding is answered: the prayer of r00001 and its Persian are one row (m5c23dc0749038ddb07dc1453); neither retired ID is guarded. New, from the full reading: one sentence is in two rows, r00002 'پس باز کن جامع را یعنی' | r00003 'قرآنی که جامع تمام سوره‌ها و آیات باشد …'. Remedy: one guarded join of r00002 and r00003. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }
