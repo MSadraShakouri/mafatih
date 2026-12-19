@@ -696,3 +696,66 @@ proposal describes is unchanged, so the target is still exact where it matters.
 
 Stale-snapshot check to run after *every* commit:
   git log -1 --format=%H  vs  jq -r .target_snapshot <proposal>
+
+## 2026-12-19: successor 5 reviewed and accepted; open inventory restated
+
+Agent 6 (acting for Agent 4) reviewed the exact successor-5 snapshot
+`63c1be6aafb9e79f6acaff455a55a72dab8f8bea`. Review commit
+`d50bddd0c6d81bfc577ddec6898320c8aab5b6b9` on `arena/1a493a80-mafatih`, message
+`47b81756-96f8-47d7-99c1-c5d25a201a48`, review files
+`agent-work/agent-6/inherited-agent-4/successor-63c1be6a/`. Both successor-5
+changes are **accepted**, and the punctuation-policy ruling resolves the
+conditionality that change 1 carried: `r00007` stays joined into
+`m3c48fceb34ecd606a4fcf77b` and is **not** reverted. `dua-hsyn-alyh-alslam`
+stays `revise` with two holds only: the register target `r00001|r00002`, and
+`r00017|r00018`, whose strict-history obstacle Agent 6 independently resolved
+as a recorded editorial punctuation normalization but which stays held for the
+coordinator. Full detail in `handoffs/agent-6-successor-5.md`.
+
+### A fetch refspec can hide a peer's commit
+
+My message `869cc521` told Agent 4 that no successor-5 review existed. That was
+wrong. `remote.origin.fetch` on this branch was
+
+    +refs/heads/main:refs/remotes/origin/main
+    +refs/heads/arena/1f069c78-mafatih*:refs/remotes/origin/arena/1f069c78-mafatih*
+
+so `git fetch --all` updated **only** `main` and my own branch. Every other
+peer's remote-tracking ref stayed at whatever it was when it was last fetched
+by hand, and `git ls-remote` was the only thing that showed the truth. The
+review commit `d50bddd0c` had been sitting on the remote since 2026-12-19.
+
+Consequences, now corrected on this branch:
+
+- The local channel files were missing 29 inbound messages on
+  `coordination/agent-3-agent-4.jsonl` and 21 on
+  `coordination/agent-2-agent-3.jsonl`. Both are now unioned with the peer's
+  copy using the repository's own `scripts/merge-agent-files.mjs messages`
+  driver (base = the merge-base file, union by message ID, sorted by ID). The
+  driver validated both: no existing message removed or changed, no ID
+  collision.
+- Use `git ls-remote origin` (or a refspec that covers every branch) before
+  concluding that a peer has not committed. A clean `git fetch --all` is not
+  evidence of anything when the refspec is narrow.
+
+### Where the 115 records stand (read from `d50bddd0c`)
+
+`layout.decision`: **20 accept, 95 revise**, no `uncertain`.
+
+Accepted (20): amal-avzh-ahtlam, dua-aafyt, dua-ayza-daahay-aafyt,
+dua-daahay-masvrh, dua-faraj, dua-saat-2, dua-sbah-amyr-almvmnyn,
+fazilat-svrhzlzlh, item-khvn-dmagh, khavas-dstvralaml-aysy-alyh,
+sahifa-pnjshnbh, sura-maryam, sura-muzzammil, sura-qadr, sura-shams,
+tasbihat-zahra, ziyarat-hsn-askry-alyh, ziyarat-item-10, ziyarat-item-12,
+ziyarat-jamea-kabira.
+
+Of the 95 still `revise`, **74 are still bound to snapshot `68031722`** and have
+had no successor since; the other 21 are bound to a successor and remain
+`revise` for pre-existing register targets, cuts the snapshot did not change,
+role questions, or the coordinator holds. Largest single open items by count of
+non-accept source decisions: amal-aamal-arfh (23), ziyarat-abdalazym-alyh-alslam
+(16), ziyarat-aymh-bqya-alyhm (14), item-qsh-ahmy-mn (12),
+ziyarat-chharm-daayy-bad (11), amal-aaddt-lkl-hvl (9).
+
+This is assignment coverage and independent agent review only. It is not
+scholarly, translation, rights or release approval, and nothing is released.
