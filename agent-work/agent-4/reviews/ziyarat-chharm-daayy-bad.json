@@ -4,11 +4,11 @@
   "item": "ziyarat-chharm-daayy-bad",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "2cbd458a0c2ca9cac78594254df5915c91116483",
-  "plan_sha256": "d6b410a8ea1aabfafbab0cbae283adfe23e70df462e3e34b3e71e727e21e8673",
-  "layout_sha256": "a7761e47286ebd65bf30a1c6f88f60842a543c4cd8387608ac43f3ee85369b06",
-  "result_item_sha256": "5e5cc1a854580cca1ed0c1f91bbbd6878a1870006decb44757d7d70d6605c78b",
-  "result_record_sha256": "26242e9a111eec0ad41cc15867a581f9e693b6f03139888198be66304c0b7b69",
+  "author_commit": "1b3270eadb74bce7c362362f7e97b3f20a75c62f",
+  "plan_sha256": "28ef4460d5dc99ddd9073663d885da34c1e39b279320bdf957a3ef1e443a458f",
+  "layout_sha256": "5ccb61f0864aa96a60b143301e2ce0dc35cbf93dbec1957b9b2f1e4f6dd2c857",
+  "result_item_sha256": "2c429c97138ae3d2e0301d796938114257a015fe52c95f272fd2579a8ca0e1a9",
+  "result_record_sha256": "26f1038ef7fe8f71b1e935aeded24330a3fddabc49e109cb62683a255eeefea3",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,217 +16,217 @@
     "item_sha256": "39f7d9558c4c73f707f499113e5e0451f5c16d750e1401484db1faf83fd1256c",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "effa5f191c552631e75052c4b1bacc79696e37ee37c14cc71cba78683de8ba6c",
+    "preview_sha256": "c7331d4cbbe2c43683067e57911dfbb5b60d43d45ba41686ccfa14b76a307e3a",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00001/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00001/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00002",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00002/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00002/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00002/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00002/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00003",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00003/ar: Answered by successor 10: Persian cut moved to 412; clause-by-clause pairing with Arabic now correct."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00003/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00003/fa: Answered by successor 10: Persian pieces re-paired clause by clause after cut move to 412. Bracketed practice remark retained."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00003/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00004",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00004/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00004/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00004/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00004/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00005/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00005/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00005/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00005/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00006",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00006/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00006/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00006/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00006/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00007",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00007/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00007/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00007",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00007/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00007/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00008",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00008/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00008/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00008",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00008/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00008/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00009",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00009/ar: Pre-existing join (successor 7) with space now recorded at ar@379. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00009/ar: Joined with r00010 into m99f1046187756682861ef6ae (ar-space at 379)."
       },
       {
         "row": "r00009",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00009/fa: Pre-existing join (successor 7) with space now recorded at fa@333. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00009/fa: Joined with r00010 into m99f1046187756682861ef6ae (fa-space at 333)."
       },
       {
         "row": "r00010",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00010/ar: Pre-existing join (successor 7) with space now recorded at ar@379. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00010/ar: Joined with r00009 into m99f1046187756682861ef6ae (ar-space at 379)."
       },
       {
         "row": "r00010",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00010/fa: Pre-existing join (successor 7) with space now recorded at fa@333. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00010/fa: Joined with r00009 into m99f1046187756682861ef6ae (fa-space at 333)."
       },
       {
         "row": "r00011",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00011/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00011/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00011",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00011/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00011/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00012",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00012/ar: Pre-existing join (successor 7) with space now recorded at ar@671. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00012/ar: Joined with r00013 into mc0118b64d3eb147bc135f2ac (ar-space at 671)."
       },
       {
         "row": "r00012",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00012/fa: Pre-existing join (successor 7) with space now recorded at fa@584. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00012/fa: Joined with r00013 into mc0118b64d3eb147bc135f2ac (fa-space at 584)."
       },
       {
         "row": "r00013",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00013/ar: Pre-existing join (successor 7) with space now recorded at ar@671. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00013/ar: Joined with r00012 into mc0118b64d3eb147bc135f2ac (ar-space at 671)."
       },
       {
         "row": "r00013",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00013/fa: Pre-existing join (successor 7) with space now recorded at fa@584. Accepted."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00013/fa: Joined with r00012 into mc0118b64d3eb147bc135f2ac (fa-space at 584)."
       },
       {
         "row": "r00014",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00014/ar: Answered by successor 10: r00014 joined with r00013 into m71599d99a08340ac26621f99 (accepted, ar-space at 77). r00014 keeps a base-row mapping (not an ordinary alias); version-ambiguity resolved as recorded punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00014/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00014",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00014/fa: Answered by successor 10: same join as r00014/ar; Persian space at fa@70."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00014/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00015",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00015/fa: Answered by successor 10: r00015 reclassified from note to instruction (same ID, same text). It is a direction to the reader (say the name of the visited Imam and of his father in place of the placeholder), so instruction fits better than note."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00015/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00016",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00016/ar: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00016/ar: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       },
       {
         "row": "r00016",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 2cbd458a0c2ca9cac78594254df5915c91116483, r00016/fa: Read in full at this snapshot, Arabic and Persian. Successor 10 applies three review fixes plus two spacing corrections on pre-existing joins. r00013|r00014 join accepted; r00014 version-ambiguity resolved as punctuation normalization."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00016/fa: Whole-row joins r00009 | r00010 -> m99f1046187756682861ef6ae (ar@379, fa@333) and r00012 | r00013 -> mc0118b64d3eb147bc135f2ac (ar@671, fa@584). Four spaces total, one U+0020 each. r00009, r00010, r00012, r00013 retire; two merged rows are live. Format version 3; check-successor passes."
       }
     ],
     "punctuation": [],
@@ -234,7 +234,7 @@
   },
   "layout": {
     "decision": "accept",
-    "note": "Content review of exact snapshot 2cbd458a0c2ca9cac78594254df5915c91116483: Change 1: Persian cut in r00003 moves from code point 383 to 412, so the two Persian pieces pair clause by clause with their Arabic counterparts. The bracketed practice remark stays inside the first Persian piece. Change 2: r00013 joined with r00014 into m71599d99a08340ac26621f99 with one U+0020 at ar@77 and fa@70 at the phrase boundary between the two rows. Change 3: r00015 reclassified from note to instruction (same ID, same text; it is a direction to the reader). Additionally, spaces are recorded on two pre-existing joins from successor 7: r00009|r00010 (ar@379, fa@333) and r00012|r00013 (ar@671, fa@584). All insertions: one U+0020 each between non-space characters, byte-identical to left + right. r00014 was version-ambiguous (two historical text meanings) but both meanings are a recorded editorial punctuation normalization in data/editorial-history.json (one deleted U+0020 before U+061B), the frozen base carries the normalized text, and r00014 keeps a base-row mapping onto the joined row - not an ordinary alias. No register group for this item. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    "note": "Content review of exact snapshot 1b3270eadb74bce7c362362f7e97b3f20a75c62f: r00009 joined with r00010 into m99f1046187756682861ef6ae; r00012 joined with r00013 into mc0118b64d3eb147bc135f2ac. All insertions: one U+0020 between whole words, byte-identical to left + right. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   },
   "spacing_review": [
     {
@@ -246,7 +246,7 @@
       "right": "r00010",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
       "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space on pre-existing join r00009 | r00010 (merged into m99f1046187756682861ef6ae). One U+0020 between Arabic sides; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+      "note": "Spacing review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f: Accepted successor-7 space. One U+0020 between r00009's Arabic end and r00010's Arabic start at ar@379; both sides whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
     },
     {
       "row": "m99f1046187756682861ef6ae",
@@ -257,7 +257,7 @@
       "right": "r00010",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
       "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space on pre-existing join r00009 | r00010 (merged into m99f1046187756682861ef6ae). One U+0020 between Persian sides; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+      "note": "Spacing review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f: Accepted successor-7 space. One U+0020 between r00009's Persian end and r00010's Persian start at fa@333; both sides whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
     },
     {
       "row": "mc0118b64d3eb147bc135f2ac",
@@ -268,7 +268,7 @@
       "right": "r00013-sdda5eb385847b753",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
       "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space on pre-existing join r00012 | r00013 (merged into mc0118b64d3eb147bc135f2ac). One U+0020 between Arabic sides; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+      "note": "Spacing review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f: Accepted successor-7 space. One U+0020 between r00012's Arabic end and r00013's Arabic start at ar@671; both sides whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
     },
     {
       "row": "mc0118b64d3eb147bc135f2ac",
@@ -279,29 +279,7 @@
       "right": "r00013-sdda5eb385847b753",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
       "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space on pre-existing join r00012 | r00013 (merged into mc0118b64d3eb147bc135f2ac). One U+0020 between Persian sides; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-    },
-    {
-      "row": "m71599d99a08340ac26621f99",
-      "language": "ar",
-      "target_start": 77,
-      "value": " ",
-      "left": "r00013-s97df0bc172edd1d0",
-      "right": "r00014",
-      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
-      "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space. One U+0020 between r00013 and r00014 at the phrase boundary; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-    },
-    {
-      "row": "m71599d99a08340ac26621f99",
-      "language": "fa",
-      "target_start": 70,
-      "value": " ",
-      "left": "r00013-s97df0bc172edd1d0",
-      "right": "r00014",
-      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language.",
-      "decision": "accept",
-      "note": "Spacing review at 2cbd458a0c2ca9cac78594254df5915c91116483: Accepted successor-10 space. One U+0020 between r00013 and r00014 at the Persian phrase boundary; both whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+      "note": "Spacing review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f: Accepted successor-7 space. One U+0020 between r00012's Persian end and r00013's Persian start at fa@584; both sides whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
     }
   ]
 }

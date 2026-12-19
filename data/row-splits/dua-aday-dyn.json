@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "dua-aday-dyn",
   "author": "agent-3",
   "baseline_item_sha256": "2f3ee77c3aaa4c2fdb5b031d361c7c8fd3b9ef88b7d312e59eb737c62f25233e",
   "plan_sha256": "d21ec263f5f29741a242c302ef6663cb5cd2316e5d99a93d95a4c951ccaad954",
-  "layout_sha256": "1527c9c37ac725ad690d2cb56c8707888b494ee7cfcd0a765c5328820ee710bd",
+  "layout_sha256": "a28ca64380fb1a3f178bf2e8255333b4b0e18cf52edad92ec405bf31b53ba284",
   "rows": [
     {
       "original": {
@@ -21,7 +21,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 168
+          "end": 168,
+          "target_start": 0
         }
       ]
     },
@@ -32,22 +33,24 @@
         "fa": "t40be7a82c7f169fd53e20932"
       },
       "results": [
-        "r00002"
+        "mfc56c44c8d0e05ccd72cfb89"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "mfc56c44c8d0e05ccd72cfb89",
           "language": "ar",
           "start": 0,
-          "end": 297
+          "end": 297,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "mfc56c44c8d0e05ccd72cfb89",
           "language": "fa",
           "start": 0,
-          "end": 247
+          "end": 247,
+          "target_start": 0
         }
       ]
     },
@@ -58,22 +61,24 @@
         "fa": "t90951fe71c8b9ef959d12f79"
       },
       "results": [
-        "r00003"
+        "mfc56c44c8d0e05ccd72cfb89"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "mfc56c44c8d0e05ccd72cfb89",
           "language": "ar",
           "start": 0,
-          "end": 9
+          "end": 9,
+          "target_start": 298
         }
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "mfc56c44c8d0e05ccd72cfb89",
           "language": "fa",
           "start": 0,
-          "end": 14
+          "end": 14,
+          "target_start": 248
         }
       ]
     },
@@ -92,9 +97,31 @@
           "row": "r00004",
           "language": "fa",
           "start": 0,
-          "end": 71
+          "end": 71,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "mfc56c44c8d0e05ccd72cfb89",
+      "language": "ar",
+      "target_start": 297,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "mfc56c44c8d0e05ccd72cfb89",
+      "language": "fa",
+      "target_start": 247,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }
   ]
 }

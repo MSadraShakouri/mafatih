@@ -4,7 +4,7 @@
   "author": "agent-3",
   "baseline_item_sha256": "31458035a0cd3711d5884a4f6aaf5abc1317e23bbb9f3054e9e256fbeab974ef",
   "plan_sha256": "77f446c317450c9ed8ebd791a9990a7500fbc6499a5894838339fe87741da243",
-  "layout_sha256": "8fb1cdeccdb6f998b06506d53c64dc2b8f6101b59465c0d117b51ca14fc0a2c3",
+  "layout_sha256": "ca548863472827f6ca28f8003219d2e17cd85fd4118c1cfb4f257f79c844cba9",
   "rows": [
     {
       "original": {
@@ -223,7 +223,7 @@
       "results": [
         "r00009-sace04f5552303cc5",
         "r00009-sf7cef5d6daa9e7b3",
-        "m2542450b8e6044699d4a6b35"
+        "r00009-sd005fa4b9d879a1b"
       ],
       "ar": [],
       "fa": [
@@ -242,7 +242,7 @@
           "target_start": 0
         },
         {
-          "row": "m2542450b8e6044699d4a6b35",
+          "row": "r00009-sd005fa4b9d879a1b",
           "language": "fa",
           "start": 485,
           "end": 776,
@@ -257,7 +257,7 @@
         "fa": "t0c03f77b5d6d91fb7cae1207"
       },
       "results": [
-        "m2542450b8e6044699d4a6b35",
+        "r00010-seb219ae3b3f3af47",
         "r00010-s7a60914ca2bb3d18",
         "r00010-s236734ce0f2bd346",
         "r00010-s53911891d1a9cf8a"
@@ -265,11 +265,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "m2542450b8e6044699d4a6b35",
+          "row": "r00010-seb219ae3b3f3af47",
           "language": "fa",
           "start": 0,
           "end": 15,
-          "target_start": 292
+          "target_start": 0
         },
         {
           "row": "r00010-s7a60914ca2bb3d18",
@@ -343,44 +343,7 @@
       ]
     }
   ],
-  "aliases": [
-    {
-      "original": {
-        "id": "r00009-sd005fa4b9d879a1b",
-        "ar": null,
-        "fa": "t661d67b3abecc24508ae16f5",
-        "kind": "note"
-      },
-      "ar": [],
-      "fa": [
-        {
-          "row": "m2542450b8e6044699d4a6b35",
-          "language": "fa",
-          "start": 0,
-          "end": 291,
-          "target_start": 0
-        }
-      ]
-    },
-    {
-      "original": {
-        "id": "r00010-seb219ae3b3f3af47",
-        "ar": null,
-        "fa": "t13a1b17da19c8d41c53f426c",
-        "kind": "note"
-      },
-      "ar": [],
-      "fa": [
-        {
-          "row": "m2542450b8e6044699d4a6b35",
-          "language": "fa",
-          "start": 0,
-          "end": 15,
-          "target_start": 292
-        }
-      ]
-    }
-  ],
+  "aliases": [],
   "insertions": [
     {
       "row": "m2b718471e05fbe31d7602996",
@@ -399,15 +362,6 @@
       "left": "r00002",
       "right": "r00003",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
-    },
-    {
-      "row": "m2542450b8e6044699d4a6b35",
-      "language": "fa",
-      "target_start": 291,
-      "value": " ",
-      "left": "r00009-sd005fa4b9d879a1b",
-      "right": "r00010-seb219ae3b3f3af47",
-      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     }
   ]
 }

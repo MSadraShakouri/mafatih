@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "monajat-mnajat-kshf-zlm",
   "author": "agent-3",
   "baseline_item_sha256": "906361febafcf485a29fd5ce6eda08ebef790050beb0dd96db5f1bbffde63584",
   "plan_sha256": "62bfe576bac7ae03af654fe2e36281940dc6e0aa2accb45e3084eb63ee28a689",
-  "layout_sha256": "d3cd65e94fc91d158a0655cab47d666aca08cb812757532291d14d8923323483",
+  "layout_sha256": "e15b5a0e557429d51ad98cea8e80521ddf37c4d96e9862551a79d59a2a6e5e16",
   "rows": [
     {
       "original": {
@@ -13,22 +13,24 @@
         "fa": "tf6445eaaa7db14cbe10b5377"
       },
       "results": [
-        "r00001"
+        "m8a047b2568a25dc00900d603"
       ],
       "ar": [
         {
-          "row": "r00001",
+          "row": "m8a047b2568a25dc00900d603",
           "language": "ar",
           "start": 0,
-          "end": 791
+          "end": 791,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00001",
+          "row": "m8a047b2568a25dc00900d603",
           "language": "fa",
           "start": 0,
-          "end": 793
+          "end": 793,
+          "target_start": 0
         }
       ]
     },
@@ -39,24 +41,47 @@
         "fa": "te8f707b50070e71488d37703"
       },
       "results": [
-        "r00002"
+        "m8a047b2568a25dc00900d603"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "m8a047b2568a25dc00900d603",
           "language": "ar",
           "start": 0,
-          "end": 520
+          "end": 520,
+          "target_start": 792
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m8a047b2568a25dc00900d603",
           "language": "fa",
           "start": 0,
-          "end": 465
+          "end": 465,
+          "target_start": 794
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "m8a047b2568a25dc00900d603",
+      "language": "ar",
+      "target_start": 791,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "m8a047b2568a25dc00900d603",
+      "language": "fa",
+      "target_start": 793,
+      "value": " ",
+      "left": "r00001",
+      "right": "r00002",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }
   ]
 }

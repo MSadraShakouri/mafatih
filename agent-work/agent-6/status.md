@@ -1,5 +1,12 @@
 # agent-6 status
 
+**Added 2026-12-19 (UTC): agent-3's successors 7 and 11 independently reviewed.**
+
+- **Successor 7** (`1b3270ead`): 23 items, 36 whole-row joins implementing Agent 6's authoritative `d50bddd0c` JOIN findings. 72 retired IDs, 0 retired guarded; 9 guarded IDs still live unchanged in the 3 held items; 4 register-target rows retired (not guarded). Some items use format_version 1 row-splits causing NaN-coverage reports (format transition issue, not content). All checks passed; review records written; message to agent-3 sent (`agent-6-succ-7-findings`).
+- **Successor 11** (`f3e416b0`): item `item-nhm-baz-ahraz`, 5 cuts/kind changes, 0 insertions. 6 retired IDs, 0 retired guarded; 0 version-ambiguous; 0 register targets. All checks passed; review record written; message to agent-3 sent (`agent-6-succ-11-findings`).
+
+All holds preserved: `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a`, `amal-adab-vzv/r00004`, nine register targets; nothing released; no manual alias repair. See COORDINATOR-HANDOFF.md fifth note.
+
 **Added 2026-12-19 (UTC): agent-3's successors 6, 8, 9, 10 independently reviewed.**
 
 - **Successor 6** (`1c92f7cd`): item `dua-hsyn-alyh-alslam`; `r00017|r00018` joined into `m91b655de8628a537f47bda99` both-space (ar@1089, fa@758); `r00018` version-ambiguous resolved as recorded punctuation normalization; `r00001|r00002` remains open register target. All checks passed; `verify-findings` no failure; review record bound to `1c92f7cd`; message to agent-3 sent (`agent-6-succ-6-findings`). `dua-hsyn-alyh-alslam` stays `revise`. `r00017|r00018` held pending coordinator decision; no manual alias repair or ID recreation.

@@ -4,11 +4,11 @@
   "item": "item-nhm-baz-ahraz",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
-  "plan_sha256": "0f40ed701ae15218b4b38cf11783daa1616527fb5b6dca3c7c78b8ce7a31be55",
-  "layout_sha256": "7fa74f17376c98f7c0c69e2e50140707052d2348bdd019bf029f29a8f348fb6d",
-  "result_item_sha256": "5ac91c8dd0625e36fec1f3ec3ce0b59229db38c70c8c120f6633ccd14d61481e",
-  "result_record_sha256": "e6306fdcf573cbac0aafebc30182e6991fd93ab8760c92f695d47ebcba3dc7d9",
+  "author_commit": "f3e416b0aaf08709de273d56610127ff0e12e758",
+  "plan_sha256": "9f68e44a81977c0a8d85c39e21c7e6e655c1976947651e31a2144870892e7646",
+  "layout_sha256": "09cc16a1e2ffac2a3aa15261d4b87c2fc3f148e04bb59f2e80fadce857a11a9d",
+  "result_item_sha256": "799bffe32a1e03e25194c87f73dade1b7a918790ba8b9d053d1ef4433fec553b",
+  "result_record_sha256": "7fd80f17a31192efeb2abaf0578e911675ea3f6800fa8d802a1b845f8ea459ce",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -16,77 +16,77 @@
     "item_sha256": "332c596f9241017e6087e51969ae87c57218df5ad57d6d89e32b6be6347faa60",
     "author": "agent-3",
     "reviewer": "agent-4",
-    "preview_sha256": "a6da17168d49320a4eec0632b0a784b4ec87d899f08f6047190de8b6ef6d7bdd",
+    "preview_sha256": "bc1dae590f0af84ce12494c0fc02bf3a7fd9d4880500d0d98539357e2b4b0985",
     "sources": [
       {
         "row": "r00001",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The chapter heading, numbered item and attributed story are combined."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00001/fa: Split into three rows at cp 72 and 77: chapter heading (heading), item label (heading), attributed story (note). Standalone ordinal labels are heading rows elsewhere in the corpus."
       },
       {
         "row": "r00002",
         "language": "ar",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/ar: The Arabic first split includes قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْراً whereas its Persian rendering starts the second split; align the clauses without rewriting."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00002/ar: Arabic cut stays at 189; row 2 is the invocation in both languages."
       },
       {
         "row": "r00002",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: The Arabic first split includes قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْراً whereas its Persian rendering starts the second split; align the clauses without rewriting."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00002/fa: Persian cut moves 133→171 so the clause and its rendering share the first row."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The reported protection and scorpion anecdote are source claims, not medical or safety advice."
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00003/fa: Unchanged row; no cut or kind change."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00004/fa: The anecdote is attributed and the second instruction introduces an Arabic-only formula; preserve the lack of Persian."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00004/fa: Split into four rows at cuts 77, 82, 159: attributed anecdote (note), label دitem: (heading), instruction (instruction), Arabic-only formula (recitation). Formula stays Arabic-only; no Persian invented."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
-        "kind": "revise",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00005/fa: The third numbered heading and attribution are combined."
+        "split": "accept",
+        "kind": "accept",
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00005/fa: Split into two rows at cut 5: label سوم: (heading), attributed report (note)."
       },
       {
         "row": "r00006",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/ar: The reported protection and scorpion anecdote are source claims, not medical or safety advice."
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00006/ar: Unchanged row; no cut or kind change."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00006/fa: The reported protection and scorpion anecdote are source claims, not medical or safety advice."
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00006/fa: Unchanged row; no cut or kind change."
       },
       {
         "row": "r00007",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00007/fa: The reported protection and scorpion anecdote are source claims, not medical or safety advice."
+        "note": "Content review at f3e416b0aaf08709de273d56610127ff0e12e758, r00007/fa: Unchanged row; no cut or kind change."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review at exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001: The chapter heading, numbered item and attributed story are combined. r00002: The Arabic first split includes قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْراً whereas its Persian rendering starts the second split; align the clauses without rewriting. r00004: The anecdote is attributed and the second instruction introduces an Arabic-only formula; preserve the lack of Persian. r00005: The third numbered heading and attribution are combined. The reported protection and scorpion anecdote are source claims, not medical or safety advice. Preserve text, source spans and historical IDs; no scholarly, medical, rights or human certification."
+    "decision": "accept",
+    "note": "Content review of exact snapshot f3e416b0aaf08709de273d56610127ff0e12e758: 14 live rows, 17 mapping segments, 0 insertions. Cuts/kind reclassifications only; no text rewritten; no U+0020 inserted. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

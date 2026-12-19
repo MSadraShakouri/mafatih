@@ -1,10 +1,10 @@
 {
-  "format_version": 3,
+  "format_version": 1,
   "item": "amal-avzh-aqrb",
   "author": "agent-4",
   "baseline_item_sha256": "d0a0536e712a2aa3ce4b7ba313fe3d53034b795aca8f7ad921cc6d0da2d4564b",
-  "plan_sha256": "45154069941c07089258b1e5742a79624032b1a167266dd0fd8a9849c793ce77",
-  "layout_sha256": "43d413785fc677dd384de5078dec52abf81532f12d3e9329e945d5a90359fff9",
+  "plan_sha256": "f2be6d1f29e8a604830771ec4863b7a885e4002b4eca06b4332ab82d7b66d47a",
+  "layout_sha256": "1448176e2749160ca9b9142cac7dc91fc61fa1007be7146ac3be1b1ee62b5ebb",
   "rows": [
     {
       "original": {
@@ -13,15 +13,14 @@
         "fa": null
       },
       "results": [
-        "m9d14b9d90e88617efb036061"
+        "r00001-saa3ec3f116259495"
       ],
       "ar": [
         {
-          "row": "m9d14b9d90e88617efb036061",
+          "row": "r00001-saa3ec3f116259495",
           "language": "fa",
           "start": 0,
-          "end": 44,
-          "target_start": 0
+          "end": 44
         }
       ],
       "fa": []
@@ -33,32 +32,15 @@
         "fa": "t91faeb0fd9c7c73dd8fe2f0a"
       },
       "results": [
-        "m9d14b9d90e88617efb036061",
-        "r00002-s5a35ef2d6a414b3a",
-        "r00002-s1c76b7fe2316355f"
+        "r00002"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m9d14b9d90e88617efb036061",
+          "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 101,
-          "target_start": 45
-        },
-        {
-          "row": "r00002-s5a35ef2d6a414b3a",
-          "language": "fa",
-          "start": 101,
-          "end": 157,
-          "target_start": 0
-        },
-        {
-          "row": "r00002-s1c76b7fe2316355f",
-          "language": "fa",
-          "start": 157,
-          "end": 256,
-          "target_start": 0
+          "end": 256
         }
       ]
     },
@@ -76,8 +58,7 @@
           "row": "r00003",
           "language": "ar",
           "start": 0,
-          "end": 217,
-          "target_start": 0
+          "end": 217
         }
       ],
       "fa": [
@@ -85,59 +66,9 @@
           "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 203,
-          "target_start": 0
+          "end": 203
         }
       ]
-    }
-  ],
-  "aliases": [
-    {
-      "original": {
-        "id": "r00001-saa3ec3f116259495",
-        "ar": null,
-        "fa": "tfe5e4ea64069e76b05f3fbf9",
-        "kind": "note"
-      },
-      "ar": [],
-      "fa": [
-        {
-          "row": "m9d14b9d90e88617efb036061",
-          "language": "fa",
-          "start": 0,
-          "end": 44,
-          "target_start": 0
-        }
-      ]
-    },
-    {
-      "original": {
-        "id": "r00002-s715b6a57ac51205e",
-        "ar": null,
-        "fa": "ta6790a43f9ac45838e4a97b0",
-        "kind": "note"
-      },
-      "ar": [],
-      "fa": [
-        {
-          "row": "m9d14b9d90e88617efb036061",
-          "language": "fa",
-          "start": 0,
-          "end": 101,
-          "target_start": 45
-        }
-      ]
-    }
-  ],
-  "insertions": [
-    {
-      "row": "m9d14b9d90e88617efb036061",
-      "language": "fa",
-      "target_start": 44,
-      "value": " ",
-      "left": "r00001-saa3ec3f116259495",
-      "right": "r00002-s715b6a57ac51205e",
-      "reason": "Complete the source attribution without inventing the referenced verse or endorsing its reported claim."
     }
   ]
 }

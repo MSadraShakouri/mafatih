@@ -1,10 +1,10 @@
 {
-  "format_version": 3,
+  "format_version": 1,
   "item": "namaz-valdyn-avlad-amvat",
   "author": "agent-3",
   "baseline_item_sha256": "3ee0ac952f319827cada0ff7026815232db8530df8b4cd9d26c7bc9ebceaaff1",
   "plan_sha256": "19934eba2dc924077f8bdd5103ae7419d100b762437333fb97201df69b5e83be",
-  "layout_sha256": "665f425d967cd2fb247ab268b3339a81a161ee8b9b334762558a5859d756f7a2",
+  "layout_sha256": "410134c4e6348b571e2689874656702afd13fb66fca11db9f1783e838dc23243",
   "rows": [
     {
       "original": {
@@ -21,8 +21,7 @@
           "row": "r00001-saa3ec3f116259495",
           "language": "fa",
           "start": 0,
-          "end": 122,
-          "target_start": 0
+          "end": 122
         }
       ],
       "fa": [
@@ -30,8 +29,7 @@
           "row": "r00001-s633a7c61dc1b47ae",
           "language": "fa",
           "start": 0,
-          "end": 78,
-          "target_start": 0
+          "end": 78
         }
       ]
     },
@@ -49,8 +47,7 @@
           "row": "r00002",
           "language": "ar",
           "start": 0,
-          "end": 140,
-          "target_start": 0
+          "end": 140
         }
       ],
       "fa": [
@@ -58,8 +55,7 @@
           "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 85,
-          "target_start": 0
+          "end": 85
         }
       ]
     },
@@ -71,7 +67,7 @@
       },
       "results": [
         "r00003-sa84854240323e3e5",
-        "ma1d2a535dedd3b273d775a12"
+        "r00003-s02a5ff8a59221f6c"
       ],
       "ar": [],
       "fa": [
@@ -79,15 +75,13 @@
           "row": "r00003-sa84854240323e3e5",
           "language": "fa",
           "start": 0,
-          "end": 36,
-          "target_start": 0
+          "end": 36
         },
         {
-          "row": "ma1d2a535dedd3b273d775a12",
+          "row": "r00003-s02a5ff8a59221f6c",
           "language": "ar",
           "start": 36,
-          "end": 59,
-          "target_start": 0
+          "end": 59
         }
       ]
     },
@@ -98,57 +92,24 @@
         "fa": "t49dc50785e88cb94873b1cbe"
       },
       "results": [
-        "ma1d2a535dedd3b273d775a12"
+        "r00004"
       ],
       "ar": [
         {
-          "row": "ma1d2a535dedd3b273d775a12",
+          "row": "r00004",
           "language": "ar",
           "start": 0,
-          "end": 17,
-          "target_start": 24
+          "end": 17
         }
       ],
       "fa": [
         {
-          "row": "ma1d2a535dedd3b273d775a12",
+          "row": "r00004",
           "language": "fa",
           "start": 0,
-          "end": 62,
-          "target_start": 0
+          "end": 62
         }
       ]
-    }
-  ],
-  "aliases": [
-    {
-      "original": {
-        "id": "r00003-s02a5ff8a59221f6c",
-        "ar": "tc5813b665987d04a870f220c",
-        "fa": null,
-        "kind": "recitation"
-      },
-      "ar": [
-        {
-          "row": "ma1d2a535dedd3b273d775a12",
-          "language": "ar",
-          "start": 0,
-          "end": 23,
-          "target_start": 0
-        }
-      ],
-      "fa": []
-    }
-  ],
-  "insertions": [
-    {
-      "row": "ma1d2a535dedd3b273d775a12",
-      "language": "ar",
-      "target_start": 23,
-      "value": " ",
-      "left": "r00003-s02a5ff8a59221f6c",
-      "right": "r00004",
-      "reason": "Row split mid-phrase; join the Arabic halves with one U+0020."
     }
   ]
 }
