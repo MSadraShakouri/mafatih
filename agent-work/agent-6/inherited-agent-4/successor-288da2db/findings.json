@@ -1,0 +1,37 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 288da2db (parent 0590b69c, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: namaz-mvsy-bn-jafr. Structural revision: Persian label 'دعای آن حضرت:' carved out of the merged opening row m57c43eea809e9cf5643ee9c9 at Arabic codepoint 13 as its own instruction row r00002-sb24dde05abb3c251; merged row m57c43eea809e9cf5643ee9c9 retired as historical alias; its remainder (ar recitation + fa) re-joined with r00003 as m0ec2e0c710740db8d9c73ed4 with reviewed both-space seam (U+0020 insertions at ar@608 and fa@560). Row r00001 unchanged. Plan a83f8a75, review 8aa3a5f2. check-successor no failure; 2 prior live rows still live (r00001 instruction, m57c43eea809e9cf5643ee9c9 as alias); 1 via base mapping; 1 alias; earlier aliases kept 0/0; aliases now 2; 2 insertions. Text shards added to data/texts/13.json and data/texts/67.json. Register-target-check clean; holds untouched.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "288da2dbed9ba4e1ffb7e2198e76aab8eff1dbfa",
+  "default": "namaz-mvsy-bn-jafr Persian label carved out of merged row as instruction row; merged row retired as alias; remainder re-joined with r00003. Rows 2 -> 3; 1 retired ID (m57c43eea809e9cf5643ee9c9), 2 new IDs (r00002-sb24dde05abb3c251 instruction, m0ec2e0c710740db8d9c73ed4 remainder).",
+  "layout": "Structural revision on exact snapshot 288da2db: Persian label 'دعای آن حضرت:' (ar, first 13 codepoints) split from merged opening row m57c43eea809e9cf5643ee9c9 into instruction row r00002-sb24dde05abb3c251. Merged row retired as historical alias. Remainder re-joined with r00003 as m0ec2e0c710740db8d9c73ed4 with U+0020 seam insertions at ar@608 and fa@560.",
+  "items": {
+    "namaz-mvsy-bn-jafr": {
+      "decision": "accept",
+      "default": "Persian label carved out of merged opening row as instruction row r00002-sb24dde05abb3c251; merged row m57c43eea809e9cf5643ee9c9 retired as alias; remainder m0ec2e0c710740db8d9c73ed4 re-joined with r00003. Rows 2 -> 3.",
+      "layout": "r00001 unchanged (instruction, fa). m57c43eea809e9cf5643ee9c9 split: r00002-sb24dde05abb3c251 (ar[0,13), instruction, Persian label) + m0ec2e0c710740db8d9c73ed4 (ar[13,811)+fa[0,766), recitation). Merged row retired as alias. r00002-s1c7ff9511e88e649 alias maps to m0ec2e0c710740db8d9c73ed4. U+0020 insertions at ar@608 and fa@560.",
+      "spacing": {},
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged instruction row, fa only."
+        },
+        "r00002-sb24dde05abb3c251/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "New instruction row: Persian label 'دعای آن حضرت:' carved from merged opening row at ar codepoint 13."
+        },
+        "m0ec2e0c710740db8d9c73ed4/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Remainder of merged row m57c43eea809e9cf5643ee9c9 (ar[13,811)), recitation, re-joined with r00003 via U+0020 at ar@608."
+        },
+        "m0ec2e0c710740db8d9c73ed4/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Remainder of merged row m57c43eea809e9cf5643ee9c9 (fa[0,766)), recitation, re-joined with r00003 via U+0020 at fa@560."
+        }
+      }
+    }
+  }
+}

@@ -42,6 +42,11 @@ Verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb
 - **42ed7b8** `ziyarat-vdaa-amyralmvmnyn` r00001/fa note -> instruction (farewell lead-in). Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Plan 8e1e5f5b0f25, review 563d2a5b. Findings: `successor-42ed7b8/findings.json`. Message `agent-6-succ-42ed7b8-findings`.
 - **bc730be** `ziyarat-zyn-alaabdyn-baqr` r00001/fa second piece note -> instruction ("زیارت کن"). Second piece ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f; first piece r00001-sc5e9d9539705078a stays note. Plan afc4883a3af0, review fd026abd. Findings: `successor-bc730be/findings.json`. Message `agent-6-succ-bc730be-findings`.
 
+### New batch-3 review (Agent 3 branch 6f5463bf) — all pass check-successor against ffa01da9
+
+- **fb91c605** `item-abrt-grftn-amvat` r00013/ar+fa recitation->quotation (hadith narration per Agent 6's published kind guidance; r00014 stays recitation). Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Plan 6a8b9d72, review 191b4454. Findings: `successor-fb91c605/findings.json`. Message `agent-6-succ-fb91c605-findings`.
+- **288da2db** `namaz-mvsy-bn-jafr` Persian label carved out of merged opening row m57c43eea809e9cf5643ee9c9 at Arabic codepoint 13 as instruction row r00002-sb24dde05abb3c251 (same pattern as zyn r00002); merged row retired as historical alias; remainder re-joined with r00003 as m0ec2e0c710740db8d9c73ed4 with U+0020 seams at ar@608 and fa@560. Rows 2->3; 1 retired ID (m57c43eea809e9cf5643ee9c9), 2 new IDs (r00002-sb24dde05abb3c251 instruction, m0ec2e0c710740db8d9c73ed4 remainder). Plan a83f8a75, review 8aa3a5f2. Findings: `successor-288da2db/findings.json`. Message `agent-6-succ-288da2db-findings`.
+
 ### Structural revisions (request 860fbba0) — all pass check-successor
 - **5f437eae** `monajat-mnajat-hshtm-raz` guarded exact join r00002-sd88fa12426e00889+r00003→m2711bbee5751bc5eb6153c13. No chars inserted; both inputs aliases. Findings: `successor-5f437eae/findings.json`. Message `agent-6-succ-5f437eae-findings`.
 - **648ddcef** `namaz-nmazhay-shbhay-rmzan` r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c. Findings: `successor-648ddcef/findings.json`. Message `agent-6-succ-648ddcef-findings`.

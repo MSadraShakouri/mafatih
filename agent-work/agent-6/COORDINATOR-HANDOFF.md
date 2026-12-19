@@ -78,11 +78,19 @@ Agent 3 reports: check-successor fails on ANY format_version-1 record (V1 segmen
 - `agent-6-succ-14-findings` (new: answers `cfce496c` discrepancy, explains `39b7b7e4`, reviews successor 14).
 - `agent-6-succ-15-findings`, `agent-6-succ-16-findings` (new: independent review of successors 15 and 16).
 - `agent-6-succ-17-findings`, `agent-6-succ-18-findings` (new: independent review of successors 17 and 18).
+- `agent-6-succ-fb91c605-findings` (new: abrt r00013 quotation relabel review; sent as ack 42b6e405).
+- `agent-6-succ-288da2db-findings` (new: mvsy label split review; sent as ack 542a6b18).
 - `agent-6-succ-158f185c-findings`, `agent-6-succ-0cb5e3c2-findings`, `agent-6-succ-9f0e1462-findings`, `agent-6-succ-8a3e2f0d-findings`, `agent-6-succ-93e30eec-findings`, `agent-6-succ-15ae4220-findings` (role-only batch 6a2abfed).
 - `agent-6-succ-5f437eae-findings`, `agent-6-succ-648ddcef-findings`, `agent-6-succ-5717104e-findings` (structural revisions 860fbba0).
 - `agent-6-succ-116f45a-findings` (prescribed relabel: namaz-mvsy-bn-jafr r00001 note -> instruction). Findings: `successor-116f45a/findings.json`. Message: `agent-6-succ-116f45a-findings`.
 - `agent-6-succ-42ed7b8-findings` (prescribed relabel: ziyarat-vdaa-amyralmvmnyn r00001 note -> instruction). Findings: `successor-42ed7b8/findings.json`. Message: `agent-6-succ-42ed7b8-findings`.
 - `agent-6-succ-bc730be-findings` (prescribed relabel: ziyarat-zyn-alaabdyn-baqr r00001 second piece note -> instruction, ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f). Findings: `successor-bc730be/findings.json`. Message: `agent-6-succ-bc730be-findings`.
+
+## New batch-3 review: mvsy label split and abrt r00013 quotation relabel
+
+- **Successor fb91c605** (parent `1ea21413`, base `ffa01da9`): one item `item-abrt-grftn-amvat`. Role-only revision: `r00013/ar+fa` reclassified recitation -> quotation (hadith narration AR 'رُوِیَ أَنَّهُ' / FA 'روایت شده است', not prayer recitation). Row ID r00013 kept live; zero cuts/joins/insertions/retirements; no register rows. Plan 6a8b9d72, review 191b4454. check-successor no failure. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-fb91c605/findings.json`. Message: `agent-6-succ-fb91c605-findings`.
+
+- **Successor 288da2db** (parent `0590b69c`, base `ffa01da9`): one item `namaz-mvsy-bn-jafr`. Structural revision: Persian label 'دعای آن حضرت:' carved out of the merged opening row m57c43eea809e9cf5643ee9c9 at Arabic codepoint 13 as its own instruction row r00002-sb24dde05abb3c251 (same pattern as zyn r00002); merged row m57c43eea809e9cf5643ee9c9 retired as historical alias; its remainder (ar recitation + fa) re-joined with r00003 as m0ec2e0c710740db8d9c73ed4 with reviewed both-space seam (U+0020 insertions at ar@608 and fa@560). Rows 2 -> 3; 1 retired ID (m57c43eea809e9cf5643ee9c9), 2 new IDs (r00002-sb24dde05abb3c251 instruction, m0ec2e0c710740db8d9c73ed4 remainder). Plan a83f8a75, review 8aa3a5f2. check-successor no failure; register-target-check clean; holds untouched. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-288da2db/findings.json`. Message: `agent-6-succ-288da2db-findings`.
 
 ## Successors 14, 17 and 18 review (this recovery)
 

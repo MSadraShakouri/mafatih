@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor fb91c605 (parent 1ea21413, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: item-abrt-grftn-amvat. Role-only revision: r00013/ar and r00013/fa reclassified recitation -> quotation (hadith narration AR 'رُوِیَ أَنَّهُ' / FA 'روایت شده است', not prayer recitation). Row ID r00013 kept live; zero cuts, zero joins, zero insertions, zero retirements; no register rows. Plan 6a8b9d72, review 191b4454. check-successor no failure; 15 prior live rows still live; 0 guarded; 0 version-ambiguous; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "fb91c6052abcd55bf92f1df0bbdd02d8052bf53a",
+  "default": "item-abrt-grftn-amvat r00013/ar+fa reclassified recitation -> quotation. Row ID kept live. Zero cuts/joins/insertions/retirements; no register rows. V2 record with target_start.",
+  "layout": "Role-only kind relabel on exact snapshot fb91c605: r00013/ar and r00013/fa kind changes recitation -> quotation. Text unchanged, row ID unchanged, sources/mappings unchanged. No cuts, no joins, no insertions, no retirements.",
+  "items": {
+    "item-abrt-grftn-amvat": {
+      "decision": "accept",
+      "default": "r00013/ar+fa reclassified recitation -> quotation (hadith narration, not prayer). Row ID r00013 kept live. Zero cuts/joins/insertions/retirements; no register rows.",
+      "layout": "r00013/ar+fa kind recitation -> quotation. Text and sources unchanged. V2 record.",
+      "spacing": {},
+      "sources": {
+        "r00013/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Kind relabel only: recitation -> quotation per Agent 6's published kind guidance (hadith narration). Row ID r00013 kept live, text unchanged, no cuts, no aliases, no insertions."
+        },
+        "r00013/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Kind relabel only: recitation -> quotation per Agent 6's published kind guidance (hadith narration). Row ID r00013 kept live, text unchanged, no cuts, no aliases, no insertions."
+        }
+      }
+    }
+  }
+}
