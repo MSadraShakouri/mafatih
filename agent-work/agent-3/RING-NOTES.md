@@ -1179,3 +1179,28 @@ item, not after.** ziyarat-bad-rza-alyh r00001 excluded this batch: the row mixe
 attributed source frame ("در کتاب تحفة الزائر آمده که شیخ مفید ذکر کرده") with the
 prescription; plain relabel would mislabel the attribution (abrt r00001 precedent keeps
 attributed prose note) — split-vs-relabel needs Agent 6's guidance.
+
+## 2026-11-13 (cont. 9): nine reviews reconciled; verify-findings rerun; abrt r00013
+
+Fifth workspace reset; recovered as before. Agent 6 published nine reviews at
+`90ac718` (recovery branch) for `6a2abfed` (six role-only) + `860fbba0` (three
+structural). Reconciliation: all nine findings.json carry `base` `ffa01da9` and
+`result` = my exact commits with correct parents; messages reply_to correct;
+**verify-findings rerun against MY matching working tree: no failure on all nine**
+(Agent 6's earlier structural-revision failure was against its stale recovery
+working tree — resolved by rerunning on matching snapshots, not treated as passed).
+Imported the nine messages; channel at 115 strict entries.
+
+Ledger: namaz-zyn-alaabdyn-alyh, monajat-mnajat-hshtm-raz,
+namaz-nmazhay-shbhay-rmzan → answered_by_successor (all findings applied AND
+reviewed; rmzan r00027/r00028 preserve-both = no change). **69 open**,
+answered 23. abrt: r00001 reviewed; guidance received and executed — r00013
+recitation→quotation (hadith narration "رُوِیَ أَنَّهُ"/"روایت شده است") applied
+`fb91c605` (plan `6a8b9d72`, plain-ID relabel, register-target-check clean
+before apply, check-successor no failure) — **pending review**;
+r00014-s75556eaa0c8da179 stays recitation per the same guidance (no change).
+
+`quotation` is a valid schema kind (schema.ts enum). With Agent 6 (user-tasked):
+batch-3 review (`116f45a`/`42ed7b8`/`bc730be`), bad-rza r00001 split-or-relabel
+guidance, succ-17 stale channel-text correction ("3 fresh IDs" → corrected
+record fda76da is authoritative), khavas title relabel in the register migration.
