@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 2,
   "item": "khavas-hrz-jvad-alyh",
   "author": "agent-3",
   "baseline_item_sha256": "6c929c1cb7b2f9e9c1313748f870b488d7c6fdfda00b382367d065d29ed4bce2",
-  "plan_sha256": "196fd34870602219a131049fb58b6c040d07ec53ba5fdc8dc50fb58e234cbb53",
-  "layout_sha256": "efc4cac2f6c0a55ad4471db63be81d54f272d9d825da31405e47a6e2289510cd",
+  "plan_sha256": "70ab0f9fece8317a41db9bde42ad3016bb0d5d429a67f5cb86b79c0ab7947bdb",
+  "layout_sha256": "7882001184bafafc7fd0764e26bdb6249aee16267b4c020b86621acad27c6a27",
   "rows": [
     {
       "original": {
@@ -13,22 +13,32 @@
         "fa": "t54668052ce502a92094ec7c5"
       },
       "results": [
-        "r00001"
+        "r00001-sbd579e3d878335d5",
+        "r00001-s3e4b70ad1b9cb544"
       ],
       "ar": [
         {
-          "row": "r00001",
+          "row": "r00001-sbd579e3d878335d5",
           "language": "ar",
           "start": 0,
-          "end": 141
+          "end": 42,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s3e4b70ad1b9cb544",
+          "language": "ar",
+          "start": 42,
+          "end": 141,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00001",
+          "row": "r00001-s3e4b70ad1b9cb544",
           "language": "fa",
           "start": 0,
-          "end": 84
+          "end": 84,
+          "target_start": 0
         }
       ]
     },
@@ -46,7 +56,8 @@
           "row": "r00002",
           "language": "ar",
           "start": 0,
-          "end": 52
+          "end": 52,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -54,9 +65,11 @@
           "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 48
+          "end": 48,
+          "target_start": 0
         }
       ]
     }
-  ]
+  ],
+  "aliases": []
 }
