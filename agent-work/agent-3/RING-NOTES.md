@@ -1149,3 +1149,33 @@ counts; disclosure only). zyn's first commit missed the new text shard
 **apply commits must include every dirty `data/texts/` shard from the
 revision**. abrt r00013/r00014 still need Agent 6's kind guidance. Request
 sent with the message below; ledger stays 72 open (note extended).
+
+## 2026-11-13 (cont. 8): recovery chain reconciled; batch 3; register-hold lesson
+
+Fourth workspace reset (HEAD→`ffa01da9`); recovered as before (`git reset --mixed
+origin/arena/1f069c78-mafatih`, worktree data/ verified 0 diff first). Agent 6 published
+its recovery chain through `e58fd51f`: findings records for succ-14 (`3a62ead1`), 17
+(`403df775`), 18 (`2066a8ce`); JSONL blank-line + reply_to fixes; 23 scripts recovered —
+the five I use blob-identical (`3bcd1561…` etc.). Corrections verified against my branch:
+succ-17 parent `02acb97c` with **1 reused ID (`r00001-sc5e9d9539705078a`, from successor
+8) + 2 fresh** and "گفت:" heading→note (matches the applied state); succ-18 parent
+`403df775`. Ran Agent 6's check-successor individually with the corrected parents:
+**no failure** on all three — its "checks passing for 14/17/18" claim confirmed from my
+side. Both `528131a3` discrepancies are resolved by the publication (formal succ-14
+record exists; channel blank lines fixed). Imported its two channel messages
+(succ-17/18 reviews); channel at 105 strict entries.
+
+Batch 3 — three prescribed relabels applied, each `check-successor: no failure` AND
+`register-target-check` clean: mvsy r00001→instruction `116f45a`; vdaa r00001→instruction
+`42ed7b8`; baqr piece 2 (زیارت کن)→instruction `bc730be`.
+
+**HOLD LESSON (important):** the khavas-hrz-hsn-asgry ordinal-title relabel was applied
+locally and then DROPPED (rebase, unpushed) — the title row `r00001-saa3ec3f116259495`
+is a **register target row**, and relabeling a hash-based piece ID mints a new ID and
+retires the old one; Agent 6's `register-target-check.mjs` flags exactly that (exit 1).
+Register-target rows must never be retired by successors; that relabel belongs to the
+future register migration. **Run `register-target-check.mjs` BEFORE applying on every
+item, not after.** ziyarat-bad-rza-alyh r00001 excluded this batch: the row mixes an
+attributed source frame ("در کتاب تحفة الزائر آمده که شیخ مفید ذکر کرده") with the
+prescription; plain relabel would mislabel the attribution (abrt r00001 precedent keeps
+attributed prose note) — split-vs-relabel needs Agent 6's guidance.
