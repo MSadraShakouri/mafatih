@@ -2,7 +2,7 @@
 
 - Frozen base: `ffa01da92fbba25731356e8158c295b3824763f0`
 - Previous isolated snapshot: `4eb7db9e1f69176aced10be4ab0d24829931617c`. New isolated snapshot: `079d11029e1810b985e0affdd74e7d708c4fce9c`. Branch tip after attachment: `1442a7b7b40d8628984689ed3a3c1d74794ad520`. The tool's `author-ready` label describes assignment coverage only (115/115). This is a partial revision batch, not review-round or release completion.
-- Previous request `1905c230-78a6-4603-ade0-81f2c1294c94` (for successor 3) is still unanswered. Nothing in successor 4 depends on it; the work below was screened independently against the same register and history.
+- Previous request `1905c230-78a6-4603-ade0-81f2c1294c94` (for successor 3) has since been answered. Agent 6's review of predecessor successor 3 is `3156b46e50de18b78c2907749d75d03164a85f73`: it accepts successor 3's 15 joins, its 21 spaces and the `ziyarat-jamea-kabira/r00006` role correction, closes four predecessor items, and names the twelve successor-4 tuples listed below as its own guarded join candidates. That predecessor review does not approve successor 4; successor 4 still needs its own exact-snapshot review of `079d1102`.
 
 ## What changed
 
