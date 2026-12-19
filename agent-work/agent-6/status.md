@@ -47,6 +47,15 @@ Verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb
 - **fb91c605** `item-abrt-grftn-amvat` r00013/ar+fa recitation->quotation (hadith narration per Agent 6's published kind guidance; r00014 stays recitation). Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Plan 6a8b9d72, review 191b4454. Findings: `successor-fb91c605/findings.json`. Message `agent-6-succ-fb91c605-findings`.
 - **288da2db** `namaz-mvsy-bn-jafr` Persian label carved out of merged opening row m57c43eea809e9cf5643ee9c9 at Arabic codepoint 13 as instruction row r00002-sb24dde05abb3c251 (same pattern as zyn r00002); merged row retired as historical alias; remainder re-joined with r00003 as m0ec2e0c710740db8d9c73ed4 with U+0020 seams at ar@608 and fa@560. Rows 2->3; 1 retired ID (m57c43eea809e9cf5643ee9c9), 2 new IDs (r00002-sb24dde05abb3c251 instruction, m0ec2e0c710740db8d9c73ed4 remainder). Plan a83f8a75, review 8aa3a5f2. Findings: `successor-288da2db/findings.json`. Message `agent-6-succ-288da2db-findings`.
 
+### Bad-rza split executed (successor a0b87e45) — passes check-successor against ffa01da9
+
+`ziyarat-bad-rza-alyh` r00001/fa (130 cps) split at fa cp 49 per published guidance:
+- Piece 1 r00001-sc5e9d9539705078a (note): attribution frame 'در کتاب «تحفة الزائر» آمده که شیخ مفید ذکر کرده: ' including boundary space (fa[0,49))
+- Piece 2 r00001-sa3fbdb6fa458720f (instruction): prescription 'پس از نماز زیارت ... مستحب است این دعا را بخوانند:' (fa[49,130))
+- Original r00001 retired; no aliases, no insertions; check-successor no failure
+- Register row r00017-sa19d7be45dbbf8e9 untouched; holds untouched
+- Plan a43c6885, review bbc14744. Findings: `successor-a0b87e45/findings.json`. Message `agent-6-succ-a0b87e45-findings`.
+
 ### Structural revisions (request 860fbba0) — all pass check-successor
 - **5f437eae** `monajat-mnajat-hshtm-raz` guarded exact join r00002-sd88fa12426e00889+r00003→m2711bbee5751bc5eb6153c13. No chars inserted; both inputs aliases. Findings: `successor-5f437eae/findings.json`. Message `agent-6-succ-5f437eae-findings`.
 - **648ddcef** `namaz-nmazhay-shbhay-rmzan` r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c. Findings: `successor-648ddcef/findings.json`. Message `agent-6-succ-648ddcef-findings`.
@@ -65,6 +74,28 @@ No row ID change if kept as one row; if split, prescription piece takes a fresh 
 - `item-abrt-grftn-amvat` r00013/r00014: kind guidance offered (above). Nothing guessed.
 - `namaz-nmazhay-shbhay-rmzan` r00027/r00028: no change needed; disclosure only.
 - V1 checker limitation documented: check-successor fails on V1 records (target_start omitted per schema); scope limit, not corruption. All touched records are V2.
+
+## Evidence-based guidance for four blocked items
+
+### namaz-jafr-tyar-rhmh r00009 (offsets/kinds)
+Already split into two pieces:
+- r00009-sace04f5552303cc5 (note, 59 cps): "و بجای کلمه «کَذا و کَذا» حاجات خود را از خدا درخواست کند." — This is a practice direction ("instead of 'so-and-so', request your needs from God"), not attribution metadata. **Reclassify to instruction.**
+- r00009-s546cce4ecd0212d6 (recitation, 526 cps): Hadith narration about Imam Ja'far praying and reciting. **Keep as recitation.**
+
+### item-adab-msafryn r00011
+Currently recitation. Text: "هشتم: آنچه در سفر رعایت آن خیلی مهم است، محافظت بر نمازهای واجب است..." ("Eighth: what is important to observe during travel is guarding obligatory prayers..."). This is a numbered instruction in travel etiquette, not a recitation. **Reclassify to instruction.**
+
+### item-qsh-ahmy-mn r00002/r00003
+Already split into two note pieces:
+- r00002-s16b235f3fb54b1a5 (note): Dictionary definition/source attribution about "ذوالأَعواد". Could stay note or be recitation depending on context.
+- r00002-s7912db66cde98eb8 (note): "بنابراین در هر کجا باشی، خود را به آن قبربرسان..." ("Therefore wherever you are, go to that grave..."). This is a practice direction, not attribution metadata. **Reclassify to instruction.**
+
+### ziyarat-vrvd-an-qm r00003/r00004
+Already split into note pieces:
+- r00003 pieces (3 notes): Hadith narration about Imam Reza coming to Nishapur and speaking. This is source-attributed narration, not metadata. **Reclassify to recitation.**
+- r00004 pieces (2 notes): "بِشُرُوطِهَا وَ أَنَا مِنْ شُرُوطِهَا" ("By its conditions, and I am among its conditions") and "به شرط‌های آن، و من از شرطهای آن هستم". These are quotations/statements. **Could stay note or be quotation.**
+
+No row ID changes needed unless items are re-split. No register rows affected. Holds untouched.
 
 ## Holds (all preserved, untouched)
 

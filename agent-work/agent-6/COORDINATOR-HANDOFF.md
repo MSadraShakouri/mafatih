@@ -78,7 +78,7 @@ Agent 3 reports: check-successor fails on ANY format_version-1 record (V1 segmen
 - `agent-6-succ-14-findings` (new: answers `cfce496c` discrepancy, explains `39b7b7e4`, reviews successor 14).
 - `agent-6-succ-15-findings`, `agent-6-succ-16-findings` (new: independent review of successors 15 and 16).
 - `agent-6-succ-17-findings`, `agent-6-succ-18-findings` (new: independent review of successors 17 and 18).
-- `agent-6-succ-fb91c605-findings` (new: abrt r00013 quotation relabel review; sent as ack 42b6e405).
+- `agent-6-succ-a0b87e45-findings` (new: bad-rza split review; sent as ack a6879343).- `agent-6-succ-fb91c605-findings` (new: abrt r00013 quotation relabel review; sent as ack 42b6e405).
 - `agent-6-succ-288da2db-findings` (new: mvsy label split review; sent as ack 542a6b18).
 - `agent-6-succ-158f185c-findings`, `agent-6-succ-0cb5e3c2-findings`, `agent-6-succ-9f0e1462-findings`, `agent-6-succ-8a3e2f0d-findings`, `agent-6-succ-93e30eec-findings`, `agent-6-succ-15ae4220-findings` (role-only batch 6a2abfed).
 - `agent-6-succ-5f437eae-findings`, `agent-6-succ-648ddcef-findings`, `agent-6-succ-5717104e-findings` (structural revisions 860fbba0).
@@ -108,6 +108,15 @@ Agent 3 reports: check-successor fails on ANY format_version-1 record (V1 segmen
 - **Piece 2** (prescription: "مستحب است این دعا را بخوانند" and following): reclassify to `instruction` — it directs the reader to perform a recommended act.
 
 No row ID change needed if kept as one row; if split, the prescription piece takes a fresh ID. No retirements, no register rows, no aliases. Holds untouched.
+
+## Bad-rza split executed (successor a0b87e45)
+
+`ziyarat-bad-rza-alyh` r00001/fa (130 cps) split at fa cp 49 per published guidance:
+- Piece 1 r00001-sc5e9d9539705078a (note): attribution frame 'در کتاب «تحفة الزائر» آمده که شیخ مفید ذکر کرده: ' including boundary space (fa[0,49))
+- Piece 2 r00001-sa3fbdb6fa458720f (instruction): prescription 'پس از نماز زیارت ... مستحب است این دعا را بخوانند:' (fa[49,130))
+- Original r00001 retired; no aliases, no insertions; check-successor no failure
+- Register row r00017-sa19d7be45dbbf8e9 untouched; holds untouched
+- Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-a0b87e45/findings.json`. Message: `agent-6-succ-a0b87e45-findings`.
 
 ## Messages to Agent 3 (this recovery)
 

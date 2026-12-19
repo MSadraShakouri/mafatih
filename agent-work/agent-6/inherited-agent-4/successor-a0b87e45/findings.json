@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor a0b87e45 (parent 6f5463bf, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: ziyarat-bad-rza-alyh. Structural revision per published bad-rza guidance (dbca0faa): r00001/fa (130 cps) cut at fa cp 49 into two pieces - attribution frame 'در کتاب «تحفة الزائر» آمده که شیخ مفید ذکر کرده: ' stays note (r00001-sc5e9d9539705078a, fa[0,49)), prescription 'پس از نماز زیارت ... مستحب است این دعا را بخوانند:' reclassified to instruction (r00001-sa3fbdb6fa458720f, fa[49,130)). Boundary space kept with preceding piece per khavas convention. Original r00001 retired; no aliases, no insertions. Register row r00017-sa19d7be45dbbf8e9 untouched; holds untouched. Plan a43c6885, review bbc14744. check-successor no failure; 21 prior live rows still live, 1 mapped base ID; 0 guarded; 0 version-ambiguous; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "a0b87e45cc382cc1e76724b9928f533351d4db02",
+  "default": "ziyarat-bad-rza-alyh r00001/fa split at fa cp 49: attribution frame note, prescription instruction. Rows 22 -> 23; 1 retired ID (r00001), 2 new IDs. V2 record with target_start.",
+  "layout": "Structural split on exact snapshot a0b87e45: r00001/fa cut at fa codepoint 49. Piece 1 r00001-sc5e9d9539705078a (note): attribution frame 'در کتاب «تحفة الزائر» آمده که شیخ مفید ذکر کرده: ' including boundary space. Piece 2 r00001-sa3fbdb6fa458720f (instruction): prescription 'پس از نماز زیارت حضرت امام رضا (عَلَیهِ السَّلَامُ) مستحب است این دعا را بخوانند:'. Original r00001 retired. Text shards added to data/texts/4f.json (t4fa48ebe542bb2f5ac8c1aff) and data/texts/a7.json (ta7d9ab284a381bdfd8691bf3).",
+  "items": {
+    "ziyarat-bad-rza-alyh": {
+      "decision": "accept",
+      "default": "r00001/fa split at fa cp 49: attribution frame (note) separated from prescription (instruction). Original r00001 retired; 2 new IDs. No aliases, no insertions, no text rewritten.",
+      "layout": "r00001-sc5e9d9539705078a (note, fa[0,49)): attribution frame with boundary space. r00001-sa3fbdb6fa458720f (instruction, fa[49,130)): prescription directing recitation. Original r00001/fa retired. V2 record.",
+      "spacing": {},
+      "sources": {
+        "r00001-sc5e9d9539705078a/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Attribution frame separated from prescription. Kind=note (source citation metadata). Boundary space kept with preceding piece per khavas convention."
+        },
+        "r0001-sa3fbdb6fa458720f/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Prescription reclassified to instruction (practice direction: recommended to recite this supplication)."
+        }
+      }
+    }
+  }
+}
