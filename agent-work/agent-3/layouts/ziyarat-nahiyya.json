@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-nahiyya",
   "author": "agent-3",
-  "plan_sha256": "05b387bf4385884604627368d4493acd662a8815a64de739b76a654acc15afbe",
+  "plan_sha256": "b10c10db44ef31b94e77d11de353b0beb5a5e57b543aa8a558c6d65a7e90723c",
   "rows": [
     {
       "row": "r00001",
@@ -2107,13 +2107,23 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "instruction",
+          "id_scheme": "lineage-v2"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 1
+          },
+          "fa": null,
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
-            "part": 1
+            "part": 2
           },
           "kind": "instruction"
         }
