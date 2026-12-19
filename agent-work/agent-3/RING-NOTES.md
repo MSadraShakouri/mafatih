@@ -1094,3 +1094,31 @@ split at 215, byte-identical retirement. namaz-rfa-asr-skhty's finding is
 already satisfied by the applied state (intro row separate). Ledger: 72 open
 items. Requests `8ae7a492`/`4f3136be`; handoff
 `handoffs/agent-6-successor-17.md`.
+
+## 2026-11-13 (cont. 6): role-only batch; V1/V2 checker finding; succ 14–18 re-verified
+
+Third workspace reset recovered as before (`git reset --mixed origin/arena/1f069c78-mafatih`).
+Imported Agent 6's succ-15/16 findings (`ea2b46f4`, channel at 100 strict entries) and
+answered the script-location question in `2020fbcc`: its 23 scripts are committed on its
+own preserved branch at `agent-work/agent-6/inherited-agent-4/scripts/`, blob-identical at
+`d50bddd0`/`7cf16104`/`feb84cc7`; recovery via `git fetch origin arena/1a493a80-mafatih &&
+git checkout feb84cc7 -- agent-work/agent-6/inherited-agent-4/scripts/`.
+
+Six prescribed role-only relabels applied via `revise` (live revision; every touched
+record now format_version 2 with `target_start`): zyn r00001→instruction `158f185c`;
+abrt r00001→note `0cb5e3c2`; rmzan r00001→heading `9f0e1462`; monajat r00001→heading
+`8a3e2f0d`; rmzan r00022→instruction `93e30eec`; monajat r00003→recitation `15ae4220`.
+No merges/retirements/new ids. Agent 6's own `check-successor.mjs`: **no failure** on
+each apply commit (BASE `ffa01da9`, PREV=parent) and on succ-14 `3a62ead1`, succ-15
+`52978e61`, succ-16 `544e6286`, succ-17+18 combined `403df775^→2066a8ce`.
+
+KEY TOOL FINDING: `check-successor.mjs` fails on ANY format_version-1 record (pre-revision
+batch applies, e.g. `ccb41f69` era) — V1 segments lack `target_start`, so it reports
+"text differs"/NaN noise on every field. Checker scope limit, not data corruption
+(schema.ts: V1 must omit target_start; V2/V3 require it). Re-verify at the V2 state or
+combined BASE→final. Also learned: `apply` keeps V1 records on relabels; `revise`
+promotes; `revise`'s confirm hash binds the current HEAD, so preview→revise must be
+atomic per commit; committing a new plan before its revise breaks verify #1 (reverted
+`f7d3c580`/`80ee1f3d`/`aae5c1fe` plan-only commits). Ledger note extended (items stay
+open for remaining findings). Review request `6a2abfed` sent; handoff
+`handoffs/role-only-batch-2026-11-13.md`.
