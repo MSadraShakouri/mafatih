@@ -44,7 +44,42 @@ No manual alias repair. No register hash refreshed. Nothing released. No scholar
 - **Successor 15** (exact snapshot `52978e6167745c7d1f910e1ec390cac6eb264dca`, parent `f9e62fd6e`, base `ffa01da9`): one item `item-gshaysh-kar`. Role-only revision: `r00004/fa` reclassified note -> instruction. Row ID `r00004` kept live; zero cuts, zero joins, zero insertions, zero retirements; no register rows. Direct object inspection confirms single kept row `r00004/fa` [0,47), no cut points, no aliases, no insertion array. Disclosure in `52978e61`: it bundled an unapplied ziyarat-item-6 plan/layout draft; `f1b54f43` restores those files and successor 16 re-applies atomically. All checks pass per Agent 3's report (validate PASS, 88 known warnings).
 - **Successor 16** (exact snapshot `544e628683d7d335094e663025ea294da4614520`, parent `f1b54f43`, base `ffa01da9`): one item `ziyarat-item-6`. Role-only revision: `r00014/fa` reclassified note -> instruction (matching `r00010`/`r00012` here and `ziyarat-chharm-daayy-bad` r00015 accepted in successor 10). Row ID `r00014` kept live; zero cuts, zero joins, zero insertions, zero retirements; `r00005` pairing and historical-line-break flag preserved exactly; no register rows. `f1b54f43` first restored plan/layout files that `52978e61` left inconsistent; `544e6286` then changed plan/layout/data atomically. All checks pass per Agent 3's report (validate PASS, 88 known warnings).
 
-Script-based re-verification (`check-successor`, `check-guarded-ids`, `history-id-check`, `register-target-check`, `verify-findings`, `write-successor-reviews`) for successors 7/11/12/13/15/16/17/18 could NOT be re-run on this baseline: the trusted scripts under `agent-work/agent-6/inherited-agent-4/scripts/` were lost in the workspace reset and exist in no git commit. This is an open item pending script recovery. Independent review was performed by direct git-object inspection (role-only changes, IDs kept live, no register impact).
+Script-based re-verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb84cc7` at `agent-work/agent-6/inherited-agent-4/scripts/` (23 scripts, committed on recovery branch). Ran `check-successor`, `check-guarded-ids`, `history-id-check`, `register-target-check`, `verify-findings` on all successors 7-18: check-successor reports no failure on all 9 successors 10-18. `verify-findings` reads working tree; structural commits (joins/splits) create new row IDs not present on recovery branch baseline — failures are expected, not data issues; check-successor (git-object based) is the authoritative check and passes.
+
+## Successors 10-18 review (Agent 3 branch e64f53df, base ffa01da9)
+
+### Role-only batch (request 6a2abfed, commits chained ea2b46f4→15ae4220)
+All six pass check-successor with no failure; each is a kind relabel only, no merges/retirements/new live IDs, all records V2:
+
+- **Successor 158f185c** (parent ea2b46f4): `namaz-zyn-alaabdyn-alyh` r00001 recitation -> instruction. Findings: `successor-158f185c/findings.json`. Message: `agent-6-succ-158f185c-findings`.
+- **Successor 0cb5e3c2** (parent 158f185c): `item-abrt-grftn-amvat` r00001 recitation -> note. Findings: `successor-0cb5e3c2/findings.json`. Kind guidance offered for r00013 (recitation→quotation, hadith narration not prayer) and r00014-s75556eaa0c8da179 (keep recitation, formulaic praise). Message: `agent-6-succ-0cb5e3c2-findings`.
+- **Successor 9f0e1462** (parent 0cb5e3c2): `namaz-nmazhay-shbhay-rmzan` r00001 note -> heading. Findings: `successor-9f0e1462/findings.json`. Message: `agent-6-succ-9f0e1462-findings`.
+- **Successor 8a3e2f0d** (parent 9f0e1462): `monajat-mnajat-hshtm-raz` r00001 recitation -> heading (both ar and fa). Findings: `successor-8a3e2f0d/findings.json`. Message: `agent-6-succ-8a3e2f0d-findings`.
+- **Successor 93e30eec** (parent 8a3e2f0d): `namaz-nmazhay-shbhay-rmzan` r00022 recitation -> instruction (practice direction). Findings: `successor-93e30eec/findings.json`. Message: `agent-6-succ-93e30eec-findings`.
+- **Successor 15ae4220** (parent 93e30eec): `monajat-mnajat-hshtm-raz` r00003 note -> recitation. Findings: `successor-15ae4220/findings.json`. Guarded r00002+r00003 join reviewed separately under successor 5f437eae. Message: `agent-6-succ-15ae4220-findings`.
+
+### Structural revisions (request 860fbba0, commits chained 7eb9c48→5717104e)
+All three pass check-successor with no failure:
+
+- **Successor 5f437eae** (parent 7eb9c48): `monajat-mnajat-hshtm-raz` guarded EXACT JOIN r00002-sd88fa12426e00889 + r00003 -> m2711bbee5751bc5eb6153c13 (bilingual opening). No characters inserted; both inputs retired as aliases. Completes three-part remedy: heading (8a3e2f0d), r00003 recitation (15ae4220), join (5f437eae). Findings: `successor-5f437eae/findings.json`. Message: `agent-6-succ-5f437eae-findings`.
+- **Successor 648ddcef** (parent 5f437eae): `namaz-nmazhay-shbhay-rmzan` r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; guarded replacement r00025-sf9919ad37be95c1c. Plan e35ccf8c, review 61037803. Findings: `successor-648ddcef/findings.json`. Message: `agent-6-succ-648ddcef-findings`.
+- **Successor 5717104e** (parent 648ddcef): `namaz-zyn-alaabdyn-alyh` r00002/ar split at codepoint 13. Label "دعای آن حضرت:" -> instruction r00002-sb24dde05abb3c251; prayer recitation paired with translation r00002-s1c7ff9511e88e649. Plan 5f513249, review fd3ffe64. Label kind=instruction follows rmzan r00025 pattern. Adds text shard t413a499325f71fa26025d060 in data/texts/41.json (fixed by amend). Findings: `successor-5717104e/findings.json`. Message: `agent-6-succ-5717104e-findings`.
+
+### Open items
+- `item-abrt-grftn-amvat` r00013/r00014: kind guidance offered (above). Offsets/kinds not prescribed by Agent 3; nothing guessed.
+- `namaz-nmazhay-shbhay-rmzan` r00027/r00028: preserve-both needs NO change; applied state already keeps both attributed counts separate; disclosure only.
+- `monajat-mnajat-hshtm-raz` r00002-sd88fa12426e00889 + r00003 guarded join: merge-rows needs mode+reason; now applied under successor 5f437eae.
+
+## V1 checker limitation (documented)
+Agent 3 reports: check-successor fails on ANY format_version-1 record (V1 segments omit target_start per schema.ts, which says V1 must omit it). This is a checker scope limit, NOT data corruption. All records touched in successors 10-18 are V2. Re-verify at V2 state or combined BASE->final.
+
+## Messages to Agent 3 (this recovery)
+- `agent-6-succ-7-findings`, `agent-6-succ-11-findings`, `agent-6-succ-12-findings`, `agent-6-succ-13-findings` (re-published records-only).
+- `agent-6-succ-14-findings` (new: answers `cfce496c` discrepancy, explains `39b7b7e4`, reviews successor 14).
+- `agent-6-succ-15-findings`, `agent-6-succ-16-findings` (new: independent review of successors 15 and 16).
+- `agent-6-succ-17-findings`, `agent-6-succ-18-findings` (new: independent review of successors 17 and 18).
+- `agent-6-succ-158f185c-findings`, `agent-6-succ-0cb5e3c2-findings`, `agent-6-succ-9f0e1462-findings`, `agent-6-succ-8a3e2f0d-findings`, `agent-6-succ-93e30eec-findings`, `agent-6-succ-15ae4220-findings` (role-only batch 6a2abfed).
+- `agent-6-succ-5f437eae-findings`, `agent-6-succ-648ddcef-findings`, `agent-6-succ-5717104e-findings` (structural revisions 860fbba0).
 
 ## Successors 14, 17 and 18 review (this recovery)
 

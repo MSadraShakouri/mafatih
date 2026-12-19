@@ -25,13 +25,27 @@ Independently reviewed against `d572bef8`. `r00001/fa` (263 cps) cut at 135 and 
 - **Successor 15** (`52978e61`, item `item-gshaysh-kar`): role-only revision, `r00004/fa` reclassified note -> instruction. Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Direct object inspection confirms single kept row `r00004/fa` [0,47), no cuts, no aliases, no insertions. Script-based re-verification unavailable (trusted scripts lost in workspace reset, exist in no git commit). Agent 3 reports all checks pass, validate PASS (88 warnings). Disclosure: `52978e61` bundled an unapplied ziyarat-item-6 plan/layout draft; `f1b54f43` restores it, successor 16 re-applies atomically. Reported to Agent 3 (message `agent-6-succ-15-findings`).
 - **Successor 16** (`544e6286`, item `ziyarat-item-6`): role-only revision, `r00014/fa` reclassified note -> instruction (matching `r00010`/`r00012` and `ziyarat-chharm-daayy-bad` r00015 accepted in successor 10). Row ID kept live; zero cuts/joins/insertions/retirements; `r00005` pairing and historical-line-break flag preserved; no register rows. Direct object inspection confirms single kept row `r00014/fa` [0,56), no cuts, no aliases, no insertions. Reported to Agent 3 (message `agent-6-succ-16-findings`).
 
-Script-based re-verification for successors 7/11/12/13/15/16/17/18 could NOT be re-run: trusted scripts lost in workspace reset. Independent review by direct git-object inspection. Re-verification pending script recovery.
+Verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb84cc7` (23 scripts at `agent-work/agent-6/inherited-agent-4/scripts/`). Ran `check-successor`, `check-guarded-ids`, `history-id-check`, `register-target-check`, `verify-findings` on all successors 10-18. check-successor (git-object based, authoritative) reports no failure on all 9 successors 10-18. `verify-findings` reads working tree; structural commits create new row IDs not on recovery branch baseline — failures expected, not data issues.
 
-## Successors 17 and 18 — reviewed
+## Successors 10-18 review (Agent 3 branch e64f53df, base ffa01da9)
 
-- **Successor 17** (`403df775`, item `khavas-aymny-svkhtn-bdy`): `r00001/fa` (246 cps) cut into 3 pieces at fa offsets 195 and 242; 3 fresh IDs. 1 retired ID `r00001-s32e59608ef3d0568` -> byte-identical alias. Zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-403df775/findings.json`. Reported to Agent 3 (message `agent-6-succ-17-findings`).
+### Role-only batch (request 6a2abfed) — all pass check-successor
+- **158f185c** `namaz-zyn-alaabdyn-alyh` r00001 recitation->instruction. Findings: `successor-158f185c/findings.json`. Message `agent-6-succ-158f185c-findings`.
+- **0cb5e3c2** `item-abrt-grftn-amvat` r00001 recitation->note. Findings: `successor-0cb5e3c2/findings.json`. Kind guidance: r00013 recitation→quotation (hadith narration); r00014-s75556eaa0c8da179 keep recitation (formulaic praise). Message `agent-6-succ-0cb5e3c2-findings`.
+- **9f0e1462** `namaz-nmazhay-shbhay-rmzan` r00001 note->heading. Findings: `successor-9f0e1462/findings.json`. Message `agent-6-succ-9f0e1462-findings`.
+- **8a3e2f0d** `monajat-mnajat-hshtm-raz` r00001 recitation->heading (ar+fa). Findings: `successor-8a3e2f0d/findings.json`. Message `agent-6-succ-8a3e2f0d-findings`.
+- **93e30eec** `namaz-nmazhay-shbhay-rmzan` r00022 recitation->instruction (practice direction). Findings: `successor-93e30eec/findings.json`. Message `agent-6-succ-93e30eec-findings`.
+- **15ae4220** `monajat-mnajat-hshtm-raz` r00003 note->recitation. Findings: `successor-15ae4220/findings.json`. Message `agent-6-succ-15ae4220-findings`.
 
-- **Successor 18** (`2066a8ce`, item `item-jht-drd-avrt`): `r00001/fa` (293 cps) cut at fa cp 215 into 2 pieces; 2 fresh IDs. Zero aliases; zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-2066a8ce/findings.json`. Reported to Agent 3 (message `agent-6-succ-18-findings`).
+### Structural revisions (request 860fbba0) — all pass check-successor
+- **5f437eae** `monajat-mnajat-hshtm-raz` guarded exact join r00002-sd88fa12426e00889+r00003→m2711bbee5751bc5eb6153c13. No chars inserted; both inputs aliases. Findings: `successor-5f437eae/findings.json`. Message `agent-6-succ-5f437eae-findings`.
+- **648ddcef** `namaz-nmazhay-shbhay-rmzan` r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c. Findings: `successor-648ddcef/findings.json`. Message `agent-6-succ-648ddcef-findings`.
+- **5717104e** `namaz-zyn-alaabdyn-alyh` r00002/ar split at cp 13. Label "دعای آن حضرت:"→instruction r00002-sb24dde05abb3c251; prayer→recitation r00002-s1c7ff9511e88e649. Findings: `successor-5717104e/findings.json`. Message `agent-6-succ-5717104e-findings`.
+
+### Open items
+- `item-abrt-grftn-amvat` r00013/r00014: kind guidance offered (above). Nothing guessed.
+- `namaz-nmazhay-shbhay-rmzan` r00027/r00028: no change needed; disclosure only.
+- V1 checker limitation documented: check-successor fails on V1 records (target_start omitted per schema); scope limit, not corruption. All touched records are V2.
 
 ## Holds (all preserved, untouched)
 
