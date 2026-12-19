@@ -1,0 +1,42 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 12: exact snapshot 3d14e8c60985d2dc8b5c380d455d59c40f9027d2 (parent a11041cc Receive Agent 6's reviews of successors 6, 8, 9 and 10; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: amal-ayam-albyz-rjb. The content review found the thirteenth-night heading and directions combined in one note, and day rows combining heading, fasting merit, practice and historical claim. Five corrections applied: (1) r00001 split into two rows at fa cp 11: \"شب سیزدهم: \" (heading) + directions for three nights (instruction); (2) day part split into four rows at fa cp 12, 102: \"روز سیزدهم: \" (heading), white-days fasting merit (note), practice (instruction), historical claim about Kaaba birth (note, r00004 cut at 7); (3) practice sentence crosses r00003|r00004 boundary, two instruction pieces merged into m51c5460e17590ce53b58cb78 with one U+0020 at fa target 65; (4) r00003|r00004 boundary joined into m51c5460e17590ce53b58cb78 restoring the successor-4 insertion accepted in successor 4 review; (5) mb99c702da1117b7f914671cc (successor-4 merged row) retires as byte-identical alias, exact previous text rebuilds from new rows. check-successor no failure; check-guarded-ids 0 retired guarded; history-id-check 0 version-ambiguous; register-target-check 0 affected. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; nothing released; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "3d14e8c60985d2dc8b5c380d455d59c40f9027d2",
+  "default": "amal-ayam-albyz-rjb restructured: r00001 split into heading + instruction at fa cp 11; day part split into four rows at fa cp 12 and 102; practice sentence merged across r00003|r00004 boundary into m51c5460e17590ce53b58cb78 with one U+0020 at fa target 65; mb99c702da1117b7f914671cc retires as byte-identical alias. No joins beyond the instruction merge; one insertion.",
+  "layout": "Content review of exact snapshot 3d14e8c60985d2dc8b5c380d455d59c40f9027d2: r00001 split into heading (fa [0,11)) + instruction (fa [11,321)) at cp 11; day part split at cp 12 and 102 into heading, fasting-merit note, practice instruction, and Kaaba-birth historical-claim note (r00004 cut at 7); practice sentence merged across the r00003|r00004 boundary into m51c5460e17590ce53b58cb78 (fa [102,167) plus m51c5460e17590ce53b58cb78 fa [0,7)) with one U+0020 insertion at target 65 between روزه and بدارد، restoring the successor-4 insertion; mb99c702da1117b7f914671cc retires as byte-identical alias rebuilt from r00003-sd94b175a5dcff057 + r00003-s1b27bb8c75bc48e1 + m51c5460e17590ce53b58cb78 + r00004-s6781612fc75b6e23. Numbered night/day headings, practice and reported merit are separated into distinct rows; this is an independent agent assessment, not human, scholarly, medical, translation or rights approval.",
+  "items": {
+    "amal-ayam-albyz-rjb": {
+      "decision": "accept",
+      "default": "r00001 split into heading + instruction at fa cp 11; day part split into four rows at fa cp 12 and 102; practice sentence merged across r00003|r00004 boundary into m51c5460e17590ce53b58cb78 with one U+0020 at fa target 65; mb99c702da1117b7f914671cc retires as byte-identical alias.",
+      "layout": "7 rows live: r00001-sac8d3a493e4cbc88 (heading, fa [0,11)), r00001-sa3fbdb6fa458720f (instruction, fa [11,321)), r00002 (note, fa [0,125)), r00003-sd94b175a5dcff057 (heading, fa [0,12)), r00003-s1b27bb8c75bc48e1 (note, fa [12,102)), r00003-s277471b51abf8d01 + m51c5460e17590ce53b58cb78 (instruction merged, fa [102,167) and m51c5460e17590ce53b58cb78 fa [0,7) with insertion at 65), r00004-s6781612fc75b6e23 (note, fa [7,151)). One U+0020 insertion at m51c5460e17590ce53b58cb78/fa@65 between روزه and بدارد،.",
+      "spacing": {
+        "m51c5460e17590ce53b58cb78/fa/65": {
+          "decision": "accept",
+          "note": "Accepted successor-12 insertion. One U+0020 between r00003-s277471b51abf8d01's Persian end (روزه) and r00004-s1c27c3072f6239a1's Persian start (بدارد،) at fa target 65; restores the successor-4 insertion between the practice sentence crossing the original r00003|r00004 boundary; both sides whole words."
+        }
+      },
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split at fa cp 11: r00001-sac8d3a493e4cbc88 (fa [0,11), heading, \"شب سیزدهم: \") and r00001-sa3fbdb6fa458720f (fa [11,321), instruction, directions for three nights)."
+        },
+        "r00002/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change. Day heading \"روز سیزدهم: \" remains one row."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split at fa cp 12 and 102: r00003-sd94b175a5dcff057 (fa [0,12), heading \"روز سیزدهم: \"), r00003-s1b27bb8c75bc48e1 (fa [12,102), note, white-days fasting merit), r00003-s277471b51abf8d01 (fa [102,167), instruction, practice first piece merged with r00004 piece into m51c5460e17590ce53b58cb78)."
+        },
+        "r00004/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split at fa cp 7: m51c5460e17590ce53b58cb78 (fa [0,7), instruction, practice second piece merged with r00003 piece; insertion at target 65) and r00004-s6781612fc75b6e23 (fa [7,151), note, historical claim about Kaaba birth)."
+        }
+      }
+    }
+  }
+}

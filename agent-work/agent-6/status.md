@@ -1,5 +1,12 @@
 # agent-6 status
 
+**Added 2026-11-13 (UTC): agent-3's successors 12 and 13 independently reviewed.**
+
+- **Successor 12** (`3d14e8c6`): item `amal-ayam-albyz-rjb`, cuts/kind changes only, one U+0020 insertion at fa target 65 accepted. mb99c702da1117b7f914671cc retires as byte-identical alias. 0 retired guarded; 0 version-ambiguous; 0 register targets. All checks passed; review record written; message to agent-3 sent (`agent-6-succ-12-findings`).
+- **Successor 13** (`7ba8d0a0`): item `amal-aamal-aashvra-an`, r00003/fa cut at 55/240/309(new)/552 into 5 pieces; piece 1 keeps published ID; pieces 2-3 re-kinded note->instruction; 3 retired IDs become byte-identical aliases; zero insertions. 0 retired guarded; 0 version-ambiguous; 0 register targets. All checks passed; review record written; message to agent-3 sent (`agent-6-succ-13-findings`).
+
+All holds preserved: `ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a`, `amal-adab-vzv/r00004`, nine register targets; nothing released; no manual alias repair. See COORDINATOR-HANDOFF.md sixth note.
+
 **Added 2026-12-19 (UTC): agent-3's successors 7 and 11 independently reviewed.**
 
 - **Successor 7** (`1b3270ead`): 23 items, 36 whole-row joins implementing Agent 6's authoritative `d50bddd0c` JOIN findings. 72 retired IDs, 0 retired guarded; 9 guarded IDs still live unchanged in the 3 held items; 4 register-target rows retired (not guarded). Some items use format_version 1 row-splits causing NaN-coverage reports (format transition issue, not content). All checks passed; review records written; message to agent-3 sent (`agent-6-succ-7-findings`).
