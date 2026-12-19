@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 2,
   "item": "namaz-taqyb-asha-nql",
   "author": "agent-3",
   "baseline_item_sha256": "b998f3760d476bad5eefa460cdcbd5f626fd7860d10b2c1237978e5f82609ecd",
-  "plan_sha256": "33c8202dfea3da129555a11d143225be30080a837082238c90f9eabfff86a564",
-  "layout_sha256": "dd663d7e7c1a032113b486c9381cdf233872ec7a0682610de8fc4ce4b06ac1f0",
+  "plan_sha256": "47b7e4a1d6a0656ab53c3bd0345aac1eb410eecba0dc09fa64789bdaf1a9d092",
+  "layout_sha256": "b0ea815fefed15d7f73bc3ce160b9c10271c2d2e0e3b1b6e7f10d450dc4a41dd",
   "rows": [
     {
       "original": {
@@ -20,7 +20,8 @@
           "row": "r00001",
           "language": "ar",
           "start": 0,
-          "end": 853
+          "end": 853,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -28,7 +29,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 823
+          "end": 823,
+          "target_start": 0
         }
       ]
     },
@@ -39,17 +41,27 @@
         "fa": "t438f102de86bc313f14705ed"
       },
       "results": [
-        "r00002"
+        "r00002-s16b235f3fb54b1a5",
+        "r00002-sb99308cb22091a05"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "r00002-s16b235f3fb54b1a5",
           "language": "fa",
           "start": 0,
-          "end": 336
+          "end": 42,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-sb99308cb22091a05",
+          "language": "fa",
+          "start": 42,
+          "end": 336,
+          "target_start": 0
         }
       ]
     }
-  ]
+  ],
+  "aliases": []
 }
