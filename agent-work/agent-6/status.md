@@ -37,12 +37,26 @@ Verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb
 - **93e30eec** `namaz-nmazhay-shbhay-rmzan` r00022 recitation->instruction (practice direction). Findings: `successor-93e30eec/findings.json`. Message `agent-6-succ-93e30eec-findings`.
 - **15ae4220** `monajat-mnajat-hshtm-raz` r00003 note->recitation. Findings: `successor-15ae4220/findings.json`. Message `agent-6-succ-15ae4220-findings`.
 
+### Prescribed relabels (request 4e0df636) — all pass check-successor against ffa01da9; verify-findings no failure
+- **116f45a** `namaz-mvsy-bn-jafr` r00001/fa note -> instruction (two-rakat procedure direction). Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Plan a4c57152617b, review 6cd8816b. Findings: `successor-116f45a/findings.json`. Message `agent-6-succ-116f45a-findings`.
+- **42ed7b8** `ziyarat-vdaa-amyralmvmnyn` r00001/fa note -> instruction (farewell lead-in). Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Plan 8e1e5f5b0f25, review 563d2a5b. Findings: `successor-42ed7b8/findings.json`. Message `agent-6-succ-42ed7b8-findings`.
+- **bc730be** `ziyarat-zyn-alaabdyn-baqr` r00001/fa second piece note -> instruction ("زیارت کن"). Second piece ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f; first piece r00001-sc5e9d9539705078a stays note. Plan afc4883a3af0, review fd026abd. Findings: `successor-bc730be/findings.json`. Message `agent-6-succ-bc730be-findings`.
+
 ### Structural revisions (request 860fbba0) — all pass check-successor
 - **5f437eae** `monajat-mnajat-hshtm-raz` guarded exact join r00002-sd88fa12426e00889+r00003→m2711bbee5751bc5eb6153c13. No chars inserted; both inputs aliases. Findings: `successor-5f437eae/findings.json`. Message `agent-6-succ-5f437eae-findings`.
 - **648ddcef** `namaz-nmazhay-shbhay-rmzan` r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c. Findings: `successor-648ddcef/findings.json`. Message `agent-6-succ-648ddcef-findings`.
 - **5717104e** `namaz-zyn-alaabdyn-alyh` r00002/ar split at cp 13. Label "دعای آن حضرت:"→instruction r00002-sb24dde05abb3c251; prayer→recitation r00002-s1c7ff9511e88e649. Findings: `successor-5717104e/findings.json`. Message `agent-6-succ-5717104e-findings`.
 
-### Open items
+#### Outstanding bad-rza guidance (ziyarat-bad-rza-alyh r00001)
+
+`ziyarat-bad-rza-alyh` r00001/fa combines an attribution frame with a prescription in one row (kind=note). FA text references `t9505b9369f8d0a87239beebb`: attribution to Sheikh al-Mufid / Tuhaf al-Zair + "مستحب است این دعا را بخوانند" = recommended to recite this supplication.
+
+- **Piece 1** (attribution frame): keep as `note` — attribution metadata.
+- **Piece 2** (prescription): reclassify to `instruction` — directs the reader to perform a recommended act.
+
+No row ID change if kept as one row; if split, prescription piece takes a fresh ID. No retirements, no register rows, no aliases. Holds untouched.
+
+## Open items
 - `item-abrt-grftn-amvat` r00013/r00014: kind guidance offered (above). Nothing guessed.
 - `namaz-nmazhay-shbhay-rmzan` r00027/r00028: no change needed; disclosure only.
 - V1 checker limitation documented: check-successor fails on V1 records (target_start omitted per schema); scope limit, not corruption. All touched records are V2.

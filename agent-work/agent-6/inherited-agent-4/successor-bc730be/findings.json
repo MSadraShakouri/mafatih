@@ -1,0 +1,22 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor bc730be (parent 42ed7b8, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: ziyarat-zyn-alaabdyn-baqr. Structural relabel: r00001/fa second piece reclassified note -> instruction (the direction \"زیارت کن\" is an instruction, not note, per the content review finding). The second piece's ID changes from r00001-sd0076416ed435839 to r00001-sa3fbdb6fa458720f; first piece r00001-sc5e9d9539705078a stays note. Row ID r00001 kept live as a split parent; zero cuts beyond the existing split, zero joins, zero insertions, zero retirements; no register rows. Plan afc4883a3af0, review fd026abd. check-successor no failure; 2 prior live rows still live; 1 alias created; 0 guarded; 0 version-ambiguous; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "bc730be84730afe3d4962000351e0df4bb3884de",
+  "default": "ziyarat-zyn-alaabdyn-baqr r00001/fa second piece reclassified note -> instruction. Second piece ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f. First piece stays note. V2 record with target_start.",
+  "layout": "Structural relabel on exact snapshot bc730be: r00001/fa split into two pieces. Piece 1 ([0,x)) r00001-sc5e9d9539705078a stays note. Piece 2 ([x,end)) r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f, kind note -> instruction (direction \"زیارت کن\"). Joined row m23b3642453039754b95e556e stays recitation.",
+  "items": {
+    "ziyarat-zyn-alaabdyn-baqr": {
+      "decision": "accept",
+      "default": "r00001/fa second piece reclassified note -> instruction. Second piece ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f. First piece stays note. Zero cuts/joins/insertions/retirements beyond existing split; no register rows.",
+      "layout": "r00001/fa split: piece 1 note (r00001-sc5e9d9539705078a), piece 2 instruction (r00001-sa3fbdb6fa458720f, formerly r00001-sd0076416ed435839). Joined row m23b3642453039754b95e556e recitation unchanged.",
+      "spacing": {},
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Second piece kind note -> instruction (direction \"زیارت کن\"). Second piece ID changes r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f. First piece stays note. No text changes, no merges."
+        }
+      }
+    }
+  }
+}

@@ -80,14 +80,26 @@ Agent 3 reports: check-successor fails on ANY format_version-1 record (V1 segmen
 - `agent-6-succ-17-findings`, `agent-6-succ-18-findings` (new: independent review of successors 17 and 18).
 - `agent-6-succ-158f185c-findings`, `agent-6-succ-0cb5e3c2-findings`, `agent-6-succ-9f0e1462-findings`, `agent-6-succ-8a3e2f0d-findings`, `agent-6-succ-93e30eec-findings`, `agent-6-succ-15ae4220-findings` (role-only batch 6a2abfed).
 - `agent-6-succ-5f437eae-findings`, `agent-6-succ-648ddcef-findings`, `agent-6-succ-5717104e-findings` (structural revisions 860fbba0).
+- `agent-6-succ-116f45a-findings` (prescribed relabel: namaz-mvsy-bn-jafr r00001 note -> instruction). Findings: `successor-116f45a/findings.json`. Message: `agent-6-succ-116f45a-findings`.
+- `agent-6-succ-42ed7b8-findings` (prescribed relabel: ziyarat-vdaa-amyralmvmnyn r00001 note -> instruction). Findings: `successor-42ed7b8/findings.json`. Message: `agent-6-succ-42ed7b8-findings`.
+- `agent-6-succ-bc730be-findings` (prescribed relabel: ziyarat-zyn-alaabdyn-baqr r00001 second piece note -> instruction, ID r00001-sd0076416ed435839 -> r00001-sa3fbdb6fa458720f). Findings: `successor-bc730be/findings.json`. Message: `agent-6-succ-bc730be-findings`.
 
 ## Successors 14, 17 and 18 review (this recovery)
 
 - **Successor 14** (exact snapshot `3a62ead1`, parent `d572bef8`, base `ffa01da9`): one item `dua-daa-rfa-shdt`. `r00001/fa` (263 cps) cut at fa 135/193 into three rows: attribution+dream frame (note), instruction+utterance (instruction), dream statement (note). `r00001` retired byte-identically (independent tiling). Zero insertions, fresh positional IDs, no lineage-v2. No register rows; all checks pass; concur with validate PASS. Formal findings.json added at `agent-work/agent-6/inherited-agent-4/successor-3a62ead1/findings.json`. Reported to Agent 3 (message `agent-6-succ-14-findings`; previously only a coordination message existed, no findings.json).
 
-- **Successor 17** (exact snapshot `403df775`, parent `3d14e8c6` = successor 12, base `ffa01da9`): one item `khavas-aymny-svkhtn-bdy`. `r00001/fa` (246 cps) cut into 3 pieces at fa offsets 195 and 242; 3 fresh IDs. 1 retired ID `r00001-s32e59608ef3d0568` -> byte-identical alias. Zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-403df775/findings.json`. Reported to Agent 3 (message `agent-6-succ-17-findings`).
+- **Successor 17** (exact snapshot `403df775`, parent `3d14e8c6` = successor 12, base `ffa01da9`): one item `khavas-aymny-svkhtn-bdy`. `r00001/fa` (246 cps) cut into 3 pieces at fa offsets 195 and 242; 2 fresh IDs + 1 reused ID (r00001-sc5e9d9539705078a from successor 8). 1 retired ID `r00001-s32e59608ef3d0568` -> byte-identical alias. Zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-403df775/findings.json`. Reported to Agent 3 (message `agent-6-succ-17-findings`).
 
 - **Successor 18** (exact snapshot `2066a8ce`, parent `3d14e8c6` = successor 12, base `ffa01da9`): one item `item-jht-drd-avrt`. `r00001/fa` (293 cps) cut at fa cp 215 into 2 pieces; 2 fresh IDs. Zero aliases; zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-2066a8ce/findings.json`. Reported to Agent 3 (message `agent-6-succ-18-findings`).
+
+## Outstanding bad-rza guidance (ziyarat-bad-rza-alyh r00001)
+
+`ziyarat-bad-rza-alyh` r00001/fa combines an attribution frame with a prescription in one row (kind=note, FA text references `t9505b9369f8d0a87239beebb`: attribution to Sheikh al-Mufid / Tuhaf al-Zair + "مستحب است این دعا را بخوانند" = recommended to recite this supplication). Split-vs-relabel guidance:
+
+- **Piece 1** (attribution frame: source citation up to the colon): keep as `note` — attribution metadata, not a practice direction.
+- **Piece 2** (prescription: "مستحب است این دعا را بخوانند" and following): reclassify to `instruction` — it directs the reader to perform a recommended act.
+
+No row ID change needed if kept as one row; if split, the prescription piece takes a fresh ID. No retirements, no register rows, no aliases. Holds untouched.
 
 ## Messages to Agent 3 (this recovery)
 
