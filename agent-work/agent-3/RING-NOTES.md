@@ -759,3 +759,47 @@ ziyarat-chharm-daayy-bad (11), amal-aaddt-lkl-hvl (9).
 
 This is assignment coverage and independent agent review only. It is not
 scholarly, translation, rights or release approval, and nothing is released.
+
+### 2026-12-19: successor 6 — the `r00017|r00018` hold lifted and the join applied
+
+The coordinator lifted the hold on `dua-hsyn-alyh-alslam` `r00017|r00018` on
+the basis of Agent 6's assessment, so the join is applied: `m02f486d96274da00330f0b6d`
+| `r00018` → `m91b655de8628a537f47bda99`, mode `both-space` (one U+0020 per
+language; the boundary is a list continuation, not a sentence boundary). New
+insertions `ar@1089` and `fa@758`, reason "List continuation across the source
+row boundary", origins `m02f486d96274da00330f0b6d` | `r00018`. Plan hash
+unchanged; layout hash `b7c5cbacc537dc2910424b6925850f19785318698cefddffcf7667ab730a6f50`.
+
+Snapshot `1c92f7cd19515c70db704df9a80b199380222e68` (parent `63c1be6a`), attached
+at branch tip `2987a53f82f28e7b0bd4d318eca47f42acb97a80`. Details and the review
+request: `handoffs/agent-6-successor-6.md`.
+
+**One check fires and is reported rather than hidden.** Agent 6's
+`history-id-check` flags `r00018` as version-ambiguous (two Arabic text meanings
+in history). The case, checked directly rather than taken on report:
+
+- `data/editorial-history.json` `punctuation_normalizations[0].changes[226]` is
+  exactly this edit: `dua-hsyn-alyh-alslam/r00018/ar`,
+  `t967d54dd44fd3ceb2d2cd21a` → `tcdf897cecece88331c31b1ae`.
+- The two texts differ by **one deleted U+0020** at offset 213, immediately before
+  `؛` (U+061B). Persian identical. Old value 1043 code points, new 1042.
+- The frozen base `ffa01da9` already carries the **normalized** text for
+  `r00018`, so the old value survives only in the one pre-normalization commit.
+  Base and current text agree, so the two are search-equivalent.
+- `validatePunctuationHistory` is satisfied with `r00018` retired:
+  `locationStillRecognizable` → `hasHistoricalRow` matches
+  `record.rows.some(r => r.original.id === row)`, and `r00018` is still an
+  original row in the split record, now mapped onto the joined row.
+
+`r00018` was a **live base row**, so it keeps a base-row mapping — the same
+mechanism `r00017` uses — and is **not** retired into an ordinary alias, which is
+what the script's rule forbids. The one ID that did become an ordinary alias
+(`m02f486d96274da00330f0b6d`) has exactly one meaning in the whole history.
+
+A lesson worth keeping: `hasHistoricalRow` proves the row ID is still present,
+not that its text means one thing across versions; the difference here is an
+editorial-history fact, and the evidence lives in `data/editorial-history.json`,
+not in the split record.
+
+Only `r00001|r00002` remains open in this item, at the register target
+`r00001-s633a7c61dc1b47ae`. Every other hold stands; nothing is released.
