@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "amal-aamal-mkhsvsh-byst",
   "author": "agent-3",
   "baseline_item_sha256": "bc030f7e58e91a7994a05685826e49f7cbca5582673c82435cfae373569eb89f",
   "plan_sha256": "d86db30b9fe47f54c3bd1968f798f56bbd4e9ae625ac8b2ec0db2e702b9e1b18",
-  "layout_sha256": "6234164172379d5983d8ec31e22bac68d9afa79a8fdd333fe8c855fc0166eb67",
+  "layout_sha256": "4a840418582b262a74620b7404eaff5b885bad6ce8bd673306d911d347626915",
   "rows": [
     {
       "original": {
@@ -436,7 +436,7 @@
       "results": [
         "r00016-s86221518179a9778",
         "r00016-sc734c28d30a5dfef",
-        "r00016-s2548cdc989d420da"
+        "m2d19cfe0997744bd045a11e7"
       ],
       "ar": [],
       "fa": [
@@ -455,7 +455,7 @@
           "target_start": 0
         },
         {
-          "row": "r00016-s2548cdc989d420da",
+          "row": "m2d19cfe0997744bd045a11e7",
           "language": "fa",
           "start": 91,
           "end": 205,
@@ -470,7 +470,7 @@
         "fa": "t7b2be023a88f05daabb506fb"
       },
       "results": [
-        "r00017-sd9f5d555ff18014b",
+        "m2d19cfe0997744bd045a11e7",
         "r00017-s376b98cef8b8ba1e",
         "r00017-sf232c4df6679de29",
         "r00017-s62ae2e738ff3b4b1",
@@ -479,11 +479,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00017-sd9f5d555ff18014b",
+          "row": "m2d19cfe0997744bd045a11e7",
           "language": "fa",
           "start": 0,
           "end": 39,
-          "target_start": 0
+          "target_start": 115
         },
         {
           "row": "r00017-s376b98cef8b8ba1e",
@@ -628,6 +628,53 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00016-s2548cdc989d420da",
+        "ar": null,
+        "fa": "tba8fe595c47c77f13bbf432b",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m2d19cfe0997744bd045a11e7",
+          "language": "fa",
+          "start": 0,
+          "end": 114,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00017-sd9f5d555ff18014b",
+        "ar": null,
+        "fa": "t059bd0be12f52c0d0e64f043",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m2d19cfe0997744bd045a11e7",
+          "language": "fa",
+          "start": 0,
+          "end": 39,
+          "target_start": 115
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m2d19cfe0997744bd045a11e7",
+      "language": "fa",
+      "target_start": 114,
+      "value": " ",
+      "left": "r00016-s2548cdc989d420da",
+      "right": "r00017-sd9f5d555ff18014b",
+      "reason": "Separate words at a source row boundary"
     }
   ]
 }
