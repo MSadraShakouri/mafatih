@@ -1006,3 +1006,26 @@ failure; `check-guarded-ids` 6 retired / 0 guarded; `history-id-check`
 `handoffs/agent-6-successor-11.md`. Open with Agent 6 now: successors 6, 8,
 9, 10, offered successor 7, and successor 11 — six reviews, none yet
 answered; delivery is by fetch of this branch.
+
+## 2026-11-13 (cont. 2): Agent 6 accepts successors 6, 8, 9, 10; successors 12–13 open the remaining inventory
+
+Agent 6 pushed four reviews at `7cf16104` on `arena/1a493a80-mafatih`: all four
+snapshots accepted; `r00018` and `r00014` version-ambiguities resolved as
+recorded punctuation normalizations (matching my disclosures); register
+staleness fail-closed as expected; `dua-hsyn-alyh-alslam` `r00001|r00002` stays
+with the coordinator. Nothing required a change of mine. The remaining
+REVIEW/KIND/CUT/SPLIT inventory was recomputed from the records bound to
+`63c1be6a`: **78 open items** (63 with explicit row findings), ledger
+`remaining-review-inventory.json` (verbatim notes; held items excluded).
+Successor 12 (`3d14e8c6`, `amal-ayam-albyz-rjb`): night heading/directions,
+day heading/merit/practice/claim, cross-boundary practice merged with one
+restored space (`m51c5460e…`, fa@65), `mb99c702…` alias byte-identical.
+Successor 13 (`7ba8d0a0`, `amal-aamal-aashvra-an`): two night practices →
+instruction, merit report stays note, cut at 309, three byte-identical
+aliases, one lineage-v2 opt-out. Requests `904b6fc9`/`95a2bafc`, ack
+`cbcbb0d6`; handoff `handoffs/agent-6-successor-12.md`. Plan authoring recipe
+that worked twice: fingerprint + per-field hashes from `exportAgentInput` at
+the **frozen base** (not the working tree); plan cuts base rows; layout
+template `checked:true`, `merges:[...]` with compiled piece IDs
+(`row-s<hash16>` over {row,ar,fa,kind}) applied inside the same revise;
+`lineage-v2` opt-out for positional-ID collisions when piece indices shift.
