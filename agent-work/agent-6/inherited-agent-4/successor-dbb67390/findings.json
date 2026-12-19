@@ -1,0 +1,42 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor dbb67390 (parent 7f890da, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: sahifa-chharshnbh. Structural revision per carried review: remedy (2) - Persian cut of r00005 moved before 'خدایا!' (the rendering of اَللّٰهُمَّ now travels with the second Arabic piece); pieces re-cut with id_scheme lineage-v2 (old piece IDs retired as aliases; fresh ids r00005-s97e2f307396157cf / r00005-s1deff8fd41659cba). remedy (1) - guarded both-space join of r00004 with the re-cut first piece (Arabic 'واشْتَدَّتْ | إِلَىٰ رَحْمَتِكَ' and Persian 'و سخت | بر رحمت تو' seams, one U+0020 per language). Rows 6 -> 5; removed IDs: r00004, r00005-sf75a34654a0b51be, r00005-sef34cc78c3ba2c3e; new IDs: m02e938cc84f4efaa52905a6c, r00005-s1deff8fd41659cba; 3 aliases; 2 insertions. Text shards added to data/texts/1f.json, a9.json, cc.json, d6.json. r00004 version-ambiguity disclosed (predates the join; not normalized - no binding change, fail-closed preserved). No register rows affected. Plan 25f0877a. check-successor no failure; 3 prior live rows still live, 1 mapped base ID, 2 aliases; 0 guarded; 0 version-ambiguous new bindings; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "dbb67390efdaa5a40212fc549403cd3eefa26946",
+  "default": "sahifa-chharshnbh: r00005 Persian cut moved before 'خدایا!' via lineage-v2 re-cut; r00004 joined with re-cut first piece via guarded both-space join. Rows 6->5; 3 retired IDs, 2 new IDs, 3 aliases, 2 insertions. r00004 version-ambiguity disclosed, not normalized.",
+  "layout": "Structural revision on exact snapshot dbb67390: r00005/fa cut repositioned before 'خدایا!' creating fresh IDs r00005-s97e2f307396157cf / r00005-s1deff8fd41659cba with lineage-v2. r00004 joined with re-cut first piece (m02e938cc84f4efaa52905a6c) via guarded both-space join (U+0020 at ar@636, fa@608). Old r00004 and old r00005 piece IDs retired as aliases. Text shards added to 4 text files.",
+  "items": {
+    "sahifa-chharshnbh": {
+      "decision": "accept",
+      "default": "r00005 Persian cut moved before 'خدایا!' via lineage-v2 re-cut; r00004 joined with re-cut first piece. Rows 6->5; check-successor no failure.",
+      "layout": "r00001 (audio-reciter, fa), r00002 (audio-reciter, fa), r00003 (recitation, ar+fa), m02e938cc84f4efaa52905a6c (recitation, ar+fa - joined r00004 + r00005 first piece), r00005-s1deff8fd41659cba (recitation, ar+fa - r00005 second piece). 3 aliases for retired old piece IDs. 2 U+0020 insertions at ar@636 and fa@608.",
+      "spacing": {},
+      "sources": {
+        "r00004/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "r00004 retired and joined into m02e938cc84f4efaa52905a6c via guarded both-space join. Version-ambiguity disclosed (predates join; not normalized). Fail-closed preserved."
+        },
+        "r00005-s97e2f307396157cf/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Fresh ID from lineage-v2 re-cut of r00005. First piece (ar[0,377)) merged into m02e938cc84f4efaa52905a6c. Retired as alias."
+        },
+        "r00005-s1deff8fd41659cba/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Fresh ID from lineage-v2 re-cut of r00005. Second piece (ar[377,596)) kept as live row r00005-s1deff8fd41659cba."
+        },
+        "r00005-s97e2f307396157cf/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Fresh ID from lineage-v2 re-cut of r00005. First piece (fa[0,316)) merged into m02e938cc84f4efaa52905a6c. Retired as alias."
+        },
+        "r00005-s1deff8fd41659cba/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Fresh ID from lineage-v2 re-cut of r00005. Second piece (fa[316,521)) kept as live row r00005-s1deff8fd41659cba."
+        }
+      }
+    }
+  }
+}

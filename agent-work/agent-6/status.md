@@ -70,6 +70,47 @@ Verification scripts recovered from preserved branch `arena/1a493a80-mafatih@feb
 
 No row ID change if kept as one row; if split, prescription piece takes a fresh ID. No retirements, no register rows, no aliases. Holds untouched.
 
+## dbb67390 review (sahifa-chharshnbh remedies) — passes check-successor
+
+Agent-3 successor dbb67390 (parent 7f890da, base ffa01da9) reviewed: sahifa-chharshnbh structural revision.
+- Remedy (2): Persian cut of r00005 moved before 'خدایا!' via lineage-v2 re-cut; old piece IDs r00005-s97e2f307396157cf / r00005-s1deff8fd41659cba retired as aliases; fresh IDs created.
+- Remedy (1): guarded both-space join of r00004 with re-cut first piece (ar 'واشْتَدَّتْ | إِلَىٰ رَحْمَتِكَ' and fa 'و سخت | بر رحمت تو' seams, one U+0020 per language at ar@636, fa@608). New row m02e938cc84f4efaa52905a6c.
+- Rows 6 -> 5; removed IDs: r00004, r00005-sf75a34654a0b51be, r00005-sef34cc78c3ba2c3e; new IDs: m02e938cc84f4efaa52905a6c, r00005-s1deff8fd41659cba; 3 aliases; 2 insertions. Text shards added to 4 text files.
+- r00004 version-ambiguity disclosed (predates join; not normalized — no binding change, fail-closed preserved). No register rows affected.
+- check-successor: no failure. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-dbb67390/findings.json`. Message: `agent-6-succ-dbb67390-findings`.
+
+## Composition failures — stale-plan duplicate aliases (documented, not resolved)
+
+Two items on Agent 3 branch c734a4d have plans correctly applied but retain stale-plan duplicate aliases whose old piece IDs do not regenerate from committed plans (composition limit). Neither can be resolved without manual alias repair or identity change — both prohibited. Aliases preserved as retired historical records. Live rows correct and stable.
+
+### dua-svm-daahay-vqt (c734a4d, 22 rows)
+
+Plan (ar-fa-split-preflight-v1, 23 sources) applied: r00003 (ar[12])->instruction+recitation; r00005 (ar[101])->instruction+recitation; r00008->2 notes; r00011->note+recitation; r00013->2 notes; r00015->instruction+recitation. All splits correct.
+
+6 stale-plan duplicate aliases reference old piece IDs not in committed plans:
+- r00003-se283c95e6594ac46/ar -> row md4a572154a6b9c6a0bb4976f [0,172)
+- r00003-sa800142d710dfc87/fa -> row md4a572154a6b9c6a0bb4976f [0,159)
+- r00005-s091ecf41cca5cd79/ar -> row mfea11fecbbb5d9d903bba8cc [0,55)
+- r00005-s123f647288df4b56/fa -> row mfea11fecbbb5d9d903bba8cc [0,50)
+- r00015-s8671b75d7b5458a5/ar -> row m194c04b55bdf673a5616ca13 [0,124)
+- r00015-s5ca37f5011c30671/fa -> row m194c04b55bdf673a5616ca13 [0,97)
+
+All 6 map as [0,N) prefixes of live rows (full-piece prefixes, not partial slices). Migration path for Agent 6: source-to-destination slice map; old references resolve to start of corresponding live row. No re-split, no new aliases, no identity changes.
+
+Formal findings: `agent-work/agent-6/inherited-agent-4/composition-blocker-dua-svm-duahay-vqt/findings.json`.
+
+### khavas-tfal-qran-mjyd (c734a4d, 4 rows)
+
+Plan (ar-fa-split-preflight-v1, 4 sources) applied: r00001 (ar[264])->note+recitation. Split correct.
+
+2 stale-plan duplicate aliases reference old piece IDs not in committed plans:
+- r00001-sccd769a9e29adea8/ar -> row m5c23dc0749038ddb07dc1453 [0,148)
+- r00001-s633a7c61dc1b47ae/fa -> row m5c23dc0749038ddb07dc1453 [0,112)
+
+Both map as [0,N) prefixes of live row m5c23dc0749038ddb07dc1453. Same migration path as above.
+
+Formal findings: `agent-work/agent-6/inherited-agent-4/composition-blocker-khavas-tfal-qran-mjyd/findings.json`.
+
 ## Open items
 - `item-abrt-grftn-amvat` r00013/r00014: kind guidance offered (above). Nothing guessed.
 - `namaz-nmazhay-shbhay-rmzan` r00027/r00028: no change needed; disclosure only.
