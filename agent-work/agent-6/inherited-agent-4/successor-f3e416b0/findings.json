@@ -1,0 +1,60 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 11: exact snapshot f3e416b0aaf08709de273d56610127ff0e12e758 (parent eda3d9ff Send the successor-10 review request; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: item-nhm-baz-ahraz. Five cuts/kind changes (no joins, no insertions). Six published rows retire: r00001, r00002-se78f6df715196b3d, r00002-s85aa1380ba79f059, r00004-s2be99374d16bcc7b, r00004-sd4063f740472b6cb, r00005; four published split rows become aliases (base-row mappings, same text guarantee); ten new row IDs. Zero insertions — this is a cut/kind round, no U+0020 added anywhere. Check-successor: no failure; check-guarded-ids: 6 retired IDs, 0 retired guarded, 0 guarded still live, 0 changed; history-id-check: 0 version-ambiguous IDs; register-target-check: 0 guarded or target rows, 0 retired or changed. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; nothing released; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "f3e416b0aaf08709de273d56610127ff0e12e758",
+  "items": {
+    "item-nhm-baz-ahraz": {
+      "decision": "accept",
+      "default": "Five cuts/kind changes in item-nhm-baz-ahraz (recovery of commit 4d73b7146, re-committed byte-identical as f3e416b). No joins; zero insertions. (1) r00001/fa split into three rows at code points 72 and 77: chapter heading (heading), item label (heading), attributed story (note). (2) r00002 realigned in both languages: Persian cut moves 133→171 so the clause and its rendering share the first row; Arabic cut stays 189; row 2 is the invocation in both languages. (3) r00004/fa split into four rows at cuts 77, 82, 159: attributed anecdote (note), label دitem: (heading), instruction about reciting آیَةُ الکُرسی before sleep (instruction), Arabic-only formula اللّهمَّ آنِسْ وَحْشَتِی (recitation). (4) r00005/fa split into two rows at cut 5: label سوم: (heading), attributed report (note). Plan hash 9f68e44a81977c0a8d85c39e21c7e6e655c1976947651e31a2144870892e7646; preview confirmation 65e6ed35bb2c8697f446a8b35bc0c532ac94d9949c52f72f7c2aef2aa79a336d (applied exactly as previewed).",
+      "layout": "14 live rows, 17 mapping segments, 0 insertions. Cuts/kind reclassifications only; no text rewritten; no U+0020 inserted.",
+      "spacing": {},
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split into three rows at cp 72 and 77: chapter heading (heading), item label (heading), attributed story (note). Standalone ordinal labels are heading rows elsewhere in the corpus."
+        },
+        "r00002/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Arabic cut stays at 189; row 2 is the invocation in both languages."
+        },
+        "r00002/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Persian cut moves 133→171 so the clause and its rendering share the first row."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00004/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split into four rows at cuts 77, 82, 159: attributed anecdote (note), label دitem: (heading), instruction (instruction), Arabic-only formula (recitation). Formula stays Arabic-only; no Persian invented."
+        },
+        "r00005/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split into two rows at cut 5: label سوم: (heading), attributed report (note)."
+        },
+        "r00006/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00006/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00007/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        }
+      }
+    }
+  }
+}

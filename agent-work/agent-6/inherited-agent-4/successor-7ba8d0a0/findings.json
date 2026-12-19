@@ -1,0 +1,47 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 13: exact snapshot 7ba8d0a0d6b29ed2d3a7790f282a848f16b34124 (parent 3d14e8c60985d2dc8b5c380d455d59c40f9027d2 = successor 12; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: amal-aamal-aashvra-an. The content review found two distinct prayer procedures and attributed merits labelled as note in r00003-s1b27bb8c75bc48e1 and r00003-s2fd8d78ba1da248f. Base r00003/fa (890 cps) cut at 55, 240, 309, 552 — two pre-existing piece boundaries kept, one new cut at 309 before \"و این نماز برابر است\". Piece 1 keeps published ID r00003-s1828851db03b603e (note, unchanged). Piece 2 (second night practice: four rakats at night's end, آيَةُ الکُرسی and surahs ten times each, then one hundred Tawhid) becomes instruction. Piece 3 (third practice: four rakats, Hamd + fifty Tawhid per rakat) becomes instruction, cut away from its merit report. Piece 4 (merit \"و این نماز برابر است با نماز امیر المؤمنین …\" plus reported directive \"و فرموده: پس از نماز، بیش از ذکر خدا کند …\") stays one note with attribution intact. Piece 5 (remainder) unchanged note. Three retired IDs become byte-identical aliases: r00003-s1b27bb8c75bc48e1, r00003-s2fd8d78ba1da248f, r00003-sd8fe963a13fe0305; one lineage-v2 opt-out where positional ID would be reused for different source offsets. check-successor no failure; check-guarded-ids 0 retired guarded; history-id-check 0 version-ambiguous; register-target-check 0 affected. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; nothing released; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "7ba8d0a0d6b29ed2d3a7790f282a848f16b34124",
+  "default": "amal-aamal-aashvra-an r00003/fa (890 cps) restructured into 5 pieces at cuts 55, 240, 309, 552. No joins; zero insertions. Piece 1 (r00003-s1828851db03b603e, fa [0,55), note) keeps published ID unchanged. Piece 2 (r00003-sf4b2084d004db1f5, fa [55,240), instruction) second night practice re-kinded from note to instruction. Piece 3 (r00003-s277471b51abf8d01, fa [240,309), instruction) third practice re-kinded from note to instruction. Piece 4 (r00003-sfb399dc28d8fa9ac, fa [309,552), note) merit plus directive stays one note. Piece 5 (r00003-sb355d8466a6ab016, fa [552,890), note) unchanged remainder. Three retired IDs become byte-identical aliases: r00003-s1b27bb8c75bc48e1, r00003-s2fd8d78ba1da248f, r00003-sd8fe963a13fe0305.",
+  "layout": "Content review of exact snapshot 7ba8d0a0d6b29ed2d3a7790f282a848f16b34124: r00003/fa cut at 55 (pre-existing), 240 (pre-existing), 309 (new, before \"و این نماز برابر است\"), 552 (pre-existing). r00003-s1828851db03b603e ([0,55), note) keeps published ID. r00003-sf4b2084d004db1f5 ([55,240), instruction) second night practice. r00003-s277471b51abf8d01 ([240,309), instruction) third practice. r00003-sfb399dc28d8fa9ac ([309,552), note) merit plus reported directive. r00003-sb355d8466a6ab016 ([552,890), note) remainder. Three retired IDs become byte-identical aliases: r00003-s1b27bb8c75bc48e1 maps to r00003-sf4b2084d004db1f5 + r00003-s277471b51abf8d01; r00003-s2fd8d78ba1da248f maps to r00003-s277471b51abf8d01 + r00003-sfb399dc28d8fa9ac; r00003-sd8fe963a13fe0305 maps to r00003-sb355d8466a6ab016. Independent tiling checks confirm byte-identical reconstruction; no text rewritten; no U+0020 inserted. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval.",
+  "items": {
+    "amal-aamal-aashvra-an": {
+      "decision": "accept",
+      "default": "r00003/fa (890 cps) restructured into 5 pieces at cuts 55, 240, 309, 552. No joins; zero insertions. Piece 1 keeps published ID. Pieces 2-3 re-kinded note->instruction. Three retired IDs become byte-identical aliases.",
+      "layout": "9 rows live, 0 insertions. Cuts/kind reclassifications only; no text rewritten; no U+0020 inserted. r00003/fa cut at 55, 240, 309 (new, before \"و این نماز برابر است\"), 552.",
+      "spacing": {},
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00002/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00002/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split at fa cp 55, 240, 309, 552. r00003-s1828851db03b603e ([0,55), note) keeps published ID. r00003-sf4b2084d004db1f5 ([55,240), instruction) second night practice. r00003-s277471b51abf8d01 ([240,309), instruction) third practice. r00003-sfb399dc28d8fa9ac ([309,552), note) merit plus directive. r00003-sb355d8466a6ab016 ([552,890), note) remainder. New cut at 309 before \"و این نماز برابر است\"."
+        },
+        "r00004/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        },
+        "r00005/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Unchanged row; no cut or kind change."
+        }
+      }
+    }
+  }
+}

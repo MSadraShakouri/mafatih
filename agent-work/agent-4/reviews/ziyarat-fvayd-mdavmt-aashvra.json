@@ -4,11 +4,11 @@
   "item": "ziyarat-fvayd-mdavmt-aashvra",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "680317220f161994082132d8fb9aeb8dcc4d48e1",
+  "author_commit": "1b3270eadb74bce7c362362f7e97b3f20a75c62f",
   "plan_sha256": "133291c2b3313c6362b5a447e0af82730fae045f7802445b4382224c565f7fe5",
-  "layout_sha256": "c4146192f1b4a53a9ff402f330fac7c734f8f3aac6ec08e491bfda5907645d5c",
-  "result_item_sha256": "b8ebf7a0def0ee798a23f5be0b7b7feb4764ba671b0d3bdc10ec4ded5009582e",
-  "result_record_sha256": "dcacce19dc86fe2fc174fd19697bd24dc123599c25312c71a188660ee41a2ba8",
+  "layout_sha256": "bcbdb7b50aec98a6ac474cb87c6587da4dac3c7559f46e92ddf67955096c24fc",
+  "result_item_sha256": "e95e0728210b0c247dd9ca4bbc7eace3d9242431fadae28cea25337690f93ca7",
+  "result_record_sha256": "35ea60d4c7ccd8dbe1ed197f7e879bd87984a003b8e60036a701f8f56428fa25",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,28 +23,28 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001/fa has cuts [302], 2 pieces (note 2), parts [0, 1]; no cut/part anomaly. Item-level: 0 paired outputs, 11 unpaired outputs, 0 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00001/fa: Held item. Whole-row join r00003 | r00004 -> mc146f2bb5f34a5a67271012b (fa-space at 36). 2 guarded IDs remain live and unchanged. Register binding stale (expected). No guarded ID retired."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00002/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 11 unpaired outputs, 0 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00002/fa: Held item. Whole-row join r00003 | r00004 -> mc146f2bb5f34a5a67271012b (fa-space at 36). 2 guarded IDs remain live and unchanged. Register binding stale (expected). No guarded ID retired."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00003/fa has cuts [161, 706, 851, 885, 917, 950], 7 pieces (note 7), parts [0, 1, 2, 3, 4, 5, 6]; no cut/part anomaly. Item-level: 0 paired outputs, 11 unpaired outputs, 0 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00003/fa: Joined with r00004 into mc146f2bb5f34a5a67271012b. Item is held; 2 guarded IDs still live and unchanged."
       },
       {
         "row": "r00004",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Deep cut/pairing check at 680317220f161994082132d8fb9aeb8dcc4d48e1: r00004/fa has no cuts, 1 pieces (note 1), parts [0]; no cut/part anomaly. Item-level: 0 paired outputs, 11 unpaired outputs, 0 language moves, 0 unequal-piece bilingual rows. Structural/linguistic-structure review only; no full semantic or rights approval."
+        "note": "Content review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f, r00004/fa: Joined with r00003 into mc146f2bb5f34a5a67271012b."
       }
     ],
     "punctuation": [],
@@ -52,6 +52,19 @@
   },
   "layout": {
     "decision": "accept",
-    "note": "Deep cut/pairing review at exact 680317220f161994082132d8fb9aeb8dcc4d48e1: 4 source fields; 7 cuts, 0 mid-word, 0 punctuation-free; 0 paired outputs, 11 unpaired outputs, 0 language moves, 0 bilingual source rows. No unequal bilingual piece counts. Full metrics in deep-review-findings.json; no human/scholarly/rights approval."
-  }
+    "note": "Content review of exact snapshot 1b3270eadb74bce7c362362f7e97b3f20a75c62f: r00003 joined with r00004 into mc146f2bb5f34a5a67271012b. fa-space at 36. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "mc146f2bb5f34a5a67271012b",
+      "language": "fa",
+      "target_start": 36,
+      "value": " ",
+      "left": "r00003-s587ae8bab0215fbf",
+      "right": "r00004",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020.",
+      "decision": "accept",
+      "note": "Spacing review at 1b3270eadb74bce7c362362f7e97b3f20a75c62f: Accepted successor-7 space. One U+0020 between r00003's Persian end and r00004's Persian start at fa@36; both sides whole words. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }
