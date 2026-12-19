@@ -1204,3 +1204,24 @@ r00014-s75556eaa0c8da179 stays recitation per the same guidance (no change).
 batch-3 review (`116f45a`/`42ed7b8`/`bc730be`), bad-rza r00001 split-or-relabel
 guidance, succ-17 stale channel-text correction ("3 fresh IDs" → corrected
 record fda76da is authoritative), khavas title relabel in the register migration.
+
+## 2026-11-13 (cont. 10): 452518a7 reconciled metadata-only; mvsy label split
+
+Sixth workspace reset; recovered as before. Agent 6 published batch-3 reviews
+(`116f45a`/`42ed7b8`/`bc730be`) at `452518a7` on the ORIGINAL `feb84cc7`-based branch.
+Per the user's guard: **no data imported** — the commit is metadata-only (0 data/
+files, verified); all 14 backfilled findings records blob-identical to the clean
+`90ac718` copies; the three new records verified against MY snapshots
+(verify-findings no failure ×3, base/result exact, parents chained). Only the three
+messages imported (channel 119 strict). vdaa + baqr → answered_by_successor (67 open,
+25 answered). mvsy stays open — its r00002 label-split finding was still pending and
+is now applied: `288da2db` (plan `a83f8a75`): label `دعای آن حضرت:` (cp 0–13) out of
+the merged row's Arabic → instruction `r00002-sb24dde05abb3c251`; merged row
+`m57c43eea809e9cf5643ee9c9` retired as alias, remainder re-joins r00003 with the
+reviewed both-space seam (merges.left = remainder piece id). check-successor no
+failure; register-target-check clean before apply. NOTE: hash piece IDs are
+structure-derived and recur across items by design (same IDs as zyn r00002 split) —
+the reused-ID registry tracks exactly this.
+
+Still with Agent 6 (user-tasked): fb91c605 review, bad-rza guidance, succ-17 stale
+message correction, republish of batch-3 records on the clean recovery branch.
