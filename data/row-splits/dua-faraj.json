@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "dua-faraj",
   "author": "agent-3",
   "baseline_item_sha256": "2a89d6040b7df898874cbd5087b03cdb215dd18a369445c4b7b130b1a611151f",
   "plan_sha256": "c21a46d691eb64fa68f8de80493ce73d4df209de5d7206d3d4347b53800ac4ca",
-  "layout_sha256": "ac5da9deeb721cd422c166f529476b08edd77b8eda52ef16b1ff60189b80b84e",
+  "layout_sha256": "393d9b0a63daef70937ef54e4bfc961ab81de2d5ecd3394b5ad7d950170faaee",
   "rows": [
     {
       "original": {
@@ -28,23 +28,44 @@
     },
     {
       "original": {
+        "id": "r00002",
+        "ar": null,
+        "fa": "teb8363540b73506e37867199",
+        "kind": "note"
+      },
+      "results": [
+        "m66b56eb384f7ead75e1e2075"
+      ],
+      "ar": [],
+      "fa": [
+        {
+          "row": "m66b56eb384f7ead75e1e2075",
+          "language": "fa",
+          "start": 0,
+          "end": 52,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
         "id": "r00003",
         "ar": null,
         "fa": "td2be8c57be0fc86806b4422a",
         "kind": "note"
       },
       "results": [
-        "r00003-s1828851db03b603e",
+        "m66b56eb384f7ead75e1e2075",
         "r00003-s1b27bb8c75bc48e1"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003-s1828851db03b603e",
+          "row": "m66b56eb384f7ead75e1e2075",
           "language": "fa",
           "start": 0,
           "end": 129,
-          "target_start": 0
+          "target_start": 53
         },
         {
           "row": "r00003-s1b27bb8c75bc48e1",
@@ -756,5 +777,35 @@
       ]
     }
   ],
-  "aliases": []
+  "aliases": [
+    {
+      "original": {
+        "id": "r00003-s1828851db03b603e",
+        "ar": null,
+        "fa": "tc06780f8a7a726888a603116",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m66b56eb384f7ead75e1e2075",
+          "language": "fa",
+          "start": 0,
+          "end": 129,
+          "target_start": 53
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m66b56eb384f7ead75e1e2075",
+      "language": "fa",
+      "target_start": 52,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003-s1828851db03b603e",
+      "reason": "Separate words at a source row boundary"
+    }
+  ]
 }
