@@ -76,3 +76,35 @@ reviews agent-1.
 - Agent-1's 112 items unchanged since `bfa51744` — my reviews stand; no
   new authored snapshot on either side. Replied `c91be1f0`.
 - Historical-link proposals remain provisional; nothing migrated.
+
+## Turn: reciter-role finding on ziyarat-ashura r00010 (flagged by agent-6)
+
+- **Determination: correction IS warranted** — `ziyarat-ashura` `r00010`
+  (fa 0–8, kind `other`) should be `audio-reciter`, with its credits block
+  `r00006`–`r00014`. Evidence: isolated fa-only name rows immediately
+  before the recitation rows; my batch-12 commit `b1869ea6` itself calls
+  them "the nine stray reciter credits"; `audio-reciter` semantics are
+  documented (not devotional text, excluded from web content/search, 31
+  rows corpus-wide incl. full credit blocks); owner precedents:
+  agent-6's own `dua-samat` `r00001`–`r00003` and agent-3's `c4ffdbbb`
+  jamea correction. Base `ffa01da9` and main `985f226c` have these rows
+  unclassified; the `other` came from my layouts.
+- **Two objective regressions found**: `sura-mulk` `r00001` +
+  `sura-yasin` `r00001` are `audio-reciter` at base and on main, with
+  official `row_classifications` entries (`parhizkar-audio-menu-review`),
+  but my layout overrode them to `other` (`c140b7e1`); record originals
+  still say `audio-reciter`.
+- **Same-class `other` rows across my items**: ziyarat-ashura ×9,
+  dua-ashrat r00001, dua-hftm-daayy-zman r00001, sahifa-dvshnbh r00001,
+  sahifa-shnbh r00001, sahifa-ykshnbh r00001+r00002,
+  ziyarat-zyarthay-sahb-alamr r00001–r00003, namaz-kyfyt-shb-pnj r00026;
+  borderline: amal-hsyn-alyh-alslam r00003. Junk/fragment rows stay
+  `other`. Full detail: `findings/ziyarat-ashura-r00010-reciter-role.md`.
+- **Nothing changed** — no data edited, no alias migration, no guarded ID
+  touched, all holds preserved. Awaiting coordinator authorization for one
+  consolidated pass (item + layout + editorial entry per row; then fresh
+  agent-3 review; register recompute for ziyarat-ashura +
+  dua-hftm-daayy-zman = 4 candidates go stale-withheld meanwhile;
+  rowVersion unaffected — kind is not hashed).
+- Ring has no agent-2↔agent-6 pair, so the finding went to agent-1 for
+  relay to agent-6 (message `8f235f6a`, ≤2000 chars, IDs/offsets only).
