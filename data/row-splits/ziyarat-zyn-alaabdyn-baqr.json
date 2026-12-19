@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "ziyarat-zyn-alaabdyn-baqr",
   "author": "agent-3",
   "baseline_item_sha256": "13be29f0646e336316a0ad28d4e6980f80d251db78a3d405a740a4f72939cd31",
   "plan_sha256": "7cea572b88b54f63f0c5739953997606d4abbcc13efcb12639cc959c4ea91864",
-  "layout_sha256": "224e26fa72d9be38d1c7b811c52032c7064713c36dcf59001bd514817f2dbcca",
+  "layout_sha256": "c732f2d192c35a64b141580bddab945f02f21e0729f8d4cfcb78f480bf17a01c",
   "rows": [
     {
       "original": {
@@ -22,13 +22,15 @@
           "row": "r00001-sc5e9d9539705078a",
           "language": "fa",
           "start": 0,
-          "end": 88
+          "end": 88,
+          "target_start": 0
         },
         {
           "row": "r00001-sd0076416ed435839",
           "language": "fa",
           "start": 88,
-          "end": 130
+          "end": 130,
+          "target_start": 0
         }
       ]
     },
@@ -39,22 +41,24 @@
         "fa": "t26e9a0f5c8c54a4b00936c8a"
       },
       "results": [
-        "r00002"
+        "m23b3642453039754b95e556e"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "m23b3642453039754b95e556e",
           "language": "ar",
           "start": 0,
-          "end": 186
+          "end": 186,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m23b3642453039754b95e556e",
           "language": "fa",
           "start": 0,
-          "end": 122
+          "end": 122,
+          "target_start": 0
         }
       ]
     },
@@ -65,24 +69,47 @@
         "fa": "t8960df6899887fe7f3310304"
       },
       "results": [
-        "r00003"
+        "m23b3642453039754b95e556e"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "m23b3642453039754b95e556e",
           "language": "ar",
           "start": 0,
-          "end": 898
+          "end": 898,
+          "target_start": 187
         }
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m23b3642453039754b95e556e",
           "language": "fa",
           "start": 0,
-          "end": 698
+          "end": 698,
+          "target_start": 123
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "m23b3642453039754b95e556e",
+      "language": "ar",
+      "target_start": 186,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "m23b3642453039754b95e556e",
+      "language": "fa",
+      "target_start": 122,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }
   ]
 }

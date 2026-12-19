@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "dua-saat-12",
   "author": "agent-3",
   "baseline_item_sha256": "c06a3bce279e150dfbe6216b298345e9fac89de086600d6d1685abdbad9e9366",
   "plan_sha256": "3143b9f80598bb7fe9a76ae4add6f2483326ab369aad4c0fee48adb972a0c725",
-  "layout_sha256": "dac9f7491a95cef80f9b2c512050727c0d0cb117b47cdcffc9ce97872a43006e",
+  "layout_sha256": "192fb4126ff316efef530d15d6838134a4fb53653e226e465f0b597b128a58aa",
   "rows": [
     {
       "original": {
@@ -20,7 +20,8 @@
           "row": "r00001-saa3ec3f116259495",
           "language": "fa",
           "start": 0,
-          "end": 94
+          "end": 94,
+          "target_start": 0
         }
       ],
       "fa": []
@@ -32,22 +33,24 @@
         "fa": "t672a2595933c8b52b3a4c30c"
       },
       "results": [
-        "r00002"
+        "m9657f300c8c3126603e9e8bf"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "m9657f300c8c3126603e9e8bf",
           "language": "ar",
           "start": 0,
-          "end": 451
+          "end": 451,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m9657f300c8c3126603e9e8bf",
           "language": "fa",
           "start": 0,
-          "end": 429
+          "end": 429,
+          "target_start": 0
         }
       ]
     },
@@ -58,24 +61,47 @@
         "fa": "te5e1f70045e6ceb6766852a1"
       },
       "results": [
-        "r00003"
+        "m9657f300c8c3126603e9e8bf"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "m9657f300c8c3126603e9e8bf",
           "language": "ar",
           "start": 0,
-          "end": 512
+          "end": 512,
+          "target_start": 452
         }
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m9657f300c8c3126603e9e8bf",
           "language": "fa",
           "start": 0,
-          "end": 408
+          "end": 408,
+          "target_start": 430
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "m9657f300c8c3126603e9e8bf",
+      "language": "ar",
+      "target_start": 451,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "m9657f300c8c3126603e9e8bf",
+      "language": "fa",
+      "target_start": 429,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }
   ]
 }

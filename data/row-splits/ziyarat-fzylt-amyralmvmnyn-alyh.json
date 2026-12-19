@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "ziyarat-fzylt-amyralmvmnyn-alyh",
   "author": "agent-3",
   "baseline_item_sha256": "a280cfafd372f04444b7138846de7fd17944401180bc1aac38cad96355dfe0db",
   "plan_sha256": "a196319c3eb4c31978df5c7e25414783f24cbf619f41c5da671c7554fbcedcaa",
-  "layout_sha256": "9aa30cc86e38371971809111da7f41e837e358d8297d01b0f04ac8a611ef425e",
+  "layout_sha256": "5fa74ed9e590c5f495b6ea082d5e8815a273dc9903d109afc71745983df80fb6",
   "rows": [
     {
       "original": {
@@ -21,7 +21,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 60
+          "end": 60,
+          "target_start": 0
         }
       ]
     },
@@ -32,15 +33,16 @@
         "fa": "tbcbfbc3b9203aba9635ce61f"
       },
       "results": [
-        "r00002"
+        "m55a0b329ae1ea8eea6ce8dfb"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m55a0b329ae1ea8eea6ce8dfb",
           "language": "fa",
           "start": 0,
-          "end": 116
+          "end": 116,
+          "target_start": 0
         }
       ]
     },
@@ -51,29 +53,32 @@
         "fa": "te031cff731d4e9de83c49586"
       },
       "results": [
-        "r00003-s1828851db03b603e",
+        "m55a0b329ae1ea8eea6ce8dfb",
         "r00003-s1b27bb8c75bc48e1",
-        "r00003-s2fd8d78ba1da248f"
+        "mbfd0032b42c78e1add6b47d8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003-s1828851db03b603e",
+          "row": "m55a0b329ae1ea8eea6ce8dfb",
           "language": "fa",
           "start": 0,
-          "end": 532
+          "end": 532,
+          "target_start": 117
         },
         {
           "row": "r00003-s1b27bb8c75bc48e1",
           "language": "fa",
           "start": 532,
-          "end": 854
+          "end": 854,
+          "target_start": 0
         },
         {
-          "row": "r00003-s2fd8d78ba1da248f",
+          "row": "mbfd0032b42c78e1add6b47d8",
           "language": "fa",
           "start": 854,
-          "end": 1062
+          "end": 1062,
+          "target_start": 0
         }
       ]
     },
@@ -84,31 +89,110 @@
         "fa": "t32c284578fa8b7450975e424"
       },
       "results": [
-        "r00004-saabe6c8229b130ea",
+        "mbfd0032b42c78e1add6b47d8",
         "r00004-s6781612fc75b6e23",
         "r00004-s1eea81343f83a892"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00004-saabe6c8229b130ea",
+          "row": "mbfd0032b42c78e1add6b47d8",
           "language": "fa",
           "start": 0,
-          "end": 54
+          "end": 54,
+          "target_start": 209
         },
         {
           "row": "r00004-s6781612fc75b6e23",
           "language": "fa",
           "start": 54,
-          "end": 673
+          "end": 673,
+          "target_start": 0
         },
         {
           "row": "r00004-s1eea81343f83a892",
           "language": "fa",
           "start": 673,
-          "end": 850
+          "end": 850,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00003-s1828851db03b603e",
+        "ar": null,
+        "fa": "tbdf6c16845d6d861d75b1980",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m55a0b329ae1ea8eea6ce8dfb",
+          "language": "fa",
+          "start": 0,
+          "end": 532,
+          "target_start": 117
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s2fd8d78ba1da248f",
+        "ar": null,
+        "fa": "tf2f332a0aa44ce6ae79d555b",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mbfd0032b42c78e1add6b47d8",
+          "language": "fa",
+          "start": 0,
+          "end": 208,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00004-saabe6c8229b130ea",
+        "ar": null,
+        "fa": "t4106265272b6bdca3d7fa485",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mbfd0032b42c78e1add6b47d8",
+          "language": "fa",
+          "start": 0,
+          "end": 54,
+          "target_start": 209
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m55a0b329ae1ea8eea6ce8dfb",
+      "language": "fa",
+      "target_start": 116,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003-s1828851db03b603e",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
+    },
+    {
+      "row": "mbfd0032b42c78e1add6b47d8",
+      "language": "fa",
+      "target_start": 208,
+      "value": " ",
+      "left": "r00003-s2fd8d78ba1da248f",
+      "right": "r00004-saabe6c8229b130ea",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "ziyarat-byan-anchh-vars",
   "author": "agent-3",
   "baseline_item_sha256": "0f09436e20ed05cbaafc086e62e000518d90e77ba3be89e2bee93856f7c145a3",
   "plan_sha256": "fc838a067962782fb2ace77639493f156cbd951e64697696af605bf356121f69",
-  "layout_sha256": "a37bb7d4d06a9012afe3c5d1096de48ffe51f2607a66efb463e2b6d30fc305f9",
+  "layout_sha256": "4077364351b4c17d3e4ea8ec8f6451e5f0ee3807273166662bf2656a9670e96a",
   "rows": [
     {
       "original": {
@@ -25,31 +25,36 @@
           "row": "r00001-sc5e9d9539705078a",
           "language": "fa",
           "start": 0,
-          "end": 282
+          "end": 282,
+          "target_start": 0
         },
         {
           "row": "r00001-sd0076416ed435839",
           "language": "fa",
           "start": 282,
-          "end": 461
+          "end": 461,
+          "target_start": 0
         },
         {
           "row": "r00001-s909b8a58b8018daa",
           "language": "ar",
           "start": 461,
-          "end": 572
+          "end": 572,
+          "target_start": 0
         },
         {
           "row": "r00001-sa021c793590ec5ab",
           "language": "fa",
           "start": 572,
-          "end": 603
+          "end": 603,
+          "target_start": 0
         },
         {
           "row": "r00001-s1fa9d92731f5fd90",
           "language": "fa",
           "start": 603,
-          "end": 837
+          "end": 837,
+          "target_start": 0
         }
       ]
     },
@@ -65,7 +70,7 @@
         "r00002-se090ec1c15d74b91",
         "r00002-sb8a7c4ea61e1d0eb",
         "r00002-s5d8056670847d3e5",
-        "r00002-sd0d62521060074df"
+        "m21be9186aeb8ed4cacbff00b"
       ],
       "ar": [],
       "fa": [
@@ -73,37 +78,43 @@
           "row": "r00002-s16b235f3fb54b1a5",
           "language": "fa",
           "start": 0,
-          "end": 373
+          "end": 373,
+          "target_start": 0
         },
         {
           "row": "r00002-s7912db66cde98eb8",
           "language": "fa",
           "start": 373,
-          "end": 489
+          "end": 489,
+          "target_start": 0
         },
         {
           "row": "r00002-se090ec1c15d74b91",
           "language": "fa",
           "start": 489,
-          "end": 641
+          "end": 641,
+          "target_start": 0
         },
         {
           "row": "r00002-sb8a7c4ea61e1d0eb",
           "language": "fa",
           "start": 641,
-          "end": 662
+          "end": 662,
+          "target_start": 0
         },
         {
           "row": "r00002-s5d8056670847d3e5",
           "language": "fa",
           "start": 662,
-          "end": 721
+          "end": 721,
+          "target_start": 0
         },
         {
-          "row": "r00002-sd0d62521060074df",
+          "row": "m21be9186aeb8ed4cacbff00b",
           "language": "fa",
           "start": 721,
-          "end": 1012
+          "end": 1012,
+          "target_start": 0
         }
       ]
     },
@@ -114,17 +125,49 @@
         "fa": "t8f55638ed7ee8b39a65e2ecf"
       },
       "results": [
-        "r00003"
+        "m21be9186aeb8ed4cacbff00b"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m21be9186aeb8ed4cacbff00b",
           "language": "fa",
           "start": 0,
-          "end": 266
+          "end": 266,
+          "target_start": 292
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-sd0d62521060074df",
+        "ar": null,
+        "fa": "t8a3e7d41964f8c543a316c3d",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m21be9186aeb8ed4cacbff00b",
+          "language": "fa",
+          "start": 0,
+          "end": 291,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m21be9186aeb8ed4cacbff00b",
+      "language": "fa",
+      "target_start": 291,
+      "value": " ",
+      "left": "r00002-sd0d62521060074df",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     }
   ]
 }

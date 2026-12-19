@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "namaz-askry-alyh-alslam",
   "author": "agent-3",
   "baseline_item_sha256": "92073822bcacf53c9551634acb7599ba877274eb1fc8958578070575acaa095a",
   "plan_sha256": "803d759c637359c74d611d97cb775084ae145747b451bde59b51d1f0b9c6ac80",
-  "layout_sha256": "a67e6f79a7df5944235178b7e0da3c79e4d806d8db8278f1a679c3a7f73a8f91",
+  "layout_sha256": "b8ec73caa28a16011136f38892fb552108fe2fcc98c206f2552c78c3acdc525c",
   "rows": [
     {
       "original": {
@@ -21,7 +21,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 160
+          "end": 160,
+          "target_start": 0
         }
       ]
     },
@@ -32,22 +33,24 @@
         "fa": "td4cce3f19442fc45df2170f3"
       },
       "results": [
-        "r00002"
+        "m016c17ac31f1068e1934a5fc"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "m016c17ac31f1068e1934a5fc",
           "language": "ar",
           "start": 0,
-          "end": 262
+          "end": 262,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m016c17ac31f1068e1934a5fc",
           "language": "fa",
           "start": 0,
-          "end": 217
+          "end": 217,
+          "target_start": 0
         }
       ]
     },
@@ -58,22 +61,24 @@
         "fa": "t31d8da5c92ed9ff166706650"
       },
       "results": [
-        "r00003"
+        "m016c17ac31f1068e1934a5fc"
       ],
       "ar": [
         {
-          "row": "r00003",
+          "row": "m016c17ac31f1068e1934a5fc",
           "language": "ar",
           "start": 0,
-          "end": 386
+          "end": 386,
+          "target_start": 263
         }
       ],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m016c17ac31f1068e1934a5fc",
           "language": "fa",
           "start": 0,
-          "end": 375
+          "end": 375,
+          "target_start": 218
         }
       ]
     },
@@ -91,7 +96,8 @@
           "row": "r00004",
           "language": "ar",
           "start": 0,
-          "end": 705
+          "end": 705,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -99,9 +105,31 @@
           "row": "r00004",
           "language": "fa",
           "start": 0,
-          "end": 627
+          "end": 627,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [],
+  "insertions": [
+    {
+      "row": "m016c17ac31f1068e1934a5fc",
+      "language": "ar",
+      "target_start": 262,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "m016c17ac31f1068e1934a5fc",
+      "language": "fa",
+      "target_start": 217,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }
   ]
 }
