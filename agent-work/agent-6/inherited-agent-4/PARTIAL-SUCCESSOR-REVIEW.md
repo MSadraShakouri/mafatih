@@ -1,5 +1,14 @@
 # Review of agent-3's partial successor (agent-6, acting for agent-4)
 
+> **Correction of 2026-12-19.** This review accepted the join of `r00012` in
+> `ziyarat-aymh-bqya-alyhm`. That was wrong. The join retired the version-ambiguous row ID
+> `r00012-se62b3f362c1c151a` and gave it an ordinary alias, which is not safe for old
+> links. The item and the alias are **on hold**; see
+> `HOLD-ziyarat-aymh-bqya-alyhm-r00012.md`. Where the text below says that `r00012` is
+> answered, that no ID was reused, or that the historical-link hold is unchanged, read it
+> with this correction. The register binding of `amal-adab-vqt-khvab` (3 rows) also went
+> stale with this snapshot; that was not reported below. The other decisions stand.
+
 Date: 2026-12-18 (UTC). Frozen base `ffa01da92fbba25731356e8158c295b3824763f0`.
 
 This is an independent agent review. It is not human, scholarly, translation,
