@@ -912,3 +912,61 @@ The register group for `namaz-mhmat` was **bound** and is now stale. No hash
 was refreshed, per `docs/row-version-links.md`: the built item keeps the
 finding with zero historical target slices, so the reader warns and refuses to
 guess instead of pointing at a row that no longer exists.
+
+### 2026-11-13: successor 10 — the three `ziyarat-chharm-daayy-bad` review fixes
+
+The authoritative review at `d50bddd0c` names three corrections for this item
+and all three are applied in `2cbd458a0`:
+
+1. **The Persian cut inside `r00003` was one clause early.** It moves from
+   code point 383 to 412, after `و سببی به جانب مهر و آمرزشت،`, which is where
+   the Arabic piece ends (`إِلىٰ رَأْفَتِكَ وَ غُفْرانِكَ.`). The two pieces now
+   pair clause by clause. The bracketed practice remark stays in the first
+   Persian piece, as the review asks.
+2. **`r00013-s97df0bc172edd1d0` | `r00014` is one phrase in two rows**, in
+   both languages (`لِمَشْهَدِ حُجَّتِكَ` | `وَوَلِيِّكَ` and `زیارتگاه حجّت` |
+   `و ولیّ ات`). Joined with one U+0020 per language; insertions at `ar@78`
+   and `fa@70`; merged row `m71599d99a08340ac26621f99`. This is the third of
+   the three phrases the reviewer found running over a row boundary here; the
+   other two were joined in successor 7.
+3. **`r00015` is a direction to the reader**, not a note: it becomes an
+   `instruction`, keeping its row ID and its text.
+
+Four published rows are retired into aliases that keep their exact previous
+text and reach the new rows by source lineage. The twenty-nine Persian code
+points that moved from the second piece to the first are visible in the old
+piece's alias as a segment pointing at the new first piece — the old link
+still opens the same words.
+
+**The history check fires on `r00014`, and the answer is the successor-6
+`r00018` case again.** `history-id-check` reports `r00014` with two meanings
+in history: the current text and one that differs by a single U+0020 before
+`؛`. Checked directly:
+
+- `data/editorial-history.json` `punctuation_normalizations[0].changes[862]`
+  is exactly this edit: `ziyarat-chharm-daayy-bad/r00014/ar`,
+  `t77926bd31fada5bd85174c10` → `t3432a6ca46e34ec7161266a3`.
+- The two texts differ by one deleted space before `؛`; the Persian is
+  identical; 238 code points against 237.
+- The frozen base `ffa01da9` already carries the **normalized** text, so the
+  older value survives only in the initial import commit `0b7c1108`. Base and
+  current agree, so the two are search-equivalent.
+- `r00014` keeps a **base-row mapping**, not an ordinary alias, so the
+  script's own rule (a version-ambiguous ID must not become an ordinary alias)
+  is satisfied. `validatePunctuationHistory` agrees via `hasHistoricalRow`, and
+  `npm run validate` passes.
+
+The lesson repeats and is worth repeating: a mechanical screen firing is not
+a defect. It is a pointer to the question "does this ID have one meaning or
+two?", and the answer lives in `data/editorial-history.json`, not in the split
+record and not in the screen.
+
+Checks on `2cbd458a0`: `check-successor` **no failure** (it prints the plan
+difference and the `r00015: note -> instruction` kind change explicitly);
+`check-guarded-ids` 4 retired IDs / **0 retired guarded IDs**;
+`register-target-check` 0 rows — this item has no register group, so nothing
+stale was created here; my tiling and reconstruction verifier passes for this
+item and for all 30 items I have touched since the base; `npm run check` 306
+pass / 0 fail; `npm run validate` PASS with the same 88 warnings;
+`npm run build:data` strict pass. Detail in
+`handoffs/agent-6-successor-10.md`.
