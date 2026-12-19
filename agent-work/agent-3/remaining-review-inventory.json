@@ -1,5 +1,5 @@
 {
-  "note": "Open items from Agent 6 review records bound to 63c1be6a (recomputed 2026-11-13; updated through successor 18; namaz-rfa-asr-skhty answered by the applied state). answered_by_successor excludes them; held are excluded entirely. Findings notes are verbatim from the records. Not an approval of anything. 2026-11-13 role-only relabels applied by live revision (all records promoted to format_version 2, check-successor no failure): item-abrt-grftn-amvat r00001->note (0cb5e3c2); monajat-mnajat-hshtm-raz r00001->heading (8a3e2f0d) and r00003->recitation (15ae4220); namaz-nmazhay-shbhay-rmzan r00001->heading (9f0e1462) and r00022->instruction (93e30eec); namaz-zyn-alaabdyn-alyh r00001->instruction (158f185c). These items stay open for their remaining findings (abrt r00013/r00014; monajat guarded join r00002-piece+r00003; rmzan r00024/r00025 split+move, r00027/r00028 preserve-both; zyn r00002 split). 2026-11-13 (cont.): three prescribed structural remedies applied via live revision/merge-rows (all records format_version 2, check-successor no failure): monajat guarded exact join of r00002-piece+r00003 -> bilingual opening row m2711bbee5751bc5eb6153c13 (5f437eae, completes the item's three-part remedy); rmzan r00024->instruction and r00025 Persian continuation moved from the Arabic slot to the Persian field, instruction, old row retired as alias r00025-sf9919ad37be95c1c (648ddcef); zyn r00002 split at codepoint 13: Persian label 'دعای آن حضرت:' -> instruction row r00002-sb24dde05abb3c251, prayer stays recitation paired with its translation r00002-s1c7ff9511e88e649 (5717104e; label kind is agent-3's classification, submitted for review). rmzan r00027/r00028 preserve-both-counts needs no change (applied state already keeps both attributed versions; disclosure only). Items move to answered categories only after Agent 6's independent review. 2026-11-13 (cont. 2): reconciled Agent 6's published recovery chain e58fd51f (succ-14/17/18 findings records + recovered scripts blob-identical 3bcd1561/2597ca75/f21dd5b8/b70be776/65711cf5; corrections verified: succ-17 parent 02acb97c, 1 reused + 2 fresh IDs, 'گفت:' heading->note; succ-18 parent 403df775; succ-14 formal record complete). check-successor no failure individually on d572bef8->3a62ead1, 02acb97c->403df775, 403df775->2066a8ce. Both 528131a3 discrepancies (missing succ-14 record; channel blank lines) are now resolved by its publication. Three more prescribed relabels applied (no failure + register-target-check clean): namaz-mvsy-bn-jafr r00001->instruction 116f45a; ziyarat-vdaa-amyralmvmnyn r00001->instruction 42ed7b8; ziyarat-zyn-alaabdyn-baqr piece 2 'زیارت کن'->instruction bc730be. khavas-hrz-hsn-asgry title relabel DROPPED before push: the title row r00001-saa3ec3f116259495 is a register target row and the relabel retires hash-based IDs; register migration must handle it (relabel re-proposed there). ziyarat-bad-rza-alyh r00001 excluded: attributed source frame + prescription mixed; guidance requested. Items stay open until independent review. 2026-11-13 (cont. 3): Agent 6 published nine reviews at 90ac718 for the six role-only commits (6a2abfed) and three structural revisions (860fbba0); all nine findings.json verified: base=ffa01da9, result=my exact commits, parents correct; verify-findings rerun against MY matching working tree: no failure on all nine (Agent 6's earlier failure was against its stale recovery working tree - resolved, not treated as passed). namaz-zyn-alaabdyn-alyh, monajat-mnajat-hshtm-raz, namaz-nmazhay-shbhay-rmzan move to answered_by_successor (all findings applied and independently reviewed; rmzan r00027/r00028 preserve-both needs no change). item-abrt-grftn-amvat: r00001 reviewed (0cb5e3c2); guidance received - r00013 recitation->quotation applied fb91c605 (plan 6a8b9d72, PENDING review); r00014-s75556eaa0c8da179 stays recitation per guidance (no change needed). Still open: abrt r00013 review; batch-3 review (116f45a/42ed7b8/bc730be); bad-rza guidance; qsh-ahmy-mn ambiguity; succ-17 stale channel message correction. 2026-11-13 (cont. 4): Agent 6 published batch-3 reviews (116f45a/42ed7b8/bc730be) at 452518a7 on the ORIGINAL feb84cc7-based branch - commit verified metadata-only (0 data files); all 14 backfilled findings records blob-identical to the clean-recovery copies (90ac718); the three new records verified against my snapshots (verify-findings no failure x3, base/result exact, parents chained); only the three messages imported. vdaa and baqr -> answered_by_successor (all findings applied+reviewed). mvsy stays open: its r00002 label-split finding (Persian label embedded in Arabic recitation, same pattern as zyn r00002) still pending - applied separately this turn. Agent 6 still owes: fb91c605 (abrt r00013) review, bad-rza guidance, succ-17 stale message correction, republish of batch-3 records on the clean recovery branch. 2026-11-13 (cont. 5): mvsy r00002 label split applied 288da2db (plan a83f8a75): 'دعای آن حضرت:' carved out of the merged opening row's Arabic at cp 13 (instruction row r00002-sb24dde05abb3c251); merged row m57c43eea809e9cf5643ee9c9 retired as alias, remainder re-joins r00003 with the reviewed both-space seam (merges.left=remainder piece id r00002-s1c7ff9511e88e649). check-successor no failure; register clean. mvsy PENDING review of 116f45a + 288da2db; then all its findings are addressed. 2026-11-13 (cont. 6): Agent 6 republished batch-3 records + bad-rza guidance + corrected succ-17 message on the CLEAN recovery branch dbca0faa (metadata-only, 0 data files; contaminated original branch not used). dbca batch-3 records verified against my snapshots (verify-findings no failure x3); succ-17 message corrected in place in my channel (2 fresh + 1 reused ID, sc5e9d95 from successor 8). bad-rza guidance executed: r00001/fa split at cp 49 (a0b87e45, plan a43c6885) - attribution frame note (boundary space kept with preceding piece per reviewed khavas convention), prescription instruction; register row r00017-sa19d7be45dbbf8e9 untouched (0 retired/changed). bad-rza PENDING review. Remaining open items need guidance: namaz-jafr-tyar-rhmh r00009-s546cce4ecd0212d6 (report/formulas/counts distinction - offsets+kinds requested), item-adab-msafryn r00011 (heading/practice/report/spoken distinction - requested), item-qsh-ahmy-mn r00002/r00003 (ambiguity held), ziyarat-vrvd-an-qm r00003/r00004 (ambiguity held). Purely-relabel queue exhausted (khavas title reserved for register migration).",
+  "note": "Open items from Agent 6 review records bound to 63c1be6a (recomputed 2026-11-13; updated through successor 18; namaz-rfa-asr-skhty answered by the applied state). answered_by_successor excludes them; held are excluded entirely. Findings notes are verbatim from the records. Not an approval of anything. 2026-11-13 role-only relabels applied by live revision (all records promoted to format_version 2, check-successor no failure): item-abrt-grftn-amvat r00001->note (0cb5e3c2); monajat-mnajat-hshtm-raz r00001->heading (8a3e2f0d) and r00003->recitation (15ae4220); namaz-nmazhay-shbhay-rmzan r00001->heading (9f0e1462) and r00022->instruction (93e30eec); namaz-zyn-alaabdyn-alyh r00001->instruction (158f185c). These items stay open for their remaining findings (abrt r00013/r00014; monajat guarded join r00002-piece+r00003; rmzan r00024/r00025 split+move, r00027/r00028 preserve-both; zyn r00002 split). 2026-11-13 (cont.): three prescribed structural remedies applied via live revision/merge-rows (all records format_version 2, check-successor no failure): monajat guarded exact join of r00002-piece+r00003 -> bilingual opening row m2711bbee5751bc5eb6153c13 (5f437eae, completes the item's three-part remedy); rmzan r00024->instruction and r00025 Persian continuation moved from the Arabic slot to the Persian field, instruction, old row retired as alias r00025-sf9919ad37be95c1c (648ddcef); zyn r00002 split at codepoint 13: Persian label 'دعای آن حضرت:' -> instruction row r00002-sb24dde05abb3c251, prayer stays recitation paired with its translation r00002-s1c7ff9511e88e649 (5717104e; label kind is agent-3's classification, submitted for review). rmzan r00027/r00028 preserve-both-counts needs no change (applied state already keeps both attributed versions; disclosure only). Items move to answered categories only after Agent 6's independent review. 2026-11-13 (cont. 2): reconciled Agent 6's published recovery chain e58fd51f (succ-14/17/18 findings records + recovered scripts blob-identical 3bcd1561/2597ca75/f21dd5b8/b70be776/65711cf5; corrections verified: succ-17 parent 02acb97c, 1 reused + 2 fresh IDs, 'گفت:' heading->note; succ-18 parent 403df775; succ-14 formal record complete). check-successor no failure individually on d572bef8->3a62ead1, 02acb97c->403df775, 403df775->2066a8ce. Both 528131a3 discrepancies (missing succ-14 record; channel blank lines) are now resolved by its publication. Three more prescribed relabels applied (no failure + register-target-check clean): namaz-mvsy-bn-jafr r00001->instruction 116f45a; ziyarat-vdaa-amyralmvmnyn r00001->instruction 42ed7b8; ziyarat-zyn-alaabdyn-baqr piece 2 'زیارت کن'->instruction bc730be. khavas-hrz-hsn-asgry title relabel DROPPED before push: the title row r00001-saa3ec3f116259495 is a register target row and the relabel retires hash-based IDs; register migration must handle it (relabel re-proposed there). ziyarat-bad-rza-alyh r00001 excluded: attributed source frame + prescription mixed; guidance requested. Items stay open until independent review. 2026-11-13 (cont. 3): Agent 6 published nine reviews at 90ac718 for the six role-only commits (6a2abfed) and three structural revisions (860fbba0); all nine findings.json verified: base=ffa01da9, result=my exact commits, parents correct; verify-findings rerun against MY matching working tree: no failure on all nine (Agent 6's earlier failure was against its stale recovery working tree - resolved, not treated as passed). namaz-zyn-alaabdyn-alyh, monajat-mnajat-hshtm-raz, namaz-nmazhay-shbhay-rmzan move to answered_by_successor (all findings applied and independently reviewed; rmzan r00027/r00028 preserve-both needs no change). item-abrt-grftn-amvat: r00001 reviewed (0cb5e3c2); guidance received - r00013 recitation->quotation applied fb91c605 (plan 6a8b9d72, PENDING review); r00014-s75556eaa0c8da179 stays recitation per guidance (no change needed). Still open: abrt r00013 review; batch-3 review (116f45a/42ed7b8/bc730be); bad-rza guidance; qsh-ahmy-mn ambiguity; succ-17 stale channel message correction. 2026-11-13 (cont. 4): Agent 6 published batch-3 reviews (116f45a/42ed7b8/bc730be) at 452518a7 on the ORIGINAL feb84cc7-based branch - commit verified metadata-only (0 data files); all 14 backfilled findings records blob-identical to the clean-recovery copies (90ac718); the three new records verified against my snapshots (verify-findings no failure x3, base/result exact, parents chained); only the three messages imported. vdaa and baqr -> answered_by_successor (all findings applied+reviewed). mvsy stays open: its r00002 label-split finding (Persian label embedded in Arabic recitation, same pattern as zyn r00002) still pending - applied separately this turn. Agent 6 still owes: fb91c605 (abrt r00013) review, bad-rza guidance, succ-17 stale message correction, republish of batch-3 records on the clean recovery branch. 2026-11-13 (cont. 5): mvsy r00002 label split applied 288da2db (plan a83f8a75): 'دعای آن حضرت:' carved out of the merged opening row's Arabic at cp 13 (instruction row r00002-sb24dde05abb3c251); merged row m57c43eea809e9cf5643ee9c9 retired as alias, remainder re-joins r00003 with the reviewed both-space seam (merges.left=remainder piece id r00002-s1c7ff9511e88e649). check-successor no failure; register clean. mvsy PENDING review of 116f45a + 288da2db; then all its findings are addressed. 2026-11-13 (cont. 6): Agent 6 republished batch-3 records + bad-rza guidance + corrected succ-17 message on the CLEAN recovery branch dbca0faa (metadata-only, 0 data files; contaminated original branch not used). dbca batch-3 records verified against my snapshots (verify-findings no failure x3); succ-17 message corrected in place in my channel (2 fresh + 1 reused ID, sc5e9d95 from successor 8). bad-rza guidance executed: r00001/fa split at cp 49 (a0b87e45, plan a43c6885) - attribution frame note (boundary space kept with preceding piece per reviewed khavas convention), prescription instruction; register row r00017-sa19d7be45dbbf8e9 untouched (0 retired/changed). bad-rza PENDING review. Remaining open items need guidance: namaz-jafr-tyar-rhmh r00009-s546cce4ecd0212d6 (report/formulas/counts distinction - offsets+kinds requested), item-adab-msafryn r00011 (heading/practice/report/spoken distinction - requested), item-qsh-ahmy-mn r00002/r00003 (ambiguity held), ziyarat-vrvd-an-qm r00003/r00004 (ambiguity held). Purely-relabel queue exhausted (khavas title reserved for register migration). 2026-11-13 (cont. 7): Agent 6's formal accepts at cd4c0f0 (metadata-only, 0 data files; both records verify-findings no failure, base/result exact, parents correct): fb91c605 abrt r00013 ACCEPT, 288da2db mvsy ACCEPT. item-abrt-grftn-amvat and namaz-mvsy-bn-jafr -> answered_by_successor (all findings addressed; abrt r00014 keep-recitation per guidance = no change; mvsy r00003 preserve-anomaly = disclosure). Feasible prescribed batch identified from carried findings (all register-free, remedies explicit): dua-svm-daahay-vqt join (3) r00012|r00013-piece1 (free join per note); khavas-tfal-qran-mjyd r00002 role->instruction then guarded join with r00003; sahifa-chharshnbh (1) guarded join r00004|r00005-piece1 both-space + (2) move the Persian cut of r00005 before 'خدایا!'. 2026-11-13 (cont. 8): sahifa-chharshnbh remedies applied dbb67390 (plan 25f0877a): Persian cut of r00005 moved before 'خدایا! ' (lineage-v2 re-cut) + guarded both-space join r00004|piece1; check-successor no failure; register clean; check-guarded-ids 0 guarded; history-id-check discloses r00004 as version-ambiguous (two historical ar readings t430b4e4/tb196245, ambiguity PREDATES the join; disclosed per the standing disclose-don't-normalize rule). BLOCKED: dua-svm-daahay-vqt join (3) and khavas-tfal-qran-mjyd role-revision+join - revise composition fails with duplicate-alias errors because these items' live piece IDs (earlier-era joins/re-splits, e.g. md4a57215..., r00002-sb9f57278...) do NOT match structure-hash regeneration from the committed plans (verified by recomputation probe); faithful plan refresh would mint different IDs and mass-retire. Needs Agent 6 guidance or a migration path. dua (3) was explicitly 'free' per the review - blocked purely by tooling.",
   "held": [
     "amal-adab-vzv",
     "dua-hsyn-alyh-alslam",
@@ -67,6 +67,22 @@
       "source": "agent-6 batch-3 reviews at 452518a7 (metadata-only import after independent verification; republish-on-recovery requested)",
       "successors": [
         "bc730be"
+      ]
+    },
+    {
+      "item": "item-abrt-grftn-amvat",
+      "source": "agent-6 formal accept at cd4c0f0 (2026-11-13); all findings addressed (abrt: r00001 0cb5e3c2, r00013 fb91c605 quotation, r00014 keep recitation per guidance; mvsy: r00001 116f45a, r00002 label 288da2db, r00003 preserve-as-is)",
+      "successors": [
+        "0cb5e3c2",
+        "fb91c605"
+      ]
+    },
+    {
+      "item": "namaz-mvsy-bn-jafr",
+      "source": "agent-6 formal accept at cd4c0f0 (2026-11-13); all findings addressed (abrt: r00001 0cb5e3c2, r00013 fb91c605 quotation, r00014 keep recitation per guidance; mvsy: r00001 116f45a, r00002 label 288da2db, r00003 preserve-as-is)",
+      "successors": [
+        "116f45a",
+        "288da2db"
       ]
     }
   ],
@@ -643,40 +659,6 @@
           "split": "revise",
           "kind": "accept",
           "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00013/fa: The first piece is the end of the sentence from r00012. The cut after it is good."
-        }
-      ]
-    },
-    {
-      "item": "item-abrt-grftn-amvat",
-      "layout_note": "Content review at exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001: The Persian prose is advice and commentary, not recitation. r00013: The Arabic includes an attributed report and quoted divine instruction, paired with Persian; distinguish narration from prescribed recitation. r00014: The colophon and its closing Arabic blessing are quoted authorial text, not automatically a reader recitation. The Persian verses are attributed to Nizami and retain poetic line order; review does not certify attribution. Preserve text, source spans and historical IDs; no scholarly, medical, rights or human certification.",
-      "findings": [
-        {
-          "row": "r00001",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The Persian prose is advice and commentary, not recitation."
-        },
-        {
-          "row": "r00013",
-          "language": "ar",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00013/ar: The Arabic includes an attributed report and quoted divine instruction, paired with Persian; distinguish narration from prescribed recitation."
-        },
-        {
-          "row": "r00013",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00013/fa: The Arabic includes an attributed report and quoted divine instruction, paired with Persian; distinguish narration from prescribed recitation."
-        },
-        {
-          "row": "r00014",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00014/fa: The colophon and its closing Arabic blessing are quoted authorial text, not automatically a reader recitation."
         }
       ]
     },
@@ -1342,47 +1324,6 @@
       "item": "namaz-khvf-zalm",
       "layout_note": "Follow-up independent content review of exact author snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: The prayer for blessing, mercy and help and its Persian rendering are separate after the instruction to finish the preceding supplication. r00003: Arabic recitation output(s) r00003-se283c95e6594ac46 and Persian recitation output(s) r00003-sa800142d710dfc87 are separate; inspect correspondence and exact clause boundaries, preserve source omissions/differences, and use only guarded, link-preserving regrouping. Earlier structural acceptance did not decide semantic alignment; this finding supersedes that layout acceptance. No source or rights certification.",
       "findings": []
-    },
-    {
-      "item": "namaz-mvsy-bn-jafr",
-      "layout_note": "Content review of exact snapshot 680317220f161994082132d8fb9aeb8dcc4d48e1: r00001: The two-rakat procedure is labelled note; distinguish it as a direction. r00002: The Persian label دعای آن حضرت is embedded in Arabic recitation; the Arabic/Persian sentence ends at مِنَ / از and continues in r00003. r00003: The opening completes the preceding request for forgiveness. Preserve the apparent Persian source anomaly rather than silently revising it. Preserve existing source text, reported claims, historic IDs and any source-language asymmetry. Not human, scholarly, translation, medical or rights certification.",
-      "findings": [
-        {
-          "row": "r00001",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00001/fa: The two-rakat procedure is labelled note; distinguish it as a direction."
-        },
-        {
-          "row": "r00002",
-          "language": "ar",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/ar: The Persian label دعای آن حضرت is embedded in Arabic recitation; the Arabic/Persian sentence ends at مِنَ / از and continues in r00003."
-        },
-        {
-          "row": "r00002",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00002/fa: The Persian label دعای آن حضرت is embedded in Arabic recitation; the Arabic/Persian sentence ends at مِنَ / از and continues in r00003."
-        },
-        {
-          "row": "r00003",
-          "language": "ar",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/ar: The opening completes the preceding request for forgiveness. Preserve the apparent Persian source anomaly rather than silently revising it."
-        },
-        {
-          "row": "r00003",
-          "language": "fa",
-          "split": "revise",
-          "kind": "revise",
-          "note": "Content review at 680317220f161994082132d8fb9aeb8dcc4d48e1, r00003/fa: The opening completes the preceding request for forgiveness. Preserve the apparent Persian source anomaly rather than silently revising it."
-        }
-      ]
     },
     {
       "item": "namaz-sayr-adab",

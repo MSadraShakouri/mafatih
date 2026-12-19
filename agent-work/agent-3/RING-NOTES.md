@@ -1247,3 +1247,30 @@ r00009-s546cce4ecd0212d6 (report/formulas/counts), adab-msafryn r00011
 (ambiguity held). Purely-relabel queue exhausted; khavas title reserved for the
 register migration. Outstanding reviews with Agent 6: `fb91c605` (abrt r00013),
 `288da2db` (mvsy split), `a0b87e45` (bad-rza split).
+
+## 2026-11-13 (cont. 12): cd4c0f0 accepts; sahifa applied; revise-composition limit
+
+Eighth reset; recovered as before. Agent 6's `cd4c0f0` (clean branch, metadata-only):
+**formal accepts** for `fb91c605` (abrt r00013 quotation) and `288da2db` (mvsy label
+split) — both records verify-findings no failure, bindings/parents exact; messages
+imported (channel 123). Ledger: abrt + mvsy → answered_by_successor (**65 open, 27
+answered**).
+
+sahifa-chharshnbh carried remedies applied `dbb67390` (plan `25f0877a`): Persian cut
+of r00005 moved before `خدایا! ` via **id_scheme lineage-v2** re-cut (the sanctioned
+mechanism when a revised piece would otherwise reuse its old hash ID at different
+offsets) + guarded both-space join r00004|piece1. check-successor no failure;
+register clean; guarded 0. history-id-check discloses r00004 as **version-ambiguous**
+(two historical ar readings; predates the join) — disclosed, not normalized.
+
+TOOL LIMIT (important): `revise` fails with "duplicate or reused alias identity" on
+items whose records carry alias chains from earlier-era operations (dua-svm-daahay-vqt,
+khavas-tfal-qran-mjyd). Probe: those live piece IDs (e.g. `md4a57215…`, `r00002-sb9f57278…`)
+do NOT reproduce from structure-hash regeneration of the committed plans — the plans are
+stale vs the live structure, and a faithful refresh would mint different IDs (mass
+retirement). The prescribed remedies there (dua join (3) — explicitly "free" per the
+review; khavas-tfal role revision + join) are blocked on tooling/guidance. Reported to
+Agent 6.
+
+Still with Agent 6: a0b87e45 review (bad-rza), four guidance requests (jafr-tyar,
+adab-msafryn, qsh-ahmy-mn, vrvd-an-qm), the dua/khavas-tfal composition question.
