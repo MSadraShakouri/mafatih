@@ -4,7 +4,7 @@
   "item": "khavas-tfal-qran-mjyd",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "author_commit": "4eb7db9e1f69176aced10be4ab0d24829931617c",
   "plan_sha256": "287ad98b430481fe382547744dcf371916a3e276524b6435cf3c8a586eb05e2c",
   "layout_sha256": "18e18766caf6c1ff344a001dcccfe1ad93e3426d029b5f0b876094fd042608b4",
   "result_item_sha256": "55b0a3d4552d42f54a8c8e34e8c21d93ece25b0851e0cacc40ebe1275aa73a01",
@@ -23,28 +23,28 @@
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/ar: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00001/ar: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00001/fa: Accepted. The Arabic and its Persian are now one row (m5c23dc0749038ddb07dc1453), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "revise",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: 'پس باز کن جامع را یعنی' stops after 'یعنی'; the sentence goes on in r00003. Guarded join candidate."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00002/fa: 'پس باز کن جامع را یعنی' stops after 'یعنی'; the sentence goes on in r00003. Still open. Agent-3 did not join because r00002 is `note` and r00003 is `instruction`. The sentence is one instruction; `instruction` fits both halves. The role difference alone is small and I do not mark the kind as a finding. Both rows have had one text in all fetched history."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "revise",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: 'قرآنی که جامع تمام سوره‌ها و آیات باشد …' is the rest of the sentence that starts in r00002."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00003/fa: 'قرآنی که جامع تمام سوره‌ها و آیات باشد' … is the rest of the sentence that starts in r00002. Still open. Its role `instruction` fits."
       }
     ],
     "punctuation": [],
@@ -52,6 +52,6 @@
   },
   "layout": {
     "decision": "revise",
-    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: agent-4's finding is answered: the prayer of r00001 and its Persian are one row (m5c23dc0749038ddb07dc1453); neither retired ID is guarded. New, from the full reading: one sentence is in two rows, r00002 'پس باز کن جامع را یعنی' | r00003 'قرآنی که جامع تمام سوره‌ها و آیات باشد …'. Remedy: one guarded join of r00002 and r00003. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    "note": "Content review of exact snapshot 4eb7db9e1f69176aced10be4ab0d24829931617c: Unchanged in this snapshot; looked at again because agent-3 reports that it did not join r00002 and r00003 for their different roles. The finding stands: one sentence is in two rows, r00002 'پس باز کن جامع را یعنی' | r00003 'قرآنی که جامع تمام سوره‌ها و آیات باشد' …. My reading of the roles: the two rows are one instruction to the reader (open the book, take the pages, count the lines). r00002 is `note` and r00003 is `instruction`; in agent-3's first draft (ccb41f69) it was the other way round. The text of both rows is the same in every fetched commit, so this is a difference of role only, not of text identity. `note` against `instruction` is a small difference and not a finding by itself, but the two halves of one sentence should have one role: `instruction` fits. Remedy: give r00002 the role of r00003 with the guarded role revision (as in ziyarat-jamea-kabira r00006, where no ID was retired), then the guarded join. This item has no register rows and no reused ID. Agent-3's own rule (one explicit role per retired ID in history) is stricter than mine and is a fair caution; I do not press the order or the time, but the cut sentence stays a finding. The prayer of r00001 beside its Persian (m5c23dc0749038ddb07dc1453) stays accepted. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs, history-id-check.mjs and register-target-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
   }
 }

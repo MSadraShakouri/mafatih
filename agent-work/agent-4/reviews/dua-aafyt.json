@@ -4,11 +4,11 @@
   "item": "dua-aafyt",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "author_commit": "4eb7db9e1f69176aced10be4ab0d24829931617c",
   "plan_sha256": "738e86a97d830f4b1e7ff5f8abcc96998b891d6f27e01687e54c175d6b5f071f",
-  "layout_sha256": "6b8f60352e06c31cf0f525493887d40fbceb3eb8d2db54777908d867c1d83b9b",
-  "result_item_sha256": "861957a7dc759fcf8f55d4d9eaa453f2beca60358ebb7a3f9cca87af7b5b0ebe",
-  "result_record_sha256": "dd1a0f5e2aac3b5974c5827f0e93bb059421cc5230887b291021c23dfce2bed8",
+  "layout_sha256": "7ead6cfdcf837da04d6c772daff03fad41233a2574a4307a7113e537e77f4334",
+  "result_item_sha256": "a8d41a766193fa55a544ae63c5475cc842356a2598f619033efdbb987b31e6de",
+  "result_record_sha256": "ced6d7543d78d40fc5e4f4b3bb24957797f2fd31513dc4ec961fc90ca2028bdf",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,84 +23,108 @@
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/ar: Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00001/ar: Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00001",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00001/fa: Accepted. The Arabic and its Persian are now one row (mc860e47fd3740f64fe5f623d), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00002",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00002/ar: Read in full at 3db9bd9b; this row is unchanged at this snapshot (mapping check: same row ID, same text). The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00002/fa: Read in full at 3db9bd9b; this row is unchanged at this snapshot (mapping check: same row ID, same text). The cuts and the role fit the text. No finding."
       },
       {
         "row": "r00003",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/ar: The pairing is accepted: the prayer and its Persian are one row (m7d50fd13aa279ea10c92ad6c), joined exactly; neither retired ID is guarded. Open: the row ends 'صَلِّ عَلَىٰ' and the phrase ends in r00004 ('مُحَمَّدٍ وَ آلِهِ'). Guarded join candidate with r00004."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00003/ar: Accepted. m7d50fd13aa279ea10c92ad6c (the prayer of r00003 with its Persian) and r00004 are now one row (m92a544a6fdbad70edd07e220), each language joined with one proposed space (decided separately below). I read the joined row: the Arabic phrase is whole and stands beside its whole Persian. Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias. The Persian instruction pieces of this field are their own rows, as before."
       },
       {
         "row": "r00003",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: The Persian ends with a hanging 'بر'; 'محمّد و خاندانش درود فرست' is in r00004. Goes with the Arabic."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00003/fa: Accepted. m7d50fd13aa279ea10c92ad6c and r00004 are now one row (m92a544a6fdbad70edd07e220), each language joined with one proposed space (decided separately below). I read the joined row: the Arabic phrase is whole and stands beside its whole Persian. Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: Begins 'مُحَمَّدٍ وَ آلِهِ', the end of the phrase from r00003."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00004/ar: Accepted. m7d50fd13aa279ea10c92ad6c and r00004 are now one row (m92a544a6fdbad70edd07e220), each language joined with one proposed space (decided separately below). I read the joined row: the Arabic phrase is whole and stands beside its whole Persian. Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: Begins 'محمّد و خاندانش درود فرست', the end of the phrase from r00003."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00004/fa: Accepted. m7d50fd13aa279ea10c92ad6c and r00004 are now one row (m92a544a6fdbad70edd07e220), each language joined with one proposed space (decided separately below). I read the joined row: the Arabic phrase is whole and stands beside its whole Persian. Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00005",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00005/ar: Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00005",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00005/fa: Accepted. The Arabic and its Persian are now one row (m701dacf336f6392d8478dd7b), joined exactly with no added character; I read both. The two earlier row IDs are aliases, and neither is a guarded ID (checked against the provisional register, the 23 reused IDs and the history of this item)."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 4eb7db9e1f69176aced10be4ab0d24829931617c, r00006/fa: Read in full at 3db9bd9b; this row is unchanged at this snapshot (mapping check: same row ID, same text). The cuts and the role fit the text. No finding."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: Three of agent-4's findings are answered: the prayers of r00001, r00003 and r00005 are each beside their Persian (mc860e47fd3740f64fe5f623d, m7d50fd13aa279ea10c92ad6c, m701dacf336f6392d8478dd7b); no retired ID is guarded. Still open, as agent-3 itself says: the prayer of r00003 runs into r00004 inside a phrase, 'صَلِّ عَلَىٰ' | 'مُحَمَّدٍ وَ آلِهِ', Persian 'بر' | 'محمّد و خاندانش درود فرست'. Remedy: a guarded join of m7d50fd13aa279ea10c92ad6c and r00004 (neither of the two rows to join is guarded or a register target). The Arabic inside the Persian field of r00002 and the extra Persian word in r00005 are source text and stay. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot 4eb7db9e1f69176aced10be4ab0d24829931617c: All findings are answered. The prayer of base rows r00003 and r00004 is now one row (m92a544a6fdbad70edd07e220) beside its whole Persian: the phrase 'صَلِّ عَلَىٰ مُحَمَّدٍ وَ آلِهِ' and its Persian 'بر محمّد و خاندانش درود فرست' are no longer cut. The earlier joined row m7d50fd13aa279ea10c92ad6c and base row r00004 are kept as an alias and a mapping; neither is guarded or a register target. Two proposed spaces, decided one by one: both accepted. The two register targets of this item (r00001-s3db48b9cdceccaca, r00005-s1461543daf3ad696) are unchanged. The Arabic inside the Persian field of r00002 and the extra Persian word in r00005 are source text and stay. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "m92a544a6fdbad70edd07e220",
+      "language": "ar",
+      "target_start": 257,
+      "value": " ",
+      "left": "m7d50fd13aa279ea10c92ad6c",
+      "right": "r00004",
+      "reason": "Separate words at a source row boundary",
+      "decision": "accept",
+      "note": "Spacing review at 4eb7db9e1f69176aced10be4ab0d24829931617c: Accepted. One U+0020 between 'صَلِّ عَلَىٰ' and 'مُحَمَّدٍ وَ', at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    },
+    {
+      "row": "m92a544a6fdbad70edd07e220",
+      "language": "fa",
+      "target_start": 216,
+      "value": " ",
+      "left": "m7d50fd13aa279ea10c92ad6c",
+      "right": "r00004",
+      "reason": "Separate words at a source row boundary",
+      "decision": "accept",
+      "note": "Spacing review at 4eb7db9e1f69176aced10be4ab0d24829931617c: Accepted. One U+0020 between 'نمی‌تواند، بر' and 'محمّد و', at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes. The Persian 'بر' now stands before the name it governs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }
