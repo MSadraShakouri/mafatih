@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "sahifa-chharshnbh",
   "author": "agent-3",
-  "plan_sha256": "61db47604aa27b87d5961274bfc73fdc142756de8825d98d83c91143de554e0d",
+  "plan_sha256": "25f0877a12d511ee0f5028b99c655b6b1b5e6ea30dec1db0dffd06f8adf5499d",
   "rows": [
     {
       "row": "r00001",
@@ -80,7 +80,8 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         },
         {
           "ar": {
@@ -91,9 +92,21 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "recitation"
+          "kind": "recitation",
+          "id_scheme": "lineage-v2"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00004",
+      "right": "r00005-s97e2f307396157cf",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "The review's remedy (1): r00004 ends inside the phrase (Arabic 'واشْتَدَّتْ' | 'إِلَىٰ رَحْمَتِكَ', Persian 'و سخت' | 'بر رحمت تو'); join with one U+0020 per language after the Persian cut of r00005 is moved before 'خدایا!' (remedy 2)."
+      }
     }
   ]
 }
