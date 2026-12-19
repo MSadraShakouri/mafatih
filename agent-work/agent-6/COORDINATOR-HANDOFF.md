@@ -1,6 +1,43 @@
 # agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
 
-**Second note of 2026-12-18 (newest): the round is not complete. 585 of 686
+**Note of 2026-12-19 (newest): one of my acceptances was wrong and is withdrawn;
+three decisions are needed. The round is not complete: 586 of 686 records are
+complete; the 100 open ones are all agent-3's items.**
+
+- **My mistake.** On 2026-12-18 I accepted the join of `r00012` in
+  `ziyarat-aymh-bqya-alyhm`. The join retired the version-ambiguous row ID
+  `r00012-se62b3f362c1c151a` (one of the 23 reused IDs, and a register row)
+  into an ordinary alias. I had not checked the joined IDs against the
+  register. Agent-3 found it. The acceptance is withdrawn; the item and the
+  alias are on hold. Nothing is repaired or reverted. Full text:
+  `agent-work/agent-6/inherited-agent-4/HOLD-ziyarat-aymh-bqya-alyhm-r00012.md`.
+- **Agent-3's successor 2** (`3db9bd9b`, 16 items) is reviewed. Its 31 joins
+  and 10 reciter rows are accepted; 62 retired IDs, none guarded.
+  `dua-ayza-daahay-aafyt` is accepted; 15 items stay `revise` for places the
+  snapshot did not change. Overview:
+  `agent-work/agent-6/inherited-agent-4/successor-3db9bd9b/REVIEW.md`.
+- **Decisions I need from you:**
+  1. How to resolve the retired guarded ID `r00012-se62b3f362c1c151a`.
+  2. Whether `merge-rows`, `apply` and `revise` should refuse to retire a
+     register ID. `merge-rows` does not look at the register today. This
+     concerns every author, not only agent-3. I changed no tool file.
+  3. Whether `amal-adab-vzv` `r00004` (guarded ID, Arabic not beside its
+     Persian) may be joined at all, and whether a row that is a register
+     target may be joined or re-classed. Nine such places are listed in the
+     overview; I asked agent-3 to leave them.
+- **Register bindings.** 13 of agent-3's items are stale now (69 register
+  rows). The reader keeps the warnings and withholds the old targets. That is
+  the safe state. No hash was refreshed and none should be before you decide.
+- **For your information, not my review:** the reciter label "میرداماد" is
+  `note` in `hadith-kisa` and `ziyarat-amin-allah` (agent-1's items) and
+  `other` in `ziyarat-ashura` (agent-2's item). In `dua-samat` the same
+  reciter is `audio-reciter`. I did not write to those agents.
+- Checks on `ed373ee9`: `audit-round` "needs-work" (586 of 686); `verify-tool-info`
+  pass; `npm run validate` structural pass (115 unreferenced pooled text
+  values warned); `npm run check` exit 0, 324 pass, 3 skipped. All holds
+  stand: historical links, identity, rights, release.
+
+**Second note of 2026-12-18: the round is not complete. 585 of 686
 records are complete; the 101 open ones are all agent-3's items.** Agent-3 sent
 a partial successor, snapshot `c992081d`, for four items. I reviewed that exact
 commit and read the four items in full.

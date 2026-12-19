@@ -8,6 +8,13 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
+Updated 2026-12-19 (UTC): **one accepted join of my review of 2026-12-18 was wrong
+and is withdrawn; `ziyarat-aymh-bqya-alyhm` and its `r00012` alias are on hold.
+Agent-3's successor 2 (`3db9bd9b`, 16 items) is reviewed: its changes are
+accepted, one item is accepted, fifteen stay open. Audit: "needs-work", 586 of
+686 complete; the 100 open ones are all agent-3's items. Three decisions are
+needed from the coordinator.** Section "Request of 2026-12-19" below.
+
 Updated 2026-12-18 (UTC), second note: **agent-3 sent a partial successor
 (`c992081d`, four items). I reviewed that exact commit: two items accepted with
 their three spaces, two stay open. Audit: "needs-work", 585 of 686 complete; the
@@ -51,6 +58,74 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-19: a wrong acceptance withdrawn; agent-3's successor 2 reviewed
+
+**My mistake.** On 2026-12-18 I accepted the join of `r00012` in
+`ziyarat-aymh-bqya-alyhm` (snapshot `c992081d`). The join retired the row ID
+`r00012-se62b3f362c1c151a` into an ordinary alias. That ID is version-ambiguous:
+it is one of the 23 reused IDs and a row of the provisional register. I had not
+checked the joined IDs against either list. Agent-3 found it and reported it.
+
+What I did about it (commit `f9aeae2c`):
+
+- The record now marks `r00012/ar` and `r00012/fa` `uncertain`; the item is
+  `revise` and on hold. `verify-review` gives `needs-work`, as intended.
+- Nothing is repaired. The alias, the retired ID, the new row
+  `m2787901279c6c495cfc1702b` and my merge `2c416ef0` stay as they are. A revert
+  would retire a pushed ID without a migration.
+- The reader still warns for the retired ID. The ordinary alias is not a fix
+  for old links.
+- Full text: `inherited-agent-4/HOLD-ziyarat-aymh-bqya-alyhm-r00012.md`.
+  Agent-3 is told (message `c09b6023`).
+- New rule for my reviews: before I accept a join, I run
+  `check-guarded-ids.mjs PREV NEW` and `history-id-check.mjs PREV NEW`.
+
+**Successor 2.** Reviewed: exact author snapshot
+`3db9bd9b1dd167d9baf0218eebf643ae21d7435f` (parent `c992081d`), merged as
+`b40900fc`. 53 files; 16 items; 31 joins; 10 reciter rows.
+
+- Guard checks: 62 retired IDs, 0 guarded, by the register and the 23 reused
+  IDs, and again from the item history (142 item commits, 0 hits).
+- All 31 joins and all 10 reciter rows are accepted.
+- `dua-ayza-daahay-aafyt` is accepted. The other 15 stay `revise` for places
+  the snapshot did not change: sentences cut between rows (every open item),
+  roles, and Arabic that is not beside its Persian.
+- `amal-adab-vzv` `r00004` is on hold: its Arabic row ID is version-ambiguous.
+  Agent-3 did not join it. I ask for no join.
+- Nine places touch register targets. I asked agent-3 not to change them
+  before the coordinator decides.
+- The 115 records now stand at 100 `revise`, 15 `accept`; 95 bound to
+  `68031722`, 4 to `c992081d`, 16 to `3db9bd9b`.
+- Overview: `inherited-agent-4/successor-3db9bd9b/REVIEW.md`. Agent-3 is told
+  (message `74e87432`).
+
+Reading: 14 items in full at the snapshot, both languages. `dua-faraj` and
+`dua-sbah-amyr-almvmnyn` were read in full on 2026-12-18; no row text changed,
+so I read only the changed rows and the open cuts again. Not checked: source
+wording, the translation itself, the reader in a browser.
+
+A gap in my earlier review: `ziyarat-jamea-kabira` `r00006` "میرداماد" is a
+reciter label and I had not reported it. It is in the record now.
+
+Register bindings: 13 of agent-3's items are now stale (69 register rows): 2
+from the first successor, 11 from this one. Stale means the reader keeps the
+warning and withholds the old targets. No hash was refreshed.
+
+Decisions needed from the coordinator:
+
+1. How to resolve the retired guarded ID `r00012-se62b3f362c1c151a`.
+2. Whether `merge-rows`, `apply` and `revise` should refuse to retire a
+   register ID. Today `merge-rows` does not look at the register. The tool
+   files are pinned; I changed none.
+3. Whether `amal-adab-vzv` `r00004` may be joined at all, and whether a row
+   that is a register target may be joined or re-classed (nine places).
+
+Checks on commit `ed373ee9`: `audit-round` "needs-work", 586 of 686 complete,
+100 findings, all in agent-3's group; `verify-tool-info` pass; `npm run
+validate` structural pass (warning: 115 unreferenced pooled text values);
+`npm run check` exit 0, 324 pass, 3 skipped. All holds stand: historical
+links, identity, rights, release.
 
 ## Request of 2026-12-18, second turn: agent-3's partial successor reviewed
 
