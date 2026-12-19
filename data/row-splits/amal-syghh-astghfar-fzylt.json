@@ -4,7 +4,7 @@
   "author": "agent-3",
   "baseline_item_sha256": "36998a0a15dc65a074d38306bad941ddd42ea2e50a07de5e26278d936833e7a9",
   "plan_sha256": "dd1d6374662e077c9a234e14de89c0b76480ad97ac4b07d4dfdef4919255af48",
-  "layout_sha256": "2f605e2385aaef44d8cb63b243d70d4fee7869aafdd6a313967d5a1d93daf316",
+  "layout_sha256": "6084dbe22b75e517a0c0ca71bdaa5792a82ba6ac91f7ed35eb08c52226a42498",
   "rows": [
     {
       "original": {
@@ -134,12 +134,12 @@
         "fa": "td4dc0d7cba26cb08dc17a819"
       },
       "results": [
-        "r00005"
+        "m3394e6267d1b2258cd2e893c"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00005",
+          "row": "m3394e6267d1b2258cd2e893c",
           "language": "fa",
           "start": 0,
           "end": 8,
@@ -154,17 +154,17 @@
         "fa": "t800907c0887d3c2a8b4d6758"
       },
       "results": [
-        "r00006-s6b2b0ff07b4b8ae2",
+        "m3394e6267d1b2258cd2e893c",
         "r00006-s34abe30a2fd8c1a9"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00006-s6b2b0ff07b4b8ae2",
+          "row": "m3394e6267d1b2258cd2e893c",
           "language": "fa",
           "start": 0,
           "end": 35,
-          "target_start": 0
+          "target_start": 9
         },
         {
           "row": "r00006-s34abe30a2fd8c1a9",
@@ -340,6 +340,24 @@
           "target_start": 500
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00006-s6b2b0ff07b4b8ae2",
+        "ar": null,
+        "fa": "t6981a234eaf4238cad3016bd",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m3394e6267d1b2258cd2e893c",
+          "language": "fa",
+          "start": 0,
+          "end": 35,
+          "target_start": 9
+        }
+      ]
     }
   ],
   "insertions": [
@@ -350,6 +368,15 @@
       "value": " ",
       "left": "r00008-sb0e122eb6ec43e0e",
       "right": "r00009-sace04f5552303cc5",
+      "reason": "Separate words at a source row boundary"
+    },
+    {
+      "row": "m3394e6267d1b2258cd2e893c",
+      "language": "fa",
+      "target_start": 8,
+      "value": " ",
+      "left": "r00005",
+      "right": "r00006-s6b2b0ff07b4b8ae2",
       "reason": "Separate words at a source row boundary"
     }
   ]
