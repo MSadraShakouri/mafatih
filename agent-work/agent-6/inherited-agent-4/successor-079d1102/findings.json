@@ -1,0 +1,324 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 4: exact snapshot 079d11029e1810b985e0affdd74e7d708c4fce9c (parent 4eb7db9e1f69176aced10be4ab0d24829931617c). Seven changed items: twelve accepted joins and their inserted spaces (14 spacing targets), decided one by one; pnjshnbh is now accept, the other six stay revise for pre-existing register targets and cuts that successor 4 did not change. Every retired row ID was checked against the provisional register, its targets, the 23 reused IDs and the fetched history of its item: 24 retired IDs, 0 guarded, 0 version-ambiguous; 43 guarded or target rows, 0 retired or changed. Independent agent assessment only; no scholarly, translation, rights or release approval.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "079d11029e1810b985e0affdd74e7d708c4fce9c",
+  "items": {
+    "namaz-adab-mghrb-naflh": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00003 with r00004 in the Arabic field (one row mcc0c3f62050e137898b67b4d, ar-space at 89) and r00008 with r00009 in the Persian field (one row m7962b1a3e0c20f227d33dedc, fa-space at 35). Both joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and neither retired ID is guarded or a register target. The Arabic verse is now whole. The Persian rendering of that verse still spans r00003/fa and r00004/fa as separate rows (successor 4 joined Arabic only), so those two cuts remain open as carried-forward findings. This item has no register rows.",
+      "spacing": {
+        "mcc0c3f62050e137898b67b4d/ar/89": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'الَّذینَ آمَنُوا،' and 'صَلُّوا عَلَیْهِ' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m7962b1a3e0c20f227d33dedc/fa/35": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'حَمد تنها' and 'هم اکتفا' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00003/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: the Arabic of r00003 ends with a comma and the second half plus the Persian of the whole verse are in r00004, so the Arabic of r00003 has no Persian beside it. Successor 4 joined the Arabic side (r00003/ar with r00004/ar into mcc0c3f62050e137898b67b4d, accepted); the Persian fields r00003/fa and r00004/fa remain separate rows, so the Persian-side rendering concern is unchanged. Guarded join candidate with r00004. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00004/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: r00004/ar begins the second half of the verse that starts in r00003; it is now joined with r00003/ar into mcc0c3f62050e137898b67b4d (accepted, ar-space at 89). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00004/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: the Persian is the rendering of r00003 and r00004 together. Successor 4 joined Arabic only, so r00003/fa and r00004/fa remain separate Persian rows; unchanged. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00008/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the last piece of r00008 stops inside the sentence and goes on in the first piece of r00009; they are now joined into m7962b1a3e0c20f227d33dedc (accepted, fa-space at 35). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00009/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the first piece of r00009 is the rest of the sentence from r00008; they are now joined into m7962b1a3e0c20f227d33dedc (accepted, fa-space at 35). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    },
+    "amal-aamal-stvn": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00002 with r00003 (one row m3e69d4d96131f83527cf68f5, ar-space at 711 and fa-space at 485) and r00013-s494d354cc1102a80 with r00014-s39757435c9b855a2 (one row me108889982f92f145e6d09b6, fa-space at 240). All three joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. The phrases are now whole. Remaining open (carried forward): the cuts around r00007|r00008 and r00008|r00009, and the two Arabic/Persian pieces of r00009, are not successor-4 joins and stay as they were. Recorded history issue 0 is addressed (the earlier line-break join equals the present value; nothing to restore).",
+      "spacing": {
+        "m3e69d4d96131f83527cf68f5/ar/711": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'اللّٰهِ خاتَمِ' and 'النَّبِيِّينَ، اَلسَّلامُ' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m3e69d4d96131f83527cf68f5/fa/485": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'اللّه خاتم' and 'الانبیاء، سلام' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "me108889982f92f145e6d09b6/fa/240": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'فرشته، از' and 'عالم بالا' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00007/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: the last phrase has its Persian at the start of r00008, not here. Guarded join candidate with r00008. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00007/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: the Persian ends one phrase earlier than the Arabic. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00008/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: r00008 ends and 'the name that completes the phrase' is the first piece of r00009. Guarded join candidate. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00008/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: r00008 begins with the Persian of the last phrase of r00007 and goes on in r00009. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00009/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: two Arabic pieces with the instruction between them; neither has its Persian beside it. Keep the instruction between the pairs. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: two Persian pieces, each the rendering of one Arabic piece of r00009, but standing after both. See r00009/ar. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        }
+      },
+      "issues": {
+        "0": {
+          "decision": "addressed",
+          "note": "Read the recorded history for this field: the earlier value had one line break before the closing comma, and the recorded join without a space equals the present value. Nothing to restore. The field is now in the joined row m5c117d9274d874d73e2e0b76 and ends with the comma."
+        }
+      }
+    },
+    "amal-aamal-mkhsvsh-byst": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00007 with r00008-s5dc11d00b5bdd07d (one row m8f7f89e42b5cafb4db1f66e3, fa-space at 8) and r00017-se97ba6c9973cf459 with r00018 (one row mb56b2850c93f990d89287d13, fa-space at 120). Both joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. The pre-existing spacing m2d19cfe0997744bd045a11e7/fa@114 (r00016-s2548cdc989d420da with r00017-sd9f5d555ff18014b) is unchanged from successor 3 and stays accepted. Remaining open register targets (carried forward, untouched): the role of the first piece of r00001 and the join r00001|r00002, and the Persian instruction at the start of the Arabic of r00012. These are not successor-4 findings.",
+      "spacing": {
+        "m2d19cfe0997744bd045a11e7/fa/114": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'بسیار نقل‌شده' and 'است، و' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m8f7f89e42b5cafb4db1f66e3/fa/8": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'و دستهای' and 'خود را' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "mb56b2850c93f990d89287d13/fa/120": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'به خدمتکارانش' and 'دستور داد' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00001/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Carried forward from 4eb7db9e: the first piece is an explanation of the night and its acts, not text to recite; it is classed recitation and should be a note. Two rows of r00001 are candidate targets of the provisional register for older links. A join or a role change retires that ID. Today this breaks no link, because the register binding of this item is stale and the reader withholds these targets. Leave this row untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Cut: the last piece stops inside the sentence; it goes on in the first piece of r00002. Guarded join candidate."
+        },
+        "r00012/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 4eb7db9e: the field begins with a Persian instruction and then the Arabic prayer; there is no cut, so the instruction is shown inside the Arabic recitation. Register target: leave untouched until the owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00017/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the last piece goes on in the first piece of r00018; they are now joined into mb56b2850c93f990d89287d13 (accepted, fa-space at 120). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00018/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the rest of the sentence from the last piece of r00017; they are now joined into mb56b2850c93f990d89287d13 (accepted, fa-space at 120). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    },
+    "amal-aamal-jmah-2": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00014 with r00015-s8695625c7b76cc7b (one row mb091230e62a4139254bc6ddc, fa-space at 93), r00018-s0feb268debea3141 with r00019 (one row m7f4913f9b557bae05f2017a1, fa-space at 33), and r00022 with r00023-sd5800838fcca19fa (one row mb20b5362d0fe294caea3aba6, fa-space at 13). All three joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. The pre-existing spacing m222b4120a91a1c3fd2815b23/fa@44 (r00016-s1b2c3defad3ec65b with r00017-sd9f5d555ff18014b) is unchanged from successor 3 and stays accepted. Remaining open register targets (carried forward, untouched): the join r00006|r00007, the role of r00009, and the join r00015|r00016; plus the free cuts in r00009/r00010 and the Persian at the head of the Arabic of r00004. These are not successor-4 findings.",
+      "spacing": {
+        "m222b4120a91a1c3fd2815b23/fa/44": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'و آل' and 'محمّد، بین' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "mb091230e62a4139254bc6ddc/fa/93": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'شیوه را' and 'در گرفتن' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m7f4913f9b557bae05f2017a1/fa/33": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'نیز نقل' and 'شده، که' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "mb20b5362d0fe294caea3aba6/fa/13": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'آن صد' and 'مرتبه صلوات' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00003/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 4eb7db9e: the last piece stops inside the sentence; its end is at the head of the Arabic field of r00004. See r00004/ar. The first cut is good. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00004/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 4eb7db9e: the field begins with Persian words and then the Arabic prayer; there is no cut, so these words are shown inside the Arabic recitation. Register target: leave untouched until the owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00006/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 4eb7db9e: the last piece goes on in the first piece of r00007. Guarded join candidate. Row r00006-saa9b9be4b3d5606d is a candidate target of the provisional register for older links. Leave this row untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00007/ar": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 4eb7db9e: this Persian instruction is the rest of the sentence from r00006. Row r00007-s437311542faefd68 is a candidate target of the provisional register for older links. Leave this row untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00009/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Carried forward from 4eb7db9e: the second piece is shown in the Arabic column as recitation though it begins with Persian words; make one Persian note of these three pieces. None of them is guarded or a register target."
+        },
+        "r00010/fa": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Carried forward from 4eb7db9e: the cut between the third and the fourth piece is inside a quotation; move this cut to after the closing bracket. None of these rows is guarded or a register target."
+        },
+        "r00014/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: ends mid-sentence and the sentence goes on in the first piece of r00015; they are now joined into mb091230e62a4139254bc6ddc (accepted, fa-space at 93). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00018/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the last piece stops inside the verb; the rest is r00019; they are now joined into m7f4913f9b557bae05f2017a1 (accepted, fa-space at 33). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00022/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: three words of a sentence that goes on in the first piece of r00023; they are now joined into mb20b5362d0fe294caea3aba6 (accepted, fa-space at 13). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00023/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the rest of the sentence from r00022; they are now joined into mb20b5362d0fe294caea3aba6 (accepted, fa-space at 13). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    },
+    "amal-syghh-astghfar-fzylt": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00005 with r00006-s6b2b0ff07b4b8ae2 (one row m3394e6267d1b2258cd2e893c, fa-space at 8). The join is accepted: one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. The pre-existing spacing mcc1be62f7975ae834d82d076/fa@499 (r00008-sb0e122eb6ec43e0e with r00009-sace04f5552303cc5) is unchanged from successor 3 and stays accepted. Remaining open register target (carried forward, untouched): the role of the first piece of r00002 (Persian narration classed recitation). This is not a successor-4 finding.",
+      "spacing": {
+        "mcc1be62f7975ae834d82d076/fa/499": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'و درهای' and 'بهشت به' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m3394e6267d1b2258cd2e893c/fa/8": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'ادای شکر' and 'نعمتهای گذشته' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00002/ar": {
+          "split": "accept",
+          "kind": "revise",
+          "note": "Carried forward from 4eb7db9e: the first piece is Persian narration classed recitation; it should be a note. Row r00002-s4c6603f0a72e2255 is a candidate target of the provisional register for older links. Leave this row untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00005/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the start of a sentence; the rest is the first piece of r00006; they are now joined into m3394e6267d1b2258cd2e893c (accepted, fa-space at 8). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00006/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the end of the sentence from r00005; they are now joined into m3394e6267d1b2258cd2e893c (accepted, fa-space at 8). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    },
+    "dua-hsyn-alyh-alslam": {
+      "decision": "revise",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00016-s172712fee122023f with r00017 (one row m02f486d96274da00330f0b6d, ar-space at 14). The join is accepted: one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. The opening words now stand with their Persian beside them. Remaining open (carried forward): the Persian-in-Arabic of r00011/ar, the join r00001|r00002 (a register target), and several cuts that successor 4 did not touch. These are not successor-4 findings.",
+      "spacing": {
+        "m02f486d96274da00330f0b6d/ar/14": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'اللّهمَّ لَکَ' and 'الْحَمْدُ، حَمْداً' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00001/fa": {
+          "split": "revise",
+          "kind": "accept",
+          "note": "Carried forward from 3db9bd9b: this Persian piece is the rendering of the start of the prayer; it stops inside the phrase and goes on in the Persian of r00002. Guarded join candidate. Row r00001-s633a7c61dc1b47ae is a candidate target of the provisional register for older links. Leave this row untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review. Leave this register-target place untouched: the coordinator recommends no change to the register-target places until an owner-led lineage review."
+        },
+        "r00011/ar": {
+          "split": "revise",
+          "kind": "revise",
+          "note": "Carried forward from 3db9bd9b: the Arabic field holds Persian words that are the end of the report in r00010; they are shown in the Arabic column as recitation. Show them in the Persian column as a note, and join them to r00010."
+        },
+        "r00016/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the last piece is the first two words of the prayer of r00017; they are now joined into m02f486d96274da00330f0b6d (accepted, ar-space at 14). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00017/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: begins with the end of the phrase from r00016; they are now joined into m02f486d96274da00330f0b6d (accepted, ar-space at 14). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    },
+    "sahifa-pnjshnbh": {
+      "decision": "accept",
+      "default": "Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward.",
+      "layout": "Successor 4 joins r00004-s97745e24b1ee5388 with r00005 (one row m3a36b4c22601d86ca2b400ad, ar-space at 196 and fa-space at 160). Both joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. All of this item's open findings were the cuts r00004|r00005 in Arabic and Persian, and both are now answered. This item has no register rows and no reused ID.",
+      "spacing": {
+        "m3a36b4c22601d86ca2b400ad/ar/196": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'الْأَيَّامِ، بِارْتِكَابِ' and 'الْمَحَارِمِ، وَ' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        },
+        "m3a36b4c22601d86ca2b400ad/fa/160": {
+          "decision": "accept",
+          "note": "Accepted successor-4 space. One U+0020 between 'به فاجعه' and 'انجام گناهان' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes."
+        }
+      },
+      "sources": {
+        "r00004/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the second piece ends and the word that completes it begins r00005; they are now joined into m3a36b4c22601d86ca2b400ad (accepted, ar-space at 196). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00004/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: the second piece ends and goes on in r00005; they are now joined into m3a36b4c22601d86ca2b400ad (accepted, fa-space at 160). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00005/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: begins with the end of the phrase from r00004; joined into m3a36b4c22601d86ca2b400ad (accepted, ar-space at 196). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        },
+        "r00005/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Answered by successor 4: begins with the end of the phrase from r00004; joined into m3a36b4c22601d86ca2b400ad (accepted, fa-space at 160). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
+        }
+      }
+    }
+  }
+}

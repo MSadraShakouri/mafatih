@@ -4,11 +4,11 @@
   "item": "sahifa-pnjshnbh",
   "author": "agent-3",
   "reviewer": "agent-4",
-  "author_commit": "3db9bd9b1dd167d9baf0218eebf643ae21d7435f",
+  "author_commit": "079d11029e1810b985e0affdd74e7d708c4fce9c",
   "plan_sha256": "8d757ddd71b5314f3ba7c6591305a4702da5cd21467d7285e1a9867c7ec3f06b",
-  "layout_sha256": "e6a80f5d732177790c7f57258602d2ddf1cac056d61489022c259b7abd71483d",
-  "result_item_sha256": "f8a9e9fd07320eacf56728db14c77ec62d1f6c563129a611557e44c8c051407b",
-  "result_record_sha256": "538e66f8d8cdb45f2203e08ade1f0d1bf09d8c9281de6a11d8af74f380c27650",
+  "layout_sha256": "f257ba78e06a92879d96208092b9929fa26f4a31e974a179950f18a3a62acb35",
+  "result_item_sha256": "5ede484a7ab4d7eb8919af0372768dc4097f30f143b55941681aa484a62a5e84",
+  "result_record_sha256": "8d7cdd0cd6fb486cac63bbce2eca93a478816f03f512446963a7c026b8f28394",
   "semantic_review": {
     "format_version": 1,
     "protocol": "ar-fa-split-preflight-v1",
@@ -23,77 +23,101 @@
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00001/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00001/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       },
       {
         "row": "r00002",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00002/fa: Accepted. The reciter label is now `audio-reciter`; the row ID and the text are unchanged."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00002/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       },
       {
         "row": "r00003",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00003/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       },
       {
         "row": "r00003",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00003/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00003/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       },
       {
         "row": "r00004",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/ar: The Arabic cut before 'اَللّٰهُمَّ فَكَمَا أَبْقَيْتَنِى' is good. The second piece ends 'بِارْتِكَابِ'; the word that completes it, 'الْمَحَارِمِ', begins r00005. Guarded join candidate. Not changed in this snapshot."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00004/ar: Answered by successor 4: the second piece ends and the word that completes it begins r00005; they are now joined into m3a36b4c22601d86ca2b400ad (accepted, ar-space at 196). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00004",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00004/fa: The cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' that begins the second Arabic piece. Move the cut to before 'خدایا!'. The second piece ends 'به فاجعه' and goes on in r00005. Not changed in this snapshot."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00004/fa: Answered by successor 4: the second piece ends and goes on in r00005; they are now joined into m3a36b4c22601d86ca2b400ad (accepted, fa-space at 160). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00005",
         "language": "ar",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/ar: Begins 'الْمَحَارِمِ،', the end of the phrase from r00004. Not changed in this snapshot."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00005/ar: Answered by successor 4: begins with the end of the phrase from r00004; joined into m3a36b4c22601d86ca2b400ad (accepted, ar-space at 196). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00005",
         "language": "fa",
-        "split": "revise",
+        "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00005/fa: Begins 'انجام گناهان مبتلا مساز،', the end of the phrase from r00004. Not changed in this snapshot."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00005/fa: Answered by successor 4: begins with the end of the phrase from r00004; joined into m3a36b4c22601d86ca2b400ad (accepted, fa-space at 160). Neither earlier row ID is a register row, a register target or one of the 23 reused IDs, and neither has named more than one text in the fetched history of this item. Both are kept: a base row keeps its mapping, any other row becomes an alias."
       },
       {
         "row": "r00006",
         "language": "ar",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00006/ar: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       },
       {
         "row": "r00006",
         "language": "fa",
         "split": "accept",
         "kind": "accept",
-        "note": "Content review at 3db9bd9b1dd167d9baf0218eebf643ae21d7435f, r00006/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No finding."
+        "note": "Content review at 079d11029e1810b985e0affdd74e7d708c4fce9c, r00006/fa: Read in full at this snapshot, Arabic and Persian. The cuts and the role fit the text. No successor-4 finding; pre-existing open findings below are carried forward."
       }
     ],
     "punctuation": [],
     "issues": []
   },
   "layout": {
-    "decision": "revise",
-    "note": "Content review of exact snapshot 3db9bd9b1dd167d9baf0218eebf643ae21d7435f: The label finding is answered: r00001 'مهدی منوری' and r00002 'باقر المقدسی' are now `audio-reciter`, with the same row IDs and text. Still open from agent-4, read again: (1) in r00004 the Persian cut is one word early: the first piece ends 'خدایا! ', the rendering of 'اَللّٰهُمَّ' at the start of the second Arabic piece; (2) the second piece of r00004 ends inside a phrase, 'بِارْتِكَابِ' | 'الْمَحَارِمِ' (r00005), Persian 'به فاجعه' | 'انجام گناهان'. Remedy: move the Persian cut of r00004 to before 'خدایا!'; a guarded join for (2). The cut r00005 | r00006 is at a comma with both languages in step and is fine. This item has no register rows. Before any join, cut move or role change of a split piece (each retires a row ID), run check-guarded-ids.mjs and history-id-check.mjs. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
-  }
+    "decision": "accept",
+    "note": "Content review of exact snapshot 079d11029e1810b985e0affdd74e7d708c4fce9c: Successor 4 joins r00004-s97745e24b1ee5388 with r00005 (one row m3a36b4c22601d86ca2b400ad, ar-space at 196 and fa-space at 160). Both joins are accepted: each is one U+0020 between whole words, byte-identical to left + right, and no retired ID is guarded or a register target. All of this item's open findings were the cuts r00004|r00005 in Arabic and Persian, and both are now answered. This item has no register rows and no reused ID. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+  },
+  "spacing_review": [
+    {
+      "row": "m3a36b4c22601d86ca2b400ad",
+      "language": "ar",
+      "target_start": 196,
+      "value": " ",
+      "left": "r00004-s97745e24b1ee5388",
+      "right": "r00005",
+      "reason": "Separate words at a source row boundary",
+      "decision": "accept",
+      "note": "Spacing review at 079d11029e1810b985e0affdd74e7d708c4fce9c: Accepted successor-4 space. One U+0020 between 'الْأَيَّامِ، بِارْتِكَابِ' and 'الْمَحَارِمِ، وَ' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    },
+    {
+      "row": "m3a36b4c22601d86ca2b400ad",
+      "language": "fa",
+      "target_start": 160,
+      "value": " ",
+      "left": "r00004-s97745e24b1ee5388",
+      "right": "r00005",
+      "reason": "Separate words at a source row boundary",
+      "decision": "accept",
+      "note": "Spacing review at 079d11029e1810b985e0affdd74e7d708c4fce9c: Accepted successor-4 space. One U+0020 between 'به فاجعه' and 'انجام گناهان' at the place where two earlier rows were joined. Both sides are whole words; the earlier rows had no space at their ends, so without it the two words would run together. No other character changes. Reviewed by agent-6, acting for agent-4, which no longer exists. This is an independent agent assessment, not human, scholarly, medical, translation or rights approval."
+    }
+  ]
 }
