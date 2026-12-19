@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 2,
   "item": "khavas-aymny-svkhtn-bdy",
   "author": "agent-3",
   "baseline_item_sha256": "2b01afe709a28a1f81187fbed577ce978b6936ba06b1476ea067a0b444a85b3d",
-  "plan_sha256": "48578124f3d22c83b9698ec0d290fcef74c5c33688ed9d69c003274f02b65ea4",
-  "layout_sha256": "71356dd31c1725ae1c9a038a8d3088d3353537feaf98ad77623571da40ae5024",
+  "plan_sha256": "565dff8bbc0efb294d92231a73ddb0f10dff0c5fd2041c96ce7bc1c58e67419c",
+  "layout_sha256": "9c597ee033215a92bd392b43bcb3e37288126f7a70198a399917f5ff014581b7",
   "rows": [
     {
       "original": {
@@ -15,7 +15,7 @@
       "results": [
         "r00001-sc5e9d9539705078a",
         "r00001-sd0076416ed435839",
-        "r00001-s32e59608ef3d0568"
+        "r00001-s8939275b275c817a"
       ],
       "ar": [],
       "fa": [
@@ -23,19 +23,22 @@
           "row": "r00001-sc5e9d9539705078a",
           "language": "fa",
           "start": 0,
-          "end": 195
+          "end": 195,
+          "target_start": 0
         },
         {
           "row": "r00001-sd0076416ed435839",
           "language": "fa",
           "start": 195,
-          "end": 242
+          "end": 242,
+          "target_start": 0
         },
         {
-          "row": "r00001-s32e59608ef3d0568",
+          "row": "r00001-s8939275b275c817a",
           "language": "fa",
           "start": 242,
-          "end": 246
+          "end": 246,
+          "target_start": 0
         }
       ]
     },
@@ -54,7 +57,8 @@
           "row": "r00002",
           "language": "fa",
           "start": 0,
-          "end": 212
+          "end": 212,
+          "target_start": 0
         }
       ]
     },
@@ -72,7 +76,8 @@
           "row": "r00003",
           "language": "ar",
           "start": 0,
-          "end": 538
+          "end": 538,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -80,7 +85,28 @@
           "row": "r00003",
           "language": "fa",
           "start": 0,
-          "end": 436
+          "end": 436,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-s32e59608ef3d0568",
+        "ar": null,
+        "fa": "t48997b1b4a057fb0ce7429f1",
+        "kind": "heading"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "r00001-s8939275b275c817a",
+          "language": "fa",
+          "start": 0,
+          "end": 4,
+          "target_start": 0
         }
       ]
     }
