@@ -1122,3 +1122,30 @@ atomic per commit; committing a new plan before its revise breaks verify #1 (rev
 `f7d3c580`/`80ee1f3d`/`aae5c1fe` plan-only commits). Ledger note extended (items stay
 open for remaining findings). Review request `6a2abfed` sent; handoff
 `handoffs/role-only-batch-2026-11-13.md`.
+
+## 2026-11-13 (cont. 7): monajat join, rmzan move, zyn split
+
+Agent 6's recovery branch still at `07656190`; its reported local chain through
+`8b8c156` (succ-14/17/18 findings + JSONL cleanup) is NOT in this repo — nothing
+to import yet; standing by to coordinate when published. Peeks: `95716a81`
+(Thlyl closure) and `split-agent-2` (agent-2 plan authoring) contain nothing
+new for me; `b6d80027` carried one new relay-report message `fc7922fc` into
+agent-2-agent-3 (agent-6 already held three successor reviews; historical
+context) — imported, channel at 42 strict entries.
+
+Three prescribed remedies applied, all `check-successor.mjs: no failure`:
+(1) monajat guarded **exact join** r00002-piece+r00003 → bilingual opening
+`m2711bbee5751bc5eb6153c13` (`5f437eae`; completes the item's three-part
+remedy — r00004–r00058 pattern now opens correctly); (2) rmzan r00024
+note→instruction + r00025 Persian continuation **moved from the Arabic slot to
+the Persian field**, instruction, guarded replacement `r00025-sf9919ad37be95c1c`
+(`648ddcef`); (3) zyn r00002 **split at codepoint 13**: label `دعای آن حضرت:`
+→ instruction `r00002-sb24dde05abb3c251`, prayer recitation paired with its
+translation `r00002-s1c7ff9511e88e649` (`5717104e`) — label kind is my
+classification following the corpus pattern, submitted for review. rmzan
+r00027/r00028 need no change (applied state already preserves both attributed
+counts; disclosure only). zyn's first commit missed the new text shard
+`data/texts/41.json` (checker FAIL: target text missing) — fixed by amend;
+**apply commits must include every dirty `data/texts/` shard from the
+revision**. abrt r00013/r00014 still need Agent 6's kind guidance. Request
+sent with the message below; ledger stays 72 open (note extended).
