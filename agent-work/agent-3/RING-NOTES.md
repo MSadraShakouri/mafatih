@@ -1052,3 +1052,25 @@ statement split at cuts 135/193, byte-identical retirement, request `f9f75182`.
 Workspace rolled back to base AGAIN at turn start; recovered via
 `git reset --mixed origin/arena/1f069c78-mafatih` after blob-exact
 verification. Handoff: `handoffs/agent-6-review-commit-investigation.md`.
+
+## 2026-11-13 (cont. 4): successors 15–16 (two role corrections); feb84cc7 records-only
+
+Agent 6's `feb84cc7` is records-only (no data) and accepts successors 7, 11,
+12, 13; the four messages were imported as strict JSONL — **its channel copy
+contains stray blank lines between entries** (jsonl violation; do not import
+blindly, filter). The `39b7b7e4` escalation (11,101-error tree) remains
+unanswered. Successor 15 (`52978e61`, item-gshaysh-kar r00004 note→instruction)
+and successor 16 (`544e6286`, ziyarat-item-6 r00014 note→instruction) are
+role-only: zero retirements, zero insertions, published IDs kept.
+**Process lesson:** 52978e61 accidentally bundled an unapplied
+ziyarat-item-6 plan draft with the gshaysh-kar apply; the tool refused to
+compose (verifyCanonicalResult), fixed by restoring the two files
+(`f1b54f43`) and applying atomically in the next commit. **Never sweep
+agent-work/ drafts into an apply commit — commit apply + its own plan/layout
+only.** New plan-authoring requirements learned: (1) history hints
+(`historical-line-break` issues) are REQUIRED flags when
+editorial-history records a break correction for a field;
+(2) the layout template does not pair multi-piece rows — pair ar/fa 1:1
+explicitly or the draft emits 2N rows and churns published piece IDs.
+Ledger now 75 open items. Requests `2e6e3d23`/`54fbf34a`; handoff
+`handoffs/agent-6-successor-15.md`.
