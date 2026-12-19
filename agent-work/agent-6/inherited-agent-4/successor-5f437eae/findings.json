@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 5f437eae (parent 7eb9c48, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: monajat-mnajat-hshtm-raz. Guarded EXACT JOIN: r00002-sd88fa12426e00889 (ar recitation) + r00003 (fa recitation) -> bilingual opening row m2711bbee5751bc5eb6153c13. No characters inserted; both inputs retired as aliases. Completes the three-part remedy: heading (8a3e2f0d), r00003 recitation (15ae4220), join (5f437eae). check-successor: no failure; 1 retired / 0 guarded; 0 version-ambiguous; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "5f437eae657324575919be8754ee43f6009d2d3d",
+  "default": "monajat-mnajat-hshtm-raz: exact join r00002-sd88fa12426e00889 + r00003 -> m2711bbee5751bc5eb6153c13. No characters inserted; both inputs aliases. V2 record.",
+  "layout": "Guarded exact join on exact snapshot 5f437eae: r00002-sd88fa12426e00889 (ar recitation) joined with r00003 (fa recitation) into bilingual opening row m2711bbee5751bc5eb6153c13. No characters inserted. Both input rows retired as aliases. Completes three-part remedy.",
+  "items": {
+    "monajat-mnajat-hshtm-raz": {
+      "decision": "accept",
+      "default": "r00002-sd88fa12426e00889 + r00003 -> m2711bbee5751bc5eb6153c13 exact join. No characters inserted; both inputs retired as aliases.",
+      "layout": "r00002-sd88fa12426e00889 (ar) + r00003 (fa) joined -> m2711bbee5751bc5eb6153c13. No inserted characters. Both inputs aliases.",
+      "spacing": {},
+      "sources": {
+        "r00002-sd88fa12426e00889/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Joined with r00003 into m2711bbee5751bc5eb6153c13. Retired as alias. No characters inserted."
+        },
+        "r00003/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Joined with r00002-sd88fa12426e00889 into m2711bbee5751bc5eb6153c13. Retired as alias. No characters inserted."
+        }
+      }
+    }
+  }
+}

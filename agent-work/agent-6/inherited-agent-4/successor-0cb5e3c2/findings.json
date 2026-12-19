@@ -1,0 +1,22 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 0cb5e3c2 (parent 158f185c, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: item-abrt-grftn-amvat. Role-only revision: r00001/fa reclassified recitation -> note. Row ID r00001 kept live; zero cuts, zero joins, zero insertions, zero retirements; no register rows. Record promoted to format_version 2 (target_start present). Kind guidance for r00013/r00014: r00013 is a hadith-style narration (opens with AR \"رُوِیَ أَنَّهُ\" / FA \"روایت شده است\" = \"It is narrated that\"), reporting God's words to Jesus — not prayer text being recited. Evidence-based kind: reclassify from recitation to quotation. r00014-s75556eaa0c8da179 (AR only) is a formulaic praise/blessing (\"و الحَمدُ للّه أوَّلِاً وَ آخِراً؛ وَ صَلَّی اللّه عَلَی مُحَمَّدٍ وَ آلِهِ الطّاهْرینَ\"). Evidence-based kind: keep as recitation — it functions as a recited devotional formula pairing with r00014-s39757435c9b855a2 (FA note) in the ar=recitation/fa=note pattern. Offsets/kinds not prescribed by Agent 3; nothing guessed. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "0cb5e3c294ef1b9dea8e93655a03c543fde1d50d",
+  "default": "item-abrt-grftn-amvat r00001/fa reclassified recitation -> note. Row ID kept live. Zero cuts/joins/insertions/retirements; no register rows. V2 record. Kind guidance offered for r00013 (recitation->quotation) and r00014-s75556eaa0c8da179 (keep recitation).",
+  "layout": "Role-only kind relabel on exact snapshot 0cb5e3c2: r00001/fa kind changes recitation -> note. Text unchanged, row ID unchanged, sources/mappings unchanged. No cuts, no joins, no insertions, no retirements.",
+  "items": {
+    "item-abrt-grftn-amvat": {
+      "decision": "accept",
+      "default": "r00001/fa reclassified recitation -> note. Row ID r00001 kept live. Zero cuts/joins/insertions/retirements; no register rows. V2 record.",
+      "layout": "r00001/fa kind recitation -> note. Text and sources unchanged. V2 record.",
+      "spacing": {},
+      "sources": {
+        "r00001/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Kind relabel only: recitation -> note. Row ID r00001 kept live, text unchanged, no cuts, no aliases, no insertions. Kind guidance offered separately for r00013 (recitation->quotation) and r00014-s75556eaa0c8da179 (keep recitation)."
+        }
+      }
+    }
+  }
+}

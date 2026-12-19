@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 648ddcef (parent 5f437eae, frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: namaz-nmazhay-shbhay-rmzan. Structural revision: r00024/fa reclassified note -> instruction (numbered-night instruction per the finding). r00025/ar reclassified recitation -> instruction; Persian continuation moved from Arabic slot to Persian field; guarded replacement r00025-sf9919ad37be95c1c. Plan e35ccf8c, review 61037803. check-successor: no failure; 1 mapped base ID / 0 guarded; 0 version-ambiguous; 0 register rows. Record format_version 2 (target_start present). All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "648ddcefb4e6584e8c4164ae78993a28a12fbf12",
+  "default": "namaz-nmazhay-shbhay-rmzan: r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c. V2 record.",
+  "layout": "Structural revision on exact snapshot 648ddcef: r00024/fa kind note -> instruction. r00025/ar kind recitation -> instruction, Persian continuation moved from Arabic slot to Persian field. Replacement row r00025-sf9919ad37be95c1c created. r00025 retired.",
+  "items": {
+    "namaz-nmazhay-shbhay-rmzan": {
+      "decision": "accept",
+      "default": "r00024 note->instruction; r00025 recitation->instruction, Persian moved from Arabic slot to Persian field; replacement r00025-sf9919ad37be95c1c.",
+      "layout": "r00024/fa note -> instruction. r00025/ar recitation -> instruction; Persian moved from Arabic slot to Persian field. Replacement r00025-sf9919ad37be95c1c.",
+      "spacing": {},
+      "sources": {
+        "r00024/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Kind relabel: note -> instruction (numbered-night instruction per finding). Row ID r00024 kept live."
+        },
+        "r00025/ar": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Kind relabel: recitation -> instruction. Persian continuation moved from Arabic slot to Persian field. Replacement r00025-sf9919ad37be95c1c; r00025 retired."
+        }
+      }
+    }
+  }
+}

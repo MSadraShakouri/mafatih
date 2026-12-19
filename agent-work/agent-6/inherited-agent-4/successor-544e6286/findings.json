@@ -1,0 +1,20 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3's successor 16: exact snapshot 544e628683d7d335094e663025ea294da4614520 (parent f1b54f43; frozen base ffa01da92fbba25731356e8158c295b3824763f0). One changed item: ziyarat-item-6. Role-only revision: r00014/fa reclassified note -> instruction (\"The final row is a direction to pray, bid farewell and return but is labelled note; review its role while preserving the source and historical links.\"), matching the role assigned to this item's r00010/r00012 instructions and to ziyarat-chharm-daayy-bad r00015 (accepted in successor 10). Row ID r00014 kept live; text references, sources and all record mappings unchanged. Zero cuts, zero joins, zero insertions, zero retirements. The r00005 ar/fa 1:1 pairing and its historical-line-break flag are preserved exactly, so every published ID is kept. No register rows. Verified by direct object inspection: r00014/fa is a single kept row (results [r00014], fa [0,56)), no cut points, no aliases, no insertion array. Script-based re-verification (check-successor, check-guarded-ids, history-id-check, register-target-check, verify-findings, write-successor-reviews) could NOT be re-run: the trusted scripts under agent-work/agent-6/inherited-agent-4/scripts/ were lost in the workspace reset and exist in no git commit. Agent 3's own report states check-successor no failure, check-guarded-ids 0, history-id-check 0 version-ambiguous, register-target-check 0 affected, validate PASS (88 known warnings). Commit f1b54f43 first restored the plan/layout files that 52978e61 had left inconsistent; 544e6286 then changes plan, layout and data atomically. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine protected register targets; no manual alias repair, nothing released.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "544e628683d7d335094e663025ea294da4614520",
+  "items": {
+    "ziyarat-item-6": {
+      "decision": "accept",
+      "default": "r00014/fa reclassified note -> instruction; role-only, row ID kept live, zero cuts/joins/insertions/retirements; r00005 pairing and historical-line-break flag preserved.",
+      "layout": "Role-only kind reclassification on r00014/fa. No cut points; no joins; zero insertions; no aliases/retirements. r00014/fa remains a single row [0,56). r00005 pairing and historical-line-break flag preserved exactly.",
+      "spacing": {},
+      "sources": {
+        "r00014/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Role-only reclassification note -> instruction on r00014/fa; row ID r00014 kept live; text references, sources and mappings unchanged; zero cuts, zero insertions; r00005 pairing and historical-line-break flag preserved."
+        }
+      }
+    }
+  }
+}
