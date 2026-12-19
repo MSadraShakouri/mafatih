@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hsyn-alyh-alslam",
   "author": "agent-3",
-  "plan_sha256": "0b0512c06c106d9c6dc997a886e6cd8a2ee513090d31303e6c4418e2e72ac3fa",
+  "plan_sha256": "0cfdeecb459a4d2651c675c43dff3f62d26cf43f589eaeb3fbedf75e911d46b7",
   "rows": [
     {
       "row": "r00001",
@@ -212,12 +212,12 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
+          "kind": "note"
         }
       ]
     },
@@ -381,6 +381,15 @@
       "left": "m2b44b19d6d5cb2497fcf391e",
       "right": "r00007",
       "checked": true
+    },
+    {
+      "left": "r00010",
+      "right": "r00011-s2159fe1d8f3043ff",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at a source row boundary"
+      }
     }
   ]
 }
