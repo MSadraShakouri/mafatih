@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-ayam-albyz-rjb",
   "author": "agent-3",
-  "plan_sha256": "00e4b1e1d595c845bb396de122720af1e925bcf8ce7b27350f2f6e25baa85647",
+  "plan_sha256": "8dd6c540cd608a07d569357b28f7bfa4e99e1f0931e624d953a14274dd7f981b",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,15 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -43,7 +51,23 @@
             "source": "fa",
             "part": 0
           },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
           "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -57,6 +81,14 @@
             "source": "fa",
             "part": 0
           },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
           "kind": "note"
         }
       ]
@@ -64,12 +96,12 @@
   ],
   "merges": [
     {
-      "left": "r00003",
-      "right": "r00004",
+      "left": "r00003-s277471b51abf8d01",
+      "right": "r00004-s1c27c3072f6239a1",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
-        "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
+        "reason": "The practice sentence continues across the original r00003|r00004 boundary; restore the reviewed successor-4 insertion between روزه and بدارد"
       }
     }
   ]
