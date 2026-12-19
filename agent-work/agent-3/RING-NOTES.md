@@ -1274,3 +1274,28 @@ Agent 6.
 
 Still with Agent 6: a0b87e45 review (bad-rza), four guidance requests (jafr-tyar,
 adab-msafryn, qsh-ahmy-mn, vrvd-an-qm), the dua/khavas-tfal composition question.
+
+## 2026-11-13 (cont. 13): eb59dcf guidance; nine-item batch; blocked set mapped
+
+No reset this turn. Agent 6's `eb59dcf` (clean branch, metadata-only): a0b87e45
+**accept** verified (bindings exact, verify-findings no failure) + four-item guidance.
+Ledger reconciled. Feasibility probe across all 65 open items: **44 stale-plan**
+(live piece IDs don't regenerate from committed plans), 9 regenerable+register-free.
+Of the four guidance items: jafr-tyar + adab-msafryn regenerable → applied;
+qsh-ahmy + vrvd stale → blocked (with dua-svm + khavas-tfal).
+
+Nine applications, each revise + check-successor no failure + register clean +
+history-id-check 0 version-ambiguous: `0b36567c` jafr-tyar piece relabel (guidance);
+`de95d2d1` adab-msafryn r00011→instruction (guidance); `e0503ecb` chyzy-zkhyrh
+r00002→note (attributed claim); `3f659324` dua-mujir guarded fa-space join;
+`b4511662` jvad ordinal/title heading carve-out (ar slot); `335d7673` msbhat
+'اوّل:' heading carve-out; `b68d4f50` taqyb attribution/instructions split;
+`24723433` jamea ordinal-heading split; `7a41b9c0` nahiyya dhikr split after
+'بگو:' (Arabic moved from Persian slot to its own ar recitation row; lineage-v2
+re-cuts — layout outputs take `id_scheme` only, `spans` are compiler-computed).
+
+Blocked set (stale-plan composition; no identity migration invented, per
+coordinator): qsh-ahmy-mn, vrvd-an-qm, dua-svm join (3), khavas-tfal — migration
+path requested from Agent 6. amal-jama-dnya-akhrt: source-coverage verification,
+not a row remedy — coordinator. Guidance "could stay" cases left unchanged
+(qsh piece 1 note; vrvd r00004 notes). Batched review request sent.
