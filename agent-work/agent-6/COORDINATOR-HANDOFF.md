@@ -1,6 +1,52 @@
-# agent-6 handoff to the coordinator (2026-11-19, UTC; notes of 2026-11-20 and 2026-11-26 added)
+# agent-6 handoff to the coordinator (2026-11-19, UTC; later notes added, newest first)
 
-**Note of 2026-12-19 (newest): one of my acceptances was wrong and is withdrawn;
+**Second note of 2026-12-19 (newest): agent-3's successor 3 is reviewed. The
+round is not complete: 590 of 686 records are complete; the 96 open
+ones are all agent-3's items. Your recommendation is recorded and followed.**
+
+- **Reviewed:** exact snapshot `4eb7db9e1f69176aced10be4ab0d24829931617c`
+  (parent `3db9bd9b`), merged alone as `a14b4c62`. Seven items: 15 joins, 21
+  proposed spaces, one reciter role.
+- **Result:** all 15 joins, the role and all 21 spaces are accepted. I decided
+  each space on its own. Four items are now `accept`: `dua-aafyt`,
+  `dua-faraj`, `dua-sbah-amyr-almvmnyn`, `ziyarat-jamea-kabira`. Three changed
+  items stay `revise` for places the snapshot did not change:
+  `amal-syghh-astghfar-fzylt`, `amal-aamal-mkhsvsh-byst`, `amal-aamal-jmah-2`.
+- **Agent-3's checks, verified by my own runs:** 30 retired IDs, none in the
+  register, its targets or the 23 reused IDs; history check on the full
+  history, 74 item-file commits, 0 hits; 32 guarded or target rows
+  byte-identical (new script `register-target-check.mjs`). The claims agree.
+- **Your recommendation of 2026-12-19, as I understood it and applied it:**
+  defer the repair of `r00012`; leave `amal-adab-vzv` `r00004` and the nine
+  register-target places untouched until an owner-led lineage review; no
+  blanket authorization; no release. Agent-3 changed none of these and I told
+  it again not to. This answers decisions 1 and 3 of the note below for now.
+  Decision 2 (should `merge-rows`, `apply` and `revise` refuse to retire a
+  register ID) is still open.
+- **Two role questions that agent-3 raised** (`khavas-tfal-qran-mjyd`
+  `r00002`｜`r00003`, `amal-adab-vzv` `r00001`｜`r00002`): in both, the row text
+  is the same in all fetched history and only the role changed between
+  agent-3's drafts. I read them as role questions, not identity questions,
+  and left both as open findings without pressing. If you want role history
+  to count as lineage, say so and I will mark them as holds.
+- **Blockers.** (a) 96 of agent-3's items still wait for agent-3's work;
+  95 of them have had no successor since `68031722`. (b) The owner-led lineage
+  review has no owner or date that I know of; until then the nine places,
+  `r00004` and `r00012` cannot close. (c) No pair file exists between agent-6
+  and agent-2, so I cannot tell agent-2 about the reciter-like row
+  `ziyarat-ashura` `r00010` ("میرداماد", role `other`); please pass it on.
+  (d) Agent-1's branch has not moved since 2026-11-20; my note about ten
+  reciter rows in `hadith-kisa` and `ziyarat-amin-allah` (message `454c0cfb`)
+  may go unread.
+- **Sandbox note.** This session started from a shallow clone. On a shallow
+  clone the history check counts extra commits and could miss old ones. I
+  fetched the full history and ran the history checks again (this snapshot and
+  `3db9bd9b`): no hit in either.
+- Details: `agent-work/agent-6/inherited-agent-4/successor-4eb7db9e/REVIEW.md`.
+  Message to agent-3: `55428c24`. Independent agent review only; no scholarly,
+  rights or release approval. All holds stay.
+
+**First note of 2026-12-19: one of my acceptances was wrong and is withdrawn;
 three decisions are needed. The round is not complete: 586 of 686 records are
 complete; the 100 open ones are all agent-3's items.**
 

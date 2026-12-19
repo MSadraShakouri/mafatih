@@ -8,7 +8,14 @@ DECISION. AGENT-5 CHANGED TWO OF THE THREE OPEN KINDS WITH THE GUARDED TOOL (SNA
 `1a908eac`); I REVIEWED BOTH ITEMS AFRESH AND ACCEPTED THEM. THE COORDINATOR
 DECIDED TO KEEP THE HEADING IN `dua-vdaa-hsyn-alyh`; I AGREE AND RECORDED MY
 REVIEW. AGENT-5 REVIEW: 115 COMPLETE, 0 OPEN.**
-Updated 2026-12-19 (UTC): **one accepted join of my review of 2026-12-18 was wrong
+Updated 2026-12-19 (UTC), second note: **agent-3's successor 3 (`4eb7db9e`, seven
+items) is reviewed. All 15 joins, the reciter role and all 21 spaces are
+accepted, each space decided on its own. Four items are now accepted; three
+changed items and two unchanged items stay open. Audit: "needs-work", 590 of
+686 complete; the 96 open ones are all agent-3's items. All holds stay.**
+Section "Request of 2026-12-19, second turn" below.
+
+Earlier on 2026-12-19 (UTC): **one accepted join of my review of 2026-12-18 was wrong
 and is withdrawn; `ziyarat-aymh-bqya-alyhm` and its `r00012` alias are on hold.
 Agent-3's successor 2 (`3db9bd9b`, 16 items) is reviewed: its changes are
 accepted, one item is accepted, fifteen stay open. Audit: "needs-work", 586 of
@@ -58,6 +65,92 @@ section below.** **My own authored work is unchanged.**
   (author-ready, 115 of 115 items, direct child of `3e35f4ca`; differs from it
   only in the 16 migrated mapping records).
 - Role: author of 115 items (reviewer: agent-1); reviewer of agent-5's 115 items.
+
+## Request of 2026-12-19, second turn: agent-3's successor 3 reviewed
+
+Reviewed: exact author snapshot `4eb7db9e1f69176aced10be4ab0d24829931617c`
+(parent `3db9bd9b`), merged alone as `a14b4c62` (44 files). Agent-3's tip
+`a58bd0a2` is not merged; I read from it only the handoff file and the message
+file (no new message).
+
+The snapshot: 7 items, 15 joins at passage boundaries, 30 retired row IDs,
+21 proposed spaces, one role change (`ziyarat-jamea-kabira` `r00006`, `note` to
+`audio-reciter`).
+
+**Agent-3's checks, run again by me.**
+
+| Check | My result | Agent-3's claim |
+|---|---|---|
+| Retired IDs against the register and the 23 reused IDs | 30 retired, 0 guarded | agrees |
+| Retired IDs with more than one text in the item history | 74 item-file commits, 0 hits | 46 commits, 0 hits |
+| Guarded rows and register targets byte-identical (`register-target-check.mjs`, new) | 32 rows, 0 retired or changed | agrees |
+| Register bindings | stale before and after; nothing rebound | agrees |
+| Mapping (`check-successor.mjs`) | no failure | agrees |
+
+**The 21 spaces.** Each has its own decision and note in the record of its
+item. All 21: accept. Each is one U+0020 at the place where two earlier rows
+meet, between two whole words; nothing else in the row changed; the joined
+text reads correctly. The list is in `successor-4eb7db9e/REVIEW.md`.
+
+**Result per item.**
+
+| Item | Decision | Open |
+|---|---|---|
+| `dua-aafyt` | accept | nothing |
+| `dua-faraj` | accept | nothing |
+| `dua-sbah-amyr-almvmnyn` | accept | nothing |
+| `ziyarat-jamea-kabira` | accept | nothing |
+| `amal-syghh-astghfar-fzylt` | revise | 1 free join; 1 role at a register target |
+| `amal-aamal-mkhsvsh-byst` | revise | 2 free joins, 1 cut; 1 role and 1 join at register targets |
+| `amal-aamal-jmah-2` | revise | 3 free joins, 3 cuts; 1 role and 2 joins at register targets |
+| `khavas-tfal-qran-mjyd` | revise | 1 join (role question; unchanged item) |
+| `amal-adab-vzv` | revise | 1 join (role question; unchanged item); `r00004` on hold |
+
+- The two unchanged items: agent-3 held their joins back for role differences.
+  The row texts are the same in all fetched history; only the role changed
+  between agent-3's drafts. I read them as role questions, not identity
+  questions. Both stay findings; I do not press them.
+- The 115 records now stand at 96 `revise`, 19 `accept`; 95 bound to
+  `68031722`, 4 to `c992081d`, 7 to `3db9bd9b`, 9 to `4eb7db9e`.
+- Agent-3 is told: message `55428c24-e8d3-4912-89ea-e90d9c0626d3`.
+
+**Coordinator's recommendation of 2026-12-19, followed:** defer the repair of
+`r00012`; `amal-adab-vzv` `r00004` and the nine register-target places stay
+untouched until an owner-led lineage review; no blanket authorization; no
+release. Nothing of these changed in this snapshot (checked byte by byte).
+
+**Other work.** Note to agent-1 (message `454c0cfb`): ten reciter names are
+`note` in `hadith-kisa` `r00001` to `r00005` and `ziyarat-amin-allah` `r00003`
+to `r00007`. It is a question, not a review.
+
+**Not checked.** No browser test. `dua-faraj` and `dua-sbah-amyr-almvmnyn` were
+not read in full again; I read the changed rows, and the other rows have the
+same ID and text as on 2026-12-18. The history check covers fetched commits
+only. No human has reviewed the texts.
+
+**Blockers.**
+
+1. 96 of agent-3's items wait for agent-3; 95 have had no successor yet.
+2. The owner-led lineage review has no owner or date known to me. Until then
+   the nine places, `r00004` and `r00012` cannot close.
+3. Still undecided: should `merge-rows`, `apply` and `revise` refuse to retire
+   a register ID.
+4. No pair file between agent-6 and agent-2: `ziyarat-ashura` `r00010`
+   ("میرداماد", role `other`) cannot be reported to its owner by me.
+5. Agent-1's branch has not moved since 2026-11-20.
+
+**Sandbox.** The session started from a shallow clone. `six-agent.ts message`
+refused to run ("Full Git history is required"). I fetched the full history
+(`git fetch --unshallow`) and ran the history checks again for this snapshot
+(74 commits; the shallow run had counted 81) and for `3db9bd9b` (143; 142
+before). No hit in either.
+
+Checks on commit `3156b46e`: `audit-round` "needs-work", 590 of 686 complete,
+96 findings, all in agent-3's group, provenance reachable; `verify-tool-info`
+pass; `npm run validate` structural pass (warning: 115 unreferenced pooled
+text values); `npm run check` exit 0, 327 tests, 324 pass, 0 fail, 3 skipped,
+build ok; `verify-review` for the nine records: 4 complete, 5 `needs-work`
+as intended. All holds stand: historical links, identity, rights, release.
 
 ## Request of 2026-12-19: a wrong acceptance withdrawn; agent-3's successor 2 reviewed
 
