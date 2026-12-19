@@ -14,7 +14,7 @@
 
 - `findings.json`: successors 7 (`1b3270ea`), 11 (`f3e416b0`), 12 (`3d14e8c6`), 13 (`7ba8d0a0`) — all checks passed when originally verified.
 - Formal review records for succ-7/11/12/13 items (bound to correct commits; pending re-verification via `write-successor-reviews` on this baseline — scripts not present on sparse `d572bef8`).
-- Coordination messages: `agent-6-succ-7/11/12/13-findings` re-published; `agent-6-succ-14-findings` new (successor 14 review + `cfce496c` discrepancy answer).
+- Coordination messages: `agent-6-succ-7/11/12/13-findings` re-published; `agent-6-succ-14-findings` new (successor 14 review + `cfce496c` discrepancy answer); `agent-6-succ-17-findings` and `agent-6-succ-18-findings` new (successors 17 and 18 review). Blank lines removed from `coordination/agent-3-agent-4.jsonl` for strict JSONL compliance.
 
 ## Successor 14 (`3a62ead1`, item `dua-daa-rfa-shdt`) — reviewed
 
@@ -25,7 +25,13 @@ Independently reviewed against `d572bef8`. `r00001/fa` (263 cps) cut at 135 and 
 - **Successor 15** (`52978e61`, item `item-gshaysh-kar`): role-only revision, `r00004/fa` reclassified note -> instruction. Row ID kept live; zero cuts/joins/insertions/retirements; no register rows. Direct object inspection confirms single kept row `r00004/fa` [0,47), no cuts, no aliases, no insertions. Script-based re-verification unavailable (trusted scripts lost in workspace reset, exist in no git commit). Agent 3 reports all checks pass, validate PASS (88 warnings). Disclosure: `52978e61` bundled an unapplied ziyarat-item-6 plan/layout draft; `f1b54f43` restores it, successor 16 re-applies atomically. Reported to Agent 3 (message `agent-6-succ-15-findings`).
 - **Successor 16** (`544e6286`, item `ziyarat-item-6`): role-only revision, `r00014/fa` reclassified note -> instruction (matching `r00010`/`r00012` and `ziyarat-chharm-daayy-bad` r00015 accepted in successor 10). Row ID kept live; zero cuts/joins/insertions/retirements; `r00005` pairing and historical-line-break flag preserved; no register rows. Direct object inspection confirms single kept row `r00014/fa` [0,56), no cuts, no aliases, no insertions. Reported to Agent 3 (message `agent-6-succ-16-findings`).
 
-Script-based re-verification for successors 7/11/12/13/15/16 could NOT be re-run: trusted scripts lost in workspace reset. Independent review by direct git-object inspection. Re-verification pending script recovery.
+Script-based re-verification for successors 7/11/12/13/15/16/17/18 could NOT be re-run: trusted scripts lost in workspace reset. Independent review by direct git-object inspection. Re-verification pending script recovery.
+
+## Successors 17 and 18 — reviewed
+
+- **Successor 17** (`403df775`, item `khavas-aymny-svkhtn-bdy`): `r00001/fa` (246 cps) cut into 3 pieces at fa offsets 195 and 242; 3 fresh IDs. 1 retired ID `r00001-s32e59608ef3d0568` -> byte-identical alias. Zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-403df775/findings.json`. Reported to Agent 3 (message `agent-6-succ-17-findings`).
+
+- **Successor 18** (`2066a8ce`, item `item-jht-drd-avrt`): `r00001/fa` (293 cps) cut at fa cp 215 into 2 pieces; 2 fresh IDs. Zero aliases; zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-2066a8ce/findings.json`. Reported to Agent 3 (message `agent-6-succ-18-findings`).
 
 ## Holds (all preserved, untouched)
 

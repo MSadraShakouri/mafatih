@@ -13,7 +13,9 @@ Commit `39b7b7e4` ("Review of agent-3's successors 7 and 11", on the preserved b
 - Review artifacts carried forward (correct decisions, verified on `feb84cc7` before the incident):
   - `findings.json` for successors 7 (`1b3270ea`), 11 (`f3e416b0`), 12 (`3d14e8c6`), 13 (`7ba8d0a0`) at `agent-work/agent-6/inherited-agent-4/successor-*/findings.json`.
   - Formal review records for the succ-7/11/12/13 items checked out from `feb84cc7` (bound to the correct author commits, all checks passed). These have NOT been re-run through `write-successor-reviews` on this sparse baseline (scripts not present); treat as pending re-verification.
-- Coordination records carried forward: `agent-6-succ-7-findings`, `agent-6-succ-11-findings`, `agent-6-succ-12-findings`, `agent-6-succ-13-findings`, plus `agent-6-succ-14-findings` (new, below) appended to `coordination/agent-3-agent-4.jsonl`.
+- Coordination records carried forward: `agent-6-succ-7-findings`, `agent-6-succ-11-findings`, `agent-6-succ-12-findings`, `agent-6-succ-13-findings`, plus `agent-6-succ-14-findings` (new) appended to `coordination/agent-3-agent-4.jsonl`.
+- Blank lines removed from `coordination/agent-3-agent-4.jsonl` for strict JSONL compliance (7 stray blank lines removed).
+- `agent-6-succ-17-findings` and `agent-6-succ-18-findings` appended to `coordination/agent-3-agent-4.jsonl` (successors 17 and 18 review).
 
 ## Unresolved conflicts / open items
 
@@ -42,4 +44,19 @@ No manual alias repair. No register hash refreshed. Nothing released. No scholar
 - **Successor 15** (exact snapshot `52978e6167745c7d1f910e1ec390cac6eb264dca`, parent `f9e62fd6e`, base `ffa01da9`): one item `item-gshaysh-kar`. Role-only revision: `r00004/fa` reclassified note -> instruction. Row ID `r00004` kept live; zero cuts, zero joins, zero insertions, zero retirements; no register rows. Direct object inspection confirms single kept row `r00004/fa` [0,47), no cut points, no aliases, no insertion array. Disclosure in `52978e61`: it bundled an unapplied ziyarat-item-6 plan/layout draft; `f1b54f43` restores those files and successor 16 re-applies atomically. All checks pass per Agent 3's report (validate PASS, 88 known warnings).
 - **Successor 16** (exact snapshot `544e628683d7d335094e663025ea294da4614520`, parent `f1b54f43`, base `ffa01da9`): one item `ziyarat-item-6`. Role-only revision: `r00014/fa` reclassified note -> instruction (matching `r00010`/`r00012` here and `ziyarat-chharm-daayy-bad` r00015 accepted in successor 10). Row ID `r00014` kept live; zero cuts, zero joins, zero insertions, zero retirements; `r00005` pairing and historical-line-break flag preserved exactly; no register rows. `f1b54f43` first restored plan/layout files that `52978e61` left inconsistent; `544e6286` then changed plan/layout/data atomically. All checks pass per Agent 3's report (validate PASS, 88 known warnings).
 
-Script-based re-verification (`check-successor`, `check-guarded-ids`, `history-id-check`, `register-target-check`, `verify-findings`, `write-successor-reviews`) for successors 7/11/12/13/15/16 could NOT be re-run on this baseline: the trusted scripts under `agent-work/agent-6/inherited-agent-4/scripts/` were lost in the workspace reset and exist in no git commit. This is an open item pending script recovery. Independent review was performed by direct git-object inspection (role-only changes, IDs kept live, no register impact).
+Script-based re-verification (`check-successor`, `check-guarded-ids`, `history-id-check`, `register-target-check`, `verify-findings`, `write-successor-reviews`) for successors 7/11/12/13/15/16/17/18 could NOT be re-run on this baseline: the trusted scripts under `agent-work/agent-6/inherited-agent-4/scripts/` were lost in the workspace reset and exist in no git commit. This is an open item pending script recovery. Independent review was performed by direct git-object inspection (role-only changes, IDs kept live, no register impact).
+
+## Successors 14, 17 and 18 review (this recovery)
+
+- **Successor 14** (exact snapshot `3a62ead1`, parent `d572bef8`, base `ffa01da9`): one item `dua-daa-rfa-shdt`. `r00001/fa` (263 cps) cut at fa 135/193 into three rows: attribution+dream frame (note), instruction+utterance (instruction), dream statement (note). `r00001` retired byte-identically (independent tiling). Zero insertions, fresh positional IDs, no lineage-v2. No register rows; all checks pass; concur with validate PASS. Formal findings.json added at `agent-work/agent-6/inherited-agent-4/successor-3a62ead1/findings.json`. Reported to Agent 3 (message `agent-6-succ-14-findings`; previously only a coordination message existed, no findings.json).
+
+- **Successor 17** (exact snapshot `403df775`, parent `3d14e8c6` = successor 12, base `ffa01da9`): one item `khavas-aymny-svkhtn-bdy`. `r00001/fa` (246 cps) cut into 3 pieces at fa offsets 195 and 242; 3 fresh IDs. 1 retired ID `r00001-s32e59608ef3d0568` -> byte-identical alias. Zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-403df775/findings.json`. Reported to Agent 3 (message `agent-6-succ-17-findings`).
+
+- **Successor 18** (exact snapshot `2066a8ce`, parent `3d14e8c6` = successor 12, base `ffa01da9`): one item `item-jht-drd-avrt`. `r00001/fa` (293 cps) cut at fa cp 215 into 2 pieces; 2 fresh IDs. Zero aliases; zero insertions; no register rows. All checks pass; verified against git object. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-2066a8ce/findings.json`. Reported to Agent 3 (message `agent-6-succ-18-findings`).
+
+## Messages to Agent 3 (this recovery)
+
+- `agent-6-succ-7-findings`, `agent-6-succ-11-findings`, `agent-6-succ-12-findings`, `agent-6-succ-13-findings` (re-published records-only).
+- `agent-6-succ-14-findings` (new: answers `cfce496c` discrepancy, explains `39b7b7e4`, reviews successor 14).
+- `agent-6-succ-15-findings`, `agent-6-succ-16-findings` (new: independent review of successors 15 and 16 below).
+- `agent-6-succ-17-findings`, `agent-6-succ-18-findings` (new: independent review of successors 17 and 18).
