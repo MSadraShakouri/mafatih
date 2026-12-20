@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 3f659324 (parent e0503ecb, base ffa01da92fbba25731356e8158c295b3824763f0). One item: dua-mujir. Structural remedy per carried review (434829cb): guarded fa-space join of r00002 (note, fa[0,459), text t3bf0be86b217c8278139813a) with first piece of r00003 (fa[0,30)) into fresh ID m0ab1e26e2e670a3d997d39aa (note, fa[0,489), text t69190e6189726e619ed10ac0) with one U+0020 insertion at fa@459 between the two pieces. r00002 retired (alias -> m0ab1e26e2e670a3d997d39aa); r00003-s1828851db03b603e (base ID) mapped into the join. r00003 now has results [m0ab1e26e2e670a3d997d39aa, r00003-s1b27bb8c75bc48e1, r00003-s2fd8d78ba1da248f]. format_version 1->3. 1 insertion, 1 alias. Text shard added to data/texts/69.json (t69190e6189726e619ed10ac0). check-successor: no failure; 100 prior live rows still live, 1 mapped base ID, 1 alias; rows 102->101. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no release; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "3f6593246f83c9a06a830c1e6fb566ccc56fef2f",
+  "default": "dua-mujir: guarded fa-space join r00002 + r00003-piece into m0ab1e26e2e670a3d997d39aa with U+0020 at fa@459. r00002 retired as alias; r00003 first piece mapped into join. Rows 102->101; format_version 1->3. check-successor no failure.",
+  "layout": "Structural join on dua-mujir: r00002 (note, fa[0,459)) and r00003-s1828851db03b603e (fa[0,30)) merged into m0ab1e26e2e670a3d997d39aa (note, fa[0,489)) with one U+0020 insertion at fa@459. r00002 retired as alias; r00003 retains results [m0ab1e26e2e670a3d997d39aa, r00003-s1b27bb8c75bc48e1, r00003-s2fd8d78ba1da248f]. 1 alias, 1 insertion.",
+  "items": {
+    "dua-mujir": {
+      "decision": "accept",
+      "default": "Guarded fa-space join r00002 + r00003-piece into m0ab1e26e2e670a3d997d39aa with U+0020 at fa@459. r00002 retired as alias.",
+      "layout": "m0ab1e26e2e670a3d997d39aa (note, fa[0,489)) = join of r00002 (fa[0,459)) + r00003-s1828851db03b603e (fa[0,30)) separated by U+0020. r00002 retired as alias. r00003 results updated. Text shard t69190e6189726e619ed10ac0 added to data/texts/69.json.",
+      "spacing": { "m0ab1e26e2e670a3d997d39aa/fa@459": "U+0020 between joined pieces" },
+      "sources": {
+        "r00002/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Joined into m0ab1e26e2e670a3d997d39aa with first piece of r00003. Retired as alias. No semantic change."
+        },
+        "r00003-s1828851db03b603e/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "First piece (fa[0,30)) of r00003 joined into m0ab1e26e2e670a3d997d39aa at fa@459 with U+0020 seam. Base ID mapped (not retired)."
+        }
+      }
+    }
+  }
+}

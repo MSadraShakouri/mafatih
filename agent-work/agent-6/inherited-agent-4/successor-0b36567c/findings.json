@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 0b36567c (parent c734a4d, base ffa01da92fbba25731356e8158c295b3824763f0). One item: namaz-jafr-tyar-rhmh. Role-only revision per Agent 6 eb59dcf guidance: r00009 practice-direction piece (fa[0,59), text \"و بجای کلمه «کَذا و کَذا» حاجات خود را از خدا درخواست کند.\") reclassified note -> instruction. Second piece r00009-s546cce4ecd0212d6 (fa[59,585), hadith narration about Imam Ja'far) keeps recitation. Row ID r00009-sace04f5552303cc5 retired and replaced by fresh ID r00009-s701ebc58f72e5bbc; old ID becomes byte-exact alias. format_version 1->2 (target_start added). No cuts, no joins, no insertions. No register rows. check-successor: no failure; 20 prior live rows still live, 1 alias; kind change of live row with same text: r00009-sace04f5552303cc5 note->instruction (same ID kind change avoided via new ID + alias). Plan updated: plan_sha256 9ceadbbb... -> 78cd7bb5..., kinds [\"note\",\"recitation\"] -> [\"instruction\",\"recitation\"]. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no release; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "0b36567c5a616343b3f544ac9ef1316a6e207c84",
+  "default": "namaz-jafr-tyar-rhmh: r00009 practice-direction piece note->instruction; s546cce keeps recitation. New ID r00009-s701ebc58f72e5bbc; old ID r00009-sace04f5552303cc5 retired as alias. format_version 1->2. check-successor no failure.",
+  "layout": "Role-only revision on namaz-jafr-tyar-rhmh: r00009-sace04f5552303cc5 (note, fa[0,59)) retired and replaced by r00009-s701ebc58f72e5bbc (instruction, fa[0,59)). r00009-s546cce4ecd0212d6 (recitation, fa[59,585)) unchanged. 1 alias; 0 insertions; 0 register rows.",
+  "items": {
+    "namaz-jafr-tyar-rhmh": {
+      "decision": "accept",
+      "default": "r00009 practice-direction piece reclassified note->instruction per Agent 6 eb59dcf guidance. Second piece keeps recitation as hadith narration.",
+      "layout": "r00009-s701ebc58f72e5bbc (instruction, fa[0,59)) replaces r00009-sace04f5552303cc5 (note) as alias. r00009-s546cce4ecd0212d6 (recitation, fa[59,585)) unchanged. 1 alias, 0 insertions.",
+      "spacing": {},
+      "sources": {
+        "r00009-sace04f5552303cc5/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Practice direction piece (fa[0,59)): \"و بجای کلمه «کَذا و کَذا» حاجات خود را از خدا درخواست کند.\" Reclassified note -> instruction per Agent 6 guidance. New ID r00009-s701ebc58f72e5bbc; old ID retired as byte-exact alias."
+        },
+        "r00009-s546cce4ecd0212d6/fa": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Hadith narration piece (fa[59,585)) about Imam Ja'far praying and reciting. Keeps recitation per Agent 6 guidance. Unchanged."
+        }
+      }
+    }
+  }
+}

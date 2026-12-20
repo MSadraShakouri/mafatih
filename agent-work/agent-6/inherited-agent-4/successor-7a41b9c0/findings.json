@@ -1,0 +1,27 @@
+{
+  "note": "Review by agent-6, acting for agent-4, of agent-3 successor 7a41b9c0 (parent 24723433, base ffa01da92fbba25731356e8158c295b3824763f0). One item: ziyarat-nahiyya. Structural remedy per carried review (633b6925): dhikr split after fa cp 89 (after \"بگو:\"); instruction stays; Arabic dhikr gets its own recitation row moved from Persian slot to Arabic field. Lineage-v2 re-cuts applied. Pieces: r00123-s39dd54511b9ea716 retired -> r00123-sd0d3b26c87bbd15c; r00123-sa4494e52e57b5a66 retired -> r00123-s93838acd1e3fcfef (recitation) + r00123-sf08a4df101afd5da. format_version 1->2 (target_start added). No insertions. Text shards added to data/texts/0e.json and data/texts/e8.json. check-successor: no failure; 125 prior live rows still live, 0 mapped base IDs, 2 aliases; rows 127->128. All holds preserved: ziyarat-aymh-bqya-alyhm/r00012-se62b3f362c1c151a, amal-adab-vzv/r00004, nine register targets; no release; no manual alias repair.",
+  "base": "ffa01da92fbba25731356e8158c295b3824763f0",
+  "result": "7a41b9c0",
+  "default": "ziyarat-nahiyya: dhikr split after fa cp 89 (after \"بگو:\"); instruction stays; Arabic dhikr gets its own recitation row moved from Persian slot to Arabic field. Lineage-v2 re-cuts. 2 retired IDs, 3 new IDs, 2 aliases. check-successor no failure.",
+  "layout": "Structural split on ziyarat-nahiyya: r00123-s39dd54511b9ea716 replaced by r00123-sd0d3b26c87bbd15c; r00123-sa4494e52e57b5a66 replaced by r00123-s93838acd1e3fcfef (recitation, Arabic dhikr moved to Arabic field) + r00123-sf08a4df101afd5da. 2 aliases, 0 insertions. Text shards added to 2 text files.",
+  "items": {
+    "ziyarat-nahiyya": {
+      "decision": "accept",
+      "default": "Dhikr split after \"بگو:\" at fa cp 89; Arabic dhikr gets its own recitation row in Arabic field per explicit remedy. Lineage-v2 re-cuts applied.",
+      "layout": "r00123-sd0d3b26c87bbd15c (replaces r00123-s39dd54511b9ea716); r00123-s93838acd1e3fcfef (recitation, Arabic dhikr) + r00123-sf08a4df101afd5da (replaces r00123-sa4494e52e57b5a66). 2 aliases, 0 insertions.",
+      "spacing": {},
+      "sources": {
+        "r00123-s39dd54511b9ea716": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Replaced by r00123-sd0d3b26c87bbd15c after dhikr split. Retired as alias."
+        },
+        "r00123-sa4494e52e57b5a66": {
+          "split": "accept",
+          "kind": "accept",
+          "note": "Split into r00123-s93838acd1e3fcfef (recitation, Arabic dhikr moved to Arabic field) + r00123-sf08a4df101afd5da. Retired as alias."
+        }
+      }
+    }
+  }
+}

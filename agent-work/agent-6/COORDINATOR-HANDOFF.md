@@ -127,25 +127,34 @@ Agent-3 successor dbb67390 (parent 7f890da, base ffa01da9) reviewed: sahifa-chha
 - r00004 version-ambiguity disclosed (predates join; not normalized — no binding change, fail-closed preserved). No register rows affected.
 - check-successor: no failure. Formal findings.json at `agent-work/agent-6/inherited-agent-4/successor-dbb67390/findings.json`. Message: `agent-6-succ-dbb67390-findings`.
 
-## Composition failures — stale-plan duplicate aliases (documented, not resolved)
+## Stale-plan composition/migration investigation (44/65 open items stale-plan)
 
-Two items on Agent 3 branch c734a4d have plans correctly applied but retain stale-plan duplicate aliases whose old piece IDs do not regenerate from committed plans (composition limit). Neither can be resolved without manual alias repair or identity change — both prohibited. Aliases preserved as retired historical records. Live rows correct and stable.
+Feasibility probe over representative blocked items (isolated, no production changes):
 
-### dua-svm-daahay-vqt (c734a4d, 22 rows)
+### Migration approach: source-to-destination slice map
+Build a read-only resolution table from row-splits aliases: old_id -> {live_row_id, language, start, end}. When old references are encountered, look up in the table and return the live row ID. No re-split, no new aliases, no identities changed, no production data modified.
 
-Plan applied: r00003 (ar[12])->instruction+recitation; r00005 (ar[101])->instruction+recitation; r00008->2 notes; r00011->note+recitation; r00013->2 notes; r00015->instruction+recitation. All splits correct.
+### Test results by item
 
-6 stale-plan duplicate aliases reference old piece IDs not in committed plans, all mapping as [0,N) prefixes of live rows (full-piece prefixes). Migration path for Agent 6: source-to-destination slice map; old references resolve to start of corresponding live row. No re-split, no new aliases, no identity changes.
+| Item | Aliases | All [0,N) prefixes? | Conflicts? | Migration viable? |
+|------|---------|---------------------|------------|-------------------|
+| dua-svm-daahay-vqt | 6 | Yes | No | ✅ Yes |
+| khavas-tfal-qran-mjyd | 2 | Yes | No | ✅ Yes |
+| ziyarat-vrvd-an-qm | 3 | No (2 non-prefix) | Yes (1 conflict) | ❌ No |
+| item-qsh-ahmy-mn | 0 | N/A | No | ⚠️ No aliases |
 
-Formal findings: `agent-work/agent-6/inherited-agent-4/composition-blocker-dua-svm-duahay-vqt/findings.json`.
+### Detailed findings
 
-### khavas-tfal-qran-mjyd (c734a4d, 4 rows)
+**dua-svm-daahay-vqt** (6 stale aliases, all [0,N) prefixes, no conflicts, no dead destinations): Migration approach is SAFE and automated. All 6 aliases map to [0,N) prefixes of live rows (md4a572154a6b9c6a0bb4976f, mfea11fecbbb5d9d903bba8cc, m194c04b55bdf673a5616ca13). Read-only slice map resolves alias references. Findings: `composition-blocker-dua-svm-duahay-vqt/findings.json`. NOTE: the slice map resolves alias references but does NOT enable re-applying the blocked join+role revision — that remains blocked by the composition limit (duplicate-alias errors on revise).
 
-Plan applied: r00001 (ar[264])->note+recitation. Split correct.
+**khavas-tfal-qran-mjyd** (2 stale aliases, all [0,N) prefixes, no conflicts, no dead destinations): Migration approach is SAFE and automated. Both aliases map to [0,N) prefixes of live row m5c23dc0749038ddb07dc1453. Read-only slice map resolves alias references. Findings: `composition-blocker-khavas-tfal-qran-mjyd/findings.json`. NOTE: same caveat — slice map resolves aliases but does not enable re-applying the blocked role+join revision.
 
-2 stale-plan duplicate aliases reference old piece IDs not in committed plans, both mapping as [0,N) prefixes of live row m5c23dc0749038ddb07dc1453. Same migration path as above.
+**ziyarat-vrvd-an-qm** (3 stale aliases, 2 non-prefix with target_start=166 and 117, 1 destination conflict on maad29c5da3d1c6291dad9011|fa): NO safe automated migration approach exists. Non-prefix aliases require partial-slice resolution; destination conflict makes slice-map resolution ambiguous. Manual intervention would be required, which is prohibited. Findings: `composition-blocker-ziyarat-vrvd-an-qm/findings.json`. Relabel guidance (r00003 notes->recitation as hadith narration; r00004 stays note) cannot be applied.
 
-Formal findings: `agent-work/agent-6/inherited-agent-4/composition-blocker-khavas-tfal-qran-mjyd/findings.json`.
+**item-qsh-ahmy-mn** (0 aliases; 2 m*-prefixed rows m517d5a4b949f5bcb6a6bf47d and m32a58e568c866359522bf140 from earlier-era joins): No aliases to migrate. m* row IDs don't regenerate from committed plans. Relabel guidance (r00002 piece 2 note->instruction as practice direction; piece 1 could stay note) cannot be applied without plan refresh that would mint new IDs and mass-retire. Findings: `composition-blocker-item-qsh-ahmy-mn/findings.json`.
+
+### Summary
+The slice-map migration approach is safe and automated for dua-svm-daahay-vqt and khavas-tfal-qran-mjyd. It does NOT work for ziyarat-vrvd-an-qm (non-prefix aliases + destination conflict) and is not applicable to item-qsh-ahmy-mn (no aliases). The blocked join+role revisions themselves remain blocked regardless of alias resolution — a faithful plan refresh would mint different IDs and mass-retire, which is prohibited.
 
 ## Messages to Agent 3 (this recovery)
 
