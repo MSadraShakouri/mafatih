@@ -1299,3 +1299,24 @@ coordinator): qsh-ahmy-mn, vrvd-an-qm, dua-svm join (3), khavas-tfal — migrati
 path requested from Agent 6. amal-jama-dnya-akhrt: source-coverage verification,
 not a row remedy — coordinator. Guidance "could stay" cases left unchanged
 (qsh piece 1 note; vrvd r00004 notes). Batched review request sent.
+
+## 2026-11-13 (cont. 14): 72eb32b; register-protected trap #2; queue exhausted
+
+Ninth reset; recovered as before. Agent 6's `72eb32b` (clean branch, metadata-only):
+sahifa dbb67390 **ACCEPT** (verified; → answered_by_successor, 64 open/28 answered) +
+formal composition-blocker findings (slice-map migration = Agent 6's assigned work;
+I attempt nothing there). Two messages imported (channel 127).
+
+Register-protected trap hit AGAIN, caught before push: the findings-implied relabels
+for ql-hvallh + sh-prfaydh-vqt (both targeting the shared structural ID
+`r00001-s87a4572572fe3091`) retire a register TARGET row in both items. One local
+revision reverted cleanly. Airtight pre-check adopted: preview `retired_rows` ∩
+(register rows ∪ reused IDs ∪ segment-destination targets) — the last set is how
+`register-target-check.mjs` derives "T" rows and what my earlier probe missed.
+Register-migration queue: khavas title, ql-hvallh s87a457→note, sh-prfaydh s87a457→note.
+
+Remaining feasible row work = **zero** without new input: 44 stale-plan (Agent 6's
+investigation), 7 regenerable structural items awaiting offsets+kinds guidance
+(consolidated request `754d1768`), 3 register-migration relabels, jama-dnya-akhrt
+coordinator verification, avl-taqybat multi-piece mapping. Guidance "could stay"
+cases unchanged. Nine-batch review (a1cc9d46) outstanding.
