@@ -290,3 +290,10 @@ All three changed items passed canonical source reconstruction, previous inserti
 - namaz-jafr-tyar-rhmh r00004/r00005: joined the Persian practice description, preserving all tenfold repetitions and the stated total of 300. r00007/r00008: joined the Arabic/Persian prayer continuation with one recorded space per language.
 
 Both changed items passed canonical source reconstruction, prior insertion-lineage and corpus validation. Five focused continuity/count checks and four selected regressions passed; no full suite was run. Further follow-ups and display review remain open.
+
+## Prayer and practice source boundaries
+
+- namaz-jafr-tyar-rhmh r00010/r00011 and r00013/r00014: joined two Arabic/Persian prayer continuations, each with one explicitly recorded space per language, preserving the source's bracketed witness wording. r00016/r00017: joined the author's report about three days' fasting using one recorded Persian space.
+- namaz-sayr-adab r00008/r00009: reclassified the continuation of the prostration and qunut directions as instruction and joined the two Persian halves with one recorded space. Hand and finger directions remain in source order.
+
+Both items passed canonical source reconstruction, prior insertion-lineage checks and corpus validation. Four focused continuity/role assertions passed; no full suite was run. Remaining follow-ups and display review are open.

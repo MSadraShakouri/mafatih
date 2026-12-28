@@ -3,8 +3,8 @@
   "item": "namaz-sayr-adab",
   "author": "agent-3",
   "baseline_item_sha256": "48e14beba4116ea3f7a79bb010191e282162e6d1de43394d9d9255654c123693",
-  "plan_sha256": "168c37eb7de921e431c924100e71346727db7284b303c0022dcbd03f2d56858d",
-  "layout_sha256": "13df6455a939e2f2e14c1a52042d1fc088f9a4e4e97a73927ebefb7e2fe04105",
+  "plan_sha256": "12a82d7f07a0c2cb3145d7ea7b03437186424290196e834db8bad81d84a40309",
+  "layout_sha256": "f8011ac1176e621b32d41a92f2256c7eec324dfe4c0ee8a2c652ec2e2d51b416",
   "rows": [
     {
       "original": {
@@ -272,12 +272,12 @@
         "fa": "t76b3c2c6a5e24a68bf31e5a6"
       },
       "results": [
-        "r00008"
+        "mfd7e35621322afd1d09ba49b"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00008",
+          "row": "mfd7e35621322afd1d09ba49b",
           "language": "fa",
           "start": 0,
           "end": 558,
@@ -292,16 +292,16 @@
         "fa": "t3d0130d0f9dd2a05231ce8e4"
       },
       "results": [
-        "r00009"
+        "mfd7e35621322afd1d09ba49b"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00009",
+          "row": "mfd7e35621322afd1d09ba49b",
           "language": "fa",
           "start": 0,
           "end": 109,
-          "target_start": 0
+          "target_start": 559
         }
       ]
     },
@@ -498,6 +498,15 @@
       "value": " ",
       "left": "r00002",
       "right": "r00003-s77194eb67ae6c13d",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "mfd7e35621322afd1d09ba49b",
+      "language": "fa",
+      "target_start": 558,
+      "value": " ",
+      "left": "r00008",
+      "right": "r00009",
       "reason": "Separate words at the source row boundary."
     }
   ]

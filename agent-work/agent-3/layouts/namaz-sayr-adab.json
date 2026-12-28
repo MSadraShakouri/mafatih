@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-sayr-adab",
   "author": "agent-3",
-  "plan_sha256": "168c37eb7de921e431c924100e71346727db7284b303c0022dcbd03f2d56858d",
+  "plan_sha256": "12a82d7f07a0c2cb3145d7ea7b03437186424290196e834db8bad81d84a40309",
   "rows": [
     {
       "row": "r00001",
@@ -217,7 +217,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -316,6 +316,15 @@
     {
       "left": "r00002",
       "right": "r00003-s77194eb67ae6c13d",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00008",
+      "right": "r00009",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
