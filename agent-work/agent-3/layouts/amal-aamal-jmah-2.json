@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-jmah-2",
   "author": "agent-3",
-  "plan_sha256": "2b14ff9143f21bd2010f90d5c367d3b069dede096304f01770ec93e700030b41",
+  "plan_sha256": "3162c2336184123568a2ce4d29d28da4cd06991af34934795eb1986b1295d78a",
   "rows": [
     {
       "row": "r00001",
@@ -22,6 +22,14 @@
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "instruction"
         }
@@ -101,12 +109,20 @@
             "source": "ar",
             "part": 0
           },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
           "kind": "instruction"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": null,
           "kind": "recitation"
@@ -390,7 +406,7 @@
             "source": "ar",
             "part": 3
           },
-          "kind": "instruction"
+          "kind": "heading"
         },
         {
           "ar": null,
@@ -401,9 +417,25 @@
           "kind": "instruction"
         },
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 5
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 6
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 7
           },
           "fa": null,
           "kind": "recitation"
@@ -778,7 +810,7 @@
   ],
   "merges": [
     {
-      "left": "r00005-s091ecf41cca5cd79",
+      "left": "r00005-sc40cef633ca48d09",
       "right": "r00005-s123f647288df4b56",
       "checked": true
     },
@@ -788,7 +820,7 @@
       "checked": true
     },
     {
-      "left": "r00013-s31f7c20acf072bbb",
+      "left": "r00013-s936448da73af7177",
       "right": "r00013-s40fb361402b9c6af",
       "checked": true
     },

@@ -416,3 +416,8 @@ Created a fresh inventory reconciliation record rather than counting ledger ment
 ## Additional numbered-practice segmentation
 
 Separated seven existing numbered headings from their following text: ziyarat-adab-mkhsvs-hsyn r00016/r00017; khavas-hrz-zyn-alaabdyn r00001; amal-daahay-rjb r00001/r00014/r00018; and amal-aamal-mkhsvsh-byst r00014. Retained each following passage's existing role and all source characters. Canonical reconstruction and corpus validation passed for all four items, and a lightweight check confirmed all seven headings. No independent or visual review was performed; those remain deferred.
+
+## Friday and visitation numbered headings
+
+- Separated four numbered Friday-practice headings in amal-aamal-jmah-2 and five visitation-practice headings in ziyarat-adab-mkhsvs-hsyn. Existing prayer pairings, directions, source wording, counts and attribution were retained; prior merge references were updated where source segment indices changed.
+- Canonical source reconstruction and corpus validation passed for both items; a lightweight check confirmed the nine headings. Independent and visual review are deferred as requested.
