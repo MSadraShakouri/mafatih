@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-avl-taqybat-mshtrk",
   "author": "agent-3",
-  "plan_sha256": "b156e8a8882584ad615ca127c1fdb9f96897f9afafc79788aa52deb2cf72c968",
+  "plan_sha256": "c0ee6f7f0a52883ad644e1432ff3f21c2cce3edba23222453077cf6f57285fb0",
   "rows": [
     {
       "row": "r00001",
@@ -451,9 +451,17 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
           },
           "fa": {
             "source": "fa",
@@ -730,6 +738,33 @@
       "checked": true,
       "spacing": {
         "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00025-s0d9b533f63aff3e7",
+      "right": "r00026",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00032",
+      "right": "r00033",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00035",
+      "right": "r00036",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
         "reason": "Separate words at the source row boundary."
       }
     }

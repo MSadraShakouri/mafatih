@@ -268,3 +268,10 @@ All three changed items passed canonical source reconstruction, prior insertion 
 - namaz-sayr-adab r00004: separated the Arabic response from its surrounding directions and paired it with its existing bracketed Persian explanation. Preserved the following prostration direction and the previously joined Arabic/Persian prostration prayer.
 
 Canonical source reconstruction, existing insertion lineage and corpus validation passed. Five focused assertions and the selected prostration continuation regression passed. No full suite was run. The recovery branch was pushed after the earlier checkpoint; this later work is local unless subsequently pushed. Other follow-ups and visual review remain open.
+
+## Common post-prayer continuations
+
+- item-avl-taqybat-mshtrk r00023: moved the existing Persian 'و نیز می گویی' instruction out of the Arabic prayer field, preserving the existing Arabic–Persian prayer pairing.
+- r00025/r00026: joined the prayer for illumination and its closing assurance in both languages. r00032/r00033: joined the bilingual greeting that continues through 'the young people of paradise'. r00035/r00036: joined the declaration of loyalty and its continuation. Each join records one source-boundary space per language; source wording and attributions remain unchanged.
+
+Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused alignment and continuity assertions passed; no full suite was run. Remaining follow-ups and display review are not complete.
