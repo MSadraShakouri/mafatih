@@ -3,8 +3,8 @@
   "item": "khavas-hrz-chyzy-zkhyrh",
   "author": "agent-3",
   "baseline_item_sha256": "ed020924c5eeef05e5b16bd69e83021dbae83c4af2a06de929c439c69cf9314b",
-  "plan_sha256": "ff1ddee2da9aa181ed459546fb1457b37213921ac6a491b9a1dee1a9d75b98b6",
-  "layout_sha256": "cbd1a556398eebf2445de59805cca46cbc545e9381b96bf22d30cc2459d04d62",
+  "plan_sha256": "0b7cfa20d6802de621427fd16161dc61989618f460aa022521dfee2f8adce510",
+  "layout_sha256": "1dddd06a3c9009e2290884c011e95028890a44155062aeffa4e10d3ab5a06720",
   "rows": [
     {
       "original": {
@@ -14,7 +14,7 @@
       },
       "results": [
         "r00001-sc5e9d9539705078a",
-        "m00a71f5a536aeb3d26a917d3"
+        "mcd97cc2d68697da99cd7d6db"
       ],
       "ar": [],
       "fa": [
@@ -26,7 +26,7 @@
           "target_start": 0
         },
         {
-          "row": "m00a71f5a536aeb3d26a917d3",
+          "row": "mcd97cc2d68697da99cd7d6db",
           "language": "fa",
           "start": 208,
           "end": 277,
@@ -41,16 +41,32 @@
         "fa": "t25a23af5a39b84c02c325dc4"
       },
       "results": [
-        "m00a71f5a536aeb3d26a917d3"
+        "mcd97cc2d68697da99cd7d6db",
+        "r00002-s51331c3b3dd06d15",
+        "r00002-se090ec1c15d74b91"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "m00a71f5a536aeb3d26a917d3",
+          "row": "mcd97cc2d68697da99cd7d6db",
           "language": "fa",
           "start": 0,
-          "end": 101,
+          "end": 56,
           "target_start": 70
+        },
+        {
+          "row": "r00002-s51331c3b3dd06d15",
+          "language": "ar",
+          "start": 56,
+          "end": 65,
+          "target_start": 0
+        },
+        {
+          "row": "r00002-se090ec1c15d74b91",
+          "language": "fa",
+          "start": 65,
+          "end": 101,
+          "target_start": 0
         }
       ]
     }
@@ -66,23 +82,41 @@
       "ar": [],
       "fa": [
         {
-          "row": "m00a71f5a536aeb3d26a917d3",
+          "row": "mcd97cc2d68697da99cd7d6db",
           "language": "fa",
           "start": 0,
           "end": 69,
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00002-s16b235f3fb54b1a5",
+        "ar": null,
+        "fa": "t340327c32a8d8e2acb4e6846",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "mcd97cc2d68697da99cd7d6db",
+          "language": "fa",
+          "start": 0,
+          "end": 56,
+          "target_start": 70
+        }
+      ]
     }
   ],
   "insertions": [
     {
-      "row": "m00a71f5a536aeb3d26a917d3",
+      "row": "mcd97cc2d68697da99cd7d6db",
       "language": "fa",
       "target_start": 69,
       "value": " ",
       "left": "r00001-sd0076416ed435839",
-      "right": "r00002",
+      "right": "r00002-s16b235f3fb54b1a5",
       "reason": "Sentence continues across the source row boundary."
     }
   ]

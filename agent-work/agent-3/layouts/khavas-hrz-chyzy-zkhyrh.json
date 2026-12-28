@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-hrz-chyzy-zkhyrh",
   "author": "agent-3",
-  "plan_sha256": "ff1ddee2da9aa181ed459546fb1457b37213921ac6a491b9a1dee1a9d75b98b6",
+  "plan_sha256": "0b7cfa20d6802de621427fd16161dc61989618f460aa022521dfee2f8adce510",
   "rows": [
     {
       "row": "r00001",
@@ -38,6 +38,22 @@
             "part": 0
           },
           "kind": "note"
+        },
+        {
+          "ar": {
+            "source": "fa",
+            "part": 1
+          },
+          "fa": null,
+          "kind": "recitation"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "note"
         }
       ]
     }
@@ -45,7 +61,7 @@
   "merges": [
     {
       "left": "r00001-sd0076416ed435839",
-      "right": "r00002",
+      "right": "r00002-s16b235f3fb54b1a5",
       "checked": true,
       "spacing": {
         "mode": "fa-space",

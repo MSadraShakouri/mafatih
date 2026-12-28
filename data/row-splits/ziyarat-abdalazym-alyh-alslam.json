@@ -3,8 +3,8 @@
   "item": "ziyarat-abdalazym-alyh-alslam",
   "author": "agent-3",
   "baseline_item_sha256": "7a07dd20356cfdd77d56f955779039040afab79478da2c74e0e3aaa64b295428",
-  "plan_sha256": "7bcd6fbcf09343da0fb0965bd1a6c24f7a0955df3efa8ef3fce2704ea14ad2a4",
-  "layout_sha256": "6f85e911d9657de52c3062323f5069fb982b4da1a51583323c2ac59dbc68f817",
+  "plan_sha256": "080163898b6b9e9f6ceaa2b0e39410fb985e5660f47a2ac74e69c869ddf11047",
+  "layout_sha256": "69a05b22edef0e42ebb1d79a206f1fb186a9da4ee87b092682907466cdf2c64e",
   "rows": [
     {
       "original": {
@@ -13,35 +13,43 @@
         "fa": "t8af5d2bac22485dfced313b9"
       },
       "results": [
-        "r00001-saa3ec3f116259495",
+        "r00001-sf8ca119bc7deb30b",
         "r00001-scc7f1fee80b053cc",
         "r00001-s301995e358a14000",
-        "m843a11d0c2dac62e6169e958"
+        "r00001-s189293049f382cd8",
+        "ma19b64ab797ed65a3ed1c81b"
       ],
       "ar": [
         {
-          "row": "r00001-saa3ec3f116259495",
+          "row": "r00001-sf8ca119bc7deb30b",
           "language": "fa",
           "start": 0,
-          "end": 243,
+          "end": 5,
           "target_start": 0
         },
         {
           "row": "r00001-scc7f1fee80b053cc",
+          "language": "fa",
+          "start": 5,
+          "end": 243,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s301995e358a14000",
           "language": "fa",
           "start": 243,
           "end": 698,
           "target_start": 0
         },
         {
-          "row": "r00001-s301995e358a14000",
+          "row": "r00001-s189293049f382cd8",
           "language": "fa",
           "start": 698,
           "end": 858,
           "target_start": 0
         },
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "ar",
           "start": 858,
           "end": 1001,
@@ -50,7 +58,7 @@
       ],
       "fa": [
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "fa",
           "start": 0,
           "end": 83,
@@ -65,11 +73,11 @@
         "fa": "t9086b0b03196358920335aee"
       },
       "results": [
-        "m843a11d0c2dac62e6169e958"
+        "ma19b64ab797ed65a3ed1c81b"
       ],
       "ar": [
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "ar",
           "start": 0,
           "end": 24,
@@ -78,7 +86,7 @@
       ],
       "fa": [
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "fa",
           "start": 0,
           "end": 60,
@@ -470,14 +478,14 @@
     },
     {
       "original": {
-        "id": "r00001-s93c59f8f90d57cf1",
+        "id": "r00001-s43c0ae50d830b716",
         "ar": "tc101d126f8a2dcb44666d53e",
         "fa": "t8af5d2bac22485dfced313b9",
         "kind": "quotation"
       },
       "ar": [
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "ar",
           "start": 0,
           "end": 143,
@@ -486,7 +494,7 @@
       ],
       "fa": [
         {
-          "row": "m843a11d0c2dac62e6169e958",
+          "row": "ma19b64ab797ed65a3ed1c81b",
           "language": "fa",
           "start": 0,
           "end": 83,
@@ -551,20 +559,20 @@
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     },
     {
-      "row": "m843a11d0c2dac62e6169e958",
+      "row": "ma19b64ab797ed65a3ed1c81b",
       "language": "ar",
       "target_start": 143,
       "value": " ",
-      "left": "r00001-s93c59f8f90d57cf1",
+      "left": "r00001-s43c0ae50d830b716",
       "right": "r00002",
       "reason": "Separate words at the source row boundary."
     },
     {
-      "row": "m843a11d0c2dac62e6169e958",
+      "row": "ma19b64ab797ed65a3ed1c81b",
       "language": "fa",
       "target_start": 83,
       "value": " ",
-      "left": "r00001-s93c59f8f90d57cf1",
+      "left": "r00001-s43c0ae50d830b716",
       "right": "r00002",
       "reason": "Separate words at the source row boundary."
     }

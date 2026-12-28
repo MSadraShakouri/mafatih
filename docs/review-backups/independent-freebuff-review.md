@@ -429,3 +429,10 @@ Separated seven existing numbered headings from their following text: ziyarat-ad
 - ziyarat-adab-mkhsvs-hsyn r00005: separated the Persian travel directions, Arabic spoken formula and attributed narrative; retained existing later headings and source claims.
 
 All three items passed canonical source reconstruction and corpus validation, with five lightweight source/role/count checks. The initial Noah-station compile attempt failed safely because the continuation's split ID was specified incorrectly; it was corrected before applying. No independent review or full suite was performed; later review remains deferred.
+
+## Remaining assigned quotation and heading patches
+
+- khavas-hrz-chyzy-zkhyrh r00002: separated the reported sevenfold Arabic invocation from its surrounding attributed report while preserving the existing prior source-boundary join and source wording.
+- ziyarat-abdalazym-alyh-alslam r00001: separated the existing ordinal heading from the attributed biography, updating the existing quotation merge for the shifted source segment.
+
+Both passed canonical source reconstruction and corpus validation; a lightweight check confirmed the sevenfold count, Arabic formula, heading and previously paired quotation. No independent or visual review was performed. The missing source prayer in amal-jama-dnya-akhrt remains a provenance issue for later handling; no wording was invented.
