@@ -382,3 +382,7 @@ Both items passed canonical source reconstruction, previous insertion-lineage ch
 - item-adab-msafryn r00005–r00010: classified the six bilingual verses introduced as Ibn A'sam's words as quotations rather than prescribed recitations, preserving each existing Arabic/Persian pairing and line order. r00002/r00003: joined the attributed travel narrative across its source word boundary with one recorded Persian space. The later thirtyfold recitation direction remains separate and unchanged.
 
 Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused attribution/quotation/count checks and one selected regression passed; no full suite was run. Additional follow-ups and display review remain open.
+
+## Independent review of recorded editorial spaces
+
+Reviewed both previously flagged Persian spaces against frozen source ffa01da9 and the current corpus. In khavas-hrz-chyzy-zkhyrh the source halves end 'صد' and begin 'آیه'; in khavas-tfal-qran-mjyd they end 'یعنی' and begin 'قرآنی'. Each current joined passage is exactly the relevant original halves plus one U+0020, preserving all source characters. Both separations are appropriate word boundaries; the attributed religious claims are not certified. Marked the corresponding tracker task complete: 11 checklist tasks remain open, including inventory reconciliation whose scope is not yet fully enumerated. No full suite ran.

@@ -13,7 +13,7 @@ This checklist records a concrete known minimum, not a proven total. Count open 
 - [ ] Review the app display of the trailing Persian fragment in `khavas-daa-dva-tqvyt`.
 - [ ] Review the app display of the bracketed editorial quotations in `amal-aamal-jmah-2`, preserving the source's missing closing bracket.
 - [ ] Review readability and alignment of the long paired prayer in `namaz-hajt-nvh-alyh`.
-- [ ] Independently review the two recorded editorial spaces in `khavas-hrz-chyzy-zkhyrh` and `khavas-tfal-qran-mjyd`.
+- [x] Independently review the two recorded editorial spaces in `khavas-hrz-chyzy-zkhyrh` and `khavas-tfal-qran-mjyd`. Verified each current merged text equals its frozen source halves joined by one U+0020; the boundaries read «صد آیه» and «یعنی قرآنی».
 - [ ] Investigate whether the imported source for `amal-jama-dnya-akhrt` is complete; preserve the supplied source and do not invent missing prayer text. Record a provenance blocker if authoritative evidence is unavailable.
 - [ ] Reconcile explicitly documented Arabic/Persian source asymmetries, including the mosque passage referring to Noah and the sea/land discrepancy, without silently changing witnesses.
 - [ ] Verify current navigation and relevant focused regression checks for the final changes; follow the user's restriction against the full suite in the sandbox.
