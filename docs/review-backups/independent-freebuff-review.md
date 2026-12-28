@@ -412,3 +412,7 @@ Created a fresh inventory reconciliation record rather than counting ledger ment
 
 - item-adab-msafryn r00002–r00004: separated the first seven numbered headings from travel instructions, preserving the existing eighth heading and six attributed bilingual poetic quotations. Joined the fifth instruction across its source boundary with one recorded Persian space; the earlier attributed narrative join remains intact. Historical and remedy-related claims remain as supplied for later review.
 - Canonical source reconstruction and corpus validation passed. A lightweight check confirmed all eight headings, the continued instruction and six quotations. No independent review or full suite was performed; visual review is deferred as requested.
+
+## Additional numbered-practice segmentation
+
+Separated seven existing numbered headings from their following text: ziyarat-adab-mkhsvs-hsyn r00016/r00017; khavas-hrz-zyn-alaabdyn r00001; amal-daahay-rjb r00001/r00014/r00018; and amal-aamal-mkhsvsh-byst r00014. Retained each following passage's existing role and all source characters. Canonical reconstruction and corpus validation passed for all four items, and a lightweight check confirmed all seven headings. No independent or visual review was performed; those remain deferred.
