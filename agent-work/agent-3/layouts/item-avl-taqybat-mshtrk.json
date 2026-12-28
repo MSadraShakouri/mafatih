@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-avl-taqybat-mshtrk",
   "author": "agent-3",
-  "plan_sha256": "c0ee6f7f0a52883ad644e1432ff3f21c2cce3edba23222453077cf6f57285fb0",
+  "plan_sha256": "cdf4bc98eafb41756a466f408b163c963c0f461afc3f2ea378fab6eec472521c",
   "rows": [
     {
       "row": "r00001",
@@ -650,7 +650,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         },
         {
           "ar": null,
@@ -762,6 +762,15 @@
     {
       "left": "r00035",
       "right": "r00036",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00010",
+      "right": "r00011",
       "checked": true,
       "spacing": {
         "mode": "both-space",

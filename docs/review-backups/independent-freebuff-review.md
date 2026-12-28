@@ -275,3 +275,11 @@ Canonical source reconstruction, existing insertion lineage and corpus validatio
 - r00025/r00026: joined the prayer for illumination and its closing assurance in both languages. r00032/r00033: joined the bilingual greeting that continues through 'the young people of paradise'. r00035/r00036: joined the declaration of loyalty and its continuation. Each join records one source-boundary space per language; source wording and attributions remain unchanged.
 
 Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused alignment and continuity assertions passed; no full suite was run. Remaining follow-ups and display review are not complete.
+
+## Paired continuations and practice role
+
+- item-avl-taqybat-mshtrk r00010/r00011: joined the Arabic/Persian invocation continuation with one recorded space per language; r00034: classified the direction to ask for one's needs as instruction.
+- amal-aamal-stvn-3 r00005/r00006: joined the bilingual prayer continuation with one recorded space per language.
+- ziyarat-bad-rza-alyh r00002/r00003/r00004: joined two successive bilingual continuations, recording one Arabic and one Persian space at each original boundary. The Arabic source refers to seas while the existing Persian rendering says 'دیارها'; both witnesses remain as supplied and the translation is not certified.
+
+All three changed items passed canonical source reconstruction, previous insertion-lineage and corpus validation. Four focused assertions and five selected regressions passed; no full suite was run. Additional follow-ups and display review remain open.

@@ -4,7 +4,7 @@
   "author": "agent-3",
   "baseline_item_sha256": "76450488129216ee25b9aa7570cbb007c3b5f0dee0fa2babc37d63730504ec1b",
   "plan_sha256": "d418a1b6db1c60ae840c46c181e8a9844a31eb38434d6d8f1e927144da08bc60",
-  "layout_sha256": "bc69cf7abd59addc77ca76627ed6ff7af98d6dcc44c99d2ad461b424953089a5",
+  "layout_sha256": "d1e8d1ec25ae40773bcef86f95d0effa4d902908b918c8c8656680d4c81b7a3c",
   "rows": [
     {
       "original": {
@@ -164,7 +164,7 @@
       },
       "results": [
         "mff89f94241205ceddf27c90d",
-        "r00005-sef34cc78c3ba2c3e"
+        "mb73f7355db79f600c74dd42d"
       ],
       "ar": [
         {
@@ -175,7 +175,7 @@
           "target_start": 507
         },
         {
-          "row": "r00005-sef34cc78c3ba2c3e",
+          "row": "mb73f7355db79f600c74dd42d",
           "language": "ar",
           "start": 645,
           "end": 688,
@@ -191,7 +191,7 @@
           "target_start": 335
         },
         {
-          "row": "r00005-sef34cc78c3ba2c3e",
+          "row": "mb73f7355db79f600c74dd42d",
           "language": "fa",
           "start": 501,
           "end": 538,
@@ -206,24 +206,24 @@
         "fa": "tf6614b8c735eb0f1a90a87a3"
       },
       "results": [
-        "r00006"
+        "mb73f7355db79f600c74dd42d"
       ],
       "ar": [
         {
-          "row": "r00006",
+          "row": "mb73f7355db79f600c74dd42d",
           "language": "ar",
           "start": 0,
           "end": 59,
-          "target_start": 0
+          "target_start": 44
         }
       ],
       "fa": [
         {
-          "row": "r00006",
+          "row": "mb73f7355db79f600c74dd42d",
           "language": "fa",
           "start": 0,
           "end": 53,
-          "target_start": 0
+          "target_start": 38
         }
       ]
     },
@@ -554,6 +554,32 @@
           "target_start": 335
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00005-sef34cc78c3ba2c3e",
+        "ar": "t2fc4705067c9d3546d092686",
+        "fa": "t75896b0fe61b245da216bc14",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "mb73f7355db79f600c74dd42d",
+          "language": "ar",
+          "start": 0,
+          "end": 43,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "mb73f7355db79f600c74dd42d",
+          "language": "fa",
+          "start": 0,
+          "end": 37,
+          "target_start": 0
+        }
+      ]
     }
   ],
   "insertions": [
@@ -591,6 +617,24 @@
       "value": " ",
       "left": "mf93e80e195b386236167d4a4",
       "right": "r00005-sf75a34654a0b51be",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "mb73f7355db79f600c74dd42d",
+      "language": "ar",
+      "target_start": 43,
+      "value": " ",
+      "left": "r00005-sef34cc78c3ba2c3e",
+      "right": "r00006",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "mb73f7355db79f600c74dd42d",
+      "language": "fa",
+      "target_start": 37,
+      "value": " ",
+      "left": "r00005-sef34cc78c3ba2c3e",
+      "right": "r00006",
       "reason": "Separate words at the source row boundary."
     }
   ]
