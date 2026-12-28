@@ -421,3 +421,11 @@ Separated seven existing numbered headings from their following text: ziyarat-ad
 
 - Separated four numbered Friday-practice headings in amal-aamal-jmah-2 and five visitation-practice headings in ziyarat-adab-mkhsvs-hsyn. Existing prayer pairings, directions, source wording, counts and attribution were retained; prior merge references were updated where source segment indices changed.
 - Canonical source reconstruction and corpus validation passed for both items; a lightweight check confirmed the nine headings. Independent and visual review are deferred as requested.
+
+## Prayer and visitation segmentation patches
+
+- namaz-hajt-nvh-alyh r00006/r00007: joined a bilingual prayer split mid-sentence; r00011/r00012: separated the prayer title and joined its four-unit instruction across the source boundary.
+- namaz-jafr-tyar-rhmh r00016: classified the final tenfold repetition and request direction as instruction, following the newly segmented invocations.
+- ziyarat-adab-mkhsvs-hsyn r00005: separated the Persian travel directions, Arabic spoken formula and attributed narrative; retained existing later headings and source claims.
+
+All three items passed canonical source reconstruction and corpus validation, with five lightweight source/role/count checks. The initial Noah-station compile attempt failed safely because the continuation's split ID was specified incorrectly; it was corrected before applying. No independent review or full suite was performed; later review remains deferred.

@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-hajt-nvh-alyh",
   "author": "agent-3",
-  "plan_sha256": "159a50c6ca576c3e84bb05728da886a4f547386c2cc214766dfa5d1a5ed262b6",
+  "plan_sha256": "289b102ec4e94c9d33fcb3f6c5a40c77214c846e84f0cf3db915d7fd90f4d9ec",
   "rows": [
     {
       "row": "r00001",
@@ -221,7 +221,15 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -463,6 +471,24 @@
       "checked": true,
       "spacing": {
         "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00006",
+      "right": "r00007",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00011-sd0acd38d458f476f",
+      "right": "r00012-s70b98bd76381fe37",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
         "reason": "Separate words at the source row boundary."
       }
     }
