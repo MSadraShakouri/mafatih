@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-daa-dva-tqvyt",
   "author": "agent-3",
-  "plan_sha256": "0f225b986c5b3c6fb220dd4a078614decb3d348e17a80e29313f21de596ee069",
+  "plan_sha256": "7668af15cd14ad3eb552385fe3671dda11d2d6cab29c01f10627400b0aba0e7d",
   "rows": [
     {
       "row": "r00001",
@@ -16,6 +16,14 @@
             "part": 0
           },
           "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -64,6 +72,17 @@
           "kind": "instruction"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00001-sa3fbdb6fa458720f",
+      "right": "r00002-sb122fdb543464f4c",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

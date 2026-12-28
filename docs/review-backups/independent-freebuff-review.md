@@ -318,3 +318,10 @@ The changed Qom item passed canonical source reconstruction, previous insertion-
 - khavas-aqyqh r00002/r00003: joined the Arabic-only prayer opening to its continuation with one recorded Arabic space. No Persian translation was invented; the distinct later paired invocations remain separate.
 
 Both changed items passed canonical source reconstruction, prior insertion-lineage checks and corpus validation. Five focused alignment checks passed. An existing aqiqah regression initially failed because it expected the continuation to begin a row; updated it to assert the same text within the newly joined prayer, after which both selected regressions passed. No full suite was run. Additional follow-ups and display review remain open.
+
+## Attributed practices and Arabic-only continuations
+
+- dua-hshtm-daahay-vardh r00003/r00004 and r00007/r00008: joined two Arabic-only prayer continuations, each with one recorded Arabic space. r00002: separated the second heading, reported attribution and practical direction while retaining their original wording.
+- khavas-daa-dva-tqvyt r00001/r00002: separated the attributed source claim from the remedy direction and joined the direction across its source boundary. One Persian space was recorded; the three-day and five-day sequence and all source wording remain intact. The reported remedy is not validated as medical advice.
+
+Both items passed canonical source reconstruction, previous insertion-lineage and corpus validation. Five focused source/count checks and seven selected regression tests passed; no full suite was run. Further review and visual checks remain open.

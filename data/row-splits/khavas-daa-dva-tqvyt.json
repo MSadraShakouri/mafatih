@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "khavas-daa-dva-tqvyt",
   "author": "agent-3",
   "baseline_item_sha256": "4596ffe5f607409806ff8a6dc2b9ac56a5133dae25b55a5615fb944ac44a057e",
-  "plan_sha256": "0f225b986c5b3c6fb220dd4a078614decb3d348e17a80e29313f21de596ee069",
-  "layout_sha256": "5faed3230c04676a0852e1de2eca89fdb5c3dfe5e9c93f6d14a143e0ab6682b4",
+  "plan_sha256": "7668af15cd14ad3eb552385fe3671dda11d2d6cab29c01f10627400b0aba0e7d",
+  "layout_sha256": "fb6f9171a2870330c5083ce1e2e61c283ed1ed3143cd5f9f5b0750aa471557db",
   "rows": [
     {
       "original": {
@@ -13,15 +13,24 @@
         "fa": "t393cc787242e99f5346c565c"
       },
       "results": [
-        "r00001"
+        "r00001-sc5e9d9539705078a",
+        "m101a8feb835ea85bbfa9a752"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "r00001-sc5e9d9539705078a",
           "language": "fa",
           "start": 0,
-          "end": 480
+          "end": 360,
+          "target_start": 0
+        },
+        {
+          "row": "m101a8feb835ea85bbfa9a752",
+          "language": "fa",
+          "start": 360,
+          "end": 480,
+          "target_start": 0
         }
       ]
     },
@@ -32,7 +41,7 @@
         "fa": "t61b510e9c47cfd45fd3d5d3f"
       },
       "results": [
-        "r00002-sb122fdb543464f4c",
+        "m101a8feb835ea85bbfa9a752",
         "r00002-s51331c3b3dd06d15",
         "r00002-sefe2b44d479f4e2b",
         "r00002-sf6e25be0fda6aaff",
@@ -41,36 +50,90 @@
       "ar": [],
       "fa": [
         {
-          "row": "r00002-sb122fdb543464f4c",
+          "row": "m101a8feb835ea85bbfa9a752",
           "language": "fa",
           "start": 0,
-          "end": 111
+          "end": 111,
+          "target_start": 121
         },
         {
           "row": "r00002-s51331c3b3dd06d15",
           "language": "ar",
           "start": 111,
-          "end": 174
+          "end": 174,
+          "target_start": 0
         },
         {
           "row": "r00002-sefe2b44d479f4e2b",
           "language": "fa",
           "start": 174,
-          "end": 209
+          "end": 209,
+          "target_start": 0
         },
         {
           "row": "r00002-sf6e25be0fda6aaff",
           "language": "ar",
           "start": 209,
-          "end": 263
+          "end": 263,
+          "target_start": 0
         },
         {
           "row": "r00002-sd76a281bc67a885e",
           "language": "fa",
           "start": 263,
-          "end": 267
+          "end": 267,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-sa3fbdb6fa458720f",
+        "ar": null,
+        "fa": "t39d1451f1a60f88aa0641024",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m101a8feb835ea85bbfa9a752",
+          "language": "fa",
+          "start": 0,
+          "end": 120,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00002-sb122fdb543464f4c",
+        "ar": null,
+        "fa": "t8e2f221dfb72bc92bb91609a",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m101a8feb835ea85bbfa9a752",
+          "language": "fa",
+          "start": 0,
+          "end": 111,
+          "target_start": 121
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m101a8feb835ea85bbfa9a752",
+      "language": "fa",
+      "target_start": 120,
+      "value": " ",
+      "left": "r00001-sa3fbdb6fa458720f",
+      "right": "r00002-sb122fdb543464f4c",
+      "reason": "Separate words at the source row boundary."
     }
   ]
 }

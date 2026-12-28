@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "dua-hshtm-daahay-vardh",
   "author": "agent-3",
-  "plan_sha256": "6dff78a0a136e21dec31d36f1f2f92f204de6c0628c65038e819c442f3ef991e",
+  "plan_sha256": "cddeb69f71d3b9d0a80f699aa61ad5ec1b0b17464179979e5eab8bce8c7d87cb",
   "rows": [
     {
       "row": "r00001",
@@ -76,6 +76,22 @@
           "fa": {
             "source": "fa",
             "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
           },
           "kind": "instruction"
         }
@@ -226,6 +242,26 @@
           "kind": "note"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00003",
+      "right": "r00004-sa48f69d269a72791",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00007-sbd47d389958800f8",
+      "right": "r00008-s88dfcd67fd6e4902",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }
