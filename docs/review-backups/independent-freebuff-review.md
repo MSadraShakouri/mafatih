@@ -304,3 +304,10 @@ Both items passed canonical source reconstruction, prior insertion-lineage check
 - sura-khvas-svrh-tvhyd r00001/r00002: joined the attributed report to its quoted conclusion with one recorded Persian space; the two distinct surah titles and attribution remain intact.
 
 Both changed items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused boundary assertions and two selected regression tests passed; no full suite was run. Additional follow-ups and visual review remain open.
+
+## Qom quotation and inventory reconciliation
+
+- ziyarat-vrvd-an-qm r00004: isolated the attributed Arabic condition from the Persian narrative and paired it with its existing Persian rendering as a quotation. r00006: classified the following historical narrative as note rather than recitation. The attribution and claims remain as supplied; no historical certification is implied.
+- Rechecked namaz-item-3 against its inventory: the r00001/r00002 bilingual prayer continuation is already joined, and r00003 already separates the repetition direction from the attributed outcome. These are current-state confirmations, not new edits.
+
+The changed Qom item passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused quotation/narrative/current-state assertions and five selected regressions passed; no full suite was run. Further review and visual checks remain open.

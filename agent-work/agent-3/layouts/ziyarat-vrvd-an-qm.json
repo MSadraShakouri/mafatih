@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-vrvd-an-qm",
   "author": "agent-3",
-  "plan_sha256": "c9cf9149cbe69a1ef4417f8f8fc764d5a0fbfb4f881a3a639510fd54abdbeb7e",
+  "plan_sha256": "c4010b81e0ae3b70791de3f7dd496b55ee4074420220314c8ec60a5df438ebac",
   "rows": [
     {
       "row": "r00001",
@@ -95,12 +95,15 @@
           "kind": "note"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "quotation"
         }
       ]
     },
@@ -136,7 +139,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "recitation"
+          "kind": "note"
         }
       ]
     }
