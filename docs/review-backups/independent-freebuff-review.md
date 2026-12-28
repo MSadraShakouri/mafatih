@@ -331,3 +331,10 @@ Both items passed canonical source reconstruction, previous insertion-lineage an
 - dua-hshtm-daahay-vardh r00005, r00006 and r00007: separated the third, fourth and fifth numbered headings from their attributed reports. In r00006 also separated the practical instruction from its attribution, preserving the three repetitions. The previously joined r00007/r00008 Arabic prayer remains intact, and the historical remedy reports are not validated as medical advice.
 
 Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Five focused assertions and fourteen selected regression tests passed; no full suite was run. Other follow-ups and display review remain open.
+
+## Noah-station prayer witness grouping
+
+- namaz-hajt-nvh-alyh r00013/r00014/r00015: previously three Arabic segments were followed by three Persian-only segments and a bilingual continuation, causing the two witnesses to display apart. Grouped the corresponding source segments in their original order, then joined the final bilingual continuation, yielding a single paired prayer row. Existing boundary whitespace was retained within each source row; one Arabic and one Persian space were explicitly recorded at the r00013/r00015 and r00014/r00015 source boundaries. The following prostration instruction remains separate. No source wording or translation was added.
+- This resolves the separated-witness finding at the cost of one longer paired row; inspect its readability in the later display review. The individual prayers are not claimed to have been independently translated or scholarly certified.
+
+Canonical source reconstruction, prior insertion-lineage checks and corpus validation passed. Four focused checks across the paired prayer and its following instruction and one selected regression passed. No full suite was run. Remaining follow-ups and visual review are open.
