@@ -311,3 +311,10 @@ Both changed items passed canonical source reconstruction, previous insertion-li
 - Rechecked namaz-item-3 against its inventory: the r00001/r00002 bilingual prayer continuation is already joined, and r00003 already separates the repetition direction from the attributed outcome. These are current-state confirmations, not new edits.
 
 The changed Qom item passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused quotation/narrative/current-state assertions and five selected regressions passed; no full suite was run. Further review and visual checks remain open.
+
+## Monthly-prayer alignment and earlier prayer opening
+
+- amal-akhr-shaban-rmzan r00002: shifted two Persian boundaries so each existing 'خدایا!' appears with the Arabic invocation it translates. Joined the r00001/r00002 forgiveness request and r00002/r00003 continuation, recording one space per language at each boundary. All source wording and the later bracketed variant remain intact.
+- khavas-aqyqh r00002/r00003: joined the Arabic-only prayer opening to its continuation with one recorded Arabic space. No Persian translation was invented; the distinct later paired invocations remain separate.
+
+Both changed items passed canonical source reconstruction, prior insertion-lineage checks and corpus validation. Five focused alignment checks passed. An existing aqiqah regression initially failed because it expected the continuation to begin a row; updated it to assert the same text within the newly joined prayer, after which both selected regressions passed. No full suite was run. Additional follow-ups and display review remain open.

@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-akhr-shaban-rmzan",
   "author": "agent-3",
-  "plan_sha256": "ae0d809144b91823dba0044acebc7b9c06a4db32b275bcc71b4f6b7285cf677c",
+  "plan_sha256": "20c97e7a556bd86f5416e64065427b0d655d333e344f52e6505090aa8c447cd8",
   "rows": [
     {
       "row": "r00001",
@@ -118,6 +118,26 @@
           "kind": "recitation"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00001-s3f685494486c4317",
+      "right": "r00002-se78f6df715196b3d",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00002-sf16aa75451512e5d",
+      "right": "r00003",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

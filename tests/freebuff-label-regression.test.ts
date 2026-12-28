@@ -360,7 +360,7 @@ test('the pillar prayer keeps the practice separate and aligns its three clause 
 
 test('the aqiqah text retains the earlier prayer and pairs the two later clauses', () => {
  const c=loadCorpus(),rows=c.items.get('khavas-aqyqh')!.rows;
- const prior=rows.find(r=>text(c,r.ar).startsWith('اجْعَلْها وِقاءً'));assert.ok(prior);assert.equal(prior.fa,null);
+ const prior=rows.find(r=>text(c,r.ar).includes('اللّهمَّ اجْعَلْها وِقاءً'));assert.ok(prior);assert.equal(prior.fa,null);
  for(const [ar,fa] of [['«يَا قَوْمِ إِنِّي بَرِيءٌ','ای قوم از آنچه شما'],['«إِنَّ صَلاٰتِي','به درستی که نمازم']]){
   const r=rows.find(x=>text(c,x.ar).trimStart().startsWith(ar!));assert.ok(r,ar);assert.ok(text(c,r.fa).startsWith(fa!));assert.equal(r.kind,'recitation');
  }
