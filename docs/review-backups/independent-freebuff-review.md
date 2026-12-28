@@ -436,3 +436,8 @@ All three items passed canonical source reconstruction and corpus validation, wi
 - ziyarat-abdalazym-alyh-alslam r00001: separated the existing ordinal heading from the attributed biography, updating the existing quotation merge for the shifted source segment.
 
 Both passed canonical source reconstruction and corpus validation; a lightweight check confirmed the sevenfold count, Arabic formula, heading and previously paired quotation. No independent or visual review was performed. The missing source prayer in amal-jama-dnya-akhrt remains a provenance issue for later handling; no wording was invented.
+
+## Surah report and direction patch
+
+- sura-khvas-svrh-tvhyd r00003: separated two practical directions from the surrounding attributed outcome and report, preserving the Arabic-only formula, the reported claims and the previously joined seventh-report continuation. No wording or translation was invented.
+- Canonical source reconstruction and corpus validation passed, with a lightweight role/formula check. No independent or visual review or full suite was performed. The separate missing-prayer source issue remains recorded for later.
