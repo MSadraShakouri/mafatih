@@ -357,3 +357,9 @@ Canonical source reconstruction, previous insertion-lineage checks and corpus va
 - dua-svm-daahay-vqt r00005, r00012/r00013 and r00015: separated the second, sixth, seventh and eighth numbered headings from attributed reports. Preserved the sixth report's ten repetitions and its previously joined ending, and preserved both existing Arabic/Persian prayer pairings and their source wording.
 
 Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused heading checks plus count and pairing checks passed. An existing assurance regression initially expected the heading and narration in one row; it was adapted to assert the same complete attributed report after separation, and all four selected departure tests passed. No full suite ran. Further follow-ups and visual review remain open.
+
+## Narrated thanksgiving continuations
+
+- namaz-hkayt-nafah-gshaysh r00002: corrected the opening historical narrative's classification from recitation to note. r00001/r00002, r00002/r00003 and r00005/r00006: joined three narrative continuations, each with one recorded Persian space. The separately rendered prayers and their repetition instructions remain intact; historical claims remain attributed.
+
+Canonical source reconstruction, previous insertion-lineage and corpus validation passed. Four focused narrative/prayer checks and one selected thanksgiving regression passed; no full suite was run. Further follow-ups and display review remain open.
