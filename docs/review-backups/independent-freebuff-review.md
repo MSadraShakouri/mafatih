@@ -338,3 +338,10 @@ Canonical source reconstruction, previous insertion-lineage checks and corpus va
 - This resolves the separated-witness finding at the cost of one longer paired row; inspect its readability in the later display review. The individual prayers are not claimed to have been independently translated or scholarly certified.
 
 Canonical source reconstruction, prior insertion-lineage checks and corpus validation passed. Four focused checks across the paired prayer and its following instruction and one selected regression passed. No full suite was run. Remaining follow-ups and visual review are open.
+
+## Visitation commentary and departure heading
+
+- ziyarat-kyfyt-rza-alyh r00027: classified the practical visitation and prayer directions as instruction, retaining the named surahs and all source wording. r00028/r00029: classified the author's Persian textual commentary as note rather than recitation and joined its source-row continuation with one recorded Persian space. The discussion of variant wording remains attributed and unaltered.
+- dua-svm-daahay-vqt r00006: separated the third numbered heading from the attributed narration and classified the narration as note. The following paired prayer remains separate.
+
+Both changed items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused assertions and five selected regression tests passed; no full suite was run. Further follow-ups and display review remain open.

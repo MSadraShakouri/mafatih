@@ -3,8 +3,8 @@
   "item": "ziyarat-kyfyt-rza-alyh",
   "author": "agent-3",
   "baseline_item_sha256": "05098fa754fda775002a6ef4eae0ced2b3b96bd4a90f8d4de2f879778aa8ab37",
-  "plan_sha256": "757d45eedbc704f0fae0e2eb88d04f090cfa2ad5c09993e66a9baeb89e5e067f",
-  "layout_sha256": "8bae8043b5c120e9d4bc754eed19a20f02fa1b735e103143e8cf8b5466345db1",
+  "plan_sha256": "ca737357af1fafa275c9c13b2d70d8992768abd5f5d6c34efab95fc8c62533f3",
+  "layout_sha256": "3a48a78ff381fcd39b4d1d04e009581adf3ab0a212409366998d92f1f586a117",
   "rows": [
     {
       "original": {
@@ -887,7 +887,7 @@
       },
       "results": [
         "r00028-s9bcc3b4deb91a35f",
-        "r00028-s5b4538c0c5512024"
+        "m5a03ef89906b8bc91162c491"
       ],
       "ar": [],
       "fa": [
@@ -899,7 +899,7 @@
           "target_start": 0
         },
         {
-          "row": "r00028-s5b4538c0c5512024",
+          "row": "m5a03ef89906b8bc91162c491",
           "language": "fa",
           "start": 50,
           "end": 263,
@@ -914,16 +914,16 @@
         "fa": "tbe880ffcc054ebe27141f079"
       },
       "results": [
-        "r00029"
+        "m5a03ef89906b8bc91162c491"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00029",
+          "row": "m5a03ef89906b8bc91162c491",
           "language": "fa",
           "start": 0,
           "end": 373,
-          "target_start": 0
+          "target_start": 214
         }
       ]
     },
@@ -1088,6 +1088,24 @@
           "target_start": 35
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00028-s5d923b981d08b42f",
+        "ar": null,
+        "fa": "t0b7a7da558d8d84074b1014d",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m5a03ef89906b8bc91162c491",
+          "language": "fa",
+          "start": 0,
+          "end": 213,
+          "target_start": 0
+        }
+      ]
     }
   ],
   "insertions": [
@@ -1170,6 +1188,15 @@
       "value": " ",
       "left": "r00025",
       "right": "r00026-s3d84d2748946a2f6",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "m5a03ef89906b8bc91162c491",
+      "language": "fa",
+      "target_start": 213,
+      "value": " ",
+      "left": "r00028-s5d923b981d08b42f",
+      "right": "r00029",
       "reason": "Separate words at the source row boundary."
     }
   ]
