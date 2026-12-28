@@ -3,8 +3,8 @@
   "item": "item-avl-taqybat-mshtrk",
   "author": "agent-3",
   "baseline_item_sha256": "35bc3f6f7287147eb4345519118587a2de73962c72f7daa6800103e8808a42b8",
-  "plan_sha256": "5cd7ed703a291bee753f42917cfb526701896d398cd82f773a4a388f4b61de56",
-  "layout_sha256": "38ab40228e2f76bf4c8840aac32b5f56caa5743dbbb16f5fbfe6645a9dcea8af",
+  "plan_sha256": "b156e8a8882584ad615ca127c1fdb9f96897f9afafc79788aa52deb2cf72c968",
+  "layout_sha256": "189f57cd1f5cb10d69e16ec5e613a09133a608fedcb7a71ab6ed895397af828b",
   "rows": [
     {
       "original": {
@@ -591,12 +591,12 @@
         "fa": "t94ffbb9dee8681c14161b494"
       },
       "results": [
-        "r00020"
+        "m3765abdf1c3fbd5ac70b7cee"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00020",
+          "row": "m3765abdf1c3fbd5ac70b7cee",
           "language": "fa",
           "start": 0,
           "end": 51,
@@ -611,16 +611,16 @@
         "fa": "t822594b02ce0336985e9b876"
       },
       "results": [
-        "r00021"
+        "m3765abdf1c3fbd5ac70b7cee"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00021",
+          "row": "m3765abdf1c3fbd5ac70b7cee",
           "language": "fa",
           "start": 0,
           "end": 9,
-          "target_start": 0
+          "target_start": 52
         }
       ]
     },
@@ -1092,6 +1092,15 @@
       "value": " ",
       "left": "r00015-s83da12d8f804a5e6",
       "right": "r00016",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "m3765abdf1c3fbd5ac70b7cee",
+      "language": "fa",
+      "target_start": 51,
+      "value": " ",
+      "left": "r00020",
+      "right": "r00021",
       "reason": "Separate words at the source row boundary."
     }
   ]

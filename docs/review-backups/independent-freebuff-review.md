@@ -251,3 +251,13 @@ Each changed item passed canonical reconstruction, prior-insertion lineage and c
 - namaz-adab r00003/r00004: separated the end of the reported prayer-between-calls statement from the subsequent instruction and joined the statement across the source boundary. The following instruction and paired prayer remain separate. One Persian boundary space is recorded.
 
 All three items passed canonical source reconstruction, previous-insertion lineage and corpus validation. Five focused boundary assertions and the selected named-blessing regression passed; no full suite was run. Other previously documented follow-ups and visual review remain open.
+
+## Recovery checkpoint and three instruction continuations
+
+Recovered workspace access and committed the pre-existing project work and a copy of this ledger on local branch backup/mafatih-review-20261228 (checkpoint cf22abdc2ea56718f0cbda7685eee0191bd1d493). The checkpoint has not been pushed and remains dependent on the workspace.
+
+- ziyarat-kyfyt-rza-alyh r00025/r00026: reclassified the visitor's direction as instruction and joined its continuation with one recorded Persian space.
+- item-avl-taqybat-mshtrk r00020/r00021: joined the attributed prayer lead-in with its continuation as a note, recording one Persian space.
+- ziyarat-bad-rza-alyh r00014/r00015: separated the source attribution from the practical direction and joined the direction across the row boundary, recording one Persian space.
+
+All three changed items passed canonical source reconstruction, prior insertion lineage and corpus validation. Three focused boundary assertions and an attribution assertion passed. No full suite was run. Remaining follow-ups and visual review are open.

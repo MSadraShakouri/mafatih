@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-kyfyt-rza-alyh",
   "author": "agent-3",
-  "plan_sha256": "4f21dfc806a0f8df75c65106f8cb445a0b0d36cfa1fbbb6f386f8f8996b8253e",
+  "plan_sha256": "757d45eedbc704f0fae0e2eb88d04f090cfa2ad5c09993e66a9baeb89e5e067f",
   "rows": [
     {
       "row": "r00001",
@@ -549,7 +549,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -689,6 +689,15 @@
       "checked": true,
       "spacing": {
         "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00025",
+      "right": "r00026-s3d84d2748946a2f6",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
         "reason": "Separate words at the source row boundary."
       }
     }
