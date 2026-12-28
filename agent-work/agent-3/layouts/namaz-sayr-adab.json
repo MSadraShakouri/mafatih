@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-sayr-adab",
   "author": "agent-3",
-  "plan_sha256": "789f229f90d89127da7d2dd89933a125b03ac4815f746c858c536a55d0af2399",
+  "plan_sha256": "168c37eb7de921e431c924100e71346727db7284b303c0022dcbd03f2d56858d",
   "rows": [
     {
       "row": "r00001",
@@ -15,12 +15,28 @@
             "source": "ar",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         },
         {
           "ar": {
             "source": "ar",
             "part": 1
+          },
+          "fa": null,
+          "kind": "recitation"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 2
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 3
           },
           "fa": {
             "source": "fa",
@@ -85,6 +101,25 @@
           "ar": {
             "source": "ar",
             "part": 1
+          },
+          "fa": {
+            "source": "ar",
+            "part": 2
+          },
+          "kind": "recitation"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 3
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 4
           },
           "fa": {
             "source": "fa",
@@ -270,7 +305,7 @@
   ],
   "merges": [
     {
-      "left": "r00004-se656eb44999bf14d",
+      "left": "r00004-s330ff8efe75d90a5",
       "right": "r00005",
       "checked": true,
       "spacing": {

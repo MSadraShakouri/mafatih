@@ -261,3 +261,10 @@ Recovered workspace access and committed the pre-existing project work and a cop
 - ziyarat-bad-rza-alyh r00014/r00015: separated the source attribution from the practical direction and joined the direction across the row boundary, recording one Persian space.
 
 All three changed items passed canonical source reconstruction, prior insertion lineage and corpus validation. Three focused boundary assertions and an attribution assertion passed. No full suite was run. Remaining follow-ups and visual review are open.
+
+## Embedded formulas in prayer directions
+
+- namaz-sayr-adab r00001: separated the Arabic refuge formula from the surrounding Persian directions; the formula has no source-provided translation and remains Arabic-only. The later existing bilingual bowing formula remains paired.
+- namaz-sayr-adab r00004: separated the Arabic response from its surrounding directions and paired it with its existing bracketed Persian explanation. Preserved the following prostration direction and the previously joined Arabic/Persian prostration prayer.
+
+Canonical source reconstruction, existing insertion lineage and corpus validation passed. Five focused assertions and the selected prostration continuation regression passed. No full suite was run. The recovery branch was pushed after the earlier checkpoint; this later work is local unless subsequently pushed. Other follow-ups and visual review remain open.
