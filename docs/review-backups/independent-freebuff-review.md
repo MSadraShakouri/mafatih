@@ -351,3 +351,9 @@ Both changed items passed canonical source reconstruction, previous insertion-li
 - item-qsh-ahmy-mn r00001: extracted the Arabic proverb and its existing Persian explanation into a paired quotation, retaining the author's introduction and following narrative as notes. Also extracted the Arabic question and its supplied Persian rendering into a second paired quotation, retaining the following Persian response and story as narrative. No source characters or translations were inserted; the account remains attributed rather than historically certified.
 
 Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused quotation/narrative checks and two selected regression tests passed; no full suite ran. Further follow-ups and display review remain open.
+
+## Departure-practice headings and attributions
+
+- dua-svm-daahay-vqt r00005, r00012/r00013 and r00015: separated the second, sixth, seventh and eighth numbered headings from attributed reports. Preserved the sixth report's ten repetitions and its previously joined ending, and preserved both existing Arabic/Persian prayer pairings and their source wording.
+
+Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused heading checks plus count and pairing checks passed. An existing assurance regression initially expected the heading and narration in one row; it was adapted to assert the same complete attributed report after separation, and all four selected departure tests passed. No full suite ran. Further follow-ups and visual review remain open.

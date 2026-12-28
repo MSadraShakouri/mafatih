@@ -392,7 +392,7 @@ test('the follow-up prayer has its whole supplied Persian rendering beside it', 
 
 test('the departure-prayer reported assurance reads as a complete sentence', () => {
  const c=loadCorpus(),rows=c.items.get('dua-svm-daahay-vqt')!.rows;
- const r=rows.find(x=>text(c,x.fa).startsWith('ششم: از حضرت صادق'));
+ const r=rows.find(x=>text(c,x.fa).startsWith('از حضرت صادق') && text(c,x.fa).includes('ده مرتبه: سوره'));
  assert.ok(r);assert.equal(r.kind,'note');assert.match(text(c,r.fa),/تا به منزلش بازگردد، خدا از او محافظت نماید\./);
 });
 
