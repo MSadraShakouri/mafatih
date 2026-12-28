@@ -325,3 +325,9 @@ Both changed items passed canonical source reconstruction, prior insertion-linea
 - khavas-daa-dva-tqvyt r00001/r00002: separated the attributed source claim from the remedy direction and joined the direction across its source boundary. One Persian space was recorded; the three-day and five-day sequence and all source wording remain intact. The reported remedy is not validated as medical advice.
 
 Both items passed canonical source reconstruction, previous insertion-lineage and corpus validation. Five focused source/count checks and seven selected regression tests passed; no full suite was run. Further review and visual checks remain open.
+
+## Reported practice headings
+
+- dua-hshtm-daahay-vardh r00005, r00006 and r00007: separated the third, fourth and fifth numbered headings from their attributed reports. In r00006 also separated the practical instruction from its attribution, preserving the three repetitions. The previously joined r00007/r00008 Arabic prayer remains intact, and the historical remedy reports are not validated as medical advice.
+
+Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Five focused assertions and fourteen selected regression tests passed; no full suite was run. Other follow-ups and display review remain open.
