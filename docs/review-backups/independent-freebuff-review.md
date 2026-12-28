@@ -407,3 +407,8 @@ Created a fresh inventory reconciliation record rather than counting ledger ment
 
 - namaz-jafr-tyar-rhmh r00015: split ten previously combined Arabic invocations into separate recitation rows, paired each with its existing bracketed Persian gloss, and separated the ten existing tenfold repetition directions. The final blessing remains paired with its existing complete Persian translation; the next source row's separate count remains intact. No words, punctuation, translations or counts were invented.
 - Canonical source reconstruction, previous insertion-lineage and corpus validation passed; a focused assertion checked all ten invocations, ten glosses, ten repetition directions and the final paired prayer. No full suite ran. The user requested that display review and nonessential review be deferred until after patches are finished; this item remains marked for later display review.
+
+## Seven travel-practice headings
+
+- item-adab-msafryn r00002–r00004: separated the first seven numbered headings from travel instructions, preserving the existing eighth heading and six attributed bilingual poetic quotations. Joined the fifth instruction across its source boundary with one recorded Persian space; the earlier attributed narrative join remains intact. Historical and remedy-related claims remain as supplied for later review.
+- Canonical source reconstruction and corpus validation passed. A lightweight check confirmed all eight headings, the continued instruction and six quotations. No independent review or full suite was performed; visual review is deferred as requested.

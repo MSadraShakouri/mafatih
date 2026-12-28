@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-adab-msafryn",
   "author": "agent-3",
-  "plan_sha256": "7953d1f89b6709510d79d22542ed0d653586907903bc54810999b67d4a12711c",
+  "plan_sha256": "da0d1c947214c19c3dd39f18340bc695261e4275df60fc5c875f06f468bc34ca",
   "rows": [
     {
       "row": "r00001",
@@ -29,7 +29,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
@@ -37,7 +37,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "instruction"
         },
         {
           "ar": null,
@@ -45,13 +45,37 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 3
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 5
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 6
           },
           "kind": "note"
         }
@@ -75,7 +99,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
@@ -83,7 +107,23 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -105,13 +145,37 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 2
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 5
           },
           "kind": "note"
         }
@@ -276,8 +340,17 @@
   ],
   "merges": [
     {
-      "left": "r00002-sb8a7c4ea61e1d0eb",
+      "left": "r00002-s17fe480bf86cedcb",
       "right": "r00003-s1828851db03b603e",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00003-s14bd161087f11064",
+      "right": "r00004-s1c27c3072f6239a1",
       "checked": true,
       "spacing": {
         "mode": "fa-space",
