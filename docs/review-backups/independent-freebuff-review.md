@@ -283,3 +283,10 @@ Canonical source reconstruction, previous insertion-lineage checks and corpus va
 - ziyarat-bad-rza-alyh r00002/r00003/r00004: joined two successive bilingual continuations, recording one Arabic and one Persian space at each original boundary. The Arabic source refers to seas while the existing Persian rendering says 'دیارها'; both witnesses remain as supplied and the translation is not certified.
 
 All three changed items passed canonical source reconstruction, previous insertion-lineage and corpus validation. Four focused assertions and five selected regressions passed; no full suite was run. Additional follow-ups and display review remain open.
+
+## Repetition counts and prayer continuations
+
+- amal-fzylt-tsbyhat-arbah r00001/r00002, r00002/r00003 and r00005/r00006: joined three attributed reports at their original source word boundaries; each adds one documented Persian space. The reported religious claims remain attributed.
+- namaz-jafr-tyar-rhmh r00004/r00005: joined the Persian practice description, preserving all tenfold repetitions and the stated total of 300. r00007/r00008: joined the Arabic/Persian prayer continuation with one recorded space per language.
+
+Both changed items passed canonical source reconstruction, prior insertion-lineage and corpus validation. Five focused continuity/count checks and four selected regressions passed; no full suite was run. Further follow-ups and display review remain open.
