@@ -386,3 +386,9 @@ Canonical source reconstruction, previous insertion-lineage checks and corpus va
 ## Independent review of recorded editorial spaces
 
 Reviewed both previously flagged Persian spaces against frozen source ffa01da9 and the current corpus. In khavas-hrz-chyzy-zkhyrh the source halves end 'صد' and begin 'آیه'; in khavas-tfal-qran-mjyd they end 'یعنی' and begin 'قرآنی'. Each current joined passage is exactly the relevant original halves plus one U+0020, preserving all source characters. Both separations are appropriate word boundaries; the attributed religious claims are not certified. Marked the corresponding tracker task complete: 11 checklist tasks remain open, including inventory reconciliation whose scope is not yet fully enumerated. No full suite ran.
+
+## Provenance investigation and source discrepancies
+
+Compared amal-jama-dnya-akhrt in the current corpus with frozen source ffa01da9: both contain exactly the same single 271-character Persian note and no Arabic field or prayer wording. The note reports that a prayer was taught but does not provide it. Its archived review expressly covered structural/linguistic structure, not source completeness, and the local project references found do not provide an authoritative edition establishing whether the import omitted anything. The investigation step is complete; the provenance question remains an explicit blocker in the tracker. No text was invented.
+
+Rechecked that the previously documented mosque 'ای نوح' and visitation sea/land differences remain present in the supplied Persian witnesses; they were not harmonized. These checks do not exhaust all source asymmetries. The tracker remains at 11 open tasks: one investigation was completed and one specific provenance blocker was added. Focused current-versus-frozen assertions passed; no full suite ran.
