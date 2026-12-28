@@ -4,7 +4,7 @@
   "author": "agent-3",
   "baseline_item_sha256": "a2d5736cb5a866defe775b007921bd68bab6c365f5b56b13ecd24a7ca76525eb",
   "plan_sha256": "a68f528623105c7c7e459deb074a8542a8e3d57f0ed9197d27b8f8756e2553f4",
-  "layout_sha256": "79244fe7e91733efaf4aeaf37f5cbff9e32cc1cdf3b36b68fdaf0c9cf51e25fd",
+  "layout_sha256": "b6ad464b66caa59d3a22eb82f006e99d826bbf1b12183200881619fb9f8b5eca",
   "rows": [
     {
       "original": {
@@ -14,7 +14,7 @@
       },
       "results": [
         "r00001-sac8d3a493e4cbc88",
-        "r00001-sd0076416ed435839"
+        "m1bf5d8e4b6635e5c1c2e8f94"
       ],
       "ar": [],
       "fa": [
@@ -26,7 +26,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-sd0076416ed435839",
+          "row": "m1bf5d8e4b6635e5c1c2e8f94",
           "language": "fa",
           "start": 7,
           "end": 77,
@@ -41,16 +41,16 @@
         "fa": "ta37cf67fc81901e70305b3aa"
       },
       "results": [
-        "r00002"
+        "m1bf5d8e4b6635e5c1c2e8f94"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m1bf5d8e4b6635e5c1c2e8f94",
           "language": "fa",
           "start": 0,
           "end": 77,
-          "target_start": 0
+          "target_start": 71
         }
       ]
     },
@@ -161,6 +161,24 @@
           "target_start": 0
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00001-sd0076416ed435839",
+        "ar": null,
+        "fa": "t9775fc1447da5e82f7c3a8f5",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m1bf5d8e4b6635e5c1c2e8f94",
+          "language": "fa",
+          "start": 0,
+          "end": 70,
+          "target_start": 0
+        }
+      ]
     }
   ],
   "insertions": [
@@ -171,6 +189,15 @@
       "value": " ",
       "left": "r00003-s587ae8bab0215fbf",
       "right": "r00004",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "m1bf5d8e4b6635e5c1c2e8f94",
+      "language": "fa",
+      "target_start": 70,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002",
       "reason": "Separate words at the source row boundary."
     }
   ]

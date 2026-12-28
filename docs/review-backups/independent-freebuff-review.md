@@ -297,3 +297,10 @@ Both changed items passed canonical source reconstruction, prior insertion-linea
 - namaz-sayr-adab r00008/r00009: reclassified the continuation of the prostration and qunut directions as instruction and joined the two Persian halves with one recorded space. Hand and finger directions remain in source order.
 
 Both items passed canonical source reconstruction, prior insertion-lineage checks and corpus validation. Four focused continuity/role assertions passed; no full suite was run. Remaining follow-ups and display review are open.
+
+## Visitation and surah report boundaries
+
+- ziyarat-bad-rza-alyh r00005/r00006 and r00007/r00008: joined two Arabic/Persian prayer continuations with one recorded space per language at each boundary. r00009/r00010: joined the author's source attribution with its continuation, recording one Persian space.
+- sura-khvas-svrh-tvhyd r00001/r00002: joined the attributed report to its quoted conclusion with one recorded Persian space; the two distinct surah titles and attribution remain intact.
+
+Both changed items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused boundary assertions and two selected regression tests passed; no full suite was run. Additional follow-ups and visual review remain open.
