@@ -363,3 +363,9 @@ Canonical source reconstruction, previous insertion-lineage checks and corpus va
 - namaz-hkayt-nafah-gshaysh r00002: corrected the opening historical narrative's classification from recitation to note. r00001/r00002, r00002/r00003 and r00005/r00006: joined three narrative continuations, each with one recorded Persian space. The separately rendered prayers and their repetition instructions remain intact; historical claims remain attributed.
 
 Canonical source reconstruction, previous insertion-lineage and corpus validation passed. Four focused narrative/prayer checks and one selected thanksgiving regression passed; no full suite was run. Further follow-ups and display review remain open.
+
+## Sunrise and sunset practice headings
+
+- namaz-vqt-tlva-ghrvb r00001, r00003, r00004, r00006/r00007 and r00009: separated the first through fifth numbered headings from their respective reports or directions. Classified attributed reports as notes and the fifth direct instruction as instruction; joined the fourth report across its source boundary with one recorded Persian space. Preserved the stated tenfold morning/evening counts, threefold count, attributed claims and the existing Arabic–Persian prayer pairings.
+
+Canonical source reconstruction, prior insertion-lineage checks and corpus validation passed. Five heading and focused source/count checks and one selected regression passed; no full suite ran. Remaining follow-ups and visual review are open.

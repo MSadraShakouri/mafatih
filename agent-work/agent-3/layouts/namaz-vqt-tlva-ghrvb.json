@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-vqt-tlva-ghrvb",
   "author": "agent-3",
-  "plan_sha256": "e95ccea6001732ae1c8ebdbe5ebd26ef63007106cf88cee1457131bdee061b5d",
+  "plan_sha256": "74075f0b2039986279347ed2854490952d0ca0cde8ddb4cd11ad1ee2f8e4da9b",
   "rows": [
     {
       "row": "r00001",
@@ -22,6 +22,22 @@
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
           },
           "kind": "note"
         }
@@ -62,12 +78,20 @@
             "source": "ar",
             "part": 1
           },
-          "kind": "instruction"
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 2
+          },
+          "kind": "note"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 2
+            "part": 3
           },
           "fa": {
             "source": "fa",
@@ -87,7 +111,15 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "note"
         }
       ]
     },
@@ -129,6 +161,14 @@
             "source": "fa",
             "part": 0
           },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
           "kind": "note"
         }
       ]
@@ -143,7 +183,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "note"
         }
       ]
     },
@@ -185,12 +225,20 @@
             "source": "ar",
             "part": 0
           },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "ar",
+            "part": 1
+          },
           "kind": "instruction"
         },
         {
           "ar": {
             "source": "ar",
-            "part": 1
+            "part": 2
           },
           "fa": {
             "source": "fa",
@@ -213,6 +261,17 @@
           "kind": "note"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00006-s99b2880b659f859b",
+      "right": "r00007",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }
