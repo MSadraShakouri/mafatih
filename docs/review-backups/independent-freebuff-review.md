@@ -369,3 +369,10 @@ Canonical source reconstruction, previous insertion-lineage and corpus validatio
 - namaz-vqt-tlva-ghrvb r00001, r00003, r00004, r00006/r00007 and r00009: separated the first through fifth numbered headings from their respective reports or directions. Classified attributed reports as notes and the fifth direct instruction as instruction; joined the fourth report across its source boundary with one recorded Persian space. Preserved the stated tenfold morning/evening counts, threefold count, attributed claims and the existing Arabic–Persian prayer pairings.
 
 Canonical source reconstruction, prior insertion-lineage checks and corpus validation passed. Five heading and focused source/count checks and one selected regression passed; no full suite ran. Remaining follow-ups and visual review are open.
+
+## Prayer titles and practice directions
+
+- namaz-hajt-nvh-alyh r00001/r00004: separated two prayer section titles from the directions and explanatory location note. Preserved the named location, and kept the existing paired prayers and position directions intact.
+- namaz-jafr-tyar-rhmh r00001/r00002: separated the introductory account of reported merits from the practical description, and classified the following fifteenfold recitation direction as instruction. Four prayer units, two tashahhuds, two salutations, named surahs and repetition counts remain as supplied.
+
+Both items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused practice-role/count checks and two selected regression tests passed; no full suite ran. Remaining follow-ups and visual review remain open.
