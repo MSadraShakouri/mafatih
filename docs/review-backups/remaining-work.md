@@ -2,11 +2,11 @@
 
 Baseline: 18 local commits after the last pushed backup (2b718694), through 19ebda5a. The old inventory has 64 entries; all have been mentioned or inspected in the review ledger, but entries can contain multiple findings. This is coverage, not a completion percentage.
 
-This checklist records a concrete known minimum, not a proven total. Count open checkboxes and report completed/added items each run. Reconcile stale notes against the current corpus before changing status. Add newly discovered concrete work; mark completed only with evidence. Routine source-preserving corrections in a batch can be recorded under the inventory reconciliation task until their scope is enumerated. Never claim completion solely because all old inventory entries were mentioned.
+This checklist records known remaining work, not a proven total. Prioritize completing known concrete issues and the app review; do not perform a new 64-item re-review as a prerequisite. Use old inventory notes only to investigate specific unresolved findings. Mark completed only with evidence, add newly found material defects when warranted, and report real progress and remaining known tasks without implying unchecked administrative entries are defects.
 
 ## Known remaining work (12 initial checklist tasks)
 
-- [ ] Reconcile the original 64-item inventory and its individual findings against the current source. Explicit reconciliation: **2/64 checked; 62 to check**, tracked in `inventory-reconciliation.md`; these are not necessarily unfixed.
+- [ ] Resolve concrete outstanding source or presentation findings encountered during the final review; consult the original inventory selectively as evidence. The 64-item historical inventory is not a new backlog or mandatory re-review. See `inventory-reconciliation.md` for the earlier, discontinued audit.
 - [ ] Review the app display of the thanksgiving formulas and adjacent Persian lead-in in `namaz-hkayt-nafah-gshaysh`.
 - [ ] Review the app display of the Arabic quotation and following Persian phrase in `item-adab-msafryn`.
 - [ ] Review the app display of eight quoted invocations and repetition phrases in `namaz-jafr-tyar-rhmh`.
