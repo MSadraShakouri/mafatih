@@ -6,7 +6,7 @@ This checklist records a concrete known minimum, not a proven total. Count open 
 
 ## Known remaining work (12 initial checklist tasks)
 
-- [ ] Reconcile the original 64-item inventory and its individual findings against the current source, recording concrete remaining findings rather than treating stale notes as current.
+- [ ] Reconcile the original 64-item inventory and its individual findings against the current source. Explicit reconciliation: **2/64 checked; 62 to check**, tracked in `inventory-reconciliation.md`; these are not necessarily unfixed.
 - [ ] Review the app display of the thanksgiving formulas and adjacent Persian lead-in in `namaz-hkayt-nafah-gshaysh`.
 - [ ] Review the app display of the Arabic quotation and following Persian phrase in `item-adab-msafryn`.
 - [ ] Review the app display of eight quoted invocations and repetition phrases in `namaz-jafr-tyar-rhmh`.
