@@ -3,8 +3,8 @@
   "item": "ziyarat-abdalazym-alyh-alslam",
   "author": "agent-3",
   "baseline_item_sha256": "7a07dd20356cfdd77d56f955779039040afab79478da2c74e0e3aaa64b295428",
-  "plan_sha256": "11590016fee98a378212d9f7e004ade034b313f4d6a22644802f86ba4975bf26",
-  "layout_sha256": "3029818b50084d7690169036ecbf985a327423a10221da957d1dcd5c106c9de3",
+  "plan_sha256": "7bcd6fbcf09343da0fb0965bd1a6c24f7a0955df3efa8ef3fce2704ea14ad2a4",
+  "layout_sha256": "6f85e911d9657de52c3062323f5069fb982b4da1a51583323c2ac59dbc68f817",
   "rows": [
     {
       "original": {
@@ -16,7 +16,7 @@
         "r00001-saa3ec3f116259495",
         "r00001-scc7f1fee80b053cc",
         "r00001-s301995e358a14000",
-        "r00001-sc5e9d9539705078a"
+        "m843a11d0c2dac62e6169e958"
       ],
       "ar": [
         {
@@ -37,13 +37,20 @@
           "row": "r00001-s301995e358a14000",
           "language": "fa",
           "start": 698,
+          "end": 858,
+          "target_start": 0
+        },
+        {
+          "row": "m843a11d0c2dac62e6169e958",
+          "language": "ar",
+          "start": 858,
           "end": 1001,
           "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00001-sc5e9d9539705078a",
+          "row": "m843a11d0c2dac62e6169e958",
           "language": "fa",
           "start": 0,
           "end": 83,
@@ -58,24 +65,24 @@
         "fa": "t9086b0b03196358920335aee"
       },
       "results": [
-        "r00002"
+        "m843a11d0c2dac62e6169e958"
       ],
       "ar": [
         {
-          "row": "r00002",
+          "row": "m843a11d0c2dac62e6169e958",
           "language": "ar",
           "start": 0,
           "end": 24,
-          "target_start": 0
+          "target_start": 144
         }
       ],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m843a11d0c2dac62e6169e958",
           "language": "fa",
           "start": 0,
           "end": 60,
-          "target_start": 0
+          "target_start": 84
         }
       ]
     },
@@ -460,6 +467,32 @@
           "target_start": 87
         }
       ]
+    },
+    {
+      "original": {
+        "id": "r00001-s93c59f8f90d57cf1",
+        "ar": "tc101d126f8a2dcb44666d53e",
+        "fa": "t8af5d2bac22485dfced313b9",
+        "kind": "quotation"
+      },
+      "ar": [
+        {
+          "row": "m843a11d0c2dac62e6169e958",
+          "language": "ar",
+          "start": 0,
+          "end": 143,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "m843a11d0c2dac62e6169e958",
+          "language": "fa",
+          "start": 0,
+          "end": 83,
+          "target_start": 0
+        }
+      ]
     }
   ],
   "insertions": [
@@ -516,6 +549,24 @@
       "left": "r00010",
       "right": "r00011",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+    },
+    {
+      "row": "m843a11d0c2dac62e6169e958",
+      "language": "ar",
+      "target_start": 143,
+      "value": " ",
+      "left": "r00001-s93c59f8f90d57cf1",
+      "right": "r00002",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "m843a11d0c2dac62e6169e958",
+      "language": "fa",
+      "target_start": 83,
+      "value": " ",
+      "left": "r00001-s93c59f8f90d57cf1",
+      "right": "r00002",
+      "reason": "Separate words at the source row boundary."
     }
   ]
 }

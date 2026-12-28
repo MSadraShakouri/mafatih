@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "ziyarat-bad-rza-alyh",
   "author": "agent-3",
   "baseline_item_sha256": "97985176f717685931939c1a53bf15b9e06dd4593c1c6f1a752c7473d6bab26d",
-  "plan_sha256": "a43c6885ab78d8e1b73947f8504acdb11a59eabc385f737fc997ec2dbfdadeba",
-  "layout_sha256": "d83c99d3707bdb7b940f6bc047097de6604c170843e135c8fff39c1aa4e59fee",
+  "plan_sha256": "e10db6114627fa5389dd879b0a86546c3eb21d5c2665185eef1de7aaaf354550",
+  "layout_sha256": "712c1685f7292bc692ef931b3fd10ffc460918ae7d57a473488b427f9bfacb74",
   "rows": [
     {
       "original": {
@@ -437,7 +437,7 @@
       },
       "results": [
         "r00017-sed440b03898ae131",
-        "r00017-s18f0993006f44169"
+        "md2fc82d59488427f7f4860a0"
       ],
       "ar": [
         {
@@ -448,7 +448,7 @@
           "target_start": 0
         },
         {
-          "row": "r00017-s18f0993006f44169",
+          "row": "md2fc82d59488427f7f4860a0",
           "language": "ar",
           "start": 103,
           "end": 344,
@@ -457,7 +457,7 @@
       ],
       "fa": [
         {
-          "row": "r00017-s18f0993006f44169",
+          "row": "md2fc82d59488427f7f4860a0",
           "language": "fa",
           "start": 0,
           "end": 205,
@@ -472,24 +472,24 @@
         "fa": "t65b5f7b8c74950902c2182e0"
       },
       "results": [
-        "r00018"
+        "md2fc82d59488427f7f4860a0"
       ],
       "ar": [
         {
-          "row": "r00018",
+          "row": "md2fc82d59488427f7f4860a0",
           "language": "ar",
           "start": 0,
           "end": 58,
-          "target_start": 0
+          "target_start": 242
         }
       ],
       "fa": [
         {
-          "row": "r00018",
+          "row": "md2fc82d59488427f7f4860a0",
           "language": "fa",
           "start": 0,
           "end": 34,
-          "target_start": 0
+          "target_start": 206
         }
       ]
     },
@@ -514,5 +514,52 @@
       ]
     }
   ],
-  "aliases": []
+  "aliases": [
+    {
+      "original": {
+        "id": "r00017-s18f0993006f44169",
+        "ar": "tc214ea012654c090f612b23e",
+        "fa": "t7d83888d758a2fad1e06a251",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "md2fc82d59488427f7f4860a0",
+          "language": "ar",
+          "start": 0,
+          "end": 241,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "md2fc82d59488427f7f4860a0",
+          "language": "fa",
+          "start": 0,
+          "end": 205,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "md2fc82d59488427f7f4860a0",
+      "language": "ar",
+      "target_start": 241,
+      "value": " ",
+      "left": "r00017-s18f0993006f44169",
+      "right": "r00018",
+      "reason": "Separate words at the source row boundary."
+    },
+    {
+      "row": "md2fc82d59488427f7f4860a0",
+      "language": "fa",
+      "target_start": 205,
+      "value": " ",
+      "left": "r00017-s18f0993006f44169",
+      "right": "r00018",
+      "reason": "Separate words at the source row boundary."
+    }
+  ]
 }

@@ -1,10 +1,10 @@
 {
-  "format_version": 1,
+  "format_version": 3,
   "item": "item-avl-taqybat-mshtrk",
   "author": "agent-3",
   "baseline_item_sha256": "35bc3f6f7287147eb4345519118587a2de73962c72f7daa6800103e8808a42b8",
-  "plan_sha256": "b01b8a7fefd8ef37ecb675942456f743fd88146c445a31df4becc2994e7563d2",
-  "layout_sha256": "ad2367028a541e82330d8a2a2e310f92a142671341f34c2083a83b609b4985cc",
+  "plan_sha256": "5cd7ed703a291bee753f42917cfb526701896d398cd82f773a4a388f4b61de56",
+  "layout_sha256": "38ab40228e2f76bf4c8840aac32b5f56caa5743dbbb16f5fbfe6645a9dcea8af",
   "rows": [
     {
       "original": {
@@ -21,7 +21,8 @@
           "row": "r00001",
           "language": "fa",
           "start": 0,
-          "end": 107
+          "end": 107,
+          "target_start": 0
         }
       ]
     },
@@ -33,71 +34,46 @@
       },
       "results": [
         "r00002-sb9f57278a5910780",
-        "r00002-s93ed69e2ceaad8b5",
-        "r00002-sad77f8f4f1752667",
-        "r00002-seb6222a3827d90b5",
-        "r00002-s7aaedf514143adf4",
-        "r00002-s33d1515313a177c7",
-        "r00002-sa6349511538646ee",
-        "r00002-s6071f8cab4ce366d",
-        "r00002-scc6dd1324a57a846"
+        "r00002-s1c7ff9511e88e649",
+        "r00002-s1bfd4e5d6bd3378e"
       ],
       "ar": [
         {
           "row": "r00002-sb9f57278a5910780",
           "language": "fa",
           "start": 0,
-          "end": 32
+          "end": 32,
+          "target_start": 0
         },
         {
-          "row": "r00002-s93ed69e2ceaad8b5",
+          "row": "r00002-s1c7ff9511e88e649",
           "language": "ar",
           "start": 32,
-          "end": 103
+          "end": 284,
+          "target_start": 0
         },
         {
-          "row": "r00002-sad77f8f4f1752667",
-          "language": "ar",
-          "start": 103,
-          "end": 216
-        },
-        {
-          "row": "r00002-seb6222a3827d90b5",
-          "language": "ar",
-          "start": 216,
-          "end": 284
-        },
-        {
-          "row": "r00002-s7aaedf514143adf4",
+          "row": "r00002-s1bfd4e5d6bd3378e",
           "language": "ar",
           "start": 284,
-          "end": 591
+          "end": 591,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00002-s33d1515313a177c7",
+          "row": "r00002-s1c7ff9511e88e649",
           "language": "fa",
           "start": 0,
-          "end": 245
+          "end": 245,
+          "target_start": 0
         },
         {
-          "row": "r00002-sa6349511538646ee",
+          "row": "r00002-s1bfd4e5d6bd3378e",
           "language": "fa",
           "start": 245,
-          "end": 400
-        },
-        {
-          "row": "r00002-s6071f8cab4ce366d",
-          "language": "fa",
-          "start": 400,
-          "end": 440
-        },
-        {
-          "row": "r00002-scc6dd1324a57a846",
-          "language": "fa",
-          "start": 440,
-          "end": 571
+          "end": 571,
+          "target_start": 0
         }
       ]
     },
@@ -109,36 +85,54 @@
       },
       "results": [
         "r00003-s77194eb67ae6c13d",
-        "r00003-s5f66162889627043",
-        "r00003-s4ced2172db710711",
-        "r00003-sa800142d710dfc87"
+        "r00003-s8a68ed4afb081fe5",
+        "r00003-s09b413ddbf975582",
+        "r00003-s0fb8a87474a1c640"
       ],
       "ar": [
         {
           "row": "r00003-s77194eb67ae6c13d",
           "language": "fa",
           "start": 0,
-          "end": 105
+          "end": 11,
+          "target_start": 0
         },
         {
-          "row": "r00003-s5f66162889627043",
+          "row": "r00003-s8a68ed4afb081fe5",
+          "language": "ar",
+          "start": 11,
+          "end": 105,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s09b413ddbf975582",
           "language": "fa",
           "start": 105,
-          "end": 115
+          "end": 115,
+          "target_start": 0
         },
         {
-          "row": "r00003-s4ced2172db710711",
+          "row": "r00003-s0fb8a87474a1c640",
           "language": "ar",
           "start": 115,
-          "end": 522
+          "end": 522,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00003-sa800142d710dfc87",
+          "row": "r00003-s8a68ed4afb081fe5",
           "language": "fa",
           "start": 0,
-          "end": 448
+          "end": 84,
+          "target_start": 0
+        },
+        {
+          "row": "r00003-s0fb8a87474a1c640",
+          "language": "fa",
+          "start": 84,
+          "end": 448,
+          "target_start": 0
         }
       ]
     },
@@ -156,7 +150,8 @@
           "row": "r00004",
           "language": "ar",
           "start": 0,
-          "end": 687
+          "end": 687,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -164,7 +159,8 @@
           "row": "r00004",
           "language": "fa",
           "start": 0,
-          "end": 501
+          "end": 501,
+          "target_start": 0
         }
       ]
     },
@@ -183,7 +179,8 @@
           "row": "r00005",
           "language": "fa",
           "start": 0,
-          "end": 222
+          "end": 222,
+          "target_start": 0
         }
       ]
     },
@@ -201,7 +198,8 @@
           "row": "r00006",
           "language": "ar",
           "start": 0,
-          "end": 146
+          "end": 146,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -209,7 +207,8 @@
           "row": "r00006",
           "language": "fa",
           "start": 0,
-          "end": 148
+          "end": 148,
+          "target_start": 0
         }
       ]
     },
@@ -228,7 +227,8 @@
           "row": "r00007",
           "language": "fa",
           "start": 0,
-          "end": 10
+          "end": 10,
+          "target_start": 0
         }
       ]
     },
@@ -249,19 +249,22 @@
           "row": "r00008-s88eba61461dcd450",
           "language": "fa",
           "start": 0,
-          "end": 58
+          "end": 58,
+          "target_start": 0
         },
         {
           "row": "r00008-sb553e7372366eba9",
           "language": "fa",
           "start": 58,
-          "end": 135
+          "end": 135,
+          "target_start": 0
         },
         {
           "row": "r00008-sd13f27c3d8cd9998",
           "language": "fa",
           "start": 135,
-          "end": 149
+          "end": 149,
+          "target_start": 0
         }
       ]
     },
@@ -279,7 +282,8 @@
           "row": "r00009",
           "language": "ar",
           "start": 0,
-          "end": 525
+          "end": 525,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -287,7 +291,8 @@
           "row": "r00009",
           "language": "fa",
           "start": 0,
-          "end": 491
+          "end": 491,
+          "target_start": 0
         }
       ]
     },
@@ -305,7 +310,8 @@
           "row": "r00010",
           "language": "ar",
           "start": 0,
-          "end": 451
+          "end": 451,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -313,7 +319,8 @@
           "row": "r00010",
           "language": "fa",
           "start": 0,
-          "end": 393
+          "end": 393,
+          "target_start": 0
         }
       ]
     },
@@ -331,7 +338,8 @@
           "row": "r00011",
           "language": "ar",
           "start": 0,
-          "end": 163
+          "end": 163,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -339,7 +347,8 @@
           "row": "r00011",
           "language": "fa",
           "start": 0,
-          "end": 189
+          "end": 189,
+          "target_start": 0
         }
       ]
     },
@@ -358,7 +367,8 @@
           "row": "r00012",
           "language": "fa",
           "start": 0,
-          "end": 281
+          "end": 281,
+          "target_start": 0
         }
       ]
     },
@@ -376,7 +386,8 @@
           "row": "r00013",
           "language": "ar",
           "start": 0,
-          "end": 126
+          "end": 126,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -384,7 +395,8 @@
           "row": "r00013",
           "language": "fa",
           "start": 0,
-          "end": 126
+          "end": 126,
+          "target_start": 0
         }
       ]
     },
@@ -403,13 +415,15 @@
           "row": "r00014-s587e1c0bb874220f",
           "language": "fa",
           "start": 0,
-          "end": 20
+          "end": 20,
+          "target_start": 0
         },
         {
           "row": "r00014-s6d3577567ca79464",
           "language": "ar",
           "start": 20,
-          "end": 193
+          "end": 193,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -417,7 +431,8 @@
           "row": "r00014-s6d3577567ca79464",
           "language": "fa",
           "start": 0,
-          "end": 155
+          "end": 155,
+          "target_start": 0
         }
       ]
     },
@@ -429,7 +444,7 @@
       },
       "results": [
         "r00015-s8695625c7b76cc7b",
-        "r00015-s452daffcea61fcf6"
+        "m9497f47d642fed4187d2f1e8"
       ],
       "ar": [],
       "fa": [
@@ -437,13 +452,15 @@
           "row": "r00015-s8695625c7b76cc7b",
           "language": "fa",
           "start": 0,
-          "end": 109
+          "end": 109,
+          "target_start": 0
         },
         {
-          "row": "r00015-s452daffcea61fcf6",
+          "row": "m9497f47d642fed4187d2f1e8",
           "language": "fa",
           "start": 109,
-          "end": 159
+          "end": 159,
+          "target_start": 0
         }
       ]
     },
@@ -454,15 +471,16 @@
         "fa": "t76cee2dcda0945360dc044aa"
       },
       "results": [
-        "r00016"
+        "m9497f47d642fed4187d2f1e8"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00016",
+          "row": "m9497f47d642fed4187d2f1e8",
           "language": "fa",
           "start": 0,
-          "end": 31
+          "end": 31,
+          "target_start": 51
         }
       ]
     },
@@ -480,7 +498,8 @@
           "row": "r00017",
           "language": "ar",
           "start": 0,
-          "end": 110
+          "end": 110,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -488,7 +507,8 @@
           "row": "r00017",
           "language": "fa",
           "start": 0,
-          "end": 102
+          "end": 102,
+          "target_start": 0
         }
       ]
     },
@@ -507,13 +527,15 @@
           "row": "r00018-s4322d97801b3ff23",
           "language": "fa",
           "start": 0,
-          "end": 31
+          "end": 31,
+          "target_start": 0
         },
         {
           "row": "r00018-scab5d97b50d26705",
           "language": "ar",
           "start": 31,
-          "end": 147
+          "end": 147,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -521,7 +543,8 @@
           "row": "r00018-scab5d97b50d26705",
           "language": "fa",
           "start": 0,
-          "end": 99
+          "end": 99,
+          "target_start": 0
         }
       ]
     },
@@ -533,50 +556,31 @@
       },
       "results": [
         "r00019-sbc654b657e88a431",
-        "r00019-seb5774d1d91a263a",
-        "r00019-s500568fc7b6490f2",
-        "r00019-s4b951cdffea4b65a",
-        "r00019-seb0d07f1eccc1a4c",
-        "r00019-sf322c41c8b7e8452"
+        "r00019-s2a227bae9469067c"
       ],
       "ar": [
         {
           "row": "r00019-sbc654b657e88a431",
           "language": "fa",
           "start": 0,
-          "end": 53
+          "end": 53,
+          "target_start": 0
         },
         {
-          "row": "r00019-seb5774d1d91a263a",
+          "row": "r00019-s2a227bae9469067c",
           "language": "ar",
           "start": 53,
-          "end": 621
+          "end": 621,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00019-s500568fc7b6490f2",
+          "row": "r00019-s2a227bae9469067c",
           "language": "fa",
           "start": 0,
-          "end": 140
-        },
-        {
-          "row": "r00019-s4b951cdffea4b65a",
-          "language": "fa",
-          "start": 140,
-          "end": 352
-        },
-        {
-          "row": "r00019-seb0d07f1eccc1a4c",
-          "language": "fa",
-          "start": 352,
-          "end": 421
-        },
-        {
-          "row": "r00019-sf322c41c8b7e8452",
-          "language": "fa",
-          "start": 421,
-          "end": 445
+          "end": 445,
+          "target_start": 0
         }
       ]
     },
@@ -595,7 +599,8 @@
           "row": "r00020",
           "language": "fa",
           "start": 0,
-          "end": 51
+          "end": 51,
+          "target_start": 0
         }
       ]
     },
@@ -614,7 +619,8 @@
           "row": "r00021",
           "language": "fa",
           "start": 0,
-          "end": 9
+          "end": 9,
+          "target_start": 0
         }
       ]
     },
@@ -632,7 +638,8 @@
           "row": "r00022",
           "language": "ar",
           "start": 0,
-          "end": 203
+          "end": 203,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -640,7 +647,8 @@
           "row": "r00022",
           "language": "fa",
           "start": 0,
-          "end": 220
+          "end": 220,
+          "target_start": 0
         }
       ]
     },
@@ -658,7 +666,8 @@
           "row": "r00023",
           "language": "ar",
           "start": 0,
-          "end": 303
+          "end": 303,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -666,7 +675,8 @@
           "row": "r00023",
           "language": "fa",
           "start": 0,
-          "end": 261
+          "end": 261,
+          "target_start": 0
         }
       ]
     },
@@ -685,7 +695,8 @@
           "row": "r00024",
           "language": "fa",
           "start": 0,
-          "end": 159
+          "end": 159,
+          "target_start": 0
         }
       ]
     },
@@ -704,13 +715,15 @@
           "row": "r00025-s8101cf4b9743208a",
           "language": "ar",
           "start": 0,
-          "end": 154
+          "end": 154,
+          "target_start": 0
         },
         {
           "row": "r00025-s0d9b533f63aff3e7",
           "language": "ar",
           "start": 154,
-          "end": 231
+          "end": 231,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -718,13 +731,15 @@
           "row": "r00025-s8101cf4b9743208a",
           "language": "fa",
           "start": 0,
-          "end": 149
+          "end": 149,
+          "target_start": 0
         },
         {
           "row": "r00025-s0d9b533f63aff3e7",
           "language": "fa",
           "start": 149,
-          "end": 196
+          "end": 196,
+          "target_start": 0
         }
       ]
     },
@@ -742,7 +757,8 @@
           "row": "r00026",
           "language": "ar",
           "start": 0,
-          "end": 35
+          "end": 35,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -750,7 +766,8 @@
           "row": "r00026",
           "language": "fa",
           "start": 0,
-          "end": 28
+          "end": 28,
+          "target_start": 0
         }
       ]
     },
@@ -769,7 +786,8 @@
           "row": "r00027",
           "language": "fa",
           "start": 0,
-          "end": 48
+          "end": 48,
+          "target_start": 0
         }
       ]
     },
@@ -787,7 +805,8 @@
           "row": "r00028",
           "language": "ar",
           "start": 0,
-          "end": 593
+          "end": 593,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -795,7 +814,8 @@
           "row": "r00028",
           "language": "fa",
           "start": 0,
-          "end": 559
+          "end": 559,
+          "target_start": 0
         }
       ]
     },
@@ -814,7 +834,8 @@
           "row": "r00029",
           "language": "fa",
           "start": 0,
-          "end": 220
+          "end": 220,
+          "target_start": 0
         }
       ]
     },
@@ -832,7 +853,8 @@
           "row": "r00030",
           "language": "ar",
           "start": 0,
-          "end": 368
+          "end": 368,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -840,7 +862,8 @@
           "row": "r00030",
           "language": "fa",
           "start": 0,
-          "end": 338
+          "end": 338,
+          "target_start": 0
         }
       ]
     },
@@ -859,7 +882,8 @@
           "row": "r00031",
           "language": "fa",
           "start": 0,
-          "end": 86
+          "end": 86,
+          "target_start": 0
         }
       ]
     },
@@ -877,7 +901,8 @@
           "row": "r00032",
           "language": "ar",
           "start": 0,
-          "end": 610
+          "end": 610,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -885,7 +910,8 @@
           "row": "r00032",
           "language": "fa",
           "start": 0,
-          "end": 485
+          "end": 485,
+          "target_start": 0
         }
       ]
     },
@@ -903,7 +929,8 @@
           "row": "r00033",
           "language": "ar",
           "start": 0,
-          "end": 590
+          "end": 590,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -911,7 +938,8 @@
           "row": "r00033",
           "language": "fa",
           "start": 0,
-          "end": 420
+          "end": 420,
+          "target_start": 0
         }
       ]
     },
@@ -931,13 +959,15 @@
           "row": "r00034-s75c2c0bfdccaf181",
           "language": "fa",
           "start": 0,
-          "end": 36
+          "end": 36,
+          "target_start": 0
         },
         {
           "row": "r00034-s3aa58ad10de1cc7f",
           "language": "fa",
           "start": 36,
-          "end": 77
+          "end": 77,
+          "target_start": 0
         }
       ]
     },
@@ -955,7 +985,8 @@
           "row": "r00035",
           "language": "ar",
           "start": 0,
-          "end": 352
+          "end": 352,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -963,7 +994,8 @@
           "row": "r00035",
           "language": "fa",
           "start": 0,
-          "end": 273
+          "end": 273,
+          "target_start": 0
         }
       ]
     },
@@ -981,7 +1013,8 @@
           "row": "r00036",
           "language": "ar",
           "start": 0,
-          "end": 32
+          "end": 32,
+          "target_start": 0
         }
       ],
       "fa": [
@@ -989,7 +1022,8 @@
           "row": "r00036",
           "language": "fa",
           "start": 0,
-          "end": 29
+          "end": 29,
+          "target_start": 0
         }
       ]
     },
@@ -1001,31 +1035,64 @@
       },
       "results": [
         "r00037-s7e3fc0b8b54d48bf",
-        "r00037-s08ea39f0accc0c2f",
-        "r00037-s98a2e5fd5ea07d76"
+        "r00037-s28bb27bc495e062a"
       ],
       "ar": [
         {
           "row": "r00037-s7e3fc0b8b54d48bf",
           "language": "fa",
           "start": 0,
-          "end": 16
+          "end": 16,
+          "target_start": 0
         },
         {
-          "row": "r00037-s08ea39f0accc0c2f",
+          "row": "r00037-s28bb27bc495e062a",
           "language": "ar",
           "start": 16,
-          "end": 115
+          "end": 115,
+          "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "r00037-s98a2e5fd5ea07d76",
+          "row": "r00037-s28bb27bc495e062a",
           "language": "fa",
           "start": 0,
-          "end": 66
+          "end": 66,
+          "target_start": 0
         }
       ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00015-s83da12d8f804a5e6",
+        "ar": null,
+        "fa": "t778435347e1c669eba3571d5",
+        "kind": "instruction"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m9497f47d642fed4187d2f1e8",
+          "language": "fa",
+          "start": 0,
+          "end": 50,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m9497f47d642fed4187d2f1e8",
+      "language": "fa",
+      "target_start": 50,
+      "value": " ",
+      "left": "r00015-s83da12d8f804a5e6",
+      "right": "r00016",
+      "reason": "Separate words at the source row boundary."
     }
   ]
 }

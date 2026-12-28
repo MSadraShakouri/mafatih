@@ -34,7 +34,7 @@ function workFingerprint(root:string):string {
   visit('data');visit('agent-work');return sha256(JSON.stringify(files));
 }
 
-test('real merge CLI previews, applies, preserves links and safely restores prior-snapshot pool values', {timeout:120_000}, () => {
+test('real merge CLI permits development revisions, validates source text and restores prior pool values', {timeout:120_000}, () => {
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'mafatih-merge-rows-cli-'));
   try {
     git(dir,'init','-q');git(dir,'config','user.name','Synthetic Test');git(dir,'config','user.email','test@example.test');
@@ -110,8 +110,7 @@ test('real merge CLI previews, applies, preserves links and safely restores prio
     git(dir,'add','.');git(dir,'commit','-qm','initial split');
     const initialSnapshot=JSON.parse(snap(dir,'--base',base,'--agent','agent-1')) as {snapshot:string};
     assert.ok(initialSnapshot.snapshot);
-    // A changed V1 cut reuses the positional child IDs but changes their text.
-    // That ambiguity must be rejected before any canonical file is written.
+    // Development revisions may change or retire the previous output IDs.
     const itemBeforeV1Revision=fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8');
     const recordBeforeV1Revision=fs.readFileSync(path.join(dir,'data/row-splits/merge-item.json'),'utf8');
     firstAr.cuts=[3];
@@ -119,19 +118,21 @@ test('real merge CLI previews, applies, preserves links and safely restores prio
     layout.rows[0]!.output=[{ar:{source:'ar',part:0},fa:null,kind:'recitation'},
       {ar:{source:'ar',part:1},fa:{source:'fa',part:0},kind:'recitation'}];
     put(dir,planPath,plan);put(dir,layoutPath,layout);
-    const reusedV1=spawnSync(process.execPath,['--import',tsx,cli,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1'],{cwd:dir,encoding:'utf8'});
-    assert.notEqual(reusedV1.status,0,'re-splitting a V1 row must not silently reuse child IDs for changed text');
-    assert.match(reusedV1.stderr,/orphan|reus|mapping migration/i);
-    assert.equal(fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8'),itemBeforeV1Revision);
-    assert.equal(fs.readFileSync(path.join(dir,'data/row-splits/merge-item.json'),'utf8'),recordBeforeV1Revision);
+    agent(dir,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1');
+    assert.notEqual(fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8'),itemBeforeV1Revision);
+    const recut=loadCorpus(path.join(dir,'data'));
+    assert.equal(recut.items.get('merge-item')!.rows.slice(0,2).map(row=>text(recut,row.ar)).join(''),values[0]);
+    fs.writeFileSync(path.join(dir,'data/items/merge-item.json'),itemBeforeV1Revision);
+    fs.writeFileSync(path.join(dir,'data/row-splits/merge-item.json'),recordBeforeV1Revision);
     firstAr.cuts=[];firstAr.kinds=['recitation'];
     layout=createCanonicalLayoutTemplate(baseline,splitAgentPlan(baseline,plan));for(const row of layout.rows)row.checked=true;
     put(dir,planPath,plan);put(dir,layoutPath,layout);
-    const orphanV1=spawnSync(process.execPath,['--import',tsx,cli,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1'],{cwd:dir,encoding:'utf8'});
-    assert.notEqual(orphanV1.status,0,'a V1 re-split must not orphan a published child');assert.match(orphanV1.stderr,/orphan|mapping migration/i);
-    assert.equal(fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8'),itemBeforeV1Revision);
-    assert.equal(fs.readFileSync(path.join(dir,'data/row-splits/merge-item.json'),'utf8'),recordBeforeV1Revision);
-    git(dir,'restore','--source=HEAD','--',planPath,layoutPath);
+    agent(dir,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1');
+    const unsplit=loadCorpus(path.join(dir,'data'));
+    assert.equal(text(unsplit,unsplit.items.get('merge-item')!.rows[0]!.ar),values[0]);
+    fs.writeFileSync(path.join(dir,'data/items/merge-item.json'),itemBeforeV1Revision);
+    fs.writeFileSync(path.join(dir,'data/row-splits/merge-item.json'),recordBeforeV1Revision);
+    git(dir,'restore','--source=HEAD','--',planPath,layoutPath,'data/texts');
 
     // Recover a truly published historical occurrence, while rejecting the
     // different meanings of another retired ID. Preview and bad confirmations
@@ -220,18 +221,15 @@ test('real merge CLI previews, applies, preserves links and safely restores prio
     git(dir,'add','agent-work/agent-2');git(dir,'commit','-qm','prepare independent synthetic reviews');git(dir,'switch','-q','split-agent-1');
     agent(dir,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1');
     migrated=loadCorpus(path.join(dir,'data')).rowSplits.get('merge-item')!;
-    assert.ok(migrated.aliases!.some(a=>a.original.id===historicId),'ordinary reapply must retain historical aliases');
+    assert.equal((migrated.aliases ?? []).length,0,'development reapply discards obsolete aliases');
     const leftId=history.results[0]!,rightId=history.results[1]!;
     agent(dir,'merge-rows',planPath,layoutPath,'--base',base,'--agent','agent-1','--left',leftId,'--right',rightId,'--join','exact');
     const mergedWithHistory=loadCorpus(path.join(dir,'data')),recordWithHistory=mergedWithHistory.rowSplits.get('merge-item')!;
-    const joinedWithHistory=mergedWithHistory.items.get('merge-item')!.rows[0]!;
-    assert.deepEqual(resolveLegacyRowAnchor([...recordWithHistory.rows,...recordWithHistory.aliases!],
-      {row:historicId,language:'ar',offset:1}),{row:joinedWithHistory.id,language:'ar',offset:1});
-    git(dir,'add','.');git(dir,'commit','-qm','exercise durable alias migration');
+    assert.ok(!(recordWithHistory.aliases ?? []).some(a=>a.original.id===historicId));
+    assert.equal(text(mergedWithHistory,mergedWithHistory.items.get('merge-item')!.rows[0]!.ar),values[0]);
+    git(dir,'add','.');git(dir,'commit','-qm','exercise development revision');
     const composedSnapshot=JSON.parse(snap(dir,'--base',base,'--agent','agent-1')) as {snapshot:string};
     assert.equal(git(dir,'rev-parse',`${composedSnapshot.snapshot}^`),aliasSnapshot.snapshot);
-    const composedRecord=JSON.parse(git(dir,'show',`${composedSnapshot.snapshot}:data/row-splits/merge-item.json`)) as {aliases:Array<{original:{id:string}}>};
-    assert.ok(composedRecord.aliases.some(entry=>entry.original.id===historicId),'recomposed alias must survive the next author snapshot');
 
     // Continue the separate snapshot-pool/merge scenario from a fresh branch
     // in this synthetic repository, rather than performing a now-forbidden
@@ -331,11 +329,11 @@ test('real merge CLI previews, applies, preserves links and safely restores prio
       {row:row.id,language:'ar',offset:2});
     assert.deepEqual(resolveLegacyRowAnchor([...record.rows,...record.aliases!],{row:spacedRow.id,language:'ar',offset:3}),
       {row:row.id,language:'ar',offset:3});
-    // A later ordinary apply may not silently delete the new merged row URL.
+    // A later apply may not silently delete reviewed editorial insertions.
     const savedLayout=fs.readFileSync(path.join(dir,layoutPath),'utf8'), savedItem=fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8');
     const withoutMerge=JSON.parse(savedLayout) as {merges?:unknown};delete withoutMerge.merges;put(dir,layoutPath,withoutMerge);
     const orphan=spawnSync(process.execPath,['--import',tsx,cli,'apply',planPath,layoutPath,'--base',base,'--agent','agent-1'],{cwd:dir,encoding:'utf8'});
-    assert.notEqual(orphan.status,0);assert.match(orphan.stderr,/orphan|mapping migration/i);
+    assert.notEqual(orphan.status,0);assert.match(orphan.stderr,/editorial insertion/i);
     assert.equal(fs.readFileSync(path.join(dir,'data/items/merge-item.json'),'utf8'),savedItem);put(dir,layoutPath,savedLayout);
     git(dir,'add','.');git(dir,'commit','-qm','merge reviewed adjacent rows');
     const final=JSON.parse(snap(dir,'--base',base,'--agent','agent-1')) as {snapshot:string};

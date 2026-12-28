@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "khavas-tfal-qran-mjyd",
   "author": "agent-3",
   "baseline_item_sha256": "b532b1f10def6b071f66fbb54ae03746796a029fb036c1e28f9cdc33af844aa8",
-  "plan_sha256": "287ad98b430481fe382547744dcf371916a3e276524b6435cf3c8a586eb05e2c",
-  "layout_sha256": "18e18766caf6c1ff344a001dcccfe1ad93e3426d029b5f0b876094fd042608b4",
+  "plan_sha256": "011798293908c74aa162be65075804c9a25fec45bad0b5f616fe253273c460f1",
+  "layout_sha256": "1e2abcf3b7384bbaf5e9b2aa1f2d0b32dd44988c8afda58bbe24e7f337096178",
   "rows": [
     {
       "original": {
@@ -49,12 +49,12 @@
         "fa": "t07422fcc358ec8b958592dc8"
       },
       "results": [
-        "r00002"
+        "m408dab3a91373b1405c2e0c3"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m408dab3a91373b1405c2e0c3",
           "language": "fa",
           "start": 0,
           "end": 22,
@@ -69,16 +69,16 @@
         "fa": "t0c6acba384c27abe71c58716"
       },
       "results": [
-        "r00003"
+        "m408dab3a91373b1405c2e0c3"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00003",
+          "row": "m408dab3a91373b1405c2e0c3",
           "language": "fa",
           "start": 0,
           "end": 107,
-          "target_start": 0
+          "target_start": 23
         }
       ]
     }
@@ -119,6 +119,17 @@
           "target_start": 0
         }
       ]
+    }
+  ],
+  "insertions": [
+    {
+      "row": "m408dab3a91373b1405c2e0c3",
+      "language": "fa",
+      "target_start": 22,
+      "value": " ",
+      "left": "r00002",
+      "right": "r00003",
+      "reason": "One sentence continues across the source row boundary."
     }
   ]
 }

@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-jmah-2",
   "author": "agent-3",
-  "plan_sha256": "8ca6d7e623a43b81a488113a7689178bf3c8906084fdaefc9f25d39aa805dd7e",
+  "plan_sha256": "2b14ff9143f21bd2010f90d5c367d3b069dede096304f01770ec93e700030b41",
   "rows": [
     {
       "row": "r00001",
@@ -71,9 +71,17 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
+          },
+          "kind": "note"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
           },
           "fa": {
             "source": "fa",
@@ -139,7 +147,15 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -156,12 +172,15 @@
           "kind": "instruction"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -205,7 +224,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "heading"
         },
         {
           "ar": null,
@@ -213,13 +232,53 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "recitation"
+          "kind": "note"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 2
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 5
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 6
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 7
           },
           "kind": "note"
         }
@@ -230,12 +289,12 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "fa",
             "part": 0
           },
-          "fa": null,
-          "kind": "recitation"
+          "kind": "note"
         },
         {
           "ar": null,
@@ -251,21 +310,13 @@
             "source": "fa",
             "part": 2
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 3
-          },
-          "kind": "note"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 4
           },
           "kind": "note"
         }
@@ -790,6 +841,33 @@
       "spacing": {
         "mode": "fa-space",
         "reason": "Separate words at a source row boundary"
+      }
+    },
+    {
+      "left": "r00003-s1b27bb8c75bc48e1",
+      "right": "r00004-s86898f86de8b9f04",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate Persian words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00006-sd6ff84aa3ecaa3b3",
+      "right": "r00007-s437311542faefd68",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate Persian words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00009-s600a3cdf069e0c44",
+      "right": "r00010-seb219ae3b3f3af47",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

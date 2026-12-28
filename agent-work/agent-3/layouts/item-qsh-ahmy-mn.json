@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-qsh-ahmy-mn",
   "author": "agent-3",
-  "plan_sha256": "a67a6c3d78a477f2ed4a7df25ae489d98e74f483e85ee1c264c4e74ca05683e4",
+  "plan_sha256": "5f6bfcdf056245dd3409a258cc4c4e2b7fc8bb2252c3ebe534a1b5c2f8025432",
   "rows": [
     {
       "row": "r00001",
@@ -53,7 +53,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -70,7 +70,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -87,7 +87,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -118,7 +118,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -135,7 +135,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -152,7 +152,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     }
@@ -174,6 +174,15 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+      }
+    },
+    {
+      "left": "m0006514f226fba3bb1c1762f",
+      "right": "r00008",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

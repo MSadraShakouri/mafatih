@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-tfal-qran-mjyd",
   "author": "agent-3",
-  "plan_sha256": "287ad98b430481fe382547744dcf371916a3e276524b6435cf3c8a586eb05e2c",
+  "plan_sha256": "011798293908c74aa162be65075804c9a25fec45bad0b5f616fe253273c460f1",
   "rows": [
     {
       "row": "r00001",
@@ -45,7 +45,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -69,6 +69,15 @@
       "left": "r00001-sccd769a9e29adea8",
       "right": "r00001-s633a7c61dc1b47ae",
       "checked": true
+    },
+    {
+      "left": "r00002",
+      "right": "r00003",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "One sentence continues across the source row boundary."
+      }
     }
   ]
 }

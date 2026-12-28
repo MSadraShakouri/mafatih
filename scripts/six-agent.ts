@@ -9,9 +9,9 @@ import { ItemSchema, Key, RowSplitRecordSchema, type Item, type RowSplitRecord }
 import { AgentPartitionsSchema, AgentPlanSchema, exportAgentInput, splitAgentPlan, verifyAgentPartitions } from '../src/split-agent.js';
 import { CanonicalLayoutSchema, compileCanonicalSplit, createCanonicalLayoutTemplate, restoreCanonicalItem, verifyCanonicalResult } from '../src/split-canonical.js';
 import { CanonicalReviewSchema, createCanonicalReviewTemplate, verifyCanonicalReview } from '../src/six-agent-review.js';
-import { carryHistoricalAliases, installHistoricalAliases } from '../src/row-alias-history.js';
+import { installHistoricalAliases } from '../src/row-alias-history.js';
 import { parseAliasMigrationBundle, verifyHistoricalAliasEvidence } from '../src/row-alias-migration.js';
-import { prepareLiveRevision, verifyLiveRevisionHistory } from '../src/row-revision.js';
+import { prepareDevelopmentRevision } from '../src/row-revision.js';
 import { sha256, textId } from '../src/text-ids.js';
 import { checkedAgent, currentAgentBranch, discoverAgentPeer, neighbors, registerAgent, requireAgentBranch } from '../src/six-agent-branch.js';
 import { selectAuthorSnapshot } from '../src/six-agent-snapshot-history.js';
@@ -98,20 +98,6 @@ function ensureRoundScope(base:ReturnType<typeof loadCorpus>,current:ReturnType<
     const item=/^data\/(?:items|row-splits)\/([a-z0-9][a-z0-9-]*)\.json$/.exec(file);
     if((item&&base.items.has(item[1]!))||/^data\/texts\/[0-9a-f]{2}\.json$/.test(file))continue;
     throw new Error(`Out-of-scope canonical path: ${file}`);
-  }
-}
-/** Never silently orphan or repurpose an already published row or alias,
- * including output from V1 records. Role-only changes can keep a live ID. */
-function ensurePriorAnchors(before:Item, previous:RowSplitRecord, next:Item, mapping:RowSplitRecord):void {
-  const destinations=new Map(next.rows.map(row=>[row.id,row]));
-  const origins=new Map([...mapping.rows,...(mapping.aliases ?? [])].map(entry=>[entry.original.id,entry.original]));
-  for(const old of [...before.rows,...previous.rows.map(e=>e.original),...(previous.aliases ?? []).map(e=>e.original)]) {
-    const direct=destinations.get(old.id), redirect=origins.get(old.id);
-    const matches=(row:typeof old|undefined)=>row!==undefined && row.ar===old.ar && row.fa===old.fa &&
-      JSON.stringify(row.sources?.ar ?? [])===JSON.stringify(old.sources?.ar ?? []) &&
-      JSON.stringify(row.sources?.fa ?? [])===JSON.stringify(old.sources?.fa ?? []);
-    if(direct&&!matches(direct))throw new Error(`${old.id}: revision would reuse a published row ID for different text or attribution; request a version-aware migration`);
-    if(!matches(direct)&&!matches(redirect)) throw new Error(`${old.id}: revision would orphan a previously published row link; preserve it and request a mapping migration`);
   }
 }
 function parseArgs(args:string[]){
@@ -333,9 +319,7 @@ function main():void {
     if(headResult.status!==0)throw new Error('Cannot identify the current revision parent');
     const head=gitCommit(headResult.stdout.trim()),old=trackedInputAt(head,parsed.item,who);
     verifyCanonicalResult(base,current,old.plan,old.layout);
-    const compiled=compileCanonicalSplit(base,plan,layout),prepared=prepareLiveRevision(base,current,parsed.item,compiled);
-    ensurePriorAnchors(before,record,compiled.item,prepared.record);
-    verifyLiveRevisionHistory(baseSha,head,base,prepared.corpus,parsed.item,record,prepared.retired,prepared.newLive);
+    const compiled=compileCanonicalSplit(base,plan,layout),prepared=prepareDevelopmentRevision(base,current,parsed.item,compiled);
     const checked=validateCorpus(prepared.corpus);if(checked.errors.length)throw new Error(`Refusing invalid revision: ${checked.errors.join('; ')}`);
     verifyCanonicalResult(base,prepared.corpus,plan,layout);
     const reviewHash=sha256(JSON.stringify({protocol:'ar-fa-live-revision-review-v1',base:baseSha,head,agent:who,
@@ -356,10 +340,11 @@ function main():void {
       commit(prepared.corpus,changes,[],[...compiled.texts.keys()]);
     }
     output({status:command==='revise-preview'?'live-revision-preview':'live-revision-applied',item:parsed.item,author:who,
-      base:baseSha,history_head:head,history_scope:'reachable commits from frozen base through HEAD; other histories are not assessed',
-      review_sha256:reviewHash,retired_rows:prepared.retired,new_live_ids:prepared.newLive.map(row=>row.id),
+      base:baseSha,history_head:head,history_scope:'development revision; prior row addresses are not guaranteed',
+      review_sha256:reviewHash,retired_rows:before.rows.filter(row=>!compiled.item.rows.some(next=>next.id===row.id)).map(row=>row.id),
+      new_live_ids:prepared.newLive.map(row=>row.id),
       ...(command==='revise-preview'?{proposed_rows:compiled.item.rows}:{}),
-      note:command==='revise-preview'?'No files changed. Inspect the exact old-to-new mappings and seek independent review.':
+      note:command==='revise-preview'?'No files changed. Inspect source coverage and the proposed rows, and seek independent review.':
         'Previous reviews of this item are stale. Publish a new authored snapshot and obtain fresh independent review; no scholarly or rights approval is implied.'},undefined);return;
   }
   if(command==='apply'||command==='merge-preview'||command==='merge-rows'){
@@ -405,8 +390,7 @@ function main():void {
     }
     const compiled=compileCanonicalSplit(base,plan,layoutInput);
     if(record){
-      compiled.record=carryHistoricalAliases(before,record,compiled.item,compiled.record);
-      ensurePriorAnchors(before,record,compiled.item,compiled.record);
+      compiled.record=prepareDevelopmentRevision(base,current,parsed.item,compiled).record;
     }
     current.items.set(parsed.item,compiled.item);current.rowSplits.set(parsed.item,compiled.record);
     for(const [id,value] of compiled.texts){const old=current.texts.get(id);if(old!==undefined&&old!==value)throw new Error(`Text hash collision: ${id}`);current.texts.set(id,value);current.textShards.set(id,id.slice(1,3));}

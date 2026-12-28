@@ -3,8 +3,8 @@
   "item": "namaz-askry-alyh-alslam",
   "author": "agent-3",
   "baseline_item_sha256": "92073822bcacf53c9551634acb7599ba877274eb1fc8958578070575acaa095a",
-  "plan_sha256": "803d759c637359c74d611d97cb775084ae145747b451bde59b51d1f0b9c6ac80",
-  "layout_sha256": "b8ec73caa28a16011136f38892fb552108fe2fcc98c206f2552c78c3acdc525c",
+  "plan_sha256": "762c9bfe5d2d288005bf3a0b1a6faea8063a2ee44d3476e1487f174a486828b0",
+  "layout_sha256": "4e85c2edaf136767ce5114363a1272d2c0d0213be9dfe77bec7683c7a7ed8c4b",
   "rows": [
     {
       "original": {
@@ -33,20 +33,28 @@
         "fa": "td4cce3f19442fc45df2170f3"
       },
       "results": [
-        "m016c17ac31f1068e1934a5fc"
+        "r00002-se26f07e6c8191d0e",
+        "mdb3f6e2a51415a819fda67a2"
       ],
       "ar": [
         {
-          "row": "m016c17ac31f1068e1934a5fc",
-          "language": "ar",
+          "row": "r00002-se26f07e6c8191d0e",
+          "language": "fa",
           "start": 0,
+          "end": 13,
+          "target_start": 0
+        },
+        {
+          "row": "mdb3f6e2a51415a819fda67a2",
+          "language": "ar",
+          "start": 13,
           "end": 262,
           "target_start": 0
         }
       ],
       "fa": [
         {
-          "row": "m016c17ac31f1068e1934a5fc",
+          "row": "mdb3f6e2a51415a819fda67a2",
           "language": "fa",
           "start": 0,
           "end": 217,
@@ -61,20 +69,20 @@
         "fa": "t31d8da5c92ed9ff166706650"
       },
       "results": [
-        "m016c17ac31f1068e1934a5fc"
+        "mdb3f6e2a51415a819fda67a2"
       ],
       "ar": [
         {
-          "row": "m016c17ac31f1068e1934a5fc",
+          "row": "mdb3f6e2a51415a819fda67a2",
           "language": "ar",
           "start": 0,
           "end": 386,
-          "target_start": 263
+          "target_start": 250
         }
       ],
       "fa": [
         {
-          "row": "m016c17ac31f1068e1934a5fc",
+          "row": "mdb3f6e2a51415a819fda67a2",
           "language": "fa",
           "start": 0,
           "end": 375,
@@ -111,23 +119,50 @@
       ]
     }
   ],
-  "aliases": [],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00002-s1c7ff9511e88e649",
+        "ar": "td8482ae3c5a321d170908885",
+        "fa": "td4cce3f19442fc45df2170f3",
+        "kind": "recitation"
+      },
+      "ar": [
+        {
+          "row": "mdb3f6e2a51415a819fda67a2",
+          "language": "ar",
+          "start": 0,
+          "end": 249,
+          "target_start": 0
+        }
+      ],
+      "fa": [
+        {
+          "row": "mdb3f6e2a51415a819fda67a2",
+          "language": "fa",
+          "start": 0,
+          "end": 217,
+          "target_start": 0
+        }
+      ]
+    }
+  ],
   "insertions": [
     {
-      "row": "m016c17ac31f1068e1934a5fc",
+      "row": "mdb3f6e2a51415a819fda67a2",
       "language": "ar",
-      "target_start": 262,
+      "target_start": 249,
       "value": " ",
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     },
     {
-      "row": "m016c17ac31f1068e1934a5fc",
+      "row": "mdb3f6e2a51415a819fda67a2",
       "language": "fa",
       "target_start": 217,
       "value": " ",
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
     }

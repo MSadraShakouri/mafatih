@@ -1,0 +1,12 @@
+import fs from 'node:fs';import path from 'node:path';
+import {loadCorpus,validateCorpus,text} from '../src/corpus.js';import {loadCorpusAtCommit} from '../src/git-corpus.js';
+import {compileCanonicalSplit,verifyCanonicalResult} from '../src/split-canonical.js';import {prepareDevelopmentRevision} from '../src/row-revision.js';import {commit,pretty,preserveKeyOrder} from '../src/editor.js';import {sha256,codePoints} from '../src/text-ids.js';
+const item='ziyarat-kyfyt-rza-alyh',base=loadCorpusAtCommit('ffa01da92fbba25731356e8158c295b3824763f0'),current=loadCorpus();
+const pp=path.resolve('agent-work/agent-3/plans',item+'.json'),lp=path.resolve('agent-work/agent-3/layouts',item+'.json');const plan=JSON.parse(fs.readFileSync(pp,'utf8')),layout=JSON.parse(fs.readFileSync(lp,'utf8'));
+const ar=plan.sources.find((s:any)=>s.row==='r00016'&&s.language==='ar'),fa=plan.sources.find((s:any)=>s.row==='r00016'&&s.language==='fa'),row=layout.rows.find((r:any)=>r.row==='r00016'),src=base.items.get(item)!.rows.find(r=>r.id==='r00016')!;
+if(JSON.stringify(ar.cuts)!=='[220,385,608,731]'||JSON.stringify(fa.cuts)!=='[48,146,266,463]')throw Error('Unexpected cuts');
+function offset(s:string,needle:string){let i=s.indexOf(needle);if(i<0||s.indexOf(needle,i+1)>=0)throw Error('Missing or ambiguous boundary '+needle);return codePoints(s.slice(0,i)).length;}
+ar.cuts.unshift(offset(text(base,src.ar),'اَللّٰهُمَّ صَلِّ عَلَىٰ جَعْفَرِ'));fa.cuts.push(offset(text(base,src.fa),'خدایا درود فرست بر علی بن محمّد'));ar.kinds.push('recitation');fa.kinds.push('recitation');
+row.output=Array.from({length:6},(_,i)=>({ar:{source:'ar',part:i},fa:{source:'fa',part:i},kind:'recitation'}));layout.plan_sha256=sha256(JSON.stringify(plan));
+const compiled=compileCanonicalSplit(base,plan,layout),prepared=prepareDevelopmentRevision(base,current,item,compiled);verifyCanonicalResult(base,prepared.corpus,plan,layout);const errors=validateCorpus(prepared.corpus).errors;if(errors.length)throw Error(errors.join('; '));
+const changes=new Map<string,string|null>();for(const [file,value] of [[pp,plan],[lp,layout],[path.resolve('data/items',item+'.json'),compiled.item],[path.resolve('data/row-splits',item+'.json'),prepared.record]] as const)changes.set(file,pretty(preserveKeyOrder(JSON.parse(fs.readFileSync(file,'utf8')),value)));commit(prepared.corpus,changes,[],[...compiled.texts.keys()]);console.log('Applied; canonical reconstruction, lineage and corpus verified');

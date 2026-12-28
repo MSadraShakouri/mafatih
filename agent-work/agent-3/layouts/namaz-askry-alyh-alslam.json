@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-askry-alyh-alslam",
   "author": "agent-3",
-  "plan_sha256": "803d759c637359c74d611d97cb775084ae145747b451bde59b51d1f0b9c6ac80",
+  "plan_sha256": "762c9bfe5d2d288005bf3a0b1a6faea8063a2ee44d3476e1487f174a486828b0",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -24,9 +24,17 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
           },
           "fa": {
             "source": "fa",
@@ -73,7 +81,7 @@
   ],
   "merges": [
     {
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "checked": true,
       "spacing": {

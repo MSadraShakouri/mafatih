@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-stvn-3",
   "author": "agent-3",
-  "plan_sha256": "738dad5aaf58aebc18c95efec49b62b7c8d0cba1758a14bfbba27577250a5e55",
+  "plan_sha256": "d418a1b6db1c60ae840c46c181e8a9844a31eb38434d6d8f1e927144da08bc60",
   "rows": [
     {
       "row": "r00001",
@@ -59,42 +59,13 @@
             "source": "ar",
             "part": 1
           },
-          "kind": "recitation"
+          "kind": "instruction"
         },
         {
           "ar": {
             "source": "ar",
             "part": 2
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 3
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 4
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 5
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -102,7 +73,10 @@
           "kind": "recitation"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 3
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -110,7 +84,10 @@
           "kind": "recitation"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 4
+          },
           "fa": {
             "source": "fa",
             "part": 2
@@ -198,11 +175,6 @@
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -300,11 +272,6 @@
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -370,6 +337,26 @@
           "kind": "note"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00003-se4f1cdfe15468757",
+      "right": "r00004",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "mf93e80e195b386236167d4a4",
+      "right": "r00005-sf75a34654a0b51be",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

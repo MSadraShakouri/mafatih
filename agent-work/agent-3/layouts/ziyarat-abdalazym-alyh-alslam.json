@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-abdalazym-alyh-alslam",
   "author": "agent-3",
-  "plan_sha256": "11590016fee98a378212d9f7e004ade034b313f4d6a22644802f86ba4975bf26",
+  "plan_sha256": "7bcd6fbcf09343da0fb0965bd1a6c24f7a0955df3efa8ef3fce2704ea14ad2a4",
   "rows": [
     {
       "row": "r00001",
@@ -34,12 +34,15 @@
           "kind": "note"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 3
+          },
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "quotation"
         }
       ]
     },
@@ -56,7 +59,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -324,6 +327,15 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+      }
+    },
+    {
+      "left": "r00001-s93c59f8f90d57cf1",
+      "right": "r00002",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

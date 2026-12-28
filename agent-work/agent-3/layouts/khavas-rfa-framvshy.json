@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "khavas-rfa-framvshy",
   "author": "agent-3",
-  "plan_sha256": "5cad66b0f0b213b6cf00964b08540e209129f0bdd661decd45fec94259d078c0",
+  "plan_sha256": "41f8329b489f7739e4a4921b51e3ca2a643db144723870facf3e863b2dfa6711",
   "rows": [
     {
       "row": "r00001",
@@ -16,6 +16,14 @@
             "part": 0
           },
           "kind": "note"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
+          },
+          "kind": "instruction"
         }
       ]
     },
@@ -70,6 +78,17 @@
           "kind": "recitation"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00001-sa3fbdb6fa458720f",
+      "right": "r00002-sb122fdb543464f4c",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

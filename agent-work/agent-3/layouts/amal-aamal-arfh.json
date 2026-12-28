@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-arfh",
   "author": "agent-3",
-  "plan_sha256": "41606aef2adef8c1246563abd204082c6712e7260512f0bbf58a9b32f506b67e",
+  "plan_sha256": "3dc62c75ae740ed528bb296a14dbd22d5328adf2d6014fd404371ba5c6a10559",
   "rows": [
     {
       "row": "r00001",
@@ -28,6 +28,14 @@
           "fa": {
             "source": "fa",
             "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 1
           },
           "kind": "note"
         }
@@ -365,13 +373,45 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "heading"
         },
         {
           "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 2
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 3
+          },
+          "kind": "instruction"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 4
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": null,
+          "fa": {
+            "source": "fa",
+            "part": 5
           },
           "kind": "instruction"
         }
@@ -413,6 +453,24 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+      }
+    },
+    {
+      "left": "m2daaa083110a20dd37759b05",
+      "right": "r00009",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00018",
+      "right": "r00019-sc7b8176c24b34b43",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

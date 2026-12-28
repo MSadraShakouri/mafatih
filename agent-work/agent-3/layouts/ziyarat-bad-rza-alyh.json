@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-bad-rza-alyh",
   "author": "agent-3",
-  "plan_sha256": "a43c6885ab78d8e1b73947f8504acdb11a59eabc385f737fc997ec2dbfdadeba",
+  "plan_sha256": "e10db6114627fa5389dd879b0a86546c3eb21d5c2665185eef1de7aaaf354550",
   "rows": [
     {
       "row": "r00001",
@@ -335,9 +335,20 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00017-s18f0993006f44169",
+      "right": "r00018",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

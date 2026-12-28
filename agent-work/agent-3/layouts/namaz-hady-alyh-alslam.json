@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-hady-alyh-alslam",
   "author": "agent-3",
-  "plan_sha256": "27750622699636c5dc5b1566fb549f49a2a23862360def2fffa25def2102dec4",
+  "plan_sha256": "d10567bf1f28f042627bfe1ca01c5d5c5565ad801dfcd5f317abd6aa5443b0f1",
   "rows": [
     {
       "row": "r00001",
@@ -15,7 +15,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "note"
+          "kind": "instruction"
         }
       ]
     },
@@ -24,9 +24,17 @@
       "checked": true,
       "output": [
         {
-          "ar": {
+          "ar": null,
+          "fa": {
             "source": "ar",
             "part": 0
+          },
+          "kind": "heading"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 1
           },
           "fa": {
             "source": "fa",
@@ -56,7 +64,7 @@
   ],
   "merges": [
     {
-      "left": "r00002",
+      "left": "r00002-s1c7ff9511e88e649",
       "right": "r00003",
       "checked": true,
       "spacing": {

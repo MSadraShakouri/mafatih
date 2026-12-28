@@ -15,6 +15,40 @@ const same=(a:unknown,b:unknown)=>JSON.stringify(a)===JSON.stringify(b);
 const sameFields=(a:Row|undefined,b:Row|undefined):boolean=>Boolean(a&&b&&a.ar===b.ar&&a.fa===b.fa&&
   same(a.sources?.ar ?? [],b.sources?.ar ?? [])&&same(a.sources?.fa ?? [],b.sources?.fa ?? []));
 
+/** Prepare a development revision without retaining obsolete row addresses. */
+export function prepareDevelopmentRevision(base:Corpus,current:Corpus,itemId:string,candidate:Candidate):{
+    corpus:Corpus;record:RowSplitRecord;retired:RowSplitAlias[];newLive:Row[] } {
+  const before=current.items.get(itemId),previous=current.rowSplits.get(itemId);
+  if(!before||!previous||candidate.itemId!==itemId)throw new Error(`${itemId}: current item and mapping are required`);
+  const trial:Corpus={...current,items:new Map(current.items),texts:new Map(current.texts),
+    textShards:new Map(current.textShards),rowSplits:new Map(current.rowSplits)};
+  trial.items.set(itemId,candidate.item);
+  for(const [id,value] of candidate.texts){
+    const existing=trial.texts.get(id);if(existing!==undefined&&existing!==value)throw new Error(`Text hash collision: ${id}`);
+    trial.texts.set(id,value);trial.textShards.set(id,id.slice(1,3));
+  }
+  const record=structuredClone(candidate.record);
+  trial.rowSplits.set(itemId,record);
+  const errors=validateRowSplitRecords(trial,itemId);
+  if(errors.length)throw new Error(`Invalid development revision: ${errors.join('; ')}`);
+  // Match insertions by their frozen source neighbors, not by mutable row IDs.
+  const insertionKey=(corpus:Corpus,item:typeof before,mapping:RowSplitRecord,
+      insertion:NonNullable<RowSplitRecord['insertions']>[number]):string=>{
+    const run=fieldLineage(base,corpus,itemId,item,mapping,insertion.row,insertion.language)
+      .find(part=>part.start===insertion.target_start&&part.end===insertion.target_start+1&&part.origin.startsWith('insertion:'));
+    if(!run)throw new Error(`${itemId}: cannot verify editorial insertion lineage`);
+    return JSON.stringify([insertion.language,run.origin,insertion.value,insertion.reason]);
+  };
+  const remaining=(record.insertions ?? []).map(insertion=>insertionKey(trial,candidate.item,record,insertion));
+  for(const insertion of previous.insertions ?? []){
+    const index=remaining.indexOf(insertionKey(current,before,previous,insertion));
+    if(index<0)throw new Error(`${itemId}: existing editorial insertion needs review before removal or movement`);
+    remaining.splice(index,1);
+  }
+  const oldIds=new Set(before.rows.map(row=>row.id));
+  return {corpus:trial,record,retired:[],newLive:candidate.item.rows.filter(row=>!oldIds.has(row.id))};
+}
+
 /** Compose a checked re-split from frozen source-occurrence coordinates. This
  * is only the local candidate: the caller must additionally verify reachable
  * history, confirmation, ownership, canonical validity and independent review.

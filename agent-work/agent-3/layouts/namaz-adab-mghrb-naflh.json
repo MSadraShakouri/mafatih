@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "namaz-adab-mghrb-naflh",
   "author": "agent-3",
-  "plan_sha256": "dd924d7edbe446cb127be9045d1c6704813b78e1c240ece0e03699096753e2ee",
+  "plan_sha256": "28ebc19d9c140f021eab92872580ac47ca2c603cdc935a598192174e804787ec",
   "rows": [
     {
       "row": "r00001",
@@ -131,12 +131,15 @@
           "kind": "instruction"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 1
+          },
           "fa": {
             "source": "fa",
             "part": 0
           },
-          "kind": "instruction"
+          "kind": "recitation"
         }
       ]
     },

@@ -1,10 +1,10 @@
 {
-  "format_version": 2,
+  "format_version": 3,
   "item": "khavas-hrz-chyzy-zkhyrh",
   "author": "agent-3",
   "baseline_item_sha256": "ed020924c5eeef05e5b16bd69e83021dbae83c4af2a06de929c439c69cf9314b",
   "plan_sha256": "ff1ddee2da9aa181ed459546fb1457b37213921ac6a491b9a1dee1a9d75b98b6",
-  "layout_sha256": "495f98d11e1f27762f14c6140be0064627841a844d522a667350c8793dd92bbf",
+  "layout_sha256": "cbd1a556398eebf2445de59805cca46cbc545e9381b96bf22d30cc2459d04d62",
   "rows": [
     {
       "original": {
@@ -14,7 +14,7 @@
       },
       "results": [
         "r00001-sc5e9d9539705078a",
-        "r00001-sd0076416ed435839"
+        "m00a71f5a536aeb3d26a917d3"
       ],
       "ar": [],
       "fa": [
@@ -26,7 +26,7 @@
           "target_start": 0
         },
         {
-          "row": "r00001-sd0076416ed435839",
+          "row": "m00a71f5a536aeb3d26a917d3",
           "language": "fa",
           "start": 208,
           "end": 277,
@@ -41,19 +41,49 @@
         "fa": "t25a23af5a39b84c02c325dc4"
       },
       "results": [
-        "r00002"
+        "m00a71f5a536aeb3d26a917d3"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00002",
+          "row": "m00a71f5a536aeb3d26a917d3",
           "language": "fa",
           "start": 0,
           "end": 101,
+          "target_start": 70
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "original": {
+        "id": "r00001-sd0076416ed435839",
+        "ar": null,
+        "fa": "t8afd9af2bedead3ef169f29f",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "m00a71f5a536aeb3d26a917d3",
+          "language": "fa",
+          "start": 0,
+          "end": 69,
           "target_start": 0
         }
       ]
     }
   ],
-  "aliases": []
+  "insertions": [
+    {
+      "row": "m00a71f5a536aeb3d26a917d3",
+      "language": "fa",
+      "target_start": 69,
+      "value": " ",
+      "left": "r00001-sd0076416ed435839",
+      "right": "r00002",
+      "reason": "Sentence continues across the source row boundary."
+    }
+  ]
 }

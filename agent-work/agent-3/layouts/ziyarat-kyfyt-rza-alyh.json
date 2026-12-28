@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "ziyarat-kyfyt-rza-alyh",
   "author": "agent-3",
-  "plan_sha256": "970e4a1e87fce0cdb3df51f6cc6ce2e947f27d0dcfad540043379a411c40463c",
+  "plan_sha256": "4f21dfc806a0f8df75c65106f8cb445a0b0d36cfa1fbbb6f386f8f8996b8253e",
   "rows": [
     {
       "row": "r00001",
@@ -78,19 +78,6 @@
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -98,7 +85,10 @@
           "kind": "recitation"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 2
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -378,6 +368,17 @@
             "part": 4
           },
           "kind": "recitation"
+        },
+        {
+          "ar": {
+            "source": "ar",
+            "part": 5
+          },
+          "fa": {
+            "source": "fa",
+            "part": 5
+          },
+          "kind": "recitation"
         }
       ]
     },
@@ -519,27 +520,6 @@
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 2
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": {
-            "source": "ar",
-            "part": 3
-          },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -547,7 +527,10 @@
           "kind": "recitation"
         },
         {
-          "ar": null,
+          "ar": {
+            "source": "ar",
+            "part": 2
+          },
           "fa": {
             "source": "fa",
             "part": 1
@@ -587,11 +570,6 @@
             "source": "ar",
             "part": 1
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 0
@@ -666,6 +644,53 @@
           "kind": "recitation"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00005-s8444c51363c4430d",
+      "right": "r00006",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00022-s0764c2e4889b7f9f",
+      "right": "r00023",
+      "checked": true,
+      "spacing": {
+        "mode": "ar-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00013-s7d34e5aa0c5f985d",
+      "right": "r00014",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00015-s59bf581bdf2c0ac2",
+      "right": "r00016-se83437ebfd903157",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00020",
+      "right": "r00021",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }

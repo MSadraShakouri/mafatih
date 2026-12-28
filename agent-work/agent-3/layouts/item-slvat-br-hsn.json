@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-slvat-br-hsn",
   "author": "agent-3",
-  "plan_sha256": "d173dc42d130e1acc4e43ed3893786488d0153270acef47baa70b655677e83a3",
+  "plan_sha256": "0d12a5066c621fbf4229181e659dbabef04dfaa8e9857c7636e002af8dd45774",
   "rows": [
     {
       "row": "r00001",
@@ -76,6 +76,15 @@
       "spacing": {
         "mode": "both-space",
         "reason": "Row split mid-phrase; join the two halves with one U+0020 per language."
+      }
+    },
+    {
+      "left": "r00002-s85aa1380ba79f059",
+      "right": "r00003",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+const item='item-qnvt-hsyn-alyh';
+const pp=`agent-work/agent-3/plans/${item}.json`, lp=`agent-work/agent-3/layouts/${item}.json`;
+const plan=JSON.parse(fs.readFileSync(pp,'utf8')), layout=JSON.parse(fs.readFileSync(lp,'utf8'));
+const src=plan.sources.find(s=>s.row==='r00001'&&s.language==='ar');
+src.kinds=['heading'];
+const lr=layout.rows.find(r=>r.row==='r00001');
+lr.output=[{ar:null, fa:{source:'ar',part:0}, kind:'heading'}];
+layout.plan_sha256=crypto.createHash('sha256').update(JSON.stringify(plan)).digest('hex');
+fs.writeFileSync(pp,JSON.stringify(plan,null,2)+'\n');fs.writeFileSync(lp,JSON.stringify(layout,null,2)+'\n');

@@ -1,5 +1,7 @@
 # Working on Mafatih
 
+**Development-phase decision:** The user confirmed that the app has not been published and old row links do not need to be preserved. Historical URL compatibility, retired-row aliases and version-ambiguous old identities are not requirements or release holds. This decision overrides historical-link preservation instructions elsewhere in this repository. Preserve exact source text, current navigation and search, current link correctness, and independent rights or release restrictions. Do not invent historical mappings. Existing code may still enforce historical compatibility and must be adapted and tested before affected operations can proceed. Stale plans and reviews still require reconciliation against their actual source and result.
+
 For coding agents. Read this before working on the project. Mafatih is a Persian-first web reader with a Capacitor Android shell. Protect the source corpus, reading position, search behavior and the user's existing work.
 
 **Six-agent Arabic/Persian round:** If the user tells you only your agent number (1–6), immediately follow [the executable six-agent instructions](docs/split-agent-instructions.md) and your matching [assignment](docs/split-assignments/). These instructions supersede the historical draft and pilot-only notes. Preserve any existing session work when updating to the preparation commit.

@@ -3,8 +3,8 @@
   "item": "ziyarat-fzylt-amyralmvmnyn-alyh",
   "author": "agent-3",
   "baseline_item_sha256": "a280cfafd372f04444b7138846de7fd17944401180bc1aac38cad96355dfe0db",
-  "plan_sha256": "a196319c3eb4c31978df5c7e25414783f24cbf619f41c5da671c7554fbcedcaa",
-  "layout_sha256": "5fa74ed9e590c5f495b6ea082d5e8815a273dc9903d109afc71745983df80fb6",
+  "plan_sha256": "c9f4405ee49eb933ddd5d1b16fe27c5946c5cc79cadff0d388a465adf09152af",
+  "layout_sha256": "3aed27d9c7bad114ef4992f992088a88d4df3f5d003d1b0daee9470b7b70eefd",
   "rows": [
     {
       "original": {
@@ -13,14 +13,22 @@
         "fa": "tef8de492af02c3cc0fe110da"
       },
       "results": [
-        "r00001"
+        "r00001-sc5e9d9539705078a",
+        "r00001-s20cd347b4672299d"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "r00001",
+          "row": "r00001-sc5e9d9539705078a",
           "language": "fa",
           "start": 0,
+          "end": 23,
+          "target_start": 0
+        },
+        {
+          "row": "r00001-s20cd347b4672299d",
+          "language": "fa",
+          "start": 23,
           "end": 60,
           "target_start": 0
         }
@@ -54,8 +62,7 @@
       },
       "results": [
         "m55a0b329ae1ea8eea6ce8dfb",
-        "r00003-s1b27bb8c75bc48e1",
-        "mbfd0032b42c78e1add6b47d8"
+        "md19a1bfb0b62b033d23caae7"
       ],
       "ar": [],
       "fa": [
@@ -67,18 +74,18 @@
           "target_start": 117
         },
         {
-          "row": "r00003-s1b27bb8c75bc48e1",
+          "row": "md19a1bfb0b62b033d23caae7",
           "language": "fa",
           "start": 532,
           "end": 854,
           "target_start": 0
         },
         {
-          "row": "mbfd0032b42c78e1add6b47d8",
+          "row": "md19a1bfb0b62b033d23caae7",
           "language": "fa",
           "start": 854,
           "end": 1062,
-          "target_start": 0
+          "target_start": 322
         }
       ]
     },
@@ -89,28 +96,36 @@
         "fa": "t32c284578fa8b7450975e424"
       },
       "results": [
-        "mbfd0032b42c78e1add6b47d8",
+        "md19a1bfb0b62b033d23caae7",
         "r00004-s6781612fc75b6e23",
-        "r00004-s1eea81343f83a892"
+        "r00004-s1eea81343f83a892",
+        "r00004-sa8a5276136fd6ffd"
       ],
       "ar": [],
       "fa": [
         {
-          "row": "mbfd0032b42c78e1add6b47d8",
+          "row": "md19a1bfb0b62b033d23caae7",
           "language": "fa",
           "start": 0,
           "end": 54,
-          "target_start": 209
+          "target_start": 531
         },
         {
           "row": "r00004-s6781612fc75b6e23",
           "language": "fa",
           "start": 54,
-          "end": 673,
+          "end": 309,
           "target_start": 0
         },
         {
           "row": "r00004-s1eea81343f83a892",
+          "language": "fa",
+          "start": 309,
+          "end": 673,
+          "target_start": 0
+        },
+        {
+          "row": "r00004-sa8a5276136fd6ffd",
           "language": "fa",
           "start": 673,
           "end": 850,
@@ -148,11 +163,11 @@
       "ar": [],
       "fa": [
         {
-          "row": "mbfd0032b42c78e1add6b47d8",
+          "row": "md19a1bfb0b62b033d23caae7",
           "language": "fa",
           "start": 0,
           "end": 208,
-          "target_start": 0
+          "target_start": 322
         }
       ]
     },
@@ -166,11 +181,47 @@
       "ar": [],
       "fa": [
         {
-          "row": "mbfd0032b42c78e1add6b47d8",
+          "row": "md19a1bfb0b62b033d23caae7",
           "language": "fa",
           "start": 0,
           "end": 54,
-          "target_start": 209
+          "target_start": 531
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "r00003-s1b27bb8c75bc48e1",
+        "ar": null,
+        "fa": "tc97fa3c8a2d841522e674609",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "md19a1bfb0b62b033d23caae7",
+          "language": "fa",
+          "start": 0,
+          "end": 322,
+          "target_start": 0
+        }
+      ]
+    },
+    {
+      "original": {
+        "id": "mbfd0032b42c78e1add6b47d8",
+        "ar": null,
+        "fa": "te40526bdd55fa6bfbdae1548",
+        "kind": "note"
+      },
+      "ar": [],
+      "fa": [
+        {
+          "row": "md19a1bfb0b62b033d23caae7",
+          "language": "fa",
+          "start": 0,
+          "end": 263,
+          "target_start": 322
         }
       ]
     }
@@ -186,9 +237,9 @@
       "reason": "Row split mid-phrase; join the Persian halves with one U+0020."
     },
     {
-      "row": "mbfd0032b42c78e1add6b47d8",
+      "row": "md19a1bfb0b62b033d23caae7",
       "language": "fa",
-      "target_start": 208,
+      "target_start": 530,
       "value": " ",
       "left": "r00003-s2fd8d78ba1da248f",
       "right": "r00004-saabe6c8229b130ea",

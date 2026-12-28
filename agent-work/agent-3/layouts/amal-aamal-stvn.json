@@ -171,7 +171,10 @@
             "source": "ar",
             "part": 0
           },
-          "fa": null,
+          "fa": {
+            "source": "fa",
+            "part": 0
+          },
           "kind": "recitation"
         },
         {
@@ -187,19 +190,6 @@
             "source": "ar",
             "part": 2
           },
-          "fa": null,
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
-          "fa": {
-            "source": "fa",
-            "part": 0
-          },
-          "kind": "recitation"
-        },
-        {
-          "ar": null,
           "fa": {
             "source": "fa",
             "part": 1
@@ -357,6 +347,24 @@
       "spacing": {
         "mode": "fa-space",
         "reason": "Separate words at a source row boundary"
+      }
+    },
+    {
+      "left": "r00007",
+      "right": "r00008",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "m71742a08d919bf13484a7c64",
+      "right": "r00009-s509976db02c9c56c",
+      "checked": true,
+      "spacing": {
+        "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
       }
     }
   ]

@@ -10,7 +10,7 @@ import { ItemSchema } from '../src/schema.js';
 import { createAgentTemplate, splitAgentPlan } from '../src/split-agent.js';
 import { compileCanonicalSplit, createCanonicalLayoutTemplate, verifyCanonicalResult } from '../src/split-canonical.js';
 import { installHistoricalAliases } from '../src/row-alias-history.js';
-import { prepareLiveRevision, verifyLiveRevisionHistory } from '../src/row-revision.js';
+import { prepareDevelopmentRevision, prepareLiveRevision, verifyLiveRevisionHistory } from '../src/row-revision.js';
 import { validateRowSplitRecords } from '../src/row-splits.js';
 import { codePoints, sha256 } from '../src/text-ids.js';
 import { resolveLegacyRowAnchor } from '../web/row-split-anchor.js';
@@ -209,4 +209,59 @@ test('an affected identity that existed as an older alias is held, not silently 
     const head=git(dir,'rev-parse','HEAD');process.chdir(dir);
     assert.throws(()=>verifyLiveRevisionHistory(base,head,f.c,prepared.corpus,f.item,f.old.record,prepared.retired,prepared.newLive),/previously existed as an alias|version-aware/i);
   } finally { process.chdir(cwd);fs.rmSync(dir,{recursive:true,force:true}); }
+});
+
+test('development revision replaces obsolete identities while preserving current source text and insertions', async () => {
+  const f=fixture([{ar:'abc',fa:'one'},{ar:'def',fa:'two'}]);
+  const spaced={...f.layout,merges:[{left:'old-1',right:'old-2',checked:true as const,
+    spacing:{mode:'both-space' as const,reason:'Reviewed boundary space'}}]};
+  const initial=compileCanonicalSplit(f.c,f.plan,spaced),current=withResult(f.c,initial);
+  const old=initial.item.rows[0]!;
+  current.rowSplits.set(f.item,installHistoricalAliases(current,f.item,[{
+    original:{id:'historic-piece',ar:f.c.items.get(f.item)!.rows[0]!.ar,fa:null,kind:'recitation',sources:{ar:[f.source]}},
+    ar:[{row:old.id,language:'ar',start:0,end:3,target_start:0}],fa:[],
+  }]));
+  const nextPlan=structuredClone(f.plan);for(const source of nextPlan.sources)source.kinds=['quotation'];
+  const nextLayout=createCanonicalLayoutTemplate(f.c,splitAgentPlan(f.c,nextPlan));for(const row of nextLayout.rows)row.checked=true;
+  const candidate=compileCanonicalSplit(f.c,nextPlan,{...nextLayout,merges:spaced.merges});
+  const prepared=prepareDevelopmentRevision(f.c,current,f.item,candidate);
+  assert.deepEqual(prepared.record.aliases ?? [],[]);
+  assert.deepEqual(validateRowSplitRecords(prepared.corpus,f.item),[]);
+  assert.doesNotThrow(()=>verifyCanonicalResult(f.c,prepared.corpus,nextPlan,{...nextLayout,merges:spaced.merges}));
+  assert.equal(text(prepared.corpus,prepared.corpus.items.get(f.item)!.rows[0]!.ar),'abc def');
+  const dropsSpace=compileCanonicalSplit(f.c,nextPlan,{...nextLayout,merges:[{left:'old-1',right:'old-2',checked:true}]});
+  assert.throws(()=>prepareDevelopmentRevision(f.c,current,f.item,dropsSpace),/editorial insertion/);
+});
+
+test('development revision checks an editorial space against frozen source offsets, not reused row IDs', () => {
+  const f=fixture([{ar:'abcdef',fa:null}]);
+  f.plan.sources[0]!.cuts=[2];f.plan.sources[0]!.kinds=['recitation','recitation'];
+  const first=createCanonicalLayoutTemplate(f.c,splitAgentPlan(f.c,f.plan));for(const row of first.rows)row.checked=true;
+  const partial=compileCanonicalSplit(f.c,f.plan,first);
+  const merge={left:partial.item.rows[0]!.id,right:partial.item.rows[1]!.id,checked:true as const,
+    spacing:{mode:'ar-space' as const,reason:'Reviewed boundary space'}};
+  const firstWithSpace={...first,merges:[merge]},old=compileCanonicalSplit(f.c,f.plan,firstWithSpace),current=withResult(f.c,old);
+  const next=structuredClone(f.plan);next.sources[0]!.cuts=[3];
+  const layout=createCanonicalLayoutTemplate(f.c,splitAgentPlan(f.c,next));for(const row of layout.rows)row.checked=true;
+  const raw=compileCanonicalSplit(f.c,next,layout);
+  assert.deepEqual(raw.item.rows.map(row=>row.id),partial.item.rows.map(row=>row.id),'positional IDs are reused');
+  const moved=compileCanonicalSplit(f.c,next,{...layout,merges:[merge]});
+  assert.equal(old.record.insertions![0]!.left,moved.record.insertions![0]!.left);
+  assert.throws(()=>prepareDevelopmentRevision(f.c,current,f.item,moved),/editorial insertion/);
+});
+
+test('development revision accepts unchanged editorial space when its output IDs change', () => {
+  const f=fixture([{ar:'abcdef',fa:null}]);
+  f.plan.sources[0]!.cuts=[2];f.plan.sources[0]!.kinds=['recitation','recitation'];
+  const layout=createCanonicalLayoutTemplate(f.c,splitAgentPlan(f.c,f.plan));for(const row of layout.rows)row.checked=true;
+  const rows=compileCanonicalSplit(f.c,f.plan,layout).item.rows;
+  const spacing={mode:'ar-space' as const,reason:'Reviewed boundary space'};
+  const old=compileCanonicalSplit(f.c,f.plan,{...layout,merges:[{left:rows[0]!.id,right:rows[1]!.id,checked:true,spacing}]});
+  const current=withResult(f.c,old),next=structuredClone(layout);
+  for(const output of next.rows[0]!.output)output.id_scheme='lineage-v2';
+  const renamed=compileCanonicalSplit(f.c,f.plan,next).item.rows;
+  assert.notDeepEqual(renamed.map(row=>row.id),rows.map(row=>row.id));
+  const result=compileCanonicalSplit(f.c,f.plan,{...next,merges:[{left:renamed[0]!.id,right:renamed[1]!.id,checked:true,spacing}]});
+  const prepared=prepareDevelopmentRevision(f.c,current,f.item,result);
+  assert.equal(text(prepared.corpus,prepared.corpus.items.get(f.item)!.rows[0]!.ar),'ab cdef');
 });
