@@ -4,7 +4,9 @@ Baseline: 18 local commits after the last pushed backup (2b718694), through 19eb
 
 This checklist records known remaining work, not a proven total. Prioritize completing known concrete issues and the app review; do not perform a new 64-item re-review as a prerequisite. Use old inventory notes only to investigate specific unresolved findings. Mark completed only with evidence, add newly found material defects when warranted, and report real progress and remaining known tasks without implying unchecked administrative entries are defects.
 
-## Known remaining work (12 initial checklist tasks)
+## Known remaining work and deferred checks
+
+Per the user’s instruction, display and nonessential review checks below are deferred and do not block completing the patches. Keep genuine source/rights constraints explicit.
 
 - [ ] Resolve concrete outstanding source or presentation findings encountered during the final review; consult the original inventory selectively as evidence. The 64-item historical inventory is not a new backlog or mandatory re-review. See `inventory-reconciliation.md` for the earlier, discontinued audit.
 - [ ] Review the app display of the thanksgiving formulas and adjacent Persian lead-in in `namaz-hkayt-nafah-gshaysh`.

@@ -402,3 +402,8 @@ Six focused source/current assertions passed; no full suite was run. Marked the 
 ## Explicit inventory reconciliation started
 
 Created a fresh inventory reconciliation record rather than counting ledger mentions as completion. Checked amal-aamal-an and amal-aamal-arfh against their specific inventory notes, current split-record source lineage, numbered-heading roles and canonical reconstruction from frozen source. The eight specified boundary pairs share result rows, and eleven numbered headings are separate. These are structural/source checks, not comprehensive translation, historical, rights or display certification. Two of 64 inventory entries have explicit reconciliation records; the other 62 still need checking, although previous work may already have fixed them. The high-level tracker remains at 10 open tasks. No full suite ran.
+
+## Jafar prayer: ten invocations and repetition counts
+
+- namaz-jafr-tyar-rhmh r00015: split ten previously combined Arabic invocations into separate recitation rows, paired each with its existing bracketed Persian gloss, and separated the ten existing tenfold repetition directions. The final blessing remains paired with its existing complete Persian translation; the next source row's separate count remains intact. No words, punctuation, translations or counts were invented.
+- Canonical source reconstruction, previous insertion-lineage and corpus validation passed; a focused assertion checked all ten invocations, ten glosses, ten repetition directions and the final paired prayer. No full suite ran. The user requested that display review and nonessential review be deferred until after patches are finished; this item remains marked for later display review.
