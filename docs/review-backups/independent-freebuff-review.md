@@ -345,3 +345,9 @@ Canonical source reconstruction, prior insertion-lineage checks and corpus valid
 - dua-svm-daahay-vqt r00006: separated the third numbered heading from the attributed narration and classified the narration as note. The following paired prayer remains separate.
 
 Both changed items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused assertions and five selected regression tests passed; no full suite was run. Further follow-ups and display review remain open.
+
+## Attributed proverb and story question
+
+- item-qsh-ahmy-mn r00001: extracted the Arabic proverb and its existing Persian explanation into a paired quotation, retaining the author's introduction and following narrative as notes. Also extracted the Arabic question and its supplied Persian rendering into a second paired quotation, retaining the following Persian response and story as narrative. No source characters or translations were inserted; the account remains attributed rather than historically certified.
+
+Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused quotation/narrative checks and two selected regression tests passed; no full suite ran. Further follow-ups and display review remain open.
