@@ -376,3 +376,9 @@ Canonical source reconstruction, prior insertion-lineage checks and corpus valid
 - namaz-jafr-tyar-rhmh r00001/r00002: separated the introductory account of reported merits from the practical description, and classified the following fifteenfold recitation direction as instruction. Four prayer units, two tashahhuds, two salutations, named surahs and repetition counts remain as supplied.
 
 Both items passed canonical source reconstruction, previous insertion-lineage checks and corpus validation. Four focused practice-role/count checks and two selected regression tests passed; no full suite ran. Remaining follow-ups and visual review remain open.
+
+## Travel poetry and attributed narrative
+
+- item-adab-msafryn r00005–r00010: classified the six bilingual verses introduced as Ibn A'sam's words as quotations rather than prescribed recitations, preserving each existing Arabic/Persian pairing and line order. r00002/r00003: joined the attributed travel narrative across its source word boundary with one recorded Persian space. The later thirtyfold recitation direction remains separate and unchanged.
+
+Canonical source reconstruction, previous insertion-lineage checks and corpus validation passed. Four focused attribution/quotation/count checks and one selected regression passed; no full suite was run. Additional follow-ups and display review remain open.

@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "item-adab-msafryn",
   "author": "agent-3",
-  "plan_sha256": "4f842c5c5a259a55fbd8edd12a1bcecbcb3dc7613197181e058b95775d189948",
+  "plan_sha256": "7953d1f89b6709510d79d22542ed0d653586907903bc54810999b67d4a12711c",
   "rows": [
     {
       "row": "r00001",
@@ -130,7 +130,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -147,7 +147,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -164,7 +164,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -181,7 +181,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -198,7 +198,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -215,7 +215,7 @@
             "source": "fa",
             "part": 0
           },
-          "kind": "recitation"
+          "kind": "quotation"
         }
       ]
     },
@@ -272,6 +272,17 @@
           "kind": "instruction"
         }
       ]
+    }
+  ],
+  "merges": [
+    {
+      "left": "r00002-sb8a7c4ea61e1d0eb",
+      "right": "r00003-s1828851db03b603e",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
+        "reason": "Separate words at the source row boundary."
+      }
     }
   ]
 }
