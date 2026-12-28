@@ -1,0 +1,22 @@
+# Mafatih remaining-work tracker
+
+Baseline: 18 local commits after the last pushed backup (2b718694), through 19ebda5a. The old inventory has 64 entries; all have been mentioned or inspected in the review ledger, but entries can contain multiple findings. This is coverage, not a completion percentage.
+
+This checklist records a concrete known minimum, not a proven total. Count open checkboxes and report completed/added items each run. Reconcile stale notes against the current corpus before changing status. Add newly discovered concrete work; mark completed only with evidence. Routine source-preserving corrections in a batch can be recorded under the inventory reconciliation task until their scope is enumerated. Never claim completion solely because all old inventory entries were mentioned.
+
+## Known remaining work (12 initial checklist tasks)
+
+- [ ] Reconcile the original 64-item inventory and its individual findings against the current source, recording concrete remaining findings rather than treating stale notes as current.
+- [ ] Review the app display of the thanksgiving formulas and adjacent Persian lead-in in `namaz-hkayt-nafah-gshaysh`.
+- [ ] Review the app display of the Arabic quotation and following Persian phrase in `item-adab-msafryn`.
+- [ ] Review the app display of eight quoted invocations and repetition phrases in `namaz-jafr-tyar-rhmh`.
+- [ ] Review the app display of the trailing Persian fragment in `khavas-daa-dva-tqvyt`.
+- [ ] Review the app display of the bracketed editorial quotations in `amal-aamal-jmah-2`, preserving the source's missing closing bracket.
+- [ ] Review readability and alignment of the long paired prayer in `namaz-hajt-nvh-alyh`.
+- [ ] Independently review the two recorded editorial spaces in `khavas-hrz-chyzy-zkhyrh` and `khavas-tfal-qran-mjyd`.
+- [ ] Investigate whether the imported source for `amal-jama-dnya-akhrt` is complete; preserve the supplied source and do not invent missing prayer text. Record a provenance blocker if authoritative evidence is unavailable.
+- [ ] Reconcile explicitly documented Arabic/Persian source asymmetries, including the mosque passage referring to Noah and the sea/land discrepancy, without silently changing witnesses.
+- [ ] Verify current navigation and relevant focused regression checks for the final changes; follow the user's restriction against the full suite in the sandbox.
+- [ ] Verify independent rights and release restrictions remain respected before considering the work complete.
+
+The full review history and source-level detail are in `independent-freebuff-review.md` alongside this file. This tracker does not assert that every other passage has been checked or that the total effort is known.
