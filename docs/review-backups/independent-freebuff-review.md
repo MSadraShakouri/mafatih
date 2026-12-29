@@ -441,3 +441,7 @@ Both passed canonical source reconstruction and corpus validation; a lightweight
 
 - sura-khvas-svrh-tvhyd r00003: separated two practical directions from the surrounding attributed outcome and report, preserving the Arabic-only formula, the reported claims and the previously joined seventh-report continuation. No wording or translation was invented.
 - Canonical source reconstruction and corpus validation passed, with a lightweight role/formula check. No independent or visual review or full suite was performed. The separate missing-prayer source issue remains recorded for later.
+
+## Unreferenced text-pool cleanup
+
+The structural validator flagged 203 text values with no references in its corpus scan. A broader project search found 127 referenced in agent-work, documentation, scratch records or tests, so these remain in the active pool. The other 76 had no matching ID reference in the searched project files; they were moved from the active pool into docs/review-backups/unreferenced-text-archive.json, preserving their exact string values. All 76 were checked against the prior commit. Structural validation passes with 127 warnings remaining. The values in project records were not deleted; no full suite ran.
