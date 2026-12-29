@@ -33,7 +33,7 @@ const titlesChanged=(['fa','ar','en'] as const).some(l=>deref(old.title[l])!==da
 const contentChanged=changedRows.size>0||orderChanged;
 if(((titlesChanged&&old.review?.titles)||(contentChanged&&(old.review?.text||old.review?.ar_fa)))&&!invalidate)
   throw new Error('This edit invalidates item-level review. Pass --invalidate-reviewed after saving a backup.');
-const beforeIds:(string|null|undefined)[]=[...Object.values(old.title),...old.tags,old.legacy_missing_english_title,...old.rows.flatMap(r=>[r.ar,r.fa])];
+const beforeIds:(string|null|undefined)[]=[...Object.values(old.title),...old.tags,old.legacy_missing_english_title,old.legacy_incorrect_english_title,...old.rows.flatMap(r=>[r.ar,r.fa])];
 const {id,...rest}=data;
 const candidate=internItem(c,data);
 if(invalidate&&candidate.review){if(titlesChanged)delete candidate.review.titles;if(contentChanged){delete candidate.review.text;delete candidate.review.ar_fa;}}
@@ -43,7 +43,7 @@ if(af){const kept=af.groups.filter(g=>!orderChanged&&!g.ar.some(s=>changedRows.h
   if(invalidate)af.groups=kept;}
 c.items.set(id,candidate);
 const checked=validateCorpus(c);if(checked.errors.length)throw new Error(`Refusing invalid edit:\n${checked.errors.join('\n')}`);
-const afterIds:(string|null|undefined)[]=[...Object.values(candidate.title),...candidate.tags,candidate.legacy_missing_english_title,...candidate.rows.flatMap(r=>[r.ar,r.fa])];
+const afterIds:(string|null|undefined)[]=[...Object.values(candidate.title),...candidate.tags,candidate.legacy_missing_english_title,candidate.legacy_incorrect_english_title,...candidate.rows.flatMap(r=>[r.ar,r.fa])];
 const oldOnly=beforeIds.filter(x=>x&&!afterIds.includes(x)),newOnly=afterIds.filter(x=>x&&!beforeIds.includes(x));
 const changes=new Map<string,string|null>();changes.set(path.join(c.root,'items',id+'.json'),pretty(candidate));
 if(af&&invalidated&&invalidate)changes.set(path.join(c.root,'alignments',id+'.json'),pretty(af));

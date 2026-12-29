@@ -7,13 +7,14 @@ import { intern } from './editor.js';
 export const EditableRowSchema=RowFieldsSchema.extend({ar:z.string().nullable(),fa:z.string().nullable()}).strict()
   .refine(x=>Boolean(x.ar)||Boolean(x.fa),'both language sides cannot be empty');
 export const EditableItemSchema=ItemSchema.extend({id:Key,title:z.object({fa:z.string().nullable(),ar:z.string().nullable(),en:z.string().nullable()}).strict(),
-  tags:z.array(z.string()),legacy_missing_english_title:z.string().optional(),rows:z.array(EditableRowSchema).min(1)}).strict();
+  tags:z.array(z.string()),legacy_missing_english_title:z.string().optional(),legacy_incorrect_english_title:z.string().optional(),rows:z.array(EditableRowSchema).min(1)}).strict();
 export type EditableItem=z.infer<typeof EditableItemSchema>;
 export function readableItem(c:Corpus,id:string):EditableItem {
   const it=c.items.get(id);if(!it)throw new Error('Unknown item '+id);
   const deref=(ref:string|null|undefined)=>ref==null?null:text(c,ref);
   return EditableItemSchema.parse({id,...it,title:{fa:deref(it.title.fa),ar:deref(it.title.ar),en:deref(it.title.en)},tags:it.tags.map(x=>text(c,x)),
     ...(it.legacy_missing_english_title?{legacy_missing_english_title:text(c,it.legacy_missing_english_title)}:{}),
+    ...(it.legacy_incorrect_english_title?{legacy_incorrect_english_title:text(c,it.legacy_incorrect_english_title)}:{}),
     rows:it.rows.map(r=>({...r,ar:deref(r.ar),fa:deref(r.fa)}))});
 }
 export function internItem(c:Corpus,data:EditableItem){
@@ -22,6 +23,7 @@ export function internItem(c:Corpus,data:EditableItem){
     title:{fa:data.title.fa===null?null:intern(c,data.title.fa),ar:data.title.ar===null?null:intern(c,data.title.ar),en:data.title.en===null?null:intern(c,data.title.en)},
     tags:data.tags.map(x=>intern(c,x)),
     ...(data.legacy_missing_english_title!==undefined?{legacy_missing_english_title:intern(c,data.legacy_missing_english_title)}:{}),
+    ...(data.legacy_incorrect_english_title!==undefined?{legacy_incorrect_english_title:intern(c,data.legacy_incorrect_english_title)}:{}),
     rows:data.rows.map(r=>({...r,ar:r.ar?intern(c,r.ar):null,fa:r.fa?intern(c,r.fa):null}))});
 }
 

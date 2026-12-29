@@ -32,7 +32,7 @@ function fixture(): Corpus {
   add('historical-only\nnot-current'); // unreferenced pool values must not trigger the guard
   c.items.set('sample', ItemSchema.parse({
     legacy_id: null, title: { ar: null, fa: title, en: null }, category: 'dua', tags: [tag],
-    legacy_alignment: null, legacy_missing_english_title: title,
+    legacy_alignment: null, legacy_missing_english_title: title, legacy_incorrect_english_title: title,
     rows: [{ id: 'r1', ar: row, fa: row }, { id: 'r2', ar: row, fa: null }],
   }));
   c.english.set('sample-en', EnglishDocumentSchema.parse({
@@ -68,7 +68,7 @@ test('checks current occurrences in every display family, including shared texts
   assert.deepEqual(locations, [
     'claim/c000000000000000000000000', 'english/sample-en/display-title/en',
     'english/sample-en/paragraph/p1', 'english/sample-en/source-metadata/title',
-    'item/sample/legacy-missing-english-title', 'item/sample/row/r1/ar', 'item/sample/row/r1/fa',
+    'item/sample/legacy-missing-english-title', 'item/sample/legacy-incorrect-english-title', 'item/sample/row/r1/ar', 'item/sample/row/r1/fa',
     'item/sample/row/r2/ar', 'item/sample/tag/0', 'item/sample/title/fa',
     'navigation/toc/0.0/title', 'navigation/toc/0/title', 'source/sample/author',
     'source/sample/license/evidence', 'source/sample/name', 'source/sample/notes',

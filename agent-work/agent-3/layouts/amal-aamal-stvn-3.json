@@ -3,7 +3,7 @@
   "protocol": "ar-fa-canonical-v1",
   "item": "amal-aamal-stvn-3",
   "author": "agent-3",
-  "plan_sha256": "d418a1b6db1c60ae840c46c181e8a9844a31eb38434d6d8f1e927144da08bc60",
+  "plan_sha256": "f0ab24fd9398ef6b34ab148c957b2172c0f4d554bd6d6f7d8e0c0f371931c873",
   "rows": [
     {
       "row": "r00001",
@@ -312,7 +312,7 @@
             "source": "fa",
             "part": 1
           },
-          "kind": "recitation"
+          "kind": "note"
         },
         {
           "ar": null,
@@ -364,6 +364,15 @@
       "checked": true,
       "spacing": {
         "mode": "both-space",
+        "reason": "Separate words at the source row boundary."
+      }
+    },
+    {
+      "left": "r00002-s7912db66cde98eb8",
+      "right": "r00003-s3dbdf5fec4f8f8e0",
+      "checked": true,
+      "spacing": {
+        "mode": "fa-space",
         "reason": "Separate words at the source row boundary."
       }
     }

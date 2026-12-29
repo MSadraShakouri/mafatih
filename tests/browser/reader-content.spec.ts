@@ -19,3 +19,19 @@ for (const item of ['dua-kumayl', 'item-mqdmh', 'ziyarat-warith']) {
     expect(await response.json()).toEqual(data);
   });
 }
+
+test('the comprehensive prayer shows the source recitation without an unrelated English title', async ({ page, request }) => {
+  const entryResponse = await request.get('./data/items/amal-jama-dnya-akhrt.json');
+  const sourceResponse = await request.get('./data/items/amal-fzylt-bsm-allh.json');
+  expect(entryResponse.ok()).toBe(true);
+  expect(sourceResponse.ok()).toBe(true);
+  const entry = await entryResponse.json() as { title: { en: string }; rows: { id: string; ar: string; fa: string; kind: string }[] };
+  const source = await sourceResponse.json() as { rows: { id: string; ar: string }[] };
+  expect(entry.title.en).toBe('COMPREHENSIVE DUA FOR THE WORLD & HEREAFTER');
+  const original = source.rows.find(row => row.id === 'r00004-sfe949c29d3dca676');
+  expect(original).toBeDefined();
+  expect(entry.rows[1]).toMatchObject({ id: 'r00002', ar: original!.ar, fa: '', kind: 'recitation' });
+  await page.goto('./#/item/amal-jama-dnya-akhrt');
+  await expect(page.locator('main[data-screen="reader"]')).toHaveAttribute('data-item-id', 'amal-jama-dnya-akhrt');
+  await expect(page.locator('article [data-row-id="r00002"] p[lang="ar"]')).toHaveText(original!.ar);
+});

@@ -1,5 +1,15 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawnSync} from 'node:child_process';
 import {loadCorpus,validateCorpus} from '../src/corpus.js';
+import {readableItem,internItem} from '../src/editable.js';
+
+test('editable item preserves an incorrect imported English title separately from the legacy ledger',()=>{
+  const c=loadCorpus(),id='ziyarat-fzylt-amyralmvmnyn-alyh',before=c.items.get(id)!;
+  const draft=readableItem(c,id);
+  assert.equal(draft.legacy_incorrect_english_title,'Visiting the Graves of the Faithful Believers');
+  const restored=internItem(c,draft);
+  assert.equal(restored.legacy_incorrect_english_title,before.legacy_incorrect_english_title);
+  assert.equal(restored.legacy_missing_english_title,before.legacy_missing_english_title);
+});
 
 test('editable exports apply copy-on-write without changing shared source documents',t=>{
   if(!fs.existsSync('data/items/dua-kumayl.json')){t.skip('Example item was intentionally removed');return;}

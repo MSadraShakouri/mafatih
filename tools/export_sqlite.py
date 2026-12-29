@@ -22,8 +22,8 @@ try:
     (sid,s['name'],s.get('author'),s.get('edition'),s.get('url'),lic['status'],lic.get('name'),lic.get('url'),lic.get('evidence'),compact(lic.get('allowed_uses')),s.get('attribution'),s.get('notes')))
   split_records={f.stem:load(f) for f in sorted((DATA/'row-splits').glob('*.json'))}
   for f in sorted((DATA/'items').glob('*.json')):
-   id=f.stem;it=load(f);t=it['title'];con.execute('INSERT INTO item VALUES (?,?,?,?,?,?,?,?,?,?,?)',
-    (id,it['legacy_id'],t['fa'],t['ar'],t['en'],it['category'],it.get('quran',{}).get('chapter'),it['legacy_alignment'],it.get('legacy_missing_english_reason_claim'),it.get('legacy_missing_english_title'),compact(it.get('review'))))
+   id=f.stem;it=load(f);t=it['title'];con.execute('INSERT INTO item VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',
+    (id,it['legacy_id'],t['fa'],t['ar'],t['en'],it['category'],it.get('quran',{}).get('chapter'),it['legacy_alignment'],it.get('legacy_missing_english_reason_claim'),it.get('legacy_missing_english_title'),it.get('legacy_incorrect_english_title'),compact(it.get('review'))))
    split=split_records.get(id)
    identities={r['id'] for r in it['rows']}
    if split is not None:identities.update(e['original']['id'] for e in split['rows']+split.get('aliases',[]))

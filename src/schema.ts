@@ -36,6 +36,7 @@ export const ItemSchema = z.object({
   legacy_alignment: z.string().nullable(),
   legacy_missing_english_reason_claim: ClaimId.optional(),
   legacy_missing_english_title: TextId.optional(),
+  legacy_incorrect_english_title: TextId.optional(),
   sources: LangSources.optional(),
   review: z.object({ titles: Review.optional(), text: Review.optional(), ar_fa: Review.optional() }).strict().optional(),
   rows: z.array(RowSchema).min(1)

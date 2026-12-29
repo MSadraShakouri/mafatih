@@ -1,7 +1,7 @@
 -- SQLite is a generated output, never the source of truth. All text is interned.
 PRAGMA foreign_keys = ON;
 -- Version 5 adds explicitly recorded editorial join-space proposals.
-PRAGMA user_version = 5;
+PRAGMA user_version = 6;
 CREATE TABLE corpus_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL) STRICT;
 CREATE TABLE text_value (id TEXT PRIMARY KEY, value TEXT NOT NULL UNIQUE) STRICT;
 CREATE TABLE claim (id TEXT PRIMARY KEY, text_id TEXT NOT NULL REFERENCES text_value(id)) STRICT;
@@ -18,7 +18,8 @@ CREATE TABLE item (
   title_fa TEXT REFERENCES text_value(id), title_ar TEXT REFERENCES text_value(id), title_en TEXT REFERENCES text_value(id),
   category TEXT NOT NULL, quran_chapter INTEGER CHECK(quran_chapter BETWEEN 1 AND 114), legacy_alignment TEXT,
   legacy_missing_english_reason_claim TEXT REFERENCES claim(id),
-  legacy_missing_english_title TEXT REFERENCES text_value(id), review_json TEXT
+  legacy_missing_english_title TEXT REFERENCES text_value(id),
+  legacy_incorrect_english_title TEXT REFERENCES text_value(id), review_json TEXT
 ) STRICT;
 -- A row identity persists in history after a physical row is retired.
 CREATE TABLE row_identity (

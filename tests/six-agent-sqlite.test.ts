@@ -18,7 +18,7 @@ test('SQLite preserves retired row identity, its historical correction and exact
     put('corpus.json',{format_version:1});put('claims.json',{});put('sources.json',{sources:{}});
     put('relations.json',{english_links:[]});put('navigation.json',{default_order:['example'],featured:[],toc:[]});
     fs.writeFileSync(path.join(root,'legacy-attribution.md'),'Synthetic fixture.');
-    put('items/example.json',{legacy_id:null,title:{fa:null,ar:null,en:null},category:'other',tags:[],legacy_alignment:null,
+    put('items/example.json',{legacy_id:null,title:{fa:null,ar:null,en:null},category:'other',tags:[],legacy_alignment:null,legacy_incorrect_english_title:ids[0],
       rows:[{id:'old-s1',ar:ids[1],fa:null,kind:'recitation'},{id:'old-s2',ar:ids[2],fa:null,kind:'recitation'}]});
     const H='a'.repeat(64);
     put('row-splits/example.json',{format_version:1,item:'example',author:'agent-1',baseline_item_sha256:H,plan_sha256:H,layout_sha256:H,
@@ -32,14 +32,15 @@ test('SQLite preserves retired row identity, its historical correction and exact
 import json,sqlite3,sys
 c=sqlite3.connect(sys.argv[1]);c.execute('PRAGMA foreign_keys=ON')
 print(json.dumps({'version':c.execute('PRAGMA user_version').fetchone()[0],
+ 'old_title':c.execute('SELECT legacy_incorrect_english_title FROM item').fetchone()[0],
  'identities':c.execute('SELECT row_id FROM row_identity ORDER BY row_id').fetchall(),
  'history':c.execute('SELECT row_id FROM row_correction').fetchall(),
  'mapping':c.execute('SELECT source_row_id,source_language,target_row_id,target_language,start_cp,end_cp FROM row_split_segment ORDER BY position').fetchall(),
  'violations':c.execute('PRAGMA foreign_key_check').fetchall()}))
 `,db],{encoding:'utf8'});
     assert.equal(probe.status,0,probe.stderr);
-    const got=JSON.parse(probe.stdout) as {version:number;identities:string[][];history:string[][];mapping:unknown[][];violations:unknown[]};
-    assert.equal(got.version,5);assert.deepEqual(got.identities,[['old'],['old-s1'],['old-s2']]);
+    const got=JSON.parse(probe.stdout) as {version:number;old_title:string;identities:string[][];history:string[][];mapping:unknown[][];violations:unknown[]};
+    assert.equal(got.version,6);assert.equal(got.old_title,ids[0]);assert.deepEqual(got.identities,[['old'],['old-s1'],['old-s2']]);
     assert.deepEqual(got.history,[['old']]);assert.deepEqual(got.mapping,[['old','ar','old-s1','ar',0,4],['old','ar','old-s2','ar',4,7]]);
     assert.deepEqual(got.violations,[]);
   } finally {fs.rmSync(temp,{recursive:true,force:true});}
@@ -76,7 +77,7 @@ print(json.dumps({'version':c.execute('PRAGMA user_version').fetchone()[0],
  'violations':c.execute('PRAGMA foreign_key_check').fetchall()}))
 `,db],{encoding:'utf8'});
     assert.equal(q.status,0,q.stderr);const got=JSON.parse(q.stdout) as {version:number;record:unknown[];origins:unknown[];mapping:unknown[];violations:unknown[]};
-    assert.equal(got.version,5);assert.deepEqual(got.record,[[2]]);
+    assert.equal(got.version,6);assert.deepEqual(got.record,[[2]]);
     assert.deepEqual(got.origins,[['first','original'],['second','original'],['second-output','alias']]);
     assert.deepEqual(got.mapping,[['first','joined',0,2,0],['second','joined',0,2,2],['second-output','joined',0,2,2]]);
     assert.deepEqual(got.violations,[]);
@@ -114,7 +115,7 @@ print(json.dumps({'version':c.execute('PRAGMA user_version').fetchone()[0],
  'violations':c.execute('PRAGMA foreign_key_check').fetchall()}))
 `,db],{encoding:'utf8'});
     assert.equal(q.status,0,q.stderr);const got=JSON.parse(q.stdout) as {version:number;record:unknown[];insertion:unknown[];mapping:unknown[];violations:unknown[]};
-    assert.equal(got.version,5);assert.deepEqual(got.record,[[3]]);
+    assert.equal(got.version,6);assert.deepEqual(got.record,[[3]]);
     assert.deepEqual(got.insertion,[['joined','ar',2,' ','first','second','Propose boundary spacing']]);
     assert.deepEqual(got.mapping,[['first',0,2,0],['second',0,2,3]]);assert.deepEqual(got.violations,[]);
   } finally {fs.rmSync(temp,{recursive:true,force:true});}

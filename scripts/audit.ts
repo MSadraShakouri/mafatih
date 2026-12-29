@@ -15,6 +15,8 @@ for(const l of c.relations.english_links){
 fs.writeFileSync(path.join(dir,'title-comparison.csv'),csv([['item','persian_title','item_english_title','linked_document','document_title'],...mismatches]));
 const edits=c.editorial.metadata_corrections.map(x=>{const item=c.items.get(x.item)!;const lang=x.field==='title.ar'?'ar':'en';return [x.item,x.field,text(c,x.previous),text(c,x.replacement),text(c,item.title[lang]),x.source_document,c.editorial.evidence[x.evidence]?.url??''];});
 fs.writeFileSync(path.join(dir,'editorial-corrections.csv'),csv([['item','field','previous_value','replacement_at_correction','current_value','source_document','evidence_url'],...edits]));
+const withdrawnTitles=[...c.items].filter(([,item])=>item.legacy_incorrect_english_title).map(([id,item])=>[id,text(c,item.title.fa),text(c,item.legacy_incorrect_english_title),text(c,item.title.en)]);
+fs.writeFileSync(path.join(dir,'withdrawn-item-english-titles.csv'),csv([['item','persian_title','previous_english_title','current_english_title'],...withdrawnTitles]));
 const displayEdits=[...c.english].filter(([,d])=>d.display_title).map(([id,d])=>[id,text(c,d.source_metadata.title),text(c,d.display_title?.en),text(c,d.source_metadata.title_ar),text(c,d.display_title?.ar),d.display_title?.evidence?c.editorial.evidence[d.display_title.evidence]?.url??'':'']);
 fs.writeFileSync(path.join(dir,'document-display-overrides.csv'),csv([['document','original_english_title','display_english_title','original_arabic_title','display_arabic_title','evidence_url'],...displayEdits]));
 const linked=new Set(c.relations.english_links.map(x=>x.document));
@@ -69,6 +71,7 @@ const lines=[
  '',
  '## Priority checks',
  `- ${mismatches.length} imported item-English titles differ from the linked English document title after simple comparison. Many are benign spelling or scope differences; review the CSV, do not auto-correct.`,
+ `- ${withdrawnTitles.length} unrelated imported English item titles were withdrawn and their exact previous values retained; see withdrawn-item-english-titles.csv.`,
  `- ${c.editorial.metadata_corrections.length} Arabic/English item-title fields on ${new Set(c.editorial.metadata_corrections.map(x=>x.item)).size} items have recorded corrections, including Quran and other topics; prior values are retained. ${displayEdits.length} English documents have editorial display overrides; their original titles remain in source metadata. Human review is still needed.`,
  `- ${c.editorial.row_corrections?.length??0} targeted row-text corrections, ${c.editorial.row_insertions?.length??0} instruction-row insertions and ${c.editorial.row_classifications?.length??0} audio-menu classifications are recorded in editorial history. Audio-menu rows remain in canonical data but are excluded from runtime prayer rows.`,
  `- ${c.editorial.retracted_links?.length??0} mismatched relationships were retracted and ${c.editorial.created_documents?.length??0} distinct source records were split out. ${c.editorial.paragraph_removals?.length??0} retired paragraph locations have explicit redirects to preserved destinations. New source-record links are proposals, not reviewed translations.`, 
@@ -79,6 +82,7 @@ const lines=[
  '',
  '## Generated review files',
  '- title-comparison.csv: possible title/link mismatches (not automatic errors).',
+ '- withdrawn-item-english-titles.csv: withdrawn English item titles and their current replacements, if any.',
  '- row-granularity.csv: code-point lengths and newline presence for every row; useful for prioritizing coarse rows.',
  '- editorial-corrections.csv and document-display-overrides.csv: current and historical title values plus evidence.',
  '- unlinked-english.csv: preserved English documents without item links.',

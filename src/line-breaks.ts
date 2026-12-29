@@ -79,6 +79,7 @@ export function scanLineBreaks(c: Corpus): Occurrence[] {
     for (const language of ['ar', 'fa', 'en'] as const) scan(`item/${id}/title/${language}`, item.title[language]);
     item.tags.forEach((tag, index) => scan(`item/${id}/tag/${index}`, tag));
     scan(`item/${id}/legacy-missing-english-title`, item.legacy_missing_english_title);
+    scan(`item/${id}/legacy-incorrect-english-title`, item.legacy_incorrect_english_title);
     for (const row of item.rows) for (const language of ['ar', 'fa'] as const) {
       scan(`item/${id}/row/${row.id}/${language}`, row[language]);
     }

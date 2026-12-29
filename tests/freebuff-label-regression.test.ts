@@ -439,7 +439,7 @@ test('the cough-prayer description does not break between Persian words', () => 
 
 test('the pillar prayer keeps its cross-row Arabic and Persian continuation together', () => {
  const c=loadCorpus(),rows=c.items.get('amal-aamal-stvn')!.rows;
- const i=rows.findIndex(r=>text(c,r.ar).startsWith('وَ حَفِيفُ الشَّجَرِ'));
+ const i=rows.findIndex(r=>text(c,r.ar).includes('وَ حَفِيفُ الشَّجَرِ'));
  assert.ok(i>=0);const r=rows[i]!;assert.equal(r.kind,'recitation');
  assert.match(text(c,r.ar),/بِحَقِّ فاطِمَةَ عَلَيْكَ، وَبِحَقِّكَ عَلَى الْحَسَنِ/);
  assert.match(text(c,r.ar),/أَنْتَ أَهْلُهُ|فَاسْتَجِبْ لِي دُعَائِي/);
@@ -551,7 +551,810 @@ test('the Friday editorial quotations stay intact without inventing a closing br
 
 test('Riza visitation blessings pair the same names across languages', () => {
  const c=loadCorpus(), rows=c.items.get('ziyarat-kyfyt-rza-alyh')!.rows;
- for (const [ar,fa] of [['جَعْفَرِ بْنِ مُحَمَّدٍ','جعفر بن محمّد صادق'],['مُوسَى بْنِ جَعْفَرٍ','موسی بن جعفر'],['عَلِيِّ بْنِ مُوسَى الرِّضَا','علی بن موسی‌الرضا'],['مُحَمَّدِ بْنِ عَلِيٍّ','محمّد بن علی'],['عَلِيِّ بْنِ مُحَمَّدٍ','علی بن محمّد']]) {
+ for (const [ar,fa] of [['جَعْفَرِ بْنِ مُحَمَّدٍ','جعفر بن محمّد صادق'],['مُوسَى بْنِ جَعْفَرٍ','موسی بن جعفر'],['عَلِيِّ بْنِ مُوسَى الرِّضَا','علی بن موسی‌الرضا'],['مُحَمَّدِ بْنِ عَلِيٍّ','محمّد بن علی'],['عَلِيِّ بْنِ مُحَمَّدٍ','علی بن محمّد']] as const) {
   assert.ok(rows.some(r=>r.ar && r.fa && text(c,r.ar).includes(ar) && text(c,r.fa).includes(fa)),fa);
  }
+});
+
+test('Imam Ali visitation does not use an unrelated English title', () => {
+ const c=loadCorpus(), item=c.items.get('ziyarat-fzylt-amyralmvmnyn-alyh')!;
+ assert.equal(item.title.en, null);
+ assert.equal(text(c,item.legacy_incorrect_english_title), 'Visiting the Graves of the Faithful Believers');
+});
+
+test('incorrect imported English titles are preserved as historical metadata', () => {
+ const c=loadCorpus();
+ const cases = [
+  ['amal-aaddt-lkl-hvl','Prayer for Parents'],
+  ['amal-aamal-aashvra-an','1st Day of Zilhajj'],
+  ['amal-aamal-arfh-2','Night & Day of 25th Zilqad (The Spreading of the Earth)'],
+  ['amal-aamal-ayd-ftr','Short Duas for the Days of Ramadhan'],
+  ['amal-aamal-byst-vykm','The 15th Night of Ramadhan'],
+  ['amal-aamal-hfdhm-mvlvd','The Last Day of Zilhajj'],
+  ['amal-aamal-hfdhm','The 13th Night of Ramadhan'],
+  ['amal-aamal-jmah-2','Ziyarah of Lady Fatimah al Zahra (s) on Sundays'],
+  ['amal-aamal-mbas-2','Dua al Baha'],
+  ['amal-aamal-mbas',"Holy Prophet's Sermon in the Holy Month of Ramadhan"],
+ ] as const;
+ for (const [id, original] of cases) {
+  const item=c.items.get(id)!;
+  assert.equal(item.title.en,null,id);
+  assert.equal(text(c,item.legacy_incorrect_english_title),original,id);
+ }
+});
+
+test('additional imported English titles with clearly different subjects are not shown', () => {
+ const c=loadCorpus();
+ const cases = [
+  ['amal-aamal-mkhsvsh-byst','Dua on the 22nd Night of Ramadhan'],
+  ['amal-aamal-nv-ayd','3rd Jamadi al Akhirah (Martyrdom of Lady Fatimah al-Zahra (s))'],
+  ['amal-aamal-nvzdhm-rmzan','Aamal of the 21st Night of Ramadhan'],
+  ['amal-aamal-nymh-rjb','(B) First Night of Rajab'],
+  ['amal-aamal-rbya-alsany','Aamal from 12th to 17th Nights of Rabi al Awwal'],
+  ['amal-aamal-rjb',"(H) Aamal of Laylat al Mab'as (27th Night)"],
+  ['amal-aamal-rmzan-2','Dua No. 43 of Sahifa al Kamilah'],
+  ['amal-aamal-shbhay-qdr','The 14th Night of Ramadan'],
+  ['amal-aamal-shval','Prayers for the Nights of Ramadhan'],
+  ['amal-aamal-zval-jmah','5th Whispered Prayer of the Beseechers (Munajaat al Raghebeen)'],
+  ['amal-ahd-bhshty','Quranic Verses for Safety from Burning & Drowning'],
+  ['amal-arbayn',"The Eighth of Dhu'l-Hijjah"],
+  ['amal-bqyh-aamal-byst','19th Night of Ramadhan'],
+  ['amal-byst-3','Dua for the 25th Night of Ramadhan'],
+  ['amal-byst-4','Dua for the 26th Night of Ramadhan'],
+  ['amal-byst-5','27th Night of Ramadan'],
+  ['amal-byst-6','Dua for the 29th Night of Ramadhan'],
+  ['amal-byst-7','Dua for the 30th Night of Ramadhan'],
+  ['amal-byst-vhftm','Dua for the 28th Night of Ramadhan'],
+  ['amal-bystm-vladt-zhra','1st, 8th & 9th of Rabi al Awwal'],
+  ['amal-daa-bradran-mvmn','Preparing the Shroud (Kafan) of Dead'],
+  ['amal-fzylt-tsbyh-trbt','Cleansing the Teeth'],
+  ['amal-fzylt-tsbyhat-arbah','Dua for Restoration of Health'],
+ ] as const;
+ for (const [id, original] of cases) {
+  const item=c.items.get(id)!;
+  assert.equal(item.title.en,null,id);
+  assert.equal(text(c,item.legacy_incorrect_english_title),original,id);
+ }
+});
+
+test('more imported English titles with unrelated subjects are kept in historical metadata', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "amal-khtbh-rsvl-sly",
+    "The 6th Night of Ramadan"
+  ],
+  [
+    "amal-mjavl-bvdn-daayy",
+    "General Aamal of Each Month"
+  ],
+  [
+    "amal-mkhtsr-rmzan",
+    "23rd Night of Ramadhan"
+  ],
+  [
+    "amal-mknvn-vfzylt-an",
+    "Taweez Against Toothache"
+  ],
+  [
+    "amal-nymh-shaban",
+    "First Night of Shaban"
+  ],
+  [
+    "amal-sjdh-mvsy-kazm",
+    "Dua Before Reading a Book"
+  ],
+  [
+    "amal-sy-am-rmzan",
+    "Dua for the 24th Night of Ramadhan"
+  ],
+  [
+    "amal-tkbyrat",
+    "The Prayer of The Bedouin (Salat Al-Rabi)"
+  ],
+  [
+    "amal-tsbyh-zhra-alyha",
+    "Prayer for Solving Difficulties"
+  ],
+  [
+    "amal-ttmh-aamal-mbas",
+    "Fifteenth Day of Shaban"
+  ],
+  [
+    "amal-tvl-amr",
+    "Dua Before Leaving the House"
+  ],
+  [
+    "amal-vfat-fatmh-alyha",
+    "20th Jamadi al Akhirah (Birthday of Lady Fatima al-Zahra (s))"
+  ],
+  [
+    "dua-aml-am-davd",
+    "(J) Aamal of the Day of Mab'as (27th Day)"
+  ],
+  [
+    "dua-daayy-jbryyl-pyghmyr",
+    "15th Whispered Prayer of the Abstainers (Munajaat al Zahideen)"
+  ],
+  [
+    "dua-hj",
+    "(C) First Day of Rajab"
+  ],
+  [
+    "dua-iftitah",
+    "The Last Day of the Rajab"
+  ],
+  [
+    "dua-mkhtsrtryn-daahay-shr",
+    "The 1st Day of Ramadhan"
+  ],
+  [
+    "dua-nudba",
+    "Ziyarah on the Day of Arbaeen; the Twentieth of Safar"
+  ],
+  [
+    "dua-shr",
+    "One Thousand Unit Prayers"
+  ],
+  [
+    "dua-tvsl",
+    "Dua Sayfi al Sagir (Dua Qamoos)"
+  ],
+  [
+    "fazilat-svrhqdrvtryqtfryqmrtbhmrtbhanbrshbanhrvz",
+    "Dua for Repaying the Debts"
+  ],
+  [
+    "fazilat-svrhtvhydbadazhrnmaz",
+    "Taweez for Neutralizing Sorcery"
+  ],
+  [
+    "khavas-adab-grftn-ab",
+    "The 10th Day & Night of Muharram (Ashura)"
+  ],
+  [
+    "khavas-fzylt-nvshtn-bsm",
+    "Writing of Will Before Death"
+  ],
+  [
+    "khavas-tavyz-btlan-shr",
+    "Taweez Against Fever"
+  ],
+  [
+    "namaz-aamal-shbhay-rmzan",
+    "(G) Aamal & Dua of Umme Dawood"
+  ],
+  [
+    "namaz-adab-asha-taqyb",
+    "Prompting the Dead (Talqeen)"
+  ],
+  [
+    "namaz-adab-kyfyt",
+    "1st Night of Shawwal"
+  ],
+  [
+    "namaz-adab-mghrb-naflh",
+    "Dua for the Deceased"
+  ],
+  [
+    "namaz-adab-zhr",
+    "Tasbih az Zahra"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('imported prayer and visitation titles do not identify different subjects', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "namaz-amrzsh-gnahan",
+    "Supplicatory Prayers for Healing"
+  ],
+  [
+    "namaz-amyralmvmnyn-alyh-alslam",
+    "Another Dua Tawassul"
+  ],
+  [
+    "namaz-askry-alyh-alslam",
+    "4th Whispered Prayer of the Hopefuls (Munajaat al Rajeen)"
+  ],
+  [
+    "namaz-baqr-alyh-alslam",
+    "Dua Taught by Jibrael to the Holy Prophet (s)"
+  ],
+  [
+    "namaz-dv-rkat-mshtml",
+    "Zilqad"
+  ],
+  [
+    "namaz-fzylt-ayh-alkrsy",
+    "Prayers on the Days of the Week"
+  ],
+  [
+    "namaz-fzylt-hmd-ayh",
+    "Prayer for Forgiveness"
+  ],
+  [
+    "namaz-hady-alyh-alslam",
+    "3rd Whispered Prayer of the Fearful (Munajaat al Khaefeen)"
+  ],
+  [
+    "namaz-hsyn-alyh-alslam",
+    "Namaz of Imam Ali (a.s.)"
+  ],
+  [
+    "namaz-jvad-alyh-alslam",
+    "2nd Whispered Prayer of the Complainers (Munajaat al Shakeen)"
+  ],
+  [
+    "namaz-mjtby-alyh-alslam",
+    "Dua Faraj (Release from Grief)"
+  ],
+  [
+    "namaz-mvsy-bn-jafr",
+    "1st Whispered Prayer of the Repenters (Munajaat al Taebeen)"
+  ],
+  [
+    "namaz-rza-alyh-alslam",
+    "Merits of Fridays"
+  ],
+  [
+    "namaz-sadq-alyh-alslam",
+    "Dua Amaan (The Supplication for Security)"
+  ],
+  [
+    "namaz-sahb-alzman-alyh",
+    "Ziyarah of Amir al Muminin (a) on Sundays"
+  ],
+  [
+    "namaz-sayr-adab",
+    "Prayer for the Night of Burial"
+  ],
+  [
+    "namaz-taqyb-asha-nql",
+    "Taqibaat e Namaz e Fajr"
+  ],
+  [
+    "namaz-taqyb-asr-nql",
+    "Taqibaat e Namaz e Isha"
+  ],
+  [
+    "namaz-vqt-tlva-ghrvb",
+    "The Supplication on Sundays"
+  ],
+  [
+    "namaz-yk-shnbh-an",
+    "Prayers & Du'as of Night of Eid ul Fitr"
+  ],
+  [
+    "namaz-zyn-alaabdyn-alyh",
+    "Supplication for Release from Prison"
+  ],
+  [
+    "sahifa-chharshnbh",
+    "The Supplication on Fridays"
+  ],
+  [
+    "sahifa-dvshnbh",
+    "The Supplication on Wednesdays"
+  ],
+  [
+    "sahifa-hllal-shyfh-mkrmh",
+    "Dua Ya Uddati"
+  ],
+  [
+    "sahifa-jmah",
+    "Aamal of Zuhr Prayers on Friday"
+  ],
+  [
+    "sahifa-pnjshnbh",
+    "Recommended Rites of Friday"
+  ],
+  [
+    "sahifa-sh-shnbh",
+    "The Supplication on Thursdays"
+  ],
+  [
+    "sahifa-shnbh",
+    "The Supplication on Mondays"
+  ],
+  [
+    "sahifa-ykshnbh",
+    "The Supplication on Tuesdays"
+  ],
+  [
+    "ziyarat-aly-alnqy-alyh",
+    "Ziyarah of the Imams in al Baqi"
+  ],
+  [
+    "ziyarat-amyralmvmnyn-alyh-alslam",
+    "Ziyarah of Imam al Mahdi (a.t.f.s.) on Friday"
+  ],
+  [
+    "ziyarat-aymh-bqya-alyhm",
+    "Ziyarah of the Head of Imam Husayn (a) in the Tomb of Imam Ali(a) and Masjid al Hannanah"
+  ],
+  [
+    "ziyarat-fzylt-hmzh-alyh",
+    "Merits and Methods of Visiting Imam Ali ibn Moosa al Reza"
+  ],
+  [
+    "ziyarat-fzylt-nymh-an",
+    "Eid Prayer"
+  ],
+  [
+    "ziyarat-hmzh-alyh-alslam",
+    "First Form of Ziyarah of the Famous Ziyarah of Ashura"
+  ],
+  [
+    "ziyarat-hsn-alyh-alslam",
+    "9th Whispered Prayer of the Lovers (Munajaat al Muhibbeen)"
+  ],
+  [
+    "ziyarat-hsn-askry-alyh",
+    "Ziyarah of Imam al Husayn (a) on Mondays"
+  ],
+  [
+    "ziyarat-hsyn-alyh-alslam",
+    "10th Whispered Prayer of Those Asking for Mediation (Munajaat al Mutawassileen)"
+  ],
+  [
+    "ziyarat-jamah-zyart-svm",
+    "Dua Alqamah"
+  ],
+  [
+    "ziyarat-jamea",
+    "Ziyarah of Imam al Jawad"
+  ],
+  [
+    "ziyarat-jlalt-syd-mhmd",
+    "Ziyarah of Imam Ali al Naqi al Hadi"
+  ],
+  [
+    "ziyarat-jnab-fatmh-bnt",
+    "Merits and Method of Visiting Imam al Husayn's Tomb"
+  ],
+  [
+    "ziyarat-mvsy-kazm-rza",
+    "11th Whispered Prayer of the Utterly Poor (Munajaat al Muftaqireen)"
+  ],
+  [
+    "ziyarat-qtah-ay-qsydh",
+    "Ziyarah on the Holy Prophet's Birthday"
+  ],
+  [
+    "ziyarat-rjybyh-alhmd-allh",
+    "(E) Thirteenth of Rajab"
+  ],
+  [
+    "ziyarat-rsvl-sly-allh",
+    "7th Whispered Prayer of the Obedient (Munajaat al Mutieena Lillah)"
+  ],
+  [
+    "ziyarat-shhday-ahd",
+    "Method of Visiting Imam al Reza"
+  ],
+  [
+    "ziyarat-slvat-br-rsvl",
+    "Merits and Method of Visiting the Tomb of Imam Ali - Ameerul Momeneen"
+  ],
+  [
+    "ziyarat-vdaa-rsvl-sly",
+    "Ziyarah of the Imams of Samarra and the Rites of the Sardaab"
+  ],
+  [
+    "ziyarat-zhra-alyha-alslam",
+    "8th Whispered Prayer of the Devotees (Munajaat al Murideen)"
+  ],
+  [
+    "ziyarat-zkr-sayr-zyarat",
+    "The Whispered Prayer (Munajat) of Ameerul Momeneen (a)"
+  ],
+  [
+    "ziyarat-zman-alyh-alslam",
+    "12th Whispered Prayer of the Knowers (Munajaat al Aarifeen)"
+  ],
+  [
+    "ziyarat-zyn-alaabdyn-baqr",
+    "Ziyarah of Imam Hasan al Askari (a) on Thursday"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('calendar and practice titles retain unrelated imports only as historical metadata', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "amal-aamal-mkhsvsh-shaban",
+    "Fifteenth Night of Shaban"
+  ],
+  [
+    "amal-aamal-nymh",
+    "Other Aamal of the First Night"
+  ],
+  [
+    "amal-aamal-shaban",
+    "General Aamal in Shaban"
+  ],
+  [
+    "amal-aamal-sy-am",
+    "Aamal of Shab Qadr"
+  ],
+  [
+    "amal-aamal-syzdhm-rmzan",
+    "Aamal of the Last Ten Nights of Ramadhan"
+  ],
+  [
+    "amal-adab-byt-alkhla",
+    "Ritual Ablution (Wuzu)"
+  ],
+  [
+    "amal-adab-msjd-rftn",
+    "Dua Maknoon and Its Merits"
+  ],
+  [
+    "amal-adab-vzv",
+    "Etiquettes of Prayers"
+  ],
+  [
+    "amal-akhr-shaban-rmzan",
+    "First Day of Shaban"
+  ],
+  [
+    "amal-ayam-albyz-rjb",
+    "Dua al Hajj"
+  ],
+  [
+    "amal-byan-ankh-aashvra",
+    "The Seventh of Dhu'l-Hijjah"
+  ],
+  [
+    "amal-byst",
+    "Miscellaneous Aamal for the 21st Night"
+  ],
+  [
+    "amal-daa-rfa-pshymany",
+    "Special Qualities of Some the Qur'anic Chapters and Verses"
+  ],
+  [
+    "amal-daahay-sjdh-shkr",
+    "Etiquettes and Supplications Pertaining to Death"
+  ],
+  [
+    "amal-fzylt-aamal-nymh",
+    "(I) Remaining Aamal of Laylat al Mab'as"
+  ],
+  [
+    "amal-fzylt-dhvalarz-aamal",
+    "The Twenty-Fifth of Shawwal"
+  ],
+  [
+    "amal-fzylt-jmah",
+    "Dedication of Names of the Holy Prophet and Imams to Days of the Week"
+  ],
+  [
+    "amal-fzylt-kyfyt-sjdh",
+    "Verses to Restore the Lost Things"
+  ],
+  [
+    "amal-fzylt-msvak",
+    "Etiquettes of Attending Mosques"
+  ],
+  [
+    "amal-fzylt-shaban",
+    "Third of Shaban"
+  ],
+  [
+    "amal-fzylt-taqyb",
+    "Prayer for Settling the Debts and Saving from Despotic Rulers"
+  ],
+  [
+    "amal-fzylt-thlyl-masvr",
+    "Taweez Against Headache & Ear Ache"
+  ],
+  [
+    "amal-khbry-shryf-fzylt",
+    "The Rites of Ramadan Nights & Dua al Iftitah"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('remaining clearly unrelated imported titles stay out of current names', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "amal-aamal-an",
+    "11th, 15th & 23rd of Zilqad"
+  ],
+  [
+    "amal-aamal-mkhsvs-rvzha",
+    "(F) Fifteenth of Rajab"
+  ],
+  [
+    "amal-aamal-rvyt-hlal",
+    "Aamal-e-Sehar in the Holy Month of Ramadhan"
+  ],
+  [
+    "amal-aamal-shrhay-mbark",
+    "Aamal & Duas for the Days of Ramadhan"
+  ],
+  [
+    "amal-amrzsh-gnahan",
+    "Dua in the Mornings and Evenings"
+  ],
+  [
+    "dua-daa-dfa-shr",
+    "Imam Husayn's Dua in Prayers"
+  ],
+  [
+    "dua-frj-zman-ajl",
+    "Dua for Immediate Fulfillment"
+  ],
+  [
+    "dua-sfvan-marvf-alqmh",
+    "Ziyarah on the Day of Ashura"
+  ],
+  [
+    "dua-ya-mn-azhr",
+    "Dua of Imam Husayn (a) on the Day of Ashura"
+  ],
+  [
+    "dua-ya-mn-kbs",
+    "Duas for Each Hour of the Day"
+  ],
+  [
+    "dua-yamn-thl-hady",
+    "Imam Ali's Whispered Prayer (Munajat Manzoom)"
+  ],
+  [
+    "namaz-fatmh-alyha-alslam",
+    "Namaz of the Rest of the Imams (a.s.)"
+  ],
+  [
+    "namaz-hkayt-nafah-gshaysh",
+    "Thanksgiving Prostration (Sajdat al-Shukr)"
+  ],
+  [
+    "namaz-nmazhay-shbhay-rmzan",
+    "Last Night of Ramadhan"
+  ],
+  [
+    "namaz-taqyb-sbh-nql",
+    "Supplications at Sunrise & Sunset"
+  ],
+  [
+    "ziyarat-valdh-qaym-alyh",
+    "Ziyarah of Imam al Mehdi (a)"
+  ],
+  [
+    "ziyarat-zyarthay-sahb-alamr",
+    "Ziyarah on the Day & Night of Be'asat (Proclamation)"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('specific prayer titles are not replaced with unrelated general imports', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "khavas-hrz-hady-alyh",
+    "Hirz e Imam al Mahdi (a)"
+  ],
+  [
+    "khavas-hrz-jafr-sadq",
+    "A Famous Dua for Sustenance"
+  ],
+  [
+    "namaz-aamal-jmady-alakhr",
+    "Aamal of the Month of Rabi al Saani & Jamadi al Ula"
+  ],
+  [
+    "namaz-adab",
+    "An Effective Daily Prayer"
+  ],
+  [
+    "namaz-ayd-ftr",
+    "Aamal for the Day of Eid ul Fitr"
+  ],
+  [
+    "namaz-kyfyt-hzar-rkat",
+    "First Night of Ramadhan"
+  ],
+  [
+    "namaz-taqybat-mkhtsh-sbh",
+    "Dua Before and After Ritual Prayers"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('titles contradicted by the source entry are not used as current names', () => {
+ const c=loadCorpus();
+ const cases = [
+  [
+    "item-asharh-2",
+    "True Incident for Fulfillment of Desires"
+  ],
+  [
+    "item-asharh-3",
+    "6th Whispered Prayer of the Thankful (Munajaat al Shakereen)"
+  ],
+  [
+    "item-asharh-6",
+    "Etiquettes of Going to Toilet"
+  ],
+  [
+    "amal-asharh",
+    "The Ritual Bathing (Ghusl) of the Deceased"
+  ],
+  [
+    "dua-sahar",
+    "Dua Ya Mafzai"
+  ],
+  [
+    "amal-aamal-ta-hfdhm",
+    "The Fifteenth of Zilhajj"
+  ],
+  [
+    "amal-byst-sfr",
+    "The Last Day of Safar"
+  ],
+  [
+    "ziyarat-tkalyf-zvar-mdynh",
+    "Comprehensive Forms of Ziyarah"
+  ]
+] as const;
+ for (const [id, original] of cases) { const item=c.items.get(id)!; assert.equal(item.title.en,null,id); assert.equal(text(c,item.legacy_incorrect_english_title),original,id); }
+});
+
+test('the comprehensive prayer includes the preceding source supplication', () => {
+ const c=loadCorpus();
+ const entry=c.items.get('amal-jama-dnya-akhrt')!;
+ const source=c.items.get('amal-fzylt-bsm-allh')!.rows.find(r=>r.id==='r00004-sfe949c29d3dca676')!;
+ const note=c.english.get('dua-maknoon')!.paragraphs.find(p=>p.id==='p00006')!;
+ assert.match(text(c,note.text), /aforementioned supplicatory utterance/);
+ assert.equal(entry.rows.length,2);
+ assert.equal(entry.rows[1]!.ar,source.ar);
+ assert.equal(entry.rows[1]!.fa,null);
+ assert.equal(entry.rows[1]!.kind,'recitation');
+});
+
+test('pillar prayer keeps its list continuous across the source boundary', () => {
+ const c=loadCorpus(), rows=c.items.get('amal-aamal-stvn')!.rows;
+ const row=rows.find(r=>text(c,r.ar).includes('شُعاعُ الشَّمْسِ') && text(c,r.ar).includes('حَفِيفُ الشَّجَرِ'));
+ assert.ok(row);
+ assert.equal(row.kind,'recitation');
+ assert.match(text(c,row.fa),/شعاع خورشید.*خروش آب، و صدای درخت/u);
+});
+
+test('English document labels use their own text while preserving imported metadata', () => {
+ const c=loadCorpus();
+ const cases = [
+  ['tr139-rajab-general-dua','THE SERMON ON THE EID AL FITR DAY','Rajab General Dua'],
+  ['tr158-monthly-amaal-shabaan','GENERAL TAQIBAAT','Monthly amaal Shabaan'],
+  ['tr362-dua-wahdah','NAMAZ OF HOLY PROPHET(S)','Dua Wahdah'],
+  ['tr102-dua-3-on-the-night-of-qadr','TASBEEHAT & SALAWAT FOR EVERY DAY IN RAMADHAN','Dua 3 on the night of Qadr'],
+  ['tr407-dua-after-salaat-6',"IMAM BAQIR'S (A) DUA",'Dua after Salaat - 6'],
+ ] as const;
+ for (const [id,label,original] of cases) {
+  const doc=c.english.get(id)!;
+  assert.ok(text(c,doc.paragraphs[0]!.text).includes(label),id);
+  assert.equal(text(c,doc.display_title?.en),label,id);
+  assert.equal(text(c,doc.source_metadata.title),original,id);
+ }
+});
+
+test('a document covering multiple Ramadan dates does not claim a single date as its title', () => {
+ const c=loadCorpus(), doc=c.english.get('14th-night-ramadan')!;
+ const content=text(c,doc.paragraphs[0]!.text);
+ assert.match(content,/THE 6TH OF RAMADAN/);
+ assert.match(content,/THE 13TH NIGHT OF RAMADHAN/);
+ assert.match(content,/THE 14TH NIGHT OF RAMADAN/);
+ assert.equal(doc.display_title?.en,null);
+ assert.equal(text(c,doc.source_metadata.title),'The 14th Night of Ramadan');
+});
+
+test('item titles reuse matching headings from existing English documents', () => {
+ const c=loadCorpus();
+ const cases = [
+  ['amal-jama-dnya-akhrt','dua-maknoon','p00006','COMPREHENSIVE DUA FOR THE WORLD & HEREAFTER','Dua for Fulfillment of Wishes'],
+  ['amal-tsbyhat-slvat-rmzan','tr102-dua-3-on-the-night-of-qadr','p00001','TASBEEHAT & SALAWAT FOR EVERY DAY IN RAMADHAN',"Recitation of the Holy Qur'an in Ramadan"],
+ ] as const;
+ for(const [id,docId,paragraph,label,original] of cases){
+  const item=c.items.get(id)!, doc=c.english.get(docId)!;
+  assert.ok(text(c,doc.paragraphs.find(p=>p.id===paragraph)!.text).startsWith(label),id);
+  assert.equal(text(c,item.title.en),label,id);
+  assert.equal(text(c,item.legacy_incorrect_english_title),original,id);
+ }
+});
+
+test('the narrated 360-fold formula is Arabic recitation followed by a Persian note', () => {
+ const c=loadCorpus(), rows=c.items.get('amal-aaddt-lkl-hvl')!.rows;
+ const index=rows.findIndex(r=>text(c,r.ar).startsWith('سُبْحانَ اللّه، وَ الْحَمْدُللّه'));
+ assert.ok(index>0);
+ assert.equal(rows[index-1]!.kind,'instruction');
+ assert.match(text(c,rows[index-1]!.fa),/سیصدوشصت/);
+ assert.equal(rows[index]!.kind,'recitation');
+ assert.equal(rows[index]!.fa,null);
+ assert.match(text(c,rows[index]!.ar),/لا حَوْلَ وَ لاقُوَّةَ اِلاّ بِاللّه؛/);
+ assert.equal(rows[index+1]!.kind,'note');
+ assert.match(text(c,rows[index+1]!.fa),/عرضه داشت: پروردگارا بیشتر بفرما/);
+});
+
+test('the account introducing the Prophet visitation is a note before the direction and recitation', () => {
+ const c=loadCorpus(),rows=c.items.get('ziyarat-rsvl-sly-allh')!.rows;
+ const index=rows.findIndex(r=>text(c,r.fa).startsWith('و آن زیارت [زیارت تعلیم داده‌شده به بزنطی]'));
+ assert.ok(index>=0);
+ assert.equal(rows[index]!.kind,'note');
+ assert.match(text(c,rows[index]!.fa),/ابن ابی نصر خدمت حضرت رضا/);
+ assert.equal(rows[index+1]!.kind,'instruction');
+ assert.match(text(c,rows[index+1]!.fa),/^فرمود می‌گویی:/);
+ assert.equal(rows[index+2]!.kind,'recitation');
+ assert.match(text(c,rows[index+2]!.ar),/^اَلسَّلامُ عَلَيْكَ يَا رَسُولَ/);
+});
+
+test('attributed accounts remain narrative notes instead of recitations', () => {
+ const c=loadCorpus();
+ const cases = [
+  ['amal-aamal-stvn-3','در حدیث معتبر از ابو حمزه ثمالی نقل‌شده'],
+  ['ziyarat-fzylt-rza-alyh','فرمود: آری چون روز قیامت شود، چهار نفر از پیشینیان'],
+ ] as const;
+ for(const [id,prefix] of cases){
+  const row=c.items.get(id)!.rows.find(r=>text(c,r.fa).startsWith(prefix));
+  assert.ok(row,id);
+  assert.equal(row.kind,'note',id);
+  assert.equal(row.ar,null,id);
+ }
+});
+
+test('the third of Shaban has a complete heading, continuous report, and separate direction', () => {
+ const c=loadCorpus(),rows=c.items.get('amal-aamal-shaban')!.rows;
+ const index=rows.findIndex(r=>text(c,r.fa).trim()==='روز سوّم:');
+ assert.ok(index>=0);
+ assert.equal(rows[index]!.kind,'heading');
+ assert.equal(rows[index+1]!.kind,'note');
+ assert.match(text(c,rows[index+1]!.fa),/وکیل حضرت امام حسن عسگری.*بیرون آمد که:/);
+ assert.match(text(c,rows[index+1]!.fa),/در روز پنجشنبه سوم شعبان متولّد شد/);
+ assert.equal(rows[index+2]!.kind,'instruction');
+ assert.match(text(c,rows[index+2]!.fa),/^پس آن روز را روزه بگیر، و این دعا را بخوان:/);
+});
+
+for (const [id, phrase] of [
+ ['amal-aamal-stvn-3','مؤلّف گوید: این مقام'],
+ ['amal-fzylt-tsbyh-trbt','و به روایت دیگر، اگر با ذکر'],
+ ['hadith-asnad-hdys-ksa','در این سند بزرگانی همچون'],
+ ['khavas-aymny-svkhtn-bdy','گفت: زیرا از رسول خدا'],
+] as const) test(`a source sentence remains continuous in ${id}`, () => {
+ const c=loadCorpus(),rows=c.items.get(id)!.rows;
+ const row=rows.find(r=>text(c,r.fa).includes(phrase));
+ assert.ok(row,phrase);
+ assert.equal(row.kind,'note');
+});
+
+test('the first Ramadan night and its first practice have complete headings', () => {
+ const c=loadCorpus(),rows=c.items.get('amal-aamal-rvyt-hlal')!.rows;
+ const index=rows.findIndex(r=>text(c,r.fa).trim()==='شب اوّل:');
+ assert.ok(index>=0);
+ assert.equal(rows[index]!.kind,'heading');
+ assert.equal(rows[index+1]!.kind,'note');
+ assert.match(text(c,rows[index+1]!.fa),/^در‌ان چند عمل مستحب است:/);
+ assert.equal(rows[index+2]!.kind,'heading');
+ assert.equal(text(c,rows[index+2]!.fa).trim(),'اوّل:');
+ assert.equal(rows[index+3]!.kind,'instruction');
+ assert.match(text(c,rows[index+3]!.fa),/^استهلال/);
+});
+
+test('the threefold visitation formula has its full direction and paired text', () => {
+ const c=loadCorpus(),rows=c.items.get('ziyarat-rsvl-sly-allh')!.rows;
+ const index=rows.findIndex(r=>text(c,r.fa).trim()==='آنگاه سه بار بگو');
+ assert.ok(index>=0);
+ assert.equal(rows[index]!.kind,'instruction');
+ const prayer=rows[index+1]!;
+ assert.equal(prayer.kind,'recitation');
+ assert.match(text(c,prayer.ar),/^«إِنَّا للّه وَ إِنَّا إِلَیْهِ رَاجِعُونَ»$/);
+ assert.equal(text(c,prayer.fa),'همه از خداییم و به سوی او باز می‌گردیم');
 });
